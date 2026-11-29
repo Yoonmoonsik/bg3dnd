@@ -17321,9 +17321,12 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f13ce17f-7a0b-41a3-a57e-654ff8aedd1a" />
         <field name="Name" type="NameTableFieldDefinition" value="PERSISTENT_CONJURATION" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb918b251g0181g4dafg824dg084392e05771" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha2e5e8a6g475cg4e4egb2bag3f0870d0f83b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ThoughtShield_PsychicResistance" />
         <field name="StackId" type="StringTableFieldDefinition" value="PERSISTENT_CONJURATION" />
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsConcentrating() and not (HasSavingThrowWithAbility(Ability.Constitution) or HasSavingThrowWithAbility(Ability.Strength) or HasSavingThrowWithAbility(Ability.Dexterity) or HasSavingThrowWithAbility(Ability.Intelligence) or HasSavingThrowWithAbility(Ability.Wisdom) or HasSavingThrowWithAbility(Ability.Charisma)) and IntelligenceIsBestMentalAbility()):RollBonus(SavingThrow,IntelligenceModifier);IF(IsConcentrating() and not (HasSavingThrowWithAbility(Ability.Constitution) or HasSavingThrowWithAbility(Ability.Strength) or HasSavingThrowWithAbility(Ability.Dexterity) or HasSavingThrowWithAbility(Ability.Intelligence) or HasSavingThrowWithAbility(Ability.Wisdom) or HasSavingThrowWithAbility(Ability.Charisma)) and WisdomIsBestMentalAbility()):RollBonus(SavingThrow,WisdomModifier);IF(IsConcentrating() and not (HasSavingThrowWithAbility(Ability.Constitution) or HasSavingThrowWithAbility(Ability.Strength) or HasSavingThrowWithAbility(Ability.Dexterity) or HasSavingThrowWithAbility(Ability.Intelligence) or HasSavingThrowWithAbility(Ability.Wisdom) or HasSavingThrowWithAbility(Ability.Charisma)) and CharismaIsBestMentalAbility()):RollBonus(SavingThrow,CharismaModifier);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IntelligenceIsBestMentalAbility()):RollBonus(SavingThrow,IntelligenceModifier,Constitution);IF(WisdomIsBestMentalAbility()):RollBonus(SavingThrow,WisdomModifier,Constitution);IF(CharismaIsBestMentalAbility()):RollBonus(SavingThrow,CharismaModifier,Constitution);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
