@@ -11978,6 +11978,215 @@
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
       </fields>
     </stat_object>
+    <stat_object color="#FF483D8B" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e3c798f5-bccc-4921-a10e-ab758539e827" />
+        <field name="Name" type="NameTableFieldDefinition" value="__PHANTOM__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="52b33746-12e3-485c-abbf-0b2733354297" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WAILS" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h30ce86ecgc166g4ce4g98a2gf7b222f0bf8c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h26326dedgf922g4451g90b4g1c2bf58bc05a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Phantom_3_WailsFromTheGrave" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WAILS" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Phantom_WailsFromTheGrave);" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="SpellId('Target_Phantom_WailsFromTheGrave')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="StatusEvent" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="84a8315e-6ebd-4b55-a490-1e9115b0f37e" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WAILS_AURA" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h30ce86ecgc166g4ce4g98a2gf7b222f0bf8c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6b6d4a7agfa1eg4b82g9368gcc7e10aeaf43" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Phantom_3_WailsFromTheGrave" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WAILS_AURA" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(not Self()):ApplyStatus(PHANTOM_WAILS_TARGET)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="TickingWithSource;ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f63524cc-1613-4e4e-88d6-8884c29f8fe8" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WAILS_TARGET" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h30ce86ecgc166g4ce4g98a2gf7b222f0bf8c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbd0a7144gb366g4b71ga3ceg0d11d1aab61c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Phantom_3_WailsFromTheGrave" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WAILS_TARGET" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7cc1dd5d-1973-44d2-b527-715611a06bb8" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_ACROBATICS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e0524aec-d052-432e-bcfd-539a20c55707" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="09ff598b-165a-4124-ba96-87e4f0fe2b77" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_ANIMALHANDLING" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2cff5984-2d38-487b-94c7-81df1cb89f14" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="197c237f-67c3-48ef-bb7c-50ef3f948251" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_ARCANA" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3f10cda9-2853-4ba0-b3a4-921147389179" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3933319a-4f89-4cb1-9d46-4bc611fd4bb0" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_ATHLETICS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8837c292-2d70-472f-be2f-9f1966b6b3d0" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0f886e74-615e-4bd9-828e-c2970bf3edbf" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_DECEPTION" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c699d85c-dbb9-4293-897f-ac75d08d6e1f" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b76a933b-c543-4ce1-b8bc-5aa7acb27ee2" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_HISTORY" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e7535efc-5180-472a-ba15-4744663dd045" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e60a4a45-0967-433b-9dca-56fb9f155738" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_INSIGHT" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="27964047-348b-4700-8fc2-eaa2dd236b89" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="eb7f86df-f305-4677-af85-de9590c6eeff" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_INTIMIDATION" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="59dd9273-1f75-42a0-bc34-6d901f53b1ee" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6d1a78be-9e2e-43e7-be92-fc23382069ec" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_INVESTIGATION" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f81f9cce-9453-4fac-ade8-2f572e9e7247" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ebb69ae3-6dd8-405d-aa1d-af47b5ef14e2" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_MEDICINE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a05fc3b4-e955-418e-9113-b429c9c1a231" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="98094ea3-bea2-46c6-bf58-3d3f45ade799" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_NATURE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="83b1acda-8a4c-464c-97ef-7935271bb178" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7a6aa5fb-8e54-4187-a142-17839141cad8" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_PERCEPTION" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6254b9ec-59bb-4135-92b4-72b7f14850a9" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="00f3d718-791e-4cd0-924e-c4824aaf5de2" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_PERFORMANCE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c67aaa87-3e14-49e4-b543-83501b7aea95" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e1974143-621d-485a-b33d-d77b369b5c2e" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_PERSUASION" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f8ca82fb-88ec-4852-bd86-03b2f99e369b" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="492ab973-d477-455b-9f6e-511ea4db3180" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_RELIGION" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4f1748ee-f7ae-44ae-ad41-09fce2314d54" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ce6fde0a-2a94-462d-a2f0-37a5b72035a7" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_SLEIGHTOFHAND" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="aba4f21a-7894-4591-b7f9-10d089a05100" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="af348cee-15d8-4623-b799-d5d61de2d9de" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_STEALTH" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cc6c0490-18d9-437f-8468-c199859003c2" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6eb75323-6b7d-4ac3-aebe-7125252dda3e" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_WHISPERS_SURVIVAL" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="57d421c5-1499-4932-a7c6-43fa758a0ff1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PHANTOM_WHISPERS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFDC143C" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5b751f3e-87d4-4163-b666-37c11c5d67a7" />
@@ -18110,7 +18319,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="523ffc33-1474-4a9a-a6dc-de906c56178a" />
         <field name="Name" type="NameTableFieldDefinition" value="ALCH_POTION_REST_SLEEP_GREATER_RESTORATION_1" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(HitPointDice06,100%,0);RestoreResource(HitPointDice08,100%,0);RestoreResource(HitPointDice10,100%,0);RestoreResource(HitPointDice12,100%,0);RestoreResource(BloodWisp,100%,0);RestoreResource(WarriorOfTheGods,100%,0);RestoreResource(ConsumeDarkness,100%,0);RestoreResource(MuscleWizardShield,100%,0);RestoreResource(WardingFlare,100%,0);RestoreResource(PlanarReach,100%,0);RestoreResource(VisionsOfAnnihilation,100%,0);RestoreResource(SentinelAtDeathsDoor,100%,0);RestoreResource(FadeToBlack,100%,0);RestoreResource(StepsOfNight,100%,0);RestoreResource(ChromaticAffinity,100%,0);RestoreResource(MoonlightStep,100%,0);RestoreResource(Balm,100%,0);RestoreResource(HiddenPaths,100%,0);RestoreResource(SecondWind,100%,0);RestoreResource(PsiWarrior,100%,0);RestoreResource(GiantsMight,100%,0);RestoreResource(RuneKnight_Cloud,100%,0);RestoreResource(RuneKnight_Fire,100%,0);RestoreResource(RuneKnight_Frost,100%,0);RestoreResource(RuneKnight_Stone,100%,0);RestoreResource(RuneKnight_Hill,100%,0);RestoreResource(RuneKnight_Storm,100%,0);RestoreResource(RunicShield,100%,0);RestoreResource(WholenessOfBody,100%,0);RestoreResource(FlurryOfHealingAndHarm,100%,0);RestoreResource(PaladinsSmite,100%,0);RestoreResource(FavoredEnemy,100%,0);RestoreResource(Tireless,100%,0);RestoreResource(DreadfulStrike,100%,0);RestoreResource(MistyStep,100%,0);RestoreResource(ChillingRetribution,100%,0);RestoreResource(RangersCompanion,100%,0);RestoreResource(Soulknife,100%,0);RestoreResource(Bloodthirst,100%,0);RestoreResource(DivinePoint,100%,0);RestoreResource(Web_ArachnoidStalker,100%,0);RestoreResource(StealBlood,100%,0);RestoreResource(InnateSorcery,100%,0);RestoreResource(RestoreBalance,100%,0);RestoreResource(FavoredByTheGods,100%,0);RestoreResource(BeguilingDefenses,100%,0);RestoreResource(HealingLight,100%,0);RestoreResource(HexbladeManifest,100%,0);RestoreResource(ArmorOfHexes,100%,0);RestoreResource(DarkOnesOwnLuck,100%,0);RestoreResource(FormOfDread,100%,0);RestoreResource(ArcaneWard,100%,0);RestoreResource(BenignTransposition,100%,0);RestoreResource(HypnoticPresence,100%,0);RestoreResource(SplitEnchantment,100%,0);RestoreResource(InstinctiveCharm,100%,0);RestoreResource(UndeadThralls,100%,0);RestoreResource(WondrousAlteration,100%,0);RestoreResource(EmpoweredTransmutation,100%,0);RestoreResource(ShapeShifter,100%,0);RestoreResource(Risk,100%,0);RestoreResource(Seal,100%,0);RestoreResource(HoneySweetBlades,100%,0);RestoreResource(YouDieOnMyCommand,100%,0);RestoreResource(Spellblade,100%,0);RestoreResource(ReplicateMagicItem,100%,0);RestoreResource(FlashOfGenius,100%,0);RestoreResource(ExperimentalElixir,100%,0);RestoreResource(RestorativeReagents,100%,0);RestoreResource(ExplosiveCannon,100%,0);RestoreResource(ArcaneJolt,100%,0);RestoreResource(TransmutingMetabolism,100%,0);RestoreResource(Healer,100%,0);RestoreResource(Poisoner,100%,0);RestoreResource(MagicInitiateLevel1,100%,0);RestoreResource(MageSlayer,100%,0);RestoreResource(FeyTouchedLevel1,100%,0)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(HitPointDice06,100%,0);RestoreResource(HitPointDice08,100%,0);RestoreResource(HitPointDice10,100%,0);RestoreResource(HitPointDice12,100%,0);RestoreResource(BloodWisp,100%,0);RestoreResource(WarriorOfTheGods,100%,0);RestoreResource(ConsumeDarkness,100%,0);RestoreResource(MuscleWizardShield,100%,0);RestoreResource(WardingFlare,100%,0);RestoreResource(PlanarReach,100%,0);RestoreResource(VisionsOfAnnihilation,100%,0);RestoreResource(SentinelAtDeathsDoor,100%,0);RestoreResource(FadeToBlack,100%,0);RestoreResource(StepsOfNight,100%,0);RestoreResource(ChromaticAffinity,100%,0);RestoreResource(MoonlightStep,100%,0);RestoreResource(Balm,100%,0);RestoreResource(HiddenPaths,100%,0);RestoreResource(SecondWind,100%,0);RestoreResource(PsiWarrior,100%,0);RestoreResource(GiantsMight,100%,0);RestoreResource(RuneKnight_Cloud,100%,0);RestoreResource(RuneKnight_Fire,100%,0);RestoreResource(RuneKnight_Frost,100%,0);RestoreResource(RuneKnight_Stone,100%,0);RestoreResource(RuneKnight_Hill,100%,0);RestoreResource(RuneKnight_Storm,100%,0);RestoreResource(RunicShield,100%,0);RestoreResource(WholenessOfBody,100%,0);RestoreResource(FlurryOfHealingAndHarm,100%,0);RestoreResource(PaladinsSmite,100%,0);RestoreResource(FavoredEnemy,100%,0);RestoreResource(Tireless,100%,0);RestoreResource(DreadfulStrike,100%,0);RestoreResource(MistyStep,100%,0);RestoreResource(ChillingRetribution,100%,0);RestoreResource(RangersCompanion,100%,0);RestoreResource(Soulknife,100%,0);RestoreResource(Bloodthirst,100%,0);RestoreResource(DivinePoint,100%,0);RestoreResource(Web_ArachnoidStalker,100%,0);RestoreResource(StealBlood,100%,0);RestoreResource(WailsFromTheGrave,100%,0);RestoreResource(InnateSorcery,100%,0);RestoreResource(RestoreBalance,100%,0);RestoreResource(FavoredByTheGods,100%,0);RestoreResource(BeguilingDefenses,100%,0);RestoreResource(HealingLight,100%,0);RestoreResource(HexbladeManifest,100%,0);RestoreResource(ArmorOfHexes,100%,0);RestoreResource(DarkOnesOwnLuck,100%,0);RestoreResource(FormOfDread,100%,0);RestoreResource(ArcaneWard,100%,0);RestoreResource(BenignTransposition,100%,0);RestoreResource(HypnoticPresence,100%,0);RestoreResource(SplitEnchantment,100%,0);RestoreResource(InstinctiveCharm,100%,0);RestoreResource(UndeadThralls,100%,0);RestoreResource(WondrousAlteration,100%,0);RestoreResource(EmpoweredTransmutation,100%,0);RestoreResource(ShapeShifter,100%,0);RestoreResource(Risk,100%,0);RestoreResource(Seal,100%,0);RestoreResource(HoneySweetBlades,100%,0);RestoreResource(YouDieOnMyCommand,100%,0);RestoreResource(Spellblade,100%,0);RestoreResource(ReplicateMagicItem,100%,0);RestoreResource(FlashOfGenius,100%,0);RestoreResource(ExperimentalElixir,100%,0);RestoreResource(RestorativeReagents,100%,0);RestoreResource(ExplosiveCannon,100%,0);RestoreResource(ArcaneJolt,100%,0);RestoreResource(TransmutingMetabolism,100%,0);RestoreResource(Healer,100%,0);RestoreResource(Poisoner,100%,0);RestoreResource(MagicInitiateLevel1,100%,0);RestoreResource(MageSlayer,100%,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -18118,7 +18327,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="852638eb-c185-4723-84d7-81b340ad3920" />
         <field name="Name" type="NameTableFieldDefinition" value="ALCH_POTION_REST_SLEEP_GREATER_RESTORATION_2" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(FeyTouchedLevel2,100%,0);RestoreResource(ShadowTouchedLevel1,100%,0);RestoreResource(ShadowTouchedLevel2,100%,0);RestoreResource(CharmTwisterSpell,100%,0);RestoreResource(SpellResistant,100%,0);RestoreResource(StrikeOfTheGiants,100%,0);RestoreResource(SearingIgnition,100%,0);RestoreResource(FrigidRetaliation,100%,0);RestoreResource(CloudyEscape,100%,0);RestoreResource(StoneThrow,100%,0);RestoreResource(MaelstromAura,100%,0);RestoreResource(RuneShaperSpell_CLOUD,100%,0);RestoreResource(RuneShaperSpell_DEATH,100%,0);RestoreResource(RuneShaperSpell_DRAGON,100%,0);RestoreResource(RuneShaperSpell_ENEMY,100%,0);RestoreResource(RuneShaperSpell_FIRE,100%,0);RestoreResource(RuneShaperSpell_FRIEND,100%,0);RestoreResource(RuneShaperSpell_FROST,100%,0);RestoreResource(RuneShaperSpell_HILL,100%,0);RestoreResource(RuneShaperSpell_JOURNEY,100%,0);RestoreResource(RuneShaperSpell_KING,100%,0);RestoreResource(RuneShaperSpell_MOUNTAIN,100%,0);RestoreResource(RuneShaperSpell_STONE,100%,0);RestoreResource(RuneShaperSpell_STORM,100%,0);RestoreResource(FadeAway,100%,0);RestoreResource(SacredFlame,100%,0);RestoreResource(FairyTrickster,100%,0);RestoreResource(EncourageAlly,100%,0);RestoreResource(BreathWeapon,100%,0);RestoreResource(HeroicInspiration,100%,0);RestoreResource(Goliath,100%,0);RestoreResource(AdrenalineRush,100%,0);RestoreResource(Eladrin,100%,0);RestoreResource(ShadarKai,100%,0);RestoreResource(RaceSpellLevel1,100%,0);RestoreResource(RaceSpellLevel2,100%,0);RestoreResource(SorrowKnight,100%,0);RestoreResource(EmpatheticInquiry,100%,0);RestoreResource(FightingSpirit,100%,0);RestoreResource(FoolsGallowsHumor,100%,0)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(FeyTouchedLevel1,100%,0);RestoreResource(FeyTouchedLevel2,100%,0);RestoreResource(ShadowTouchedLevel1,100%,0);RestoreResource(ShadowTouchedLevel2,100%,0);RestoreResource(CharmTwisterSpell,100%,0);RestoreResource(SpellResistant,100%,0);RestoreResource(StrikeOfTheGiants,100%,0);RestoreResource(SearingIgnition,100%,0);RestoreResource(FrigidRetaliation,100%,0);RestoreResource(CloudyEscape,100%,0);RestoreResource(StoneThrow,100%,0);RestoreResource(MaelstromAura,100%,0);RestoreResource(RuneShaperSpell_CLOUD,100%,0);RestoreResource(RuneShaperSpell_DEATH,100%,0);RestoreResource(RuneShaperSpell_DRAGON,100%,0);RestoreResource(RuneShaperSpell_ENEMY,100%,0);RestoreResource(RuneShaperSpell_FIRE,100%,0);RestoreResource(RuneShaperSpell_FRIEND,100%,0);RestoreResource(RuneShaperSpell_FROST,100%,0);RestoreResource(RuneShaperSpell_HILL,100%,0);RestoreResource(RuneShaperSpell_JOURNEY,100%,0);RestoreResource(RuneShaperSpell_KING,100%,0);RestoreResource(RuneShaperSpell_MOUNTAIN,100%,0);RestoreResource(RuneShaperSpell_STONE,100%,0);RestoreResource(RuneShaperSpell_STORM,100%,0);RestoreResource(FadeAway,100%,0);RestoreResource(SacredFlame,100%,0);RestoreResource(FairyTrickster,100%,0);RestoreResource(EncourageAlly,100%,0);RestoreResource(BreathWeapon,100%,0);RestoreResource(HeroicInspiration,100%,0);RestoreResource(Goliath,100%,0);RestoreResource(AdrenalineRush,100%,0);RestoreResource(Eladrin,100%,0);RestoreResource(ShadarKai,100%,0);RestoreResource(RaceSpellLevel1,100%,0);RestoreResource(RaceSpellLevel2,100%,0);RestoreResource(SorrowKnight,100%,0);RestoreResource(EmpatheticInquiry,100%,0);RestoreResource(FightingSpirit,100%,0);RestoreResource(FoolsGallowsHumor,100%,0)" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">

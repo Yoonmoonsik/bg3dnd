@@ -10807,6 +10807,289 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a55dbd30-0809-41e2-845c-a7273059899f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a402cd81-dedd-4188-b774-d09ae71d9ea0" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead_Acrobatics;Shout_Phantom_WhispersOfTheDead_AnimalHandling;Shout_Phantom_WhispersOfTheDead_Arcana;Shout_Phantom_WhispersOfTheDead_Athletics;Shout_Phantom_WhispersOfTheDead_Deception;Shout_Phantom_WhispersOfTheDead_History;Shout_Phantom_WhispersOfTheDead_Insight;Shout_Phantom_WhispersOfTheDead_Intimidation;Shout_Phantom_WhispersOfTheDead_Investigation;Shout_Phantom_WhispersOfTheDead_Medicine;Shout_Phantom_WhispersOfTheDead_Nature;Shout_Phantom_WhispersOfTheDead_Perception;Shout_Phantom_WhispersOfTheDead_Performance;Shout_Phantom_WhispersOfTheDead_Persuasion;Shout_Phantom_WhispersOfTheDead_Religion;Shout_Phantom_WhispersOfTheDead_SleightOfHand;Shout_Phantom_WhispersOfTheDead_Stealth;Shout_Phantom_WhispersOfTheDead_Survival;" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8185e298gf80ag4003gab4egcbd35a271233" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Skilled" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="315a436e-b003-4f73-a5ac-f042a9fecea3" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Acrobatics" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2bf378c3-a02c-4d4e-8c1c-c702fecef76d" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h50a6dc6cgd259g4489g80aagd466736f6a25" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Acrobatics" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_ACROBATICS,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Acrobatics,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a970d094-bda8-4e22-b1cb-767a0c6a75a0" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_AnimalHandling" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="be72add6-5896-425d-8e44-40406e14e980" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hba6f99b3g5733g47dagb4cfg4a92c19891ab" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="AnimalHandling" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_ANIMALHANDLING,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Animalhandling,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6e534205-723a-43c5-a890-86ba7613885f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Arcana" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c189c758-95b3-4f61-9043-cee5a46e2cd4" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbbc804edg8fe9g4ab4gaefeg827b51b584f5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Arcana" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_ARCANA,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Arcana,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="88d44965-09f7-4b17-a777-76122f810eeb" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Athletics" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="99f0e9e9-9365-4c89-87b4-11819f1e8ded" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h914590cag3638g4e7dg8dafg0b0a53555366" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Athletics" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_ATHLETICS,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Athletics,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8294cd4c-99b7-44a6-a952-aa076c171a93" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Deception" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="063b9f93-cf08-40df-939b-4d49c93d6ef7" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbcf2f45cg9d60g46e0g936cg3d4515392188" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Deception" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_DECEPTION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Deception,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8ebfff9d-8250-4d05-97a6-e3bb9def0b97" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_History" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ff661e43-00ea-486b-9d52-a2c8b64ba39a" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb580c1edgdca5g4361ga036gd153da558e48" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="History" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_HISTORY,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.History,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="09000ddf-b4e2-4f36-b439-4c36688541df" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Insight" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c47a851f-9346-4026-907f-a28c3c5983ba" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1a75cafagf817g4b30gab44ge365aecb2e53" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Insight" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_INSIGHT,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Insight,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9f1bae41-972e-448a-84f6-05894530ace3" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Intimidation" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c004ef1e-08a7-40d9-b78e-e165e449e252" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc2f6fd23g54cfg429dg91ffgb64d332c8366" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Intimidation" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_INTIMIDATION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Intimidation,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="06c14247-21cf-49b2-9886-e0d624b3d740" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Investigation" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e86c1349-22ef-461b-a04f-2cf6612c2c29" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4e3c8ca1gfa0dg4a93gacd4g3fc6cf99cc4c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Investigation" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_INVESTIGATION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Investigation,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ffab7a5a-cc9d-430f-beec-fdda2c64a5fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Medicine" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dc2a84ae-2c26-46cb-ac4d-20e9f12e3ce7" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf59e826dgca92g49acg8b30g1600b277245f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Medicine" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_MEDICINE,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Medicine,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ad5fbf9f-c6f2-49df-b568-9b31d5803e90" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Nature" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8a6a45ee-99d7-426b-ab44-64887c5433fd" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hace4d97eg8007g44cag9133g44833b1b2827" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Nature" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_NATURE,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Nature,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="149c462a-8a85-4b4f-bfad-b5700399dd00" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Perception" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ad6ab24f-0838-4d54-a7c8-f20f426ea0ee" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5e910894gf972g4eecga313g71479e3e06a9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Perception" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_PERCEPTION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Perception,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c1c1b3d7-74db-41a7-bec0-204d0e0dad96" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Performance" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f6a11452-9d4f-49fc-8ea9-599fd3e17b1b" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hae2eb22bg6d68g46f2g9535gcf7c1418b9ee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Performance" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_PERFORMANCE,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Performance,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7c35f65c-e14b-4a3e-a57b-8923c6d9d760" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Persuasion" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d3a5b5d6-4033-4426-90ec-457a9482bf18" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h320f4d4ag4d8bg4afeg9606g3ba58dc82047" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Persuasion" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_PERSUASION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Persuasion,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="708e1e24-20e6-43e5-944f-3bd791e6ec5c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Religion" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8b5aa04-ec16-47d6-97bb-07f8002e9256" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hac2cec57g833ag4275g9b3eg1e96a73b5be4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Religion" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_RELIGION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Religion,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="207b30c9-c6f6-4c7d-9496-bd3143a06353" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_SleightOfHand" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c225c0a5-c719-42a1-b2f3-e9b54e5f1258" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h65a05adcg3b87g472eg90d4gc84f41733eb7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="SleightOfHand" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_SLEIGHTOFHAND,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.SleightOfHand,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ba88de00-25b5-4b29-81c1-43ce9585c19c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Stealth" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="efb540ad-66d7-4812-acc1-c6efa64a2877" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h17e42e50gb6a0g4054g8227gc4370a372457" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Stealth" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_STEALTH,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Stealth,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a9a45994-6fef-46c9-8db9-c479d292d85b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Survival" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="31c6f967-525c-44fe-97c6-c1d8feb99493" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0aa7e2e6g3fcbg4737g8ab1ga47ee4d8340b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Survival" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_SURVIVAL,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Survival,context.Source)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF483D8B" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="42d1dbf6-e8c9-46ed-853d-3a4f9dc11a59" />

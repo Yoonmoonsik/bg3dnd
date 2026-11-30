@@ -7428,6 +7428,62 @@
     </stat_object>
     <stat_object color="#FF483D8B" is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f70f1e7e-9b77-4c0c-99e0-679ab878ec1a" />
+        <field name="Name" type="NameTableFieldDefinition" value="__PHANTOM__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="28631c2f-1c9c-4713-87ae-c12d3e8204e8" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_3_WailsFromTheGrave" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h30ce86ecgc166g4ce4g98a2gf7b222f0bf8c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1c7e1169g5236g4d2cga429gf2fe24e1875e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(LevelMapValue(WailsFromTheGrave),Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Phantom_3_WailsFromTheGrave" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9703" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',13,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',15,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',17,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',19,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',21,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',23,context.Source)):ActionResource(WailsFromTheGrave,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e376fe17-7705-4737-824c-05235207ca33" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_3_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8185e298gf80ag4003gab4egcbd35a271233" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h845a8394g89f7g4d28g9c02ga173ed153c37" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Skilled" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9703" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_Phantom_WhispersOfTheDead);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fbab622d-3896-49e6-8830-b881bff9ff66" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_9_TokensOfTheDeparted" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9a796f61g4672g4080g929dg313b57612314" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1800d219g8029g427dgbb57g81e54329e245" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Death" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9709" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WailsFromTheGrave,2,0);IF(HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):Advantage(DeathSavingThrow);IF(HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):Advantage(SavingThrow,Constitution);UnlockInterrupt(Interrupt_Phantom_TokensOfTheDeparted);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cd2f1c5c-fd49-476d-80cd-82c30167540a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_9_VoiceOfDeath" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2d4ccb35g88edg491bgb806g17e720b67b3b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7d70ede3g28b3g48b9g949ag1f801656e0a1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_SpeakWithDead" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9709" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SpeakWithDead,Singular,,UntilShortRest,Dexterity);" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF483D8B" is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="fac0a9f3-6717-43ca-80e3-e174a5ff4b1f" />
         <field name="Name" type="NameTableFieldDefinition" value="__BLADE OF RADIANCE__" />
       </fields>
