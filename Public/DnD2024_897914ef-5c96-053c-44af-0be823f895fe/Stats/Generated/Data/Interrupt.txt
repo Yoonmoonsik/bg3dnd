@@ -538,6 +538,22 @@ type "InterruptData"
 using "Interrupt_SerpentSting"
 data "Cost" "BonusActionPoint:1;SpellSlotsGroup:1:1:6;"
 
+new entry "__ILLUSION__"
+type "InterruptData"
+
+new entry "Interrupt_MirrorImage"
+type "InterruptData"
+data "DisplayName" "h72b46baeg6aebg441dg8353g88a660c5321c;1"
+data "Description" "h6d1fe019g6689g4f01ga38egd64870cc1caf;1"
+data "Icon" "Spell_Illusion_MirrorImage"
+data "InterruptContext" "OnPostRoll"
+data "InterruptContextScope" "Self"
+data "Container" "YesNoDecision"
+data "Conditions" "Self(context.Target,context.Observer) and HasInterruptedAttack() and not AnyEntityIsItem() and IsSetInterruptInteresting(1, context.Source) and not HasStatus('SG_Blinded',context.Source) and not Tagged('BLINDSIGHT',context.Source);"
+data "Roll" "(HasStatus('MIRROR_IMAGE_3',context.Observer) and RollDieAgainstDC(DiceType.d6,3)) or (HasStatus('MIRROR_IMAGE_2',context.Observer) and RollDieAgainstDC(DiceType.d6,3)) or RollDieAgainstDC(DiceType.d6,3)"
+data "Success" "SetRoll(OBSERVER_TARGET,1);IF(not HasStatus('MIRROR_IMAGE_2',context.Observer) and not HasStatus('MIRROR_IMAGE_3',context.Observer)):RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_1);IF(not HasStatus('MIRROR_IMAGE_3',context.Observer)):RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_2);RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_3);"
+data "InterruptDefaultValue" "Enabled"
+
 new entry "__BARBARIAN__"
 type "InterruptData"
 

@@ -778,6 +778,28 @@
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;" />
       </fields>
     </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="35f87897-c0e5-4a0e-ae7a-19d6129c9d90" />
+        <field name="Name" type="NameTableFieldDefinition" value="__ILLUSION__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="62c800e1-31c6-4f44-8bc9-9a5c3a077bdd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_MirrorImage" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h72b46baeg6aebg441dg8353g88a660c5321c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6d1fe019g6689g4f01ga38egd64870cc1caf" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_MirrorImage" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Target,context.Observer) and HasInterruptedAttack() and not AnyEntityIsItem() and IsSetInterruptInteresting(1, context.Source) and not HasStatus('SG_Blinded',context.Source) and not Tagged('BLINDSIGHT',context.Source);" />
+        <field name="Roll" type="StringTableFieldDefinition" value="(HasStatus('MIRROR_IMAGE_3',context.Observer) and RollDieAgainstDC(DiceType.d6,3)) or (HasStatus('MIRROR_IMAGE_2',context.Observer) and RollDieAgainstDC(DiceType.d6,3)) or RollDieAgainstDC(DiceType.d6,3)" />
+        <field name="Success" type="StringTableFieldDefinition" value="SetRoll(OBSERVER_TARGET,1);IF(not HasStatus('MIRROR_IMAGE_2',context.Observer) and not HasStatus('MIRROR_IMAGE_3',context.Observer)):RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_1);IF(not HasStatus('MIRROR_IMAGE_3',context.Observer)):RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_2);RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_3);" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFA52A2A" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5fa81f45-86d6-4d85-a7ba-7e96c43ca697" />
