@@ -4520,6 +4520,40 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8598dc65-a880-4f62-bef9-56e91e1664f3" />
+        <field name="Name" type="NameTableFieldDefinition" value="BIGBYS_HAND" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf16e66bbgc9f7g481dga2f9g868483309387" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hdf989912g749dg46b0gb054gad1f9a3869ef" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BigbysHand" />
+        <field name="StackId" type="StringTableFieldDefinition" value="BIGBYS_HAND" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ProficiencyBonusOverride(Owner.LevelMapValue(StandardProficiencyBonusScale));RollBonus(Attack,Owner.SpellCastingAbilityModifier);MonkWeaponDamageDiceOverride(LevelMapValue(BigbysHand_5d8));" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="2" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(Character() and not Dead() and not Enemy() and not Self()):ApplyStatus(BIGBYS_HAND_INTERPOSING);IF(Character() and not Dead() and Enemy()):ApplyStatus(DIFFICULT_TERRAIN)" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="eab76c6a-a5a7-445b-8430-bfce0e7bb5ea" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ec582d19-e466-4294-86c6-9daa03863551" />
+        <field name="Name" type="NameTableFieldDefinition" value="BIGBYS_HAND_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8598dc65-a880-4f62-bef9-56e91e1664f3" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ProficiencyBonusOverride(Owner.LevelMapValue(StandardProficiencyBonusScale));RollBonus(Attack,Owner.SpellCastingAbilityModifier);MonkWeaponDamageDiceOverride(LevelMapValue(BigbysHand_7d8));" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5141cd00-07e1-4ed7-a12c-53cb31df49fc" />
+        <field name="Name" type="NameTableFieldDefinition" value="BIGBYS_HAND_INTERPOSING" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h31ea46b0gb2a7g4a10g8476gde51ba9eb9c9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb120336cgebc7g416cg977bg1c046017e4e7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BigbysHand" />
+        <field name="StackId" type="StringTableFieldDefinition" value="BIGBYS_HAND_INTERPOSING" />
+        <field name="Passives" type="StringTableFieldDefinition" value="HalfCover;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d5a3fbb3-d0a3-4485-8497-af6dca97ee08" />
         <field name="Name" type="NameTableFieldDefinition" value="SUMMON_ATTACK_BONUS" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1dd25b2fg2ccbg77b0gd934gec74fca412d4" version="2" />

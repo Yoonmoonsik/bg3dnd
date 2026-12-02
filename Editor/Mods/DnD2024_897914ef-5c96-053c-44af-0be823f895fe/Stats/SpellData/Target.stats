@@ -8270,6 +8270,77 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d1bc72d3-8e8b-4168-b330-6a142290de9f" />
+        <field name="Name" type="NameTableFieldDefinition" value="BigbysHand" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="36" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:Summon(66dffc41-7b21-4a6e-98f5-9f2cef3f8f95,10,,,'BigbysHandStack',BIGBYS_HAND,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="CanStand('66dffc41-7b21-4a6e-98f5-9f2cef3f8f95') and not Character() and not Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BigbysHand" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf16e66bbgc9f7g481dga2f9g868483309387" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb8827b1cgabcbg4949gab38ga87236f09611" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);DealDamage(5d8,Force);Distance(6);Distance(1.5)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="dd6dc00b-fe38-4014-8dbc-e512ca1d1034" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d8,Force)" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Utility_MageHand_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Utility_MageHand_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="dd86aa43-8189-4d9f-9a5c-454b5fe4a197,,;,,;605d49b4-03b9-47f6-96e9-7f80e6be7514,,;fbf20742-9dbf-475b-9ff5-42e4b08064ad,,;cc5b0caf-3ed1-4711-a50d-11dc3f1fdc6a,,;,,;1715b877-4512-472e-9bd0-fd568a112e90,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;CannotTargetCharacter;CannotTargetItems;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="7121a488-7c9a-4ba1-a585-f79aaa77e97c" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="518bc78f-c169-43ba-b951-977d75429199" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="32cd4637-4d47-48e7-8bd6-54076b3c660e" />
+        <field name="Name" type="NameTableFieldDefinition" value="BigbysHand_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d1bc72d3-8e8b-4168-b330-6a142290de9f" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:Summon(66dffc41-7b21-4a6e-98f5-9f2cef3f8f95,10,,,'BigbysHandStack',BIGBYS_HAND_6,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_BigbysHand" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9c61f971-e2ba-49bb-a54f-bb5700e9714c" />
+        <field name="Name" type="NameTableFieldDefinition" value="BigbysHand_ClenchedFist" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cb2e2d55-aef5-4d96-a881-7b5d5da09203" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="Attack(AttackType.MeleeSpellAttack)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(UnarmedDamage,Force,Magical)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(UnarmedDamage,Force)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="MeleeSpellAttack" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BigbysHand" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he48fa732g2fbfg481bg9af6g124a7617d005" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h96dbc1a0gfaa7g40f6g8142g8cf0de24e717" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8a41b1e6-9f6e-4563-af33-3e5e68dbe699" />
+        <field name="Name" type="NameTableFieldDefinition" value="BigbysHand_ForcefulHand" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="71a1860f-95ef-4b18-b8d8-9394adcfe37a" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Strength, 17)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not Ally()):Force(6,OriginToEntity,Aggressive);IF(Ally()):Force(6,OriginToEntity,Friendly)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self() and not Dead() and Character() and IsMovable() and TargetSizeEqualOrSmaller(Size.Huge) and not Grounded()" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and TargetSizeEqualOrSmaller(Size.Huge)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Strength" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Custom_Shove" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h76cf8ef5g1f85g4225g822cg58d1de4c2be7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h21853f74gcf66g4128g9d97g6dfba13ac611" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="60d25c40-6e92-454f-8dc5-432338068157" />
         <field name="Name" type="NameTableFieldDefinition" value="HolyWeapon" />
         <field name="Level" type="IntegerTableFieldDefinition" value="5" />
@@ -23916,6 +23987,14 @@
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Wrathful_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d8a1bcdb-ff3e-4183-9b98-9988e6d8c2a9" />
       </fields>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d158b86c-e730-43ce-9f85-d87636ec35e5" />
+        <field name="Name" type="NameTableFieldDefinition" value="BigbysHand_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d1bc72d3-8e8b-4168-b330-6a142290de9f" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
