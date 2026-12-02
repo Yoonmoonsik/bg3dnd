@@ -6626,6 +6626,72 @@
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d6)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e4cd2270-100d-4446-82f3-6c29ae99f474" />
+        <field name="Name" type="NameTableFieldDefinition" value="__OATHOFREDEMPTION__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7e8d48d7-29e4-40bf-bacb-6b3c34650ec0" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_3_OathOfRedemptionSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5f924cc4g29c7g455ag8d5agcd03ee73099c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h950ab874g44dfg4effg925cg6ac26d298c1c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_Sanctuary" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ba696b6-c68a-48c5-ba21-b91fdf776cb4" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_3_Tenets" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4492e7ffg317ag499ag9b4bgdad59db62036" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6ad0fba0gd835g444fgb2b7g0c72e92140f1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_CalmEmotions" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d88571c0-7871-4d88-8d1b-1f05855b902e" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_3_EmissaryOfPeace" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1b2b139bg496dg40d2g99a9gbe6bb27dd321" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbad50b98g5976g46a6gb4b1gdd16cf6f6df0" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Persuasion" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_EmissaryOfPeace);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed6ea51d-a3a3-4944-912b-49163e86829d" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_3_RebukeTheViolent" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc40bfe9fg1823g41cdg96dege0be8714b82b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcaddebd8g8d2dg4e9dg8a1ag689138edd47e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d10+ClassLevel(Paladin),Radiant);Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Radiant" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_RebukeTheViolent);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="220c028f-2e1c-4ff8-9f2d-9886aab271d7" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_7_AuraOfTheGuardian" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7d08fc06g9904g4bf6g87c3g35b1da6b2b5d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he72f8489g43a2g4dabga780g011d16763f1b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineGuardian" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7507" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_AuraOfTheGuardian_5);UnlockInterrupt(Interrupt_AuraOfTheGuardian_10);UnlockInterrupt(Interrupt_AuraOfTheGuardian_15);UnlockInterrupt(Interrupt_AuraOfTheGuardian_20);UnlockInterrupt(Interrupt_AuraOfTheGuardian_25);UnlockInterrupt(Interrupt_AuraOfTheGuardian_30);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f620b722-de59-43de-ab62-d304856a04ec" />
