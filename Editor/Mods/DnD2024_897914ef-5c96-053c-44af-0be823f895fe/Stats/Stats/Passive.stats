@@ -1199,7 +1199,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="37d7c097-2e1b-43a7-8572-eee874d87a6c" />
         <field name="Name" type="NameTableFieldDefinition" value="TrueStrikeOwner" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(MeleeOffHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(RangedMainHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(RangedOffHand,YMS_TRUE_STRIKE_OFF,100,1)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(MeleeOffHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(RangedMainHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(RangedOffHand,YMS_TRUE_STRIKE_OFF,100,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5411,7 +5411,8 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd8a574dage906g4af9g92f1g1c532d7e9d70" version="2" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h98c8bddbge30fgeb55gb667gd793986d0ded" version="1" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="6001" />
-        <field name="BoostConditions" type="StringTableFieldDefinition" value="not WearingArmor(context.Source) and not HasShieldEquipped(context.Source) and IsDexterityGreaterThanStrength() and not HasShillelaghMainHand();" />
+        <field name="BoostConditions" type="StringTableFieldDefinition" value="not WearingArmor(context.Source) and not HasShieldEquipped(context.Source) and IsDexterityGreaterThanStrength() and not HasShillelaghMainHand() and not HasStatus('YMS_TRUE_STRIKE_OWNER',context.Source);" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnStatusApply;OnStatusRemove;OnEquip;OnShortRest;OnCreate;OnLongRest;OnInventoryChanged;OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
