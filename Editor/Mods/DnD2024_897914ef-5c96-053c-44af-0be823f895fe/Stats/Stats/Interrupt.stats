@@ -1116,6 +1116,38 @@
         <field name="Properties" type="StringTableFieldDefinition" value="SetDisadvantage();RemoveStatus(OBSERVER_OBSERVER,ALL_WILL_BE_DUST);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b900818f-4259-4f6a-9802-06cdeea9be35" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_FortifyingSpell_ArcanaDomain" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha56f303eg5910g4d96gb760gc37164bcd62e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3ad1d7afg612bg492bgbc1fga35c7f545a3d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Cleric_DivineSpark_Heal" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and IsSpell() and not IsCantrip() and Ally(context.Target,context.Observer) and not Dead(context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,FORTIFYING_SPELL,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ChannelDivinity:1;" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="38aeaac7-aa3c-4c0d-846b-87b993d389fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TenaciousSpell_ArcanaDomain" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8d085929g7bb9g417eg8850g91c147435cee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9fa285beg4459g499bg99eegd10ebe8f8bb9" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Debuff" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and IsSpell() and Enemy(context.Target,context.Observer) and CanSee(context.Observer,context.Target) and IsFlatValueInterruptInteresting(6) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-1d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ChannelDivinity:1;" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFA0522D" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="468d8269-7090-46eb-aaed-ab7aec258538" />

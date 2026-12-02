@@ -9942,6 +9942,32 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ed9ba56-e85e-4fd3-a374-f3cd0843c9bd" />
+        <field name="Name" type="NameTableFieldDefinition" value="FORTIFYING_SPELL" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha56f303eg5910g4d96gb760gc37164bcd62e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9378d58agcc14g4824gae05g1fff3f82e153" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Cleric_DivineSpark_Heal" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FORTIFYING_SPELL" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="TemporaryHP(2d8+Cause.ClassLevel(Cleric))" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasTemporaryHP()" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatusEvent" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cb301a76-01d7-4ce8-99ea-7cf0e1c737ed" />
+        <field name="Name" type="NameTableFieldDefinition" value="DISPELLING_RECOVERY" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h86bbb65bg9147g4df5g8cf8gb3d7ae25f6e7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0bbe4e17g1adeg42e0ga4d6g4bcdc6fcd9e7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_DispelMagic" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DISPELLING_RECOVERY" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpellVariant(SpellId('Target_DispellingRecovery_ArcanaDomain') or SpellId('Target_DispellingRecovery_ArcanaDomain_Free') or SpellId('Target_DispellingRecovery_ArcanaDomain_ChannelDivinity'),ModifyIconGlow());" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableCombatlog;DisableOverhead" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="9915f77e-9700-430c-95fe-120a10d2cfb3" />
         <field name="Name" type="NameTableFieldDefinition" value="__APOCALYPSE__" />
       </fields>
