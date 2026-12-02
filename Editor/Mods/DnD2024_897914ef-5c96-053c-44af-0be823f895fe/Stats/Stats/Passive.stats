@@ -9365,13 +9365,25 @@
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="aaf37059-a31b-477b-9187-203d92bad27e" />
-        <field name="Name" type="NameTableFieldDefinition" value="Abjurer_10_SpellResistance" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h10610632ga6adg4008g9f19gd91b9cbee9d4" version="2" />
+        <field name="Name" type="NameTableFieldDefinition" value="Abjurer_10_SpellBreaker" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h188c9f01g95bag41d0g838bg0eef05508a67" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha798ee23gc1b7gfd05g86c0ga477ff4d0a9d" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_MagicCircle" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="12110" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="SpellResistance(Resistant);IF(IsSpell()):Advantage(AllSavingThrows);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="55bc5f4b-9609-4c18-98ab-57c4a01b220a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Abjurer_10_SpellBreaker_BonusAction" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h92996635gfebag424cg8bc5gbf83f26e2429" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h50200444gff7ag4810gabc2gaf600e43a7b7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_DispelMagic" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultAddToHotbar;MetaMagic;Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpellVariant(SpellId('Target_DispelMagic_YMS') or SpellId('Target_DispelMagic_YMS_4') or SpellId('Target_DispelMagic_YMS_5') or SpellId('Target_DispelMagic_YMS_6'),ModifyUseCosts(Replace,BonusActionPoint,1,0,ActionPoint),ModifyIconGlow());" />
+        <field name="ToggleOffContext" type="EnumerationListTableFieldDefinition" value="OnCastResolved" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
     <stat_object color="#FF0000FF" is_substat="false">
