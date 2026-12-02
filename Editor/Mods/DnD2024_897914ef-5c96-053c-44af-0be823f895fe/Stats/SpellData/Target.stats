@@ -19833,6 +19833,45 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1bec1fb6-a6dc-4c1b-a010-5da1ed5e332f" />
+        <field name="Name" type="NameTableFieldDefinition" value="MarkOfTheHeretic" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="bfb4d827-2511-4325-bc04-8cfac7446a1d" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(MARK_OF_THE_HERETIC,100,10);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Self() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_SoulBranding" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3bdbcbbcgcd36g490cgb117g8787f662edd9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he62f7601ga51fg474cg994dgc18064462121" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(MARK_OF_THE_HERETIC,100,10);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;ChannelOath:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1856caf0-651a-447f-b3bb-b3e9ec1944af" />
+        <field name="Name" type="NameTableFieldDefinition" value="MarkOfTheHeretic_Attack" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b846e8d8-f5e9-4b93-a52b-f1ad50878bf7" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self() and not Dead() and HasStatus('MARK_OF_THE_HERETIC',context.Target,context.Source)" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf2c3a37eg726fg48b2gb599g385c27517e5f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7debfbaag06e1g405fg95e4g2bf25e263ec7" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
+        <field name="DualWieldingUseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="02747b28-cfe3-48a1-b64e-5752612e8d59" />
+        <field name="Name" type="NameTableFieldDefinition" value="MarkOfTheHeretic_Unarmed" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="79cbdbe7-ec99-45d9-a901-96a9ca633abc" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self() and not Dead() and HasStatus('MARK_OF_THE_HERETIC',context.Target,context.Source)" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfdb0feb9g1bf7g4a92g8635gf986328721d2" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7debfbaag06e1g405fg95e4g2bf25e263ec7" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1f46d6c3-537e-48de-b08f-3a0a2d5fe53a" />

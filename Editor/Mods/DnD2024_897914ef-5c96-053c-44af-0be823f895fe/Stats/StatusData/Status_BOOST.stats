@@ -11144,8 +11144,8 @@
         <field name="UUID" type="IdTableFieldDefinition" value="b0589432-ed77-4680-9260-c6498245dbbd" />
         <field name="Name" type="NameTableFieldDefinition" value="AURA_OF_PROTECTION" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2a92e62b-3e82-4220-80ee-aa12e9aca5f0" />
-        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_PROTECTION_BUFF);IF(HasPassive('Glory_7_AuraOfAlacrity',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_ALACRITY);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_ELEMENTAL_SHIELDING)" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(SavingThrow, max(1, Cause.CharismaModifier));RollBonus(DeathSavingThrow, max(1, Cause.CharismaModifier));IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Acid, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Thunder, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Fire, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Lightning, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Cold, Resistant);" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_PROTECTION_BUFF);IF(HasPassive('Glory_7_AuraOfAlacrity',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_ALACRITY);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_ELEMENTAL_SHIELDING);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_CLARITY);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source) and not Ally() and HasStatus('SG_Invisible')):ApplyStatus(SEE_INVISIBILITY_REVEAL)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(SavingThrow, max(1, Cause.CharismaModifier));RollBonus(DeathSavingThrow, max(1, Cause.CharismaModifier));IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Acid, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Thunder, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Fire, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Lightning, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Cold, Resistant);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source)):StatusImmunity(SG_Blinded);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11390,6 +11390,31 @@
         <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
         <field name="AuraRadius" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="AuraStatuses" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ef3a4622-4578-49ba-94ef-516a9255c0c0" />
+        <field name="Name" type="NameTableFieldDefinition" value="MARK_OF_THE_HERETIC" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3bdbcbbcgcd36g490cgb117g8787f662edd9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="haa0fc491gf13bg4d46g8893gffba4039cdb2" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_SoulBranding" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MARK_OF_THE_HERETIC" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="InitiateCombat;TickingWithSource" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="ManagedStatusEffectType" type="EnumerationTableFieldDefinition" value="Negative" enumeration_type_name="ManagedStatusEffectType" version="1" />
+        <field name="ManagedStatusEffectGroup" type="GuidObjectTableFieldDefinition" value="6435c10a-c67d-4f79-8813-b84b0762f92b" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8088d8f5-085c-4bb2-a206-57bbf8202768" />
+        <field name="Name" type="NameTableFieldDefinition" value="AURA_OF_CLARITY" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdfd9e3fagd6d7g410ag8f39gea25befc6180" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h76108fc3g0a8bg4f35g9d17g2aad4faa5fa1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_TheThirdEye_SeeInvisibility" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AURA_OF_CLARITY" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="StatusImmunity(SG_Blinded);" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SG_Blinded)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
