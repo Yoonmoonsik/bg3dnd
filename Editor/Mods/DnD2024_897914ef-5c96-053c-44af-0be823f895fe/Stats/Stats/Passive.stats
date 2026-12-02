@@ -6491,7 +6491,16 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_SoulBranding" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_MarkOfTheHeretic);UnlockSpell(Target_MarkOfTheHeretic_Attack);UnlockSpell(Target_MarkOfTheHeretic_Unarmed);IF(HasStatus('MARK_OF_THE_HERETIC',context.Target,context.Source) and (IsWeaponAttack() or IsUnarmedAttack())):ReduceCriticalAttackThreshold(1);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_MarkOfTheHeretic);UnlockInterrupt(Interrupt_MarkOfTheHeretic_Attack);UnlockInterrupt(Interrupt_MarkOfTheHeretic_Unarmed);IF(HasStatus('MARK_OF_THE_HERETIC',context.Target,context.Source) and (IsWeaponAttack() or IsUnarmedAttack())):ReduceCriticalAttackThreshold(1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a0583fb1-ccde-4743-a8b2-7067f43fea19" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfZeal_MarkOfTheHeretic_TurnStart" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnTurn" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,MARK_OF_THE_HERETIC_TURN,100,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

@@ -19859,6 +19859,11 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7debfbaag06e1g405fg95e4g2bf25e263ec7" version="1" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
         <field name="DualWieldingUseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="DualWieldingSpellAnimation" type="CastAnimationsTableFieldDefinition" clear_inherited_value="true" value=",,;,,;;,,;,,;,,;,,;,,;,," />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="Attack(AttackType.MeleeWeaponAttack)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsAttack;IsMelee;IsHarmful;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -19870,6 +19875,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfdb0feb9g1bf7g4a92g8635gf986328721d2" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7debfbaag06e1g405fg95e4g2bf25e263ec7" version="1" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
       </fields>
     </stat_object>
     <stat_object color="#FF006400" is_substat="false">

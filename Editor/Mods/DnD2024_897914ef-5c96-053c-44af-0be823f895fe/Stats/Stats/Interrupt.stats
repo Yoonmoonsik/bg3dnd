@@ -2043,6 +2043,33 @@
         <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b7ca3779-aaf9-4f3b-9cea-5642c8e1e22e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_MarkOfTheHeretic_Attack" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf2c3a37eg726fg48b2gb599g385c27517e5f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7debfbaag06e1g405fg95e4g2bf25e263ec7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_SoulBranding" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasStatus('MARK_OF_THE_HERETIC_TURN',context.Target) and HasStatus('MARK_OF_THE_HERETIC',context.Target,context.Observer) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(OBSERVER_TARGET,Target_MarkOfTheHeretic_Attack,true,true,true);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e93e45d1-e24c-472f-bb06-71960d493c36" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_MarkOfTheHeretic_Unarmed" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b7ca3779-aaf9-4f3b-9cea-5642c8e1e22e" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfdb0feb9g1bf7g4a92g8635gf986328721d2" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_UnarmedAttack" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(OBSERVER_TARGET,Target_MarkOfTheHeretic_Unarmed,true,true,true);" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="558dcc8c-07ec-4a4c-aa43-80ae550b62ff" />
