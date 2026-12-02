@@ -19921,6 +19921,26 @@
         <field name="SpellFail" type="StringTableFieldDefinition" value="RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2300358e-e622-4e26-b911-a31eee8f4056" />
+        <field name="Name" type="NameTableFieldDefinition" value="BeaconOfLight" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="bfb4d827-2511-4325-bc04-8cfac7446a1d" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(BEACON_OF_LIGHT,100,10);" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Ally() and not Dead()" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Character() and Ally() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_BeaconOfLight" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2f6d8b1eg4c9ag4e75gb0d3g8a1c6e4f9b72" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8c3a5f7dg0e2bg4b19ga6d4g3f9e1c8b7a05" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BEACON_OF_LIGHT,100,10);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;ChannelOath:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1f46d6c3-537e-48de-b08f-3a0a2d5fe53a" />
