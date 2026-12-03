@@ -11213,11 +11213,12 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="1be56b67-9255-4ab0-840b-aa9d9df6cfc3" />
-        <field name="Name" type="NameTableFieldDefinition" value="DREADFUL_ASPECT" />
+        <field name="UUID" type="IdTableFieldDefinition" value="f4efa577-0d58-43a5-b34c-4eedfcd42880" />
+        <field name="Name" type="NameTableFieldDefinition" value="DREADFULASPECT_PC" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="60a09934-feba-4335-b387-f1581fc07702" />
-        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
-        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="RemoveStatus(DREADFUL_ASPECT)" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DREADFULASPECT_PC" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="RemoveStatus(DREADFULASPECT_PC)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11250,8 +11251,8 @@
         <field name="UUID" type="IdTableFieldDefinition" value="b0589432-ed77-4680-9260-c6498245dbbd" />
         <field name="Name" type="NameTableFieldDefinition" value="AURA_OF_PROTECTION" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2a92e62b-3e82-4220-80ee-aa12e9aca5f0" />
-        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_PROTECTION_BUFF);IF(HasPassive('Glory_7_AuraOfAlacrity',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_ALACRITY);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_ELEMENTAL_SHIELDING);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_CLARITY);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source) and not Ally() and HasStatus('SG_Invisible')):ApplyStatus(SEE_INVISIBILITY_REVEAL)" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(SavingThrow, max(1, Cause.CharismaModifier));RollBonus(DeathSavingThrow, max(1, Cause.CharismaModifier));IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Acid, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Thunder, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Fire, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Lightning, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Cold, Resistant);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source)):StatusImmunity(SG_Blinded);" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_PROTECTION_BUFF);IF(HasPassive('Glory_7_AuraOfAlacrity',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_ALACRITY);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_ELEMENTAL_SHIELDING);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source) and Ally() and not Tagged('INANIMATE')):ApplyStatus(AURA_OF_CLARITY);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source) and not Ally() and HasStatus('SG_Invisible')):ApplyStatus(SEE_INVISIBILITY_REVEAL);IF(HasPassive('Oathbreaker_7_AuraOfHate',context.Source) and Ally() and not Self() and (Tagged('UNDEAD') or Tagged('FIEND'))):ApplyStatus(AURA_OF_HATE_OATHBREAKER)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(SavingThrow, max(1, Cause.CharismaModifier));RollBonus(DeathSavingThrow, max(1, Cause.CharismaModifier));IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Acid, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Thunder, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Fire, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Lightning, Resistant);IF(HasPassive('NobleGenie_7_AuraOfElementalShielding',context.Source)):Resistance(Cold, Resistant);IF(HasPassive('OathOfZeal_7_AuraOfClarity',context.Source)):StatusImmunity(SG_Blinded);IF(HasPassive('Oathbreaker_7_AuraOfHate',context.Source) and IsMeleeAttack()):CharacterWeaponDamage(max(1, Cause.CharismaModifier),Necrotic);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11532,6 +11533,19 @@
         <field name="StackId" type="StringTableFieldDefinition" value="AURA_OF_CLARITY" />
         <field name="Boosts" type="StringTableFieldDefinition" value="StatusImmunity(SG_Blinded);" />
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SG_Blinded)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="21b2628c-d620-4d7e-b1fe-bb0d3ca9d24a" />
+        <field name="Name" type="NameTableFieldDefinition" value="AURA_OF_HATE_OATHBREAKER" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfa4ad8dfge9efg4f7fg8bc2g664c49a83964" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hab691fecg337dg4e96g9adcga0c85abf6588" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(max(1,Cause.CharismaModifier),Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_AuraOfHate" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AURA_OF_HATE_OATHBREAKER" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):CharacterWeaponDamage(max(1, Cause.CharismaModifier),Necrotic);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

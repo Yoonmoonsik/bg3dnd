@@ -19895,6 +19895,96 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="98b4770c-0351-4da9-8afa-2e666d5a1f64" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureUndead" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_ConjureUndead_Skeleton;Target_ConjureUndead_Skeleton_2;Target_ConjureUndead_Skeleton_3;Target_ConjureUndead_Zombie;Target_ConjureUndead_Zombie_2;Target_ConjureUndead_Zombie_3" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_ControlUndead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hda9c4569ga8cfg4d23gb9abg9b191eb135d7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h321bba81g747fg488ega7c4g3027862669fa" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Paladin_Oathbreaker_ControlUndead_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Paladin_Oathbreaker_ControlUndead_L1to3" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;ChannelOath:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="83fb0115-57dd-4cce-ac40-87182b2865e2,,;,,;2da41f71-3471-4ac8-a268-63983acbe88c,,;70c2d89d-98bd-4462-82e2-8e30e9c727be,,;42014429-21fb-412d-bba6-0f8216f5e502,,;,,;43fa5e31-ad7e-47a9-9ca2-f6d40ba8e1cf,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Summon" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="c218f05b-1e12-4298-beff-e4d33a5fa5a5" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="48da415b-91d2-49e9-8192-9d1e434b9866" />
+        <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="8671c5eb-0e2c-45ce-a9e4-91b48646b5d6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e37e03b1-a6f2-4ac4-902e-57d45ff31419" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureUndead_Skeleton" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="98b4770c-0351-4da9-8afa-2e666d5a1f64" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ConjureUndead" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:Summon(47e99d02-3c35-44a4-95d5-8d164d2069dd,10,,,,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="CanStand('47e99d02-3c35-44a4-95d5-8d164d2069dd')" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_AnimateDead_Skeleton" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h012aadf5gc82dg47e5gb8e7g114884850fae" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IgnorePreviouslyPickedEntities" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="06049d78-4694-4028-8e70-37d8b61ea2a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureUndead_Skeleton_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e37e03b1-a6f2-4ac4-902e-57d45ff31419" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Charisma',15,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ec6ada78-7bad-4b5d-a02e-588305593443" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureUndead_Skeleton_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e37e03b1-a6f2-4ac4-902e-57d45ff31419" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Charisma',19,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0088b180-a6aa-40d0-8cd8-0f7154490224" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureUndead_Zombie" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="98b4770c-0351-4da9-8afa-2e666d5a1f64" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ConjureUndead" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:Summon(8a20737a-4606-4016-adc5-5df00bcd6945,10,,,,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="CanStand('8a20737a-4606-4016-adc5-5df00bcd6945')" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_AnimateDead_Zombie" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h44a36782ge5ffg48d8gbf0fg3845e80bf289" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IgnorePreviouslyPickedEntities" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2400cc7f-4317-4445-95d0-f3af98792bc8" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureUndead_Zombie_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0088b180-a6aa-40d0-8cd8-0f7154490224" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Charisma',15,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="94b87a0c-04cf-460b-a7a6-e807464a92dc" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureUndead_Zombie_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0088b180-a6aa-40d0-8cd8-0f7154490224" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Charisma',19,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="090d2c55-204d-492c-ae51-31b7169ad158" />
         <field name="Name" type="NameTableFieldDefinition" value="WatchersWill" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_WatchersWill_1;Target_WatchersWill_2;Target_WatchersWill_3;Target_WatchersWill_4;Target_WatchersWill_5;Target_WatchersWill_6;" />

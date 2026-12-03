@@ -6692,6 +6692,73 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_AuraOfTheGuardian_5);UnlockInterrupt(Interrupt_AuraOfTheGuardian_10);UnlockInterrupt(Interrupt_AuraOfTheGuardian_15);UnlockInterrupt(Interrupt_AuraOfTheGuardian_20);UnlockInterrupt(Interrupt_AuraOfTheGuardian_25);UnlockInterrupt(Interrupt_AuraOfTheGuardian_30);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5e3df1d4-3712-48b9-95ca-8cf2639fb4eb" />
+        <field name="Name" type="NameTableFieldDefinition" value="__OATHBREAKER__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="53652cf8-37eb-45b8-b07e-3c235e562a67" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_OathbreakerSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hae18f105g3d99g4821ga6d2g4b046b4f6e5f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h29c09c4fg380fg481dg89a2g1586ddb1d75b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_HellishRebuke" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="751f1f1e-18f5-458d-987e-df001c3d61fa" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_Tenets" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h88729bccg4f7fg4aafgaea5g59191331cb42" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h87b76538g5c57g40a3ga660g0b9b0dfbb6ba" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_SpitefulSuffering" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5908670c-14a0-4c35-8b9e-d67579ea401d" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_ConjureUndead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hda9c4569ga8cfg4d23gb9abg9b191eb135d7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h321bba81g747fg488ega7c4g3027862669fa" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_ControlUndead" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureUndead);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="124077fa-9e4a-43bf-8596-de2f4b99c29a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_DreadfulAspect" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2c2c51e7gbd30g40a8g9cd6gfa258ebf2445" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7805c9d6g40e8g4e90g9c82ga087e40ecc8e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DreadfulAspect" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_DreadfulAspect_PC);IF(HasStatus('DIVINE_SMITE_CAST',context.Source)):UnlockSpellVariant(SpellId('Shout_DreadfulAspect_PC'),ModifyIconGlow());" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3ece204b-0f17-433b-b3a5-650f64bce50e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_7_AuraOfHate" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h927a9140g56d3g460fg9314g40fbd232b361" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb2673697g4927g4651gb4dcgf3d77c581b16" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(max(1,CharismaModifier),Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_AuraOfHate" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7507" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f620b722-de59-43de-ab62-d304856a04ec" />
