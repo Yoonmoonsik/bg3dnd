@@ -14742,6 +14742,18 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(LightningCasterSpellCheck() and HasUseCosts('ActionPoint'),ModifyNumberOfTargets(AdditiveBase,1,false),ModifyUseCosts(Add,BonusActionPoint,1,0));" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d8ae19fe-f816-44e6-baaa-d6a680658dec" />
+        <field name="Name" type="NameTableFieldDefinition" value="NimblePhysique" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd447553dg7933g4df3gb34bge887e35be0f8" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6ddb2b2fgb2a6g430agb821ge838261d4351" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Dodge" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_Dodge_BonusAction_NimblePhysique);IF(HasStatus('SG_Restrained',context.Source)):Advantage(AttackRoll);IF(HasStatus('SG_Restrained',context.Target)):Disadvantage(AttackTarget);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3d439271-bb9f-4910-9651-8c198e30c3a9" />

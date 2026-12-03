@@ -25,6 +25,26 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="192c9c48-1c2c-4209-a8c6-6a1ea208352a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Dodge_BonusAction" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8940d1db-6644-425e-9f8d-8810cf5ed840" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb986dfa5g027fg4e29g9d2dg7457d6eb7f86" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_UncannyDodge" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="af5cd935-2a7d-40e3-a51b-fb28651bc02b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Dodge_BonusAction_NimblePhysique" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="192c9c48-1c2c-4209-a8c6-6a1ea208352a" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7b35babeg3bedg4da1ga1cage683cb7e812a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h236831fcga18fg44d1g8cd5g67e897192f77" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not Immobilized() and not WearingArmor(context.Source) and not HasShieldEquipped(context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="7650d474-9c29-4266-81e9-c4037701bbb7" />
         <field name="Name" type="NameTableFieldDefinition" value="Disengage_BonusAction_Temp" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="701b4f79-15bf-4da8-a70b-bfe613bee61f" />

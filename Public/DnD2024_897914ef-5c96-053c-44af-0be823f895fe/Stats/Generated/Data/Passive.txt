@@ -10746,6 +10746,15 @@ data "Properties" "Highlighted;IsToggled;ToggledDefaultAddToHotbar;Temporary"
 data "BoostContext" "OnActionResourcesChanged;OnCast;OnCastResolved;OnCombatStarted;OnCreate;OnTurn"
 data "Boosts" "IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(LightningCasterSpellCheck() and HasUseCosts('ActionPoint'),ModifyNumberOfTargets(AdditiveBase,1,false),ModifyUseCosts(Add,BonusActionPoint,1,0));"
 
+new entry "NimblePhysique"
+type "PassiveData"
+data "DisplayName" "hd447553dg7933g4df3gb34bge887e35be0f8;1"
+data "Description" "h6ddb2b2fgb2a6g430agb821ge838261d4351;1"
+data "Icon" "Action_Dodge"
+data "PriorityOrder" "700"
+data "Properties" "Highlighted"
+data "Boosts" "UnlockSpell(Shout_Dodge_BonusAction_NimblePhysique);IF(HasStatus('SG_Restrained',context.Source)):Advantage(AttackRoll);IF(HasStatus('SG_Restrained',context.Target)):Disadvantage(AttackTarget);"
+
 new entry "__MAGIC ITEM__"
 type "PassiveData"
 
