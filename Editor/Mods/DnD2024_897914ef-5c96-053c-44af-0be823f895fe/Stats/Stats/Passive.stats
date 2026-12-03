@@ -7878,6 +7878,59 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_SneakAttack_Paralytic);UnlockSpell(Target_SneakAttack_Paralytic);UnlockSpell(Projectile_SneakAttack_Paralytic);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="46c42412-7e21-476b-ad5b-97674c66582c" />
+        <field name="Name" type="NameTableFieldDefinition" value="__SINNER__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="df631efd-b85e-4d74-84d7-afee0ada2982" />
+        <field name="Name" type="NameTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc097ac60gc855g4000ga543ga59e1cf6612f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9e043be2g29e4g4e8egb19fg2841217040ce" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9603" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnShortRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',13,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',15,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',17,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',19,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',21,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',23,context.Source)):ActionResource(HexSlinger,1,0);UnlockSpell(Target_SneakAttack_HexSlinger);UnlockSpell(Projectile_SneakAttack_HexSlinger);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger_Critical);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="27ba5cf2-f5d7-405b-a4ef-62d21c67ae69" />
+        <field name="Name" type="NameTableFieldDefinition" value="Sinner_3_GetJinxed" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha0e56256g886dg44dbg8922ga3fd3aa8ff97" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8a9497cag7896g415dga94bg879145966083" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9603" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_JinxWeapon);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="69eacd79-32ac-4273-82e7-906ebf219b35" />
+        <field name="Name" type="NameTableFieldDefinition" value="Sinner_9_BorrowedLuck" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfaa721dcg2f5fg48a4ga06ag96331fa54d41" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcc98fea5g49f7g4d8fg9601g34a4b98a04ea" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_9_BorrowedLuck" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9609" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SneakAttack_HexSlinger_BorrowedLuck);UnlockSpell(Projectile_SneakAttack_HexSlinger_BorrowedLuck);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger_BorrowedLuck);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger_BorrowedLuck_Critical);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="24ae4d1e-5530-46a4-b6b8-006540262055" />
+        <field name="Name" type="NameTableFieldDefinition" value="HexSlinger_SnakeEyes_Backlash" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Enemy(context.Source,context.Target);" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(SELF,2d6,Psychic,Magical)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFDC143C" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="2f954a32-f7b2-49a8-a64b-261d90576136" />

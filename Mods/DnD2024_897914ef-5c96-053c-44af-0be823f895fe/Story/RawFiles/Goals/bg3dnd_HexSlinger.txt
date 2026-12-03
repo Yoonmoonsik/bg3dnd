@@ -1,0 +1,79 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+// Hex Slinger: roll 2d6 (two Random(6) results are 0-5 each, so add 2) and apply the jinx
+IF
+StatusApplied(_Target, "HEX_SLINGER", _Causee, _)
+AND
+Random(6, _A)
+AND
+Random(6, _B)
+AND
+IntegerSum(_A, _B, _Sum)
+AND
+IntegerSum(_Sum, 2, _Roll)
+THEN
+PROC_bg3dnd_HexSlinger_Jinx(_Target, _Causee, _Roll);
+
+PROC
+PROC_bg3dnd_HexSlinger_Jinx((GUIDSTRING)_Target, (GUIDSTRING)_Causee, (INTEGER)_Roll)
+AND
+_Roll == 2
+THEN
+ApplyStatus(_Target, "HEX_SLINGER_SNAKE_EYES", 6.0, 1, _Causee);
+
+PROC
+PROC_bg3dnd_HexSlinger_Jinx((GUIDSTRING)_Target, (GUIDSTRING)_Causee, (INTEGER)_Roll)
+AND
+_Roll >= 3
+AND
+_Roll <= 4
+THEN
+ApplyStatus(_Target, "FRIGHTENED", 6.0, 1, _Causee);
+ApplyStatus(_Target, "HEX_SLINGER_NIGHTMARE", 6.0, 1, _Causee);
+
+PROC
+PROC_bg3dnd_HexSlinger_Jinx((GUIDSTRING)_Target, (GUIDSTRING)_Causee, (INTEGER)_Roll)
+AND
+_Roll >= 5
+AND
+_Roll <= 6
+THEN
+ApplyStatus(_Target, "HEX_SLINGER_WHISKEY_BOTTLE", 6.0, 1, _Causee);
+
+PROC
+PROC_bg3dnd_HexSlinger_Jinx((GUIDSTRING)_Target, (GUIDSTRING)_Causee, (INTEGER)_Roll)
+AND
+_Roll == 7
+THEN
+ApplyStatus(_Target, "HEX_SLINGER_CHEAP_SHOT", 6.0, 1, _Causee);
+
+PROC
+PROC_bg3dnd_HexSlinger_Jinx((GUIDSTRING)_Target, (GUIDSTRING)_Causee, (INTEGER)_Roll)
+AND
+_Roll >= 8
+AND
+_Roll <= 9
+THEN
+ApplyStatus(_Target, "HEX_SLINGER_WITHERED_ARM", 6.0, 1, _Causee);
+
+PROC
+PROC_bg3dnd_HexSlinger_Jinx((GUIDSTRING)_Target, (GUIDSTRING)_Causee, (INTEGER)_Roll)
+AND
+_Roll >= 10
+AND
+_Roll <= 11
+THEN
+ApplyStatus(_Target, "HEX_SLINGER_BAD_LUCK", 6.0, 1, _Causee);
+
+PROC
+PROC_bg3dnd_HexSlinger_Jinx((GUIDSTRING)_Target, (GUIDSTRING)_Causee, (INTEGER)_Roll)
+AND
+_Roll == 12
+THEN
+ApplyStatus(_Causee, "HEX_SLINGER_DEAD_MAN", 12.0, 1, _Causee);
+EXITSECTION
+
+ENDEXITSECTION

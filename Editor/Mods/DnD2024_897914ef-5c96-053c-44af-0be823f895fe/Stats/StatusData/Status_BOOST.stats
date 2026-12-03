@@ -12505,6 +12505,111 @@
         <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dbcccf04-c608-475a-aa0d-4b596a924850" />
+        <field name="Name" type="NameTableFieldDefinition" value="__SINNER__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7d36d136-ab88-48d1-80c5-fb570be9b4db" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEX_SLINGER" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc097ac60gc855g4000ga543ga59e1cf6612f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0639ecebg6c12g417cg9089ge3ae9814e22b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEX_SLINGER" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6141d023-8bcf-45ac-b20e-8506a286ba14" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEX_SLINGER_SNAKE_EYES" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3fc7d979g3fc1g4cddga010g6c465a1fe8d2" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc93200d2g8125g49c4gb96cg70b8417812a6" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6,Psychic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Slow" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEX_SLINGER_SNAKE_EYES" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResourceConsumeMultiplier(Movement,2,0);" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Slow_ActionPoint;HexSlinger_SnakeEyes_Backlash" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="71d04ee4-7961-48e4-b4c9-a4cac03607d5" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEX_SLINGER_WHISKEY_BOTTLE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0748842egccabg4f77gbc53g5dde312222be" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h878259f8gfbc9g48fega4b8gdbc76477179b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_DisarmingAttack_Melee" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEX_SLINGER_WHISKEY_BOTTLE" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DISARM,100,1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="15a6b3ae-0bb6-4944-80cd-8220e1d586f1" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEX_SLINGER_CHEAP_SHOT" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h77eebe18gd607g4e44gbb39gd6820bb495a0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h103fc50bga1c2g4a1ag86ebg15164f10a3c2" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Debuff" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEX_SLINGER_CHEAP_SHOT" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResourceMultiplier(Movement,50,0);Advantage(AttackTarget);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="95a46bd8-a55c-46dc-963b-28d1bcb650ec" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEX_SLINGER_WITHERED_ARM" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2ca6480eg79feg49d8g869agae6d9ab93cdd" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6c864dd7gde3fg4c77gae28gfa2da40df19e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_RayOfInfeeblement" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEX_SLINGER_WITHERED_ARM" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Disadvantage(Ability, Strength);Disadvantage(SavingThrow, Strength);IF(AttackRollAbility(Ability.Strength)):Disadvantage(AttackRoll);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="18c555bf-75e4-4373-a0ed-fe0861f06573" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEX_SLINGER_BAD_LUCK" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h08b6dd0cg62d3g4277gb112ge1ebd8847d37" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2c147060gad3dg4f98ga080g4ddc5d95b2bc" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_Bane" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEX_SLINGER_BAD_LUCK" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(Attack,-1d6);RollBonus(SavingThrow,-1d6);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="66ef0edd-f453-4366-ab00-d4591d025aba" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEX_SLINGER_DEAD_MAN" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd4017706gbbf9g4d04g8245gf9c4a02b4b51" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hef70da52gd853g49e3gaf62geb41bf295c03" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEX_SLINGER_DEAD_MAN" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_HexSlinger_DeadMan_Miss);UnlockInterrupt(Interrupt_HexSlinger_DeadMan_Hit);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8a9afb6c-fa7e-44b9-8469-71fc1ee052df" />
+        <field name="Name" type="NameTableFieldDefinition" value="JINX_WEAPON" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3c5d45adg9006g4dd2g9dc2g9e1785f635f1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfc71b70fg84f7g411fg8be8g2c1e447133f8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="StackId" type="StringTableFieldDefinition" value="JINX_WEAPON" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponDamageTypeOverride(Force);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="IsUnique" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFDC143C" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5b751f3e-87d4-4163-b666-37c11c5d67a7" />
@@ -18621,7 +18726,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="afe98fd4-6191-4948-95a1-ddcc5bc64728" />
         <field name="Name" type="NameTableFieldDefinition" value="ALCH_POTION_REST_SLEEP_LESSER_RESTORATION_1" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(WarPriestActionPoint,100%,0);RestoreResource(RuneKnight_Cloud,100%,0);RestoreResource(RuneKnight_Fire,100%,0);RestoreResource(RuneKnight_Frost,100%,0);RestoreResource(RuneKnight_Stone,100%,0);RestoreResource(RuneKnight_Hill,100%,0);RestoreResource(RuneKnight_Storm,100%,0);RestoreResource(DivinePoint,100%,0);RestoreResource(FavoredByTheGods,100%,0);RestoreResource(Risk,100%,0);RestoreResource(Seal,100%,0);RestoreResource(HoneySweetBlades,100%,0);RestoreResource(YouDieOnMyCommand,100%,0);RestoreResource(Spellblade,100%,0);RestoreResource(ExplosiveCannon,100%,0);RestoreResource(MageSlayer,100%,0);RestoreResource(FadeAway,100%,0);RestoreResource(SorrowKnight,100%,0);RestoreResource(FoolsGallowsHumor,100%,0)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(WarPriestActionPoint,100%,0);RestoreResource(RuneKnight_Cloud,100%,0);RestoreResource(RuneKnight_Fire,100%,0);RestoreResource(RuneKnight_Frost,100%,0);RestoreResource(RuneKnight_Stone,100%,0);RestoreResource(RuneKnight_Hill,100%,0);RestoreResource(RuneKnight_Storm,100%,0);RestoreResource(DivinePoint,100%,0);RestoreResource(HexSlinger,100%,0);RestoreResource(FavoredByTheGods,100%,0);RestoreResource(Risk,100%,0);RestoreResource(Seal,100%,0);RestoreResource(HoneySweetBlades,100%,0);RestoreResource(YouDieOnMyCommand,100%,0);RestoreResource(Spellblade,100%,0);RestoreResource(ExplosiveCannon,100%,0);RestoreResource(MageSlayer,100%,0);RestoreResource(FadeAway,100%,0);RestoreResource(SorrowKnight,100%,0);RestoreResource(FoolsGallowsHumor,100%,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -18637,7 +18742,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="523ffc33-1474-4a9a-a6dc-de906c56178a" />
         <field name="Name" type="NameTableFieldDefinition" value="ALCH_POTION_REST_SLEEP_GREATER_RESTORATION_1" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(HitPointDice06,100%,0);RestoreResource(HitPointDice08,100%,0);RestoreResource(HitPointDice10,100%,0);RestoreResource(HitPointDice12,100%,0);RestoreResource(BloodWisp,100%,0);RestoreResource(WarriorOfTheGods,100%,0);RestoreResource(ConsumeDarkness,100%,0);RestoreResource(MuscleWizardShield,100%,0);RestoreResource(WardingFlare,100%,0);RestoreResource(PlanarReach,100%,0);RestoreResource(VisionsOfAnnihilation,100%,0);RestoreResource(SentinelAtDeathsDoor,100%,0);RestoreResource(FadeToBlack,100%,0);RestoreResource(StepsOfNight,100%,0);RestoreResource(ChromaticAffinity,100%,0);RestoreResource(MoonlightStep,100%,0);RestoreResource(Balm,100%,0);RestoreResource(HiddenPaths,100%,0);RestoreResource(SecondWind,100%,0);RestoreResource(PsiWarrior,100%,0);RestoreResource(GiantsMight,100%,0);RestoreResource(RuneKnight_Cloud,100%,0);RestoreResource(RuneKnight_Fire,100%,0);RestoreResource(RuneKnight_Frost,100%,0);RestoreResource(RuneKnight_Stone,100%,0);RestoreResource(RuneKnight_Hill,100%,0);RestoreResource(RuneKnight_Storm,100%,0);RestoreResource(RunicShield,100%,0);RestoreResource(WholenessOfBody,100%,0);RestoreResource(FlurryOfHealingAndHarm,100%,0);RestoreResource(PaladinsSmite,100%,0);RestoreResource(FavoredEnemy,100%,0);RestoreResource(Tireless,100%,0);RestoreResource(DreadfulStrike,100%,0);RestoreResource(MistyStep,100%,0);RestoreResource(ChillingRetribution,100%,0);RestoreResource(RangersCompanion,100%,0);RestoreResource(Soulknife,100%,0);RestoreResource(Bloodthirst,100%,0);RestoreResource(DivinePoint,100%,0);RestoreResource(Web_ArachnoidStalker,100%,0);RestoreResource(StealBlood,100%,0);RestoreResource(WailsFromTheGrave,100%,0);RestoreResource(InnateSorcery,100%,0);RestoreResource(RestoreBalance,100%,0);RestoreResource(FavoredByTheGods,100%,0);RestoreResource(BeguilingDefenses,100%,0);RestoreResource(HealingLight,100%,0);RestoreResource(HexbladeManifest,100%,0);RestoreResource(ArmorOfHexes,100%,0);RestoreResource(DarkOnesOwnLuck,100%,0);RestoreResource(FormOfDread,100%,0);RestoreResource(ArcaneWard,100%,0);RestoreResource(BenignTransposition,100%,0);RestoreResource(HypnoticPresence,100%,0);RestoreResource(SplitEnchantment,100%,0);RestoreResource(InstinctiveCharm,100%,0);RestoreResource(UndeadThralls,100%,0);RestoreResource(WondrousAlteration,100%,0);RestoreResource(EmpoweredTransmutation,100%,0);RestoreResource(ShapeShifter,100%,0);RestoreResource(Risk,100%,0);RestoreResource(Seal,100%,0);RestoreResource(HoneySweetBlades,100%,0);RestoreResource(YouDieOnMyCommand,100%,0);RestoreResource(Spellblade,100%,0);RestoreResource(ReplicateMagicItem,100%,0);RestoreResource(FlashOfGenius,100%,0);RestoreResource(ExperimentalElixir,100%,0);RestoreResource(RestorativeReagents,100%,0);RestoreResource(ExplosiveCannon,100%,0);RestoreResource(ArcaneJolt,100%,0);RestoreResource(TransmutingMetabolism,100%,0);RestoreResource(Healer,100%,0);RestoreResource(Poisoner,100%,0);RestoreResource(MagicInitiateLevel1,100%,0);RestoreResource(MageSlayer,100%,0)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(HitPointDice06,100%,0);RestoreResource(HitPointDice08,100%,0);RestoreResource(HitPointDice10,100%,0);RestoreResource(HitPointDice12,100%,0);RestoreResource(BloodWisp,100%,0);RestoreResource(WarriorOfTheGods,100%,0);RestoreResource(ConsumeDarkness,100%,0);RestoreResource(MuscleWizardShield,100%,0);RestoreResource(WardingFlare,100%,0);RestoreResource(PlanarReach,100%,0);RestoreResource(VisionsOfAnnihilation,100%,0);RestoreResource(SentinelAtDeathsDoor,100%,0);RestoreResource(FadeToBlack,100%,0);RestoreResource(StepsOfNight,100%,0);RestoreResource(ChromaticAffinity,100%,0);RestoreResource(MoonlightStep,100%,0);RestoreResource(Balm,100%,0);RestoreResource(HiddenPaths,100%,0);RestoreResource(SecondWind,100%,0);RestoreResource(PsiWarrior,100%,0);RestoreResource(GiantsMight,100%,0);RestoreResource(RuneKnight_Cloud,100%,0);RestoreResource(RuneKnight_Fire,100%,0);RestoreResource(RuneKnight_Frost,100%,0);RestoreResource(RuneKnight_Stone,100%,0);RestoreResource(RuneKnight_Hill,100%,0);RestoreResource(RuneKnight_Storm,100%,0);RestoreResource(RunicShield,100%,0);RestoreResource(WholenessOfBody,100%,0);RestoreResource(FlurryOfHealingAndHarm,100%,0);RestoreResource(PaladinsSmite,100%,0);RestoreResource(FavoredEnemy,100%,0);RestoreResource(Tireless,100%,0);RestoreResource(DreadfulStrike,100%,0);RestoreResource(MistyStep,100%,0);RestoreResource(ChillingRetribution,100%,0);RestoreResource(RangersCompanion,100%,0);RestoreResource(Soulknife,100%,0);RestoreResource(Bloodthirst,100%,0);RestoreResource(DivinePoint,100%,0);RestoreResource(Web_ArachnoidStalker,100%,0);RestoreResource(StealBlood,100%,0);RestoreResource(WailsFromTheGrave,100%,0);RestoreResource(HexSlinger,100%,0);RestoreResource(InnateSorcery,100%,0);RestoreResource(RestoreBalance,100%,0);RestoreResource(FavoredByTheGods,100%,0);RestoreResource(BeguilingDefenses,100%,0);RestoreResource(HealingLight,100%,0);RestoreResource(HexbladeManifest,100%,0);RestoreResource(ArmorOfHexes,100%,0);RestoreResource(DarkOnesOwnLuck,100%,0);RestoreResource(FormOfDread,100%,0);RestoreResource(ArcaneWard,100%,0);RestoreResource(BenignTransposition,100%,0);RestoreResource(HypnoticPresence,100%,0);RestoreResource(SplitEnchantment,100%,0);RestoreResource(InstinctiveCharm,100%,0);RestoreResource(UndeadThralls,100%,0);RestoreResource(WondrousAlteration,100%,0);RestoreResource(EmpoweredTransmutation,100%,0);RestoreResource(ShapeShifter,100%,0);RestoreResource(Risk,100%,0);RestoreResource(Seal,100%,0);RestoreResource(HoneySweetBlades,100%,0);RestoreResource(YouDieOnMyCommand,100%,0);RestoreResource(Spellblade,100%,0);RestoreResource(ReplicateMagicItem,100%,0);RestoreResource(FlashOfGenius,100%,0);RestoreResource(ExperimentalElixir,100%,0);RestoreResource(RestorativeReagents,100%,0);RestoreResource(ExplosiveCannon,100%,0);RestoreResource(ArcaneJolt,100%,0);RestoreResource(TransmutingMetabolism,100%,0);RestoreResource(Healer,100%,0);RestoreResource(Poisoner,100%,0);RestoreResource(MagicInitiateLevel1,100%,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -18645,7 +18750,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="852638eb-c185-4723-84d7-81b340ad3920" />
         <field name="Name" type="NameTableFieldDefinition" value="ALCH_POTION_REST_SLEEP_GREATER_RESTORATION_2" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(FeyTouchedLevel1,100%,0);RestoreResource(FeyTouchedLevel2,100%,0);RestoreResource(ShadowTouchedLevel1,100%,0);RestoreResource(ShadowTouchedLevel2,100%,0);RestoreResource(CharmTwisterSpell,100%,0);RestoreResource(SpellResistant,100%,0);RestoreResource(StrikeOfTheGiants,100%,0);RestoreResource(SearingIgnition,100%,0);RestoreResource(FrigidRetaliation,100%,0);RestoreResource(CloudyEscape,100%,0);RestoreResource(StoneThrow,100%,0);RestoreResource(MaelstromAura,100%,0);RestoreResource(RuneShaperSpell_CLOUD,100%,0);RestoreResource(RuneShaperSpell_DEATH,100%,0);RestoreResource(RuneShaperSpell_DRAGON,100%,0);RestoreResource(RuneShaperSpell_ENEMY,100%,0);RestoreResource(RuneShaperSpell_FIRE,100%,0);RestoreResource(RuneShaperSpell_FRIEND,100%,0);RestoreResource(RuneShaperSpell_FROST,100%,0);RestoreResource(RuneShaperSpell_HILL,100%,0);RestoreResource(RuneShaperSpell_JOURNEY,100%,0);RestoreResource(RuneShaperSpell_KING,100%,0);RestoreResource(RuneShaperSpell_MOUNTAIN,100%,0);RestoreResource(RuneShaperSpell_STONE,100%,0);RestoreResource(RuneShaperSpell_STORM,100%,0);RestoreResource(FadeAway,100%,0);RestoreResource(SacredFlame,100%,0);RestoreResource(FairyTrickster,100%,0);RestoreResource(EncourageAlly,100%,0);RestoreResource(BreathWeapon,100%,0);RestoreResource(HeroicInspiration,100%,0);RestoreResource(Goliath,100%,0);RestoreResource(AdrenalineRush,100%,0);RestoreResource(Eladrin,100%,0);RestoreResource(ShadarKai,100%,0);RestoreResource(RaceSpellLevel1,100%,0);RestoreResource(RaceSpellLevel2,100%,0);RestoreResource(SorrowKnight,100%,0);RestoreResource(EmpatheticInquiry,100%,0);RestoreResource(FightingSpirit,100%,0);RestoreResource(FoolsGallowsHumor,100%,0)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(MageSlayer,100%,0);RestoreResource(FeyTouchedLevel1,100%,0);RestoreResource(FeyTouchedLevel2,100%,0);RestoreResource(ShadowTouchedLevel1,100%,0);RestoreResource(ShadowTouchedLevel2,100%,0);RestoreResource(CharmTwisterSpell,100%,0);RestoreResource(SpellResistant,100%,0);RestoreResource(StrikeOfTheGiants,100%,0);RestoreResource(SearingIgnition,100%,0);RestoreResource(FrigidRetaliation,100%,0);RestoreResource(CloudyEscape,100%,0);RestoreResource(StoneThrow,100%,0);RestoreResource(MaelstromAura,100%,0);RestoreResource(RuneShaperSpell_CLOUD,100%,0);RestoreResource(RuneShaperSpell_DEATH,100%,0);RestoreResource(RuneShaperSpell_DRAGON,100%,0);RestoreResource(RuneShaperSpell_ENEMY,100%,0);RestoreResource(RuneShaperSpell_FIRE,100%,0);RestoreResource(RuneShaperSpell_FRIEND,100%,0);RestoreResource(RuneShaperSpell_FROST,100%,0);RestoreResource(RuneShaperSpell_HILL,100%,0);RestoreResource(RuneShaperSpell_JOURNEY,100%,0);RestoreResource(RuneShaperSpell_KING,100%,0);RestoreResource(RuneShaperSpell_MOUNTAIN,100%,0);RestoreResource(RuneShaperSpell_STONE,100%,0);RestoreResource(RuneShaperSpell_STORM,100%,0);RestoreResource(FadeAway,100%,0);RestoreResource(SacredFlame,100%,0);RestoreResource(FairyTrickster,100%,0);RestoreResource(EncourageAlly,100%,0);RestoreResource(BreathWeapon,100%,0);RestoreResource(HeroicInspiration,100%,0);RestoreResource(Goliath,100%,0);RestoreResource(AdrenalineRush,100%,0);RestoreResource(Eladrin,100%,0);RestoreResource(ShadarKai,100%,0);RestoreResource(RaceSpellLevel1,100%,0);RestoreResource(RaceSpellLevel2,100%,0);RestoreResource(SorrowKnight,100%,0);RestoreResource(EmpatheticInquiry,100%,0);RestoreResource(FightingSpirit,100%,0);RestoreResource(FoolsGallowsHumor,100%,0)" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">

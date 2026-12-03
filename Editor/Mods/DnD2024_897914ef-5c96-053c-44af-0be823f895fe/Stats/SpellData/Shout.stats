@@ -11162,6 +11162,22 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2cb3f9ae-e317-4f80-8468-a2c620305dce" />
+        <field name="Name" type="NameTableFieldDefinition" value="JinxWeapon" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a7e7db4a-eed4-4599-8760-9c6e1a13d723" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3c5d45adg9006g4dd2g9dc2g9e1785f635f1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h29a452b0g2593g4fa6g89ceg70968713e45d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_CrossbowExpert_WoundingAim" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="IsWeaponOfProficiencyGroup('HandCrossbows', GetItemInEquipmentSlot(EquipmentSlot.RangedMainHand))" />
+        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnEquip;OnUnequip" enumeration_type_name="StatusEvent" version="1" />
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Ranged" enumeration_type_name="SpellSheathing" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyEquipmentStatus(RangedMainHand,JINX_WEAPON,100,-1);" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(JINX_WEAPON,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="09a1486b-8732-4760-bfa3-fefb4085845d" />
         <field name="Name" type="NameTableFieldDefinition" value="PsychicVeil" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(INVISIBILITY,100, -1);" />
