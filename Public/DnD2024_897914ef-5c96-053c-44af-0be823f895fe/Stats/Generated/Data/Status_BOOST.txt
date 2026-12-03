@@ -11904,7 +11904,7 @@ data "DisplayName" "h43b75af6g155dg4434gb3c7g5d9cb6d6021e;1"
 data "Description" "h170846b3gb4d4g669fg57f7g62ab5c0a6f61;1"
 data "Icon" "PassiveFeature_Durable"
 data "StackId" "UNDEAD_FORTITUDE_NECROMANCER"
-data "Boosts" "IncreaseMaxHP(Owner.IntelligenceModifier+Owner.ClassLevel(Wizard)/2);DamageBonus(max(1,Owner.IntelligenceModifier),Necrotic);UnlockInterrupt(Interrupt_HarvestUndead);"
+data "Boosts" "IncreaseMaxHP(Owner.IntelligenceModifier+Owner.ClassLevel(Wizard)/2);DamageBonus(max(1,Owner.IntelligenceModifier),Necrotic);IgnoreResistance(Necrotic,Resistant);UnlockInterrupt(Interrupt_HarvestUndead);"
 
 new entry "HARVEST_UNDEAD"
 type "StatusData"
