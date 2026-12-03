@@ -14697,6 +14697,28 @@
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a3dd3fae-678d-4ef8-b84a-b64a641340dd" />
+        <field name="Name" type="NameTableFieldDefinition" value="__GRIM HOLLOW PLAYERS GUIDE__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4f78259b-97a8-4e02-9ed2-54d380f11e49" />
+        <field name="Name" type="NameTableFieldDefinition" value="HulkingFigure" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5cf0bfbgeb56g4e87gbbfcg30751cb4e80a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hda49c1d6g59d6g4b2ag9d00g8f35f0910a5f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d4,Bludgeoning)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Enlarge" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsMeleeUnarmedAttack() and HasDamageEffectFlag(DamageFlags.Hit);" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(IsMeleeUnarmedAttack() and not HasPassive('ElementalAttunement_Acid',context.Source) and not HasPassive('ElementalAttunement_Cold',context.Source) and not HasPassive('ElementalAttunement_Fire',context.Source) and not HasPassive('ElementalAttunement_Lightning',context.Source) and not HasPassive('ElementalAttunement_Thunder',context.Source) and not HasPassive('KiEmpoweredStrikes',context.Source) and not HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(1d4,Bludgeoning,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Acid',context.Source)):DealDamage(1d4,Acid,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Cold',context.Source)):DealDamage(1d4,Cold,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Fire',context.Source)):DealDamage(1d4,Fire,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Lightning',context.Source)):DealDamage(1d4,Lightning,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Thunder',context.Source)):DealDamage(1d4,Thunder,,,0,,true,true);IF(IsMeleeUnarmedAttack() and (HasPassive('KiEmpoweredStrikes',context.Source) or HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source))):DealDamage(1d4,Force,,,0,,true,true);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsStrengthModifierPositive()):Skill(Intimidation,StrengthModifier);IF(IsStrengthModifierPositive()):Skill(Performance,StrengthModifier);IF(IsStrengthModifierPositive()):Skill(Persuasion,StrengthModifier);ObjectSize(+1);ScaleMultiplier(1.33);" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3d439271-bb9f-4910-9651-8c198e30c3a9" />
         <field name="Name" type="NameTableFieldDefinition" value="__MAGIC ITEM__" />
       </fields>
