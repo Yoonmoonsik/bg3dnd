@@ -10778,6 +10778,15 @@ data "StatsFunctorContext" "OnDamage"
 data "Conditions" "IsKillingBlow() and IsAttack() and Character();"
 data "StatsFunctors" "ApplyStatus(SELF,HEROIC_RUSH_VICTORIOUS_INSPIRATION,100,1);"
 
+new entry "SpearExpert"
+type "PassiveData"
+data "DisplayName" "h4ba5836eg38e1g490cg96c1g2c77b28f69ee;1"
+data "Description" "h4bb7da03g3678g438ag9e5dgb959c98aff3e;1"
+data "Icon" "PassiveFeature_PolearmMaster_AttackOfOpportunity"
+data "PriorityOrder" "600"
+data "Properties" "Highlighted"
+data "Boosts" "IF(SpearExpertHoldingWeapon(context.Source)):AC(1);IF(SpearExpertAttackWeapon(context.Source)):CharacterWeaponDamage(ProficiencyBonus/2);"
+
 new entry "__MAGIC ITEM__"
 type "PassiveData"
 

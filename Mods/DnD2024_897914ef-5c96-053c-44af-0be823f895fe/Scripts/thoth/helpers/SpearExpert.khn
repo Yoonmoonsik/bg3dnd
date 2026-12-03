@@ -1,0 +1,19 @@
+-- Spear Expert: Spears, Javelins, Tridents and Pikes.
+
+function IsSpearExpertWeapon(weapon)
+    return Tagged('WPN_SPEAR', weapon)
+     | Tagged('WPN_JAVELIN', weapon)
+     | Tagged('WPN_TRIDENT', weapon)
+     | Tagged('WPN_PIKE', weapon)
+end
+
+-- Deflecting Haft: one of the weapons is held in the main or off hand.
+function SpearExpertHoldingWeapon(entity)
+    local entity = entity or context.Source
+    return IsSpearExpertWeapon(GetActiveWeapon(entity, true)) | IsSpearExpertWeapon(GetActiveWeapon(entity, false))
+end
+
+-- Spear Ready: the attack is made with one of the weapons.
+function SpearExpertAttackWeapon(entity)
+    return IsSpearExpertWeapon(context.AttackWeapon)
+end

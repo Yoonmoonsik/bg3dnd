@@ -14786,6 +14786,18 @@
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,HEROIC_RUSH_VICTORIOUS_INSPIRATION,100,1);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ecd8f078-2e5a-4fed-aa9e-e7e5856178ee" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpearExpert" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4ba5836eg38e1g490cg96c1g2c77b28f69ee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4bb7da03g3678g438ag9e5dgb959c98aff3e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_PolearmMaster_AttackOfOpportunity" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(SpearExpertHoldingWeapon(context.Source)):AC(1);IF(SpearExpertAttackWeapon(context.Source)):CharacterWeaponDamage(ProficiencyBonus/2);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3d439271-bb9f-4910-9651-8c198e30c3a9" />
