@@ -14756,6 +14756,38 @@
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4550fae5-1975-4f45-8c9c-d0f3731d28e6" />
+        <field name="Name" type="NameTableFieldDefinition" value="__NORTHLANDS WORLDBOOK__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b4dccbae-0deb-44ff-9ba2-e84f49e92242" />
+        <field name="Name" type="NameTableFieldDefinition" value="HeroicRush" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h47ba9748g2801g48b8g80e5g8863f8f76796" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h77c9bf7dg2e7eg4daeg8ae7g2fb9333ffe87" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Human_HeroicInspiration" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsCritical();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,HEROIC_RUSH_TRIUMPHANT_BOOST,100,2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="562d9451-de25-46a5-b89c-1347c4c9ca16" />
+        <field name="Name" type="NameTableFieldDefinition" value="HeroicRush_VictoriousInspiration" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9160cf2cg00a9g4a9fgbb59g2c43a1fe465a" version="1" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsKillingBlow() and IsAttack() and Character();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,HEROIC_RUSH_VICTORIOUS_INSPIRATION,100,1);" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3d439271-bb9f-4910-9651-8c198e30c3a9" />
         <field name="Name" type="NameTableFieldDefinition" value="__MAGIC ITEM__" />
       </fields>

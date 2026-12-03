@@ -18616,6 +18616,41 @@
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b69057cd-e80c-4266-a898-a6d204616aeb" />
+        <field name="Name" type="NameTableFieldDefinition" value="__NORTHLANDS WORLDBOOK__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4526fdb0-6604-4ff8-931f-33460e7f2802" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEROIC_RUSH_TRIUMPHANT_BOOST" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha30af2dcg839cg4a5agab13g459b1c8c9449" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h07d0abe6gb0b4g4c69g9e54ga34b09e443f5" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Human_HeroicInspiration" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEROIC_RUSH_TRIUMPHANT_BOOST" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Movement,3,0);Advantage(AttackRoll);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1ad18480-ab4a-4812-bea5-0aeb14f4b956" />
+        <field name="Name" type="NameTableFieldDefinition" value="HEROIC_RUSH_VICTORIOUS_INSPIRATION" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9160cf2cg00a9g4a9fgbb59g2c43a1fe465a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h73dd7784g35b8g4133g8a05gf199c56b3c86" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Human_HeroicInspiration" />
+        <field name="StackId" type="StringTableFieldDefinition" value="HEROIC_RUSH_VICTORIOUS_INSPIRATION" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_HeroicRush_VictoriousInspiration);" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="SpellId('Target_HeroicRush_VictoriousInspiration')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="StatusEvent" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="9ca97177-4911-41bd-a576-3c77ff843413" />
         <field name="Name" type="NameTableFieldDefinition" value="__MAGIC ITEM__" />
       </fields>
