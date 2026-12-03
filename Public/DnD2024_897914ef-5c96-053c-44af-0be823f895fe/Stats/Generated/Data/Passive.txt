@@ -10736,6 +10736,16 @@ data "StatsFunctorContext" "OnAttack"
 data "Conditions" "IsMeleeUnarmedAttack() and HasDamageEffectFlag(DamageFlags.Hit);"
 data "StatsFunctors" "IF(IsMeleeUnarmedAttack() and not HasPassive('ElementalAttunement_Acid',context.Source) and not HasPassive('ElementalAttunement_Cold',context.Source) and not HasPassive('ElementalAttunement_Fire',context.Source) and not HasPassive('ElementalAttunement_Lightning',context.Source) and not HasPassive('ElementalAttunement_Thunder',context.Source) and not HasPassive('KiEmpoweredStrikes',context.Source) and not HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(1d4,Bludgeoning,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Acid',context.Source)):DealDamage(1d4,Acid,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Cold',context.Source)):DealDamage(1d4,Cold,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Fire',context.Source)):DealDamage(1d4,Fire,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Lightning',context.Source)):DealDamage(1d4,Lightning,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Thunder',context.Source)):DealDamage(1d4,Thunder,,,0,,true,true);IF(IsMeleeUnarmedAttack() and (HasPassive('KiEmpoweredStrikes',context.Source) or HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source))):DealDamage(1d4,Force,,,0,,true,true);"
 
+new entry "LightningCaster"
+type "PassiveData"
+data "DisplayName" "h413a56d4gb643g489ega0c0g4249d643b216;1"
+data "Description" "h9f994041g458fg4ea9g8699ga041d122d5a5;1"
+data "Icon" "Skill_Sorcerer_Passive_Metamagic_TwinnedSpell"
+data "PriorityOrder" "700"
+data "Properties" "Highlighted;IsToggled;ToggledDefaultAddToHotbar;Temporary"
+data "BoostContext" "OnActionResourcesChanged;OnCast;OnCastResolved;OnCombatStarted;OnCreate;OnTurn"
+data "Boosts" "IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(LightningCasterSpellCheck() and HasUseCosts('ActionPoint'),ModifyNumberOfTargets(AdditiveBase,1,false),ModifyUseCosts(Add,BonusActionPoint,1,0));"
+
 new entry "__MAGIC ITEM__"
 type "PassiveData"
 

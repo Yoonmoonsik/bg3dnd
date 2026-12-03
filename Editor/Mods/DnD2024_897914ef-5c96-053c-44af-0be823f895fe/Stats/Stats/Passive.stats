@@ -14729,6 +14729,19 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsStrengthModifierPositive()):Skill(Intimidation,StrengthModifier);IF(IsStrengthModifierPositive()):Skill(Performance,StrengthModifier);IF(IsStrengthModifierPositive()):Skill(Persuasion,StrengthModifier);ObjectSize(+1);ScaleMultiplier(1.33);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="181fbdba-00d6-4d42-a236-6ffc3a319f46" />
+        <field name="Name" type="NameTableFieldDefinition" value="LightningCaster" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h413a56d4gb643g489ega0c0g4249d643b216" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9f994041g458fg4ea9g8699ga041d122d5a5" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Skill_Sorcerer_Passive_Metamagic_TwinnedSpell" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;IsToggled;ToggledDefaultAddToHotbar;Temporary" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnActionResourcesChanged;OnCast;OnCastResolved;OnCombatStarted;OnCreate;OnTurn" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(LightningCasterSpellCheck() and HasUseCosts('ActionPoint'),ModifyNumberOfTargets(AdditiveBase,1,false),ModifyUseCosts(Add,BonusActionPoint,1,0));" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3d439271-bb9f-4910-9651-8c198e30c3a9" />
