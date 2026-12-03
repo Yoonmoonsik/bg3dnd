@@ -12076,12 +12076,18 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="73116a0a-ae70-4e1a-a45c-f727087ef597" />
         <field name="Name" type="NameTableFieldDefinition" value="UNCANNY_DODGE_REDUCE_DAMAGE" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8f2a335a-35f1-4138-b174-266323ed9da2" />
+        <field name="Name" type="NameTableFieldDefinition" value="UNCANNY_DODGE_DAMAGE_REDUCTION" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h339e3418geda1g471cg9590g3eda60d68a11" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he29ef8dbg9175g368fg7a30gd515573c863c" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_UncannyDodge" />
-        <field name="StackId" type="StringTableFieldDefinition" value="UNCANNY_DODGE_REDUCE_DAMAGE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="UNCANNY_DODGE_DAMAGE_REDUCTION" />
         <field name="Boosts" type="StringTableFieldDefinition" value="DamageReduction(All,Half,);" />
-        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatusEvent" version="1" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="d37fab67-6932-44c4-995e-f051d7027fc5" />
       </fields>
