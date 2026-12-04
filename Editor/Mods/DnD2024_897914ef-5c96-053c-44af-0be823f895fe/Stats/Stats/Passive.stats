@@ -6801,6 +6801,20 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="37707da4-0f00-4846-b22d-55cce9fa7e07" />
+        <field name="Name" type="NameTableFieldDefinition" value="DeathAndDecay" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="had4d1764gcf9fg4647gbdd5g049c31eb3548" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h07a9dac8ga3d4g4328gb7afgc4fc4376be4f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DeathAndDecay" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasStatus('DEATH_AND_DECAY',context.Target,context.Source) and IsAttack() and HasDamageEffectFlag(DamageFlags.Hit)" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(1d6,Necrotic,Magical,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5e3df1d4-3712-48b9-95ca-8cf2639fb4eb" />
         <field name="Name" type="NameTableFieldDefinition" value="__OATHBREAKER__" />
       </fields>
