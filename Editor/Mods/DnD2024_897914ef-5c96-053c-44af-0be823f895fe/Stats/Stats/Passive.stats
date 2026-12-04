@@ -6784,10 +6784,11 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(max(1,CharismaModifier),Necrotic)" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Necrotic" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="IgnoreResistance(Necrotic,Resistant);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IgnoreResistance(Necrotic,Resistant);UnlockSpell(Target_ScourgeStrike,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(5,'Paladin')):UnlockSpell(Projectile_RayOfEnfeeblement,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(9,'Paladin')):UnlockSpell(Target_BestowCurse,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsWeaponAttack() and not IsMiss() and HasWeaponProperty(WeaponProperties.Heavy, GetAttackWeapon(context.Source));" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(max(1,CharismaModifier),Necrotic,,,0,,true,true)" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

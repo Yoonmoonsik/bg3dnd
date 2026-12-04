@@ -11852,6 +11852,22 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="97cb0b82-6ea9-4ab1-afc9-f560883a6dc3" />
+        <field name="Name" type="NameTableFieldDefinition" value="SCOURGE_STRIKE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c55d0a13-1ef8-48a2-9c94-fba4f93072d3" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9efccf13g57f5g4b9dga337gec9cab5a7f9f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7e4c9548g11f9g433dg8b53g0ef14a63d6f7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ScourgeStrike" />
+        <field name="StackId" type="StringTableFieldDefinition" value="SCOURGE_STRIKE" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="SavingThrow(Ability.Constitution,SourceSpellDC())" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnTurn" enumeration_type_name="StatusEvent" version="1" />
+        <field name="TooltipSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_Poisoned;SG_Condition" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="78eafed5-7e3e-4cd7-99d9-739c216b0fbf" />
         <field name="Name" type="NameTableFieldDefinition" value="VAMPIRIC_BLOOD_1" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hed7efe9dgbacfg487dg91c6g8d92149ca6fa" version="1" />
