@@ -6755,6 +6755,8 @@
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not context.HasContextFlag(StatsFunctorContext.OnDamage)):ApplyStatus(SELF,RUNEFORGING_BLOOD,100,-1);IF(context.HasContextFlag(StatsFunctorContext.OnDamage) and HasHPLessThan(1) and Enemy() and Character()):ApplyStatus(SELF,RUNEFORGING_BLOOD,100,-1)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_VampiricBlood,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(5,'Paladin')):UnlockSpell(Target_SpiritualWeapon,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6811,6 +6813,60 @@
         <field name="Conditions" type="StringTableFieldDefinition" value="HasStatus('DEATH_AND_DECAY',context.Target,context.Source) and IsAttack() and HasDamageEffectFlag(DamageFlags.Hit)" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(1d6,Necrotic,Magical,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="de8b2ed4-32ad-4fa1-b373-6b48388465f5" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_1" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a263009f-ce48-444a-9a60-4c87f6453922" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_2" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(2d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b7d112a8-cfe7-4899-bb36-7c4e2206b29f" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_3" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(3d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ae4a29ff-764f-4989-90e0-a38616fe83a3" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_4" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(4d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="51226d98-102b-4842-be3d-69921ab001e6" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_5" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(5d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e7ee4180-f12a-47bd-b716-a56a7b8e9930" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_6" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(6d6)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
