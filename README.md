@@ -57,7 +57,7 @@ See the [Classes](https://yoonmoonsik.github.io/bg3dnd/classes.html) page for de
 | [Illrigger](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Illrigger) | Architect of Ruin, Hellspeaker, Painkiller, Sanguine Knight, Shadowmaster |
 | [Monk](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Monk) | Drunken Master, Elements, Kensei, Mercy, Mystic Arts, Open Hand, Pride, Shadow, Sun Soul |
 | [Monster Hunter](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Monster%20Hunter) | Carver Guild, Devourer Guild, Occultist Guild |
-| [Paladin](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Paladin) | Ancients, Conquest, Crown, Devotion, Glory, Holy, Noble Genies, Redemption, Vengeance, Watchers, Zeal, Oathbreaker |
+| [Paladin](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Paladin) | Ancients, Conquest, Crown, Devotion, Ebon Blade, Glory, Holy, Noble Genies, Redemption, Vengeance, Watchers, Zeal, Oathbreaker |
 | [Ranger](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Ranger) | Beast Master, Fey Wanderer, Gloom Stalker, Hollow Warden, Hunter, Swarm Keeper, Winter Walker |
 | [Rogue](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Rogue) | Arachnoid Stalker, Arcane Trickster, Assassin, Blade of Radiance, Scion of the Three, Highway Rider, Phantom, Sanguine Thief, Sinner, Soulknife, Swashbuckler, Thief |
 | [Sorcerer](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Sorcerer) | Aberrant Sorcery, Clockwork Sorcery, Divine Soul, Draconic Sorcery, Frost Sorcery, Heroic Sorcery, Shadow Magic, Spellfire Sorcery, Storm Sorcery, Wild Magic Sorcery |

@@ -46,7 +46,7 @@ See the [url=https://yoonmoonsik.github.io/bg3dnd/classes.html]Classes[/url] pag
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Illrigger]Illrigger[/url][/b] — Architect of Ruin, Hellspeaker, Painkiller, Sanguine Knight, Shadowmaster
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Monk]Monk[/url][/b] — Drunken Master, Elements, Kensei, Mercy, Mystic Arts, Open Hand, Pride, Shadow, Sun Soul
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Monster%20Hunter]Monster Hunter[/url][/b] — Carver Guild, Devourer Guild, Occultist Guild
-[*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Paladin]Paladin[/url][/b] — Ancients, Conquest, Crown, Devotion, Glory, Holy, Noble Genies, Redemption, Vengeance, Watchers, Zeal, Oathbreaker
+[*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Paladin]Paladin[/url][/b] — Ancients, Conquest, Crown, Devotion, Ebon Blade, Glory, Holy, Noble Genies, Redemption, Vengeance, Watchers, Zeal, Oathbreaker
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Ranger]Ranger[/url][/b] — Beast Master, Fey Wanderer, Gloom Stalker, Hollow Warden, Hunter, Swarm Keeper, Winter Walker
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Rogue]Rogue[/url][/b] — Arachnoid Stalker, Arcane Trickster, Assassin, Blade of Radiance, Scion of the Three, Highway Rider, Phantom, Sanguine Thief, Sinner, Soulknife, Swashbuckler, Thief
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Sorcerer]Sorcerer[/url][/b] — Aberrant Sorcery, Clockwork Sorcery, Divine Soul, Draconic Sorcery, Frost Sorcery, Heroic Sorcery, Shadow Magic, Spellfire Sorcery, Storm Sorcery, Wild Magic Sorcery
