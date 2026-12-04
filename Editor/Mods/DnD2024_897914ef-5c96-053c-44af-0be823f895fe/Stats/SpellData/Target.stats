@@ -7371,6 +7371,111 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f838cfa7-44a1-473b-8400-9a351ec968a7" />
+        <field name="Name" type="NameTableFieldDefinition" value="ChainsOfIce" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="1" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(1d10,Cold,Magical);ApplyStatus(CHAINS_OF_ICE,100,1);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((1d10)/2,Cold,Magical);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ChainsOfIce" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h699c67e8geb45g4b99ga94dg3eea687cd9bc" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hecfba1c3g9ff6g4445g920ag697f3a863e94" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d10,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d10,Cold)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CHAINS_OF_ICE,100,1)" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" value="961753f4-c345-4bc4-b408-1d5b87a5ab0c" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="b2c7c5d9-e154-4d73-9fc7-1d56fdc1df17" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Ice_RayOfFrost_L0" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Character() and Enemy() and not Dead()" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;cd5e5d4a-38e1-4d4d-b346-3fbc1e4c3c90,,;141f48d9-9615-496a-8737-9240f0dba60d,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="ee97e6e4-90a1-4181-b7fa-f6fe8b2af2d0" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="f3d3763c-1cbb-4d7a-94da-d9f703b7d67a" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="f4aab3ad-a4ad-48e1-9052-3808e2b65981" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Cold" enumeration_type_name="Damage Type" version="1" />
+        <field name="HitEffect" type="GuidObjectTableFieldDefinition" value="77226a08-8779-4433-a1a2-6e14fdbcf9d4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="301b2dbb-148c-4565-99a0-9ac347e08273" />
+        <field name="Name" type="NameTableFieldDefinition" value="ChainsOfIce_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f838cfa7-44a1-473b-8400-9a351ec968a7" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d10,Cold,Magical);ApplyStatus(CHAINS_OF_ICE,100,1);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((2d10)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d10,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d10,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ChainsOfIce" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="281823ff-8b12-4e04-aeaf-6f5ae6bbbdab" />
+        <field name="Name" type="NameTableFieldDefinition" value="ChainsOfIce_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f838cfa7-44a1-473b-8400-9a351ec968a7" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(3d10,Cold,Magical);ApplyStatus(CHAINS_OF_ICE,100,1);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((3d10)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d10,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ChainsOfIce" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fd99cdeb-9ee2-4266-b07d-6714316143f9" />
+        <field name="Name" type="NameTableFieldDefinition" value="ChainsOfIce_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f838cfa7-44a1-473b-8400-9a351ec968a7" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d10,Cold,Magical);ApplyStatus(CHAINS_OF_ICE,100,1);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((4d10)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d10,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d10,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ChainsOfIce" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7fdd74d2-919f-47bd-ab3a-4a324c4ed20f" />
+        <field name="Name" type="NameTableFieldDefinition" value="ChainsOfIce_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f838cfa7-44a1-473b-8400-9a351ec968a7" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d10,Cold,Magical);ApplyStatus(CHAINS_OF_ICE,100,1);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((5d10)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d10,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d10,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ChainsOfIce" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c18da6e0-0c66-449f-8630-f6bcfd64b3cd" />
+        <field name="Name" type="NameTableFieldDefinition" value="ChainsOfIce_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f838cfa7-44a1-473b-8400-9a351ec968a7" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d10,Cold,Magical);ApplyStatus(CHAINS_OF_ICE,100,1);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((6d10)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d10,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d10,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ChainsOfIce" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="81743548-e831-4151-885c-19bc80906ac0" />
