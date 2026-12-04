@@ -23212,13 +23212,66 @@
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_SteelDefender_1;Target_SteelDefender_2;Target_SteelDefender_3;Target_SteelDefender_4;Target_SteelDefender_5;Target_SteelDefender_6;" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(not ClassLevelHigherOrEqualThan(5,'Artificer')):Summon(f1662ccf-44cb-4e27-8810-ca2d3eea2adf,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(ClassLevelHigherOrEqualThan(5,'Artificer') and not ClassLevelHigherOrEqualThan(7,'Artificer')):Summon(e88058f6-5409-4eb0-bf2f-36099bd8a47f,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(ClassLevelHigherOrEqualThan(7,'Artificer') and not ClassLevelHigherOrEqualThan(9,'Artificer')):Summon(d818653f-2906-4ccb-a5c4-c8f08c7d36b6,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(ClassLevelHigherOrEqualThan(9,'Artificer') and not ClassLevelHigherOrEqualThan(11,'Artificer')):Summon(0d5ec624-4a25-4f00-8de5-396889c77782,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(ClassLevelHigherOrEqualThan(11,'Artificer')):Summon(d1597cc2-4202-4780-877c-fbf230abb259,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
         <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_EndGameAlly_SteelWatcherSummon" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc3c4873cg8a6ega479gb1f6g3037781e3e20" version="3" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he182f30fgc762gfc22g6adegda911d4ae8ea" version="1" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
-        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="None" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ebe91dc-7fef-427c-8d34-dbaf3cb54fe5" />
+        <field name="Name" type="NameTableFieldDefinition" value="SteelDefender_1" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dd6709e6-f223-4bc6-88ea-35430814eb35" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_SteelDefender" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fdec0023-9bc6-4085-9161-93034a3ae93e" />
+        <field name="Name" type="NameTableFieldDefinition" value="SteelDefender_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4ebe91dc-7fef-427c-8d34-dbaf3cb54fe5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="92538808-f9ce-4254-9ede-eb2a05f64abe" />
+        <field name="Name" type="NameTableFieldDefinition" value="SteelDefender_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4ebe91dc-7fef-427c-8d34-dbaf3cb54fe5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0db23bda-73e3-42bb-9428-cc5c40ac659a" />
+        <field name="Name" type="NameTableFieldDefinition" value="SteelDefender_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4ebe91dc-7fef-427c-8d34-dbaf3cb54fe5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f826f17c-371e-4f78-b3c2-1eec379a6df8" />
+        <field name="Name" type="NameTableFieldDefinition" value="SteelDefender_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4ebe91dc-7fef-427c-8d34-dbaf3cb54fe5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="065d66f0-07bb-4fbc-851a-646e19d8f95e" />
+        <field name="Name" type="NameTableFieldDefinition" value="SteelDefender_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4ebe91dc-7fef-427c-8d34-dbaf3cb54fe5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

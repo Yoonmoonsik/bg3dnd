@@ -12239,7 +12239,7 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6588104f-fddd-4d9c-a5ed-b80d1497183f" />
         <field name="Name" type="NameTableFieldDefinition" value="ExperimentalElixir" />
-        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_EE_Healing;Shout_EE_Speed;Shout_EE_Heroism;Shout_EE_Flying;Shout_EE_Invisibility;Shout_EE_PeerlessFocus;Shout_EE_Vigilance;Shout_EE_Bloodlust;Shout_EE_HillGiantStrength;Shout_EE_Colossus;Shout_EE_FeatherFall;Shout_EE_GloriousVaulting;Shout_EE_Resource_1;Shout_EE_Resource_2;Shout_EE_Resource_3;Shout_EE_Resource_4;Shout_EE_Resource_5;Shout_EE_Resource_6;" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_EE_Healing;Shout_EE_Speed;Shout_EE_Heroism;Shout_EE_Flying;Shout_EE_Invisibility;Shout_EE_PeerlessFocus;Shout_EE_Vigilance;Shout_EE_Bloodlust;Shout_EE_HillGiantStrength;Shout_EE_Colossus;Shout_EE_FeatherFall;Shout_EE_GloriousVaulting;" />
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ExperimentalAlchemy" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8311da6cg85dcge0b9g13bage6ae62239bea" version="1" />
@@ -12394,9 +12394,21 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9f33c24c-b99d-4153-94eb-6d40602a3e4b" />
+        <field name="Name" type="NameTableFieldDefinition" value="ExperimentalElixir_SpellSlot" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6588104f-fddd-4d9c-a5ed-b80d1497183f" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_EE_Resource_1;Shout_EE_Resource_2;Shout_EE_Resource_3;Shout_EE_Resource_4;Shout_EE_Resource_5;Shout_EE_Resource_6;" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf5433434g6271ge302gedbbg79fd7c7dccbb" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha1067a6cgae19gc777g9b10ga4a25d7058be" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="SpellSlotsGroup:1:1:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="62be23fb-3bef-4a5e-b43c-3b1999e264de" />
         <field name="Name" type="NameTableFieldDefinition" value="EE_Resource_1" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9a00081a-e2db-435f-9721-a0805bc385af" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ExperimentalElixir_SpellSlot" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RestoreResource(SELF,ExperimentalElixir,1,0);" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ExperimentalAlchemy" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf5433434g6271ge302gedbbg79fd7c7dccbb" version="1" />
