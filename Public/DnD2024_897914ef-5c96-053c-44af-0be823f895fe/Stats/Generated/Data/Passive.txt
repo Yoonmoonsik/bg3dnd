@@ -4874,7 +4874,7 @@ data "Description" "h0f34b272g0283g4f53ga6f0g7bb6017c7403;1"
 data "Icon" "PassiveFeature_Generic_Blood"
 data "Properties" "Highlighted"
 data "BoostContext" "OnCreate"
-data "Boosts" "UnlockSpell(Shout_VampiricBlood,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(5,'Paladin')):UnlockSpell(Target_SpiritualWeapon,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);"
+data "Boosts" "UnlockSpell(Shout_VampiricBlood,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(5,'Paladin')):UnlockSpell(Target_SpiritualWeapon,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(9,'Paladin')):UnlockSpell(Target_LeechingStrike,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);"
 data "StatsFunctorContext" "OnCreate;OnLongRest;OnDamage"
 data "StatsFunctors" "IF(not context.HasContextFlag(StatsFunctorContext.OnDamage)):ApplyStatus(SELF,RUNEFORGING_BLOOD,100,-1);IF(context.HasContextFlag(StatsFunctorContext.OnDamage) and HasHPLessThan(1) and Enemy() and Character()):ApplyStatus(SELF,RUNEFORGING_BLOOD,100,-1)"
 
