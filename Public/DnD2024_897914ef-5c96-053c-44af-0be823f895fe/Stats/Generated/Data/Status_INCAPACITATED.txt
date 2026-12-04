@@ -46,6 +46,12 @@ data "StatusType" "INCAPACITATED"
 using "HOLD_PERSON"
 data "RemoveConditions" "SavingThrow(Ability.Wisdom, SourceSpellDC(),false,DisadvantageOnHeightenedSpell())"
 
+new entry "CURSE_SKIPPED_TURN"
+type "StatusData"
+data "StatusType" "INCAPACITATED"
+using "CURSE_SKIPPED_TURN"
+data "TickType" "EndTurn"
+
 new entry "HOLD_MONSTER"
 type "StatusData"
 data "StatusType" "INCAPACITATED"

@@ -9586,7 +9586,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="53a35150-8849-44b4-9c46-616d126b4d77" />
         <field name="Name" type="NameTableFieldDefinition" value="BestowCurse_SkipTurn" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="129ab8be-4040-4aab-a527-b63358e6ec30" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,10)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,10);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h86a84923g3d41g4038gae1eg827699acc83b" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb1c1ad8fg363ag48d3g9720g0d15c1ea36d7" version="1" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_BestowCurse" />
@@ -9763,7 +9763,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="23edc0e1-5ecf-4b2d-9af9-dd118eeb1a0f" />
         <field name="Name" type="NameTableFieldDefinition" value="BestowCurse_SkipTurn_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="53a35150-8849-44b4-9c46-616d126b4d77" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,20)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,20);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,20)" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell;IsHarmful;IsMelee" enumeration_type_name="SpellFlagList" version="1" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_BestowCurse_SkipTurn" />
@@ -9987,7 +9987,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="14eb5f8e-844c-465c-9032-d608ff049013" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="53a35150-8849-44b4-9c46-616d126b4d77" />
         <field name="Name" type="NameTableFieldDefinition" value="BestowCurse_SkipTurn_5" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,50)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,50);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,50)" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_BestowCurse_SkipTurn" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
@@ -10000,7 +10000,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="d854b410-845d-4f9d-8097-fd845d7b5937" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="53a35150-8849-44b4-9c46-616d126b4d77" />
         <field name="Name" type="NameTableFieldDefinition" value="BestowCurse_SkipTurn_6" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,100)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,100);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CURSE_SKIP_TURN,100,100)" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_BestowCurse_SkipTurn" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />

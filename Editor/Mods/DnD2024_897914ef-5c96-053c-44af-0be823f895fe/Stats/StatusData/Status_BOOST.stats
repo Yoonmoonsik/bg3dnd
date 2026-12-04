@@ -3319,6 +3319,7 @@
         <field name="SoundLoop" type="StringTableFieldDefinition" value="Misc_Status_Madness_MO" />
         <field name="SoundStop" type="StringTableFieldDefinition" value="Misc_Status_Madness_MO_Stop" />
         <field name="StackId" type="StringTableFieldDefinition" value="MIND_WHIP" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
         <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_Condition" enumeration_type_name="StatusGroupFlags" version="1" />
         <field name="ApplyEffect" type="GuidObjectTableFieldDefinition" value="8af705b5-4179-448e-abc0-2e1b50bf3a52" />
         <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="4c525a3b-17d2-4636-a26f-6cf8282eb879" />
@@ -5414,6 +5415,14 @@
         <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
         <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Constitution, 14)" />
         <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="ApplyStatus(POISONED,100,2)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed295b3b-ad3a-49aa-947c-3a5015305a46" />
+        <field name="Name" type="NameTableFieldDefinition" value="CURSE_SKIP_TURN" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9e7bd9f0-d8fd-47c2-bf2b-643441775047" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="SavingThrow(Ability.Wisdom,SourceSpellDC(),false,DisadvantageOnHeightenedSpell())" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
