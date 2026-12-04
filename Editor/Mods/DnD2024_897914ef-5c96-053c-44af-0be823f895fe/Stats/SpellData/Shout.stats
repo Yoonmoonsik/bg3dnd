@@ -10429,6 +10429,28 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a61474f0-e5be-494a-86f9-052c9505c8ce" />
+        <field name="Name" type="NameTableFieldDefinition" value="RunicPower_Blood" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('RUNIC_POWER_1')):RegainHitPoints(2d8);IF(HasStatus('RUNIC_POWER_2')):RegainHitPoints(3d8);IF(HasStatus('RUNIC_POWER_3')):RegainHitPoints(4d8);IF(HasStatus('RUNIC_POWER_4')):RegainHitPoints(5d8);IF(HasStatus('RUNIC_POWER_5')):RegainHitPoints(6d8);IF(HasStatus('RUNIC_POWER_6')):RegainHitPoints(7d8);RemoveStatus(SELF,RUNIC_POWER_1);RemoveStatus(SELF,RUNIC_POWER_2);RemoveStatus(SELF,RUNIC_POWER_3);RemoveStatus(SELF,RUNIC_POWER_4);RemoveStatus(SELF,RUNIC_POWER_5);RemoveStatus(SELF,RUNIC_POWER_6)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Blood" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hafb03fa9g42c6g486dgbc50g9b5b4fd7e5db" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h65a94945g6d3bg4344g92e9g377693186d2c" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_SecondWind" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Action_Impact_SecondWind" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ChannelOath:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="9122eb08-93f1-4010-a275-f5ae3ec7c76e,,;,,;9fb11cca-02d4-4d2f-955f-2826c0553b17,,;5103d398-d8de-4aa4-9633-db2e1b7f6254,,;5301d674-b7da-47b6-b4cf-2802ba33a9e9,,;,,;86b3cf93-21fb-4a3d-bed9-97d0a567d084,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="bd833cb2-2d28-4533-bfdf-67e4f77dd10f" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="bc392fbd-4ca6-4066-954b-169eb0b963e0" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="8be53088-bd3c-4d56-bedd-d5d26438ee3d" />
         <field name="Name" type="NameTableFieldDefinition" value="ConqueringPresence" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />

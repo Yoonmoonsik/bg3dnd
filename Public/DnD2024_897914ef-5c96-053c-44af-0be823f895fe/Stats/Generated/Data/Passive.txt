@@ -4900,6 +4900,15 @@ data "StatsFunctorContext" "OnDamage"
 data "Conditions" "IsWeaponAttack() and not IsMiss() and HasWeaponProperty(WeaponProperties.Heavy, GetAttackWeapon(context.Source));"
 data "StatsFunctors" "DealDamage(max(1,CharismaModifier),Necrotic,,,0,,true,true)"
 
+new entry "OathOfTheEbonBlade_3_RunicPower"
+type "PassiveData"
+data "DisplayName" "h22cfb6c4g8174g4a7ega578gffdfb45259f3;1"
+data "Description" "h119b85a8g6df8g421fgbaffgd67775999d05;1"
+data "DescriptionParams" "Distance(3);DealDamage(2d6,Cold)"
+data "Icon" "Spell_RuneStrike"
+data "PriorityOrder" "7503"
+data "Properties" "Highlighted"
+
 new entry "__OATHBREAKER__"
 type "PassiveData"
 

@@ -1772,7 +1772,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h687234bfg8035g4ce4ga6b1g089b8cc0d63d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d8,Necrotic);DealDamage(1d8,Necrotic)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_1,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1781,7 +1781,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_2" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_2,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;" />
       </fields>
     </stat_object>
@@ -1791,7 +1791,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_3,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;" />
       </fields>
     </stat_object>
@@ -1801,7 +1801,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_4,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;" />
       </fields>
     </stat_object>
@@ -1811,7 +1811,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_5,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;" />
       </fields>
     </stat_object>
@@ -1821,7 +1821,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(7d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(8d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(8d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_6,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;" />
       </fields>
     </stat_object>
@@ -1835,7 +1835,7 @@
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h9bd20f60gb1edg47ebgb8f6g6fc93029c7c0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d8,Necrotic);DealDamage(1d8,Necrotic)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike_Critical" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_1,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1844,7 +1844,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_2" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_2,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;" />
       </fields>
     </stat_object>
@@ -1854,7 +1854,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_3,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;" />
       </fields>
     </stat_object>
@@ -1864,7 +1864,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_4,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;" />
       </fields>
     </stat_object>
@@ -1874,7 +1874,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_5,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;" />
       </fields>
     </stat_object>
@@ -1884,7 +1884,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(7d8,Necrotic);DealDamage(1d8,Necrotic)" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(8d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(8d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_6,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;" />
       </fields>
     </stat_object>
@@ -1893,7 +1893,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="5787e7f4-e5ac-4c1b-b424-a1dfe6359ad0" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_RunicSmite" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_1,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;PaladinsSmite:1;" />
       </fields>
     </stat_object>
@@ -1902,8 +1902,16 @@
         <field name="UUID" type="IdTableFieldDefinition" value="b94f4da8-b3ad-4d86-875b-877489661d0e" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_RunicSmite" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_1,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;PaladinsSmite:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3d0d7be4-9882-4d90-8067-eb586eee9fee" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RunicPower_Unholy" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="738254d4-c0d1-4cd6-bfaf-fc723c30ed81" />
+        <field name="Properties" type="StringTableFieldDefinition" value="RemoveStatus(OBSERVER_OBSERVER,RUNIC_POWER_UNHOLY);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

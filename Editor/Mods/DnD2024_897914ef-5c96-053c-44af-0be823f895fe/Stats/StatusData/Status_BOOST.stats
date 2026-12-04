@@ -11743,6 +11743,100 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(CharismaGreaterThan(9,context.Source)):TemporaryHP(CharismaModifier+ClassLevel(Paladin));IF(not CharismaGreaterThan(9,context.Source)):TemporaryHP(ClassLevel(Paladin))" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="83976970-9b09-4e20-81e4-fc247cc92552" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNIC_POWER_1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22cfb6c4g8174g4a7ega578gffdfb45259f3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5e0b7675g8f24g414dg9dddg1093322e48ee" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RUNIC_POWER" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Blood',context.Source)):UnlockSpell(Shout_RunicPower_Blood);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Frost',context.Source)):UnlockSpell(Target_RunicPower_Frost);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Unholy',context.Source)):UnlockSpell(Target_RunicPower_Unholy);UnlockSpellVariant(SpellId('Shout_RunicPower_Blood') or SpellId('Target_RunicPower_Frost') or SpellId('Target_RunicPower_Unholy'),ModifyIconGlow());" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6b7bf86b-7ba3-43a7-82fc-1f31c0240e4d" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNIC_POWER_2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22cfb6c4g8174g4a7ega578gffdfb45259f3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5e0b7675g8f24g414dg9dddg1093322e48ee" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RUNIC_POWER" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="2" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Blood',context.Source)):UnlockSpell(Shout_RunicPower_Blood);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Frost',context.Source)):UnlockSpell(Target_RunicPower_Frost);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Unholy',context.Source)):UnlockSpell(Target_RunicPower_Unholy);UnlockSpellVariant(SpellId('Shout_RunicPower_Blood') or SpellId('Target_RunicPower_Frost') or SpellId('Target_RunicPower_Unholy'),ModifyIconGlow());" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1a65898a-4868-4689-9cc0-c40a5376551b" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNIC_POWER_3" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22cfb6c4g8174g4a7ega578gffdfb45259f3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5e0b7675g8f24g414dg9dddg1093322e48ee" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RUNIC_POWER" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="3" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Blood',context.Source)):UnlockSpell(Shout_RunicPower_Blood);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Frost',context.Source)):UnlockSpell(Target_RunicPower_Frost);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Unholy',context.Source)):UnlockSpell(Target_RunicPower_Unholy);UnlockSpellVariant(SpellId('Shout_RunicPower_Blood') or SpellId('Target_RunicPower_Frost') or SpellId('Target_RunicPower_Unholy'),ModifyIconGlow());" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="15e2cdb5-feed-4718-b72b-732e0124baa1" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNIC_POWER_4" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22cfb6c4g8174g4a7ega578gffdfb45259f3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5e0b7675g8f24g414dg9dddg1093322e48ee" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RUNIC_POWER" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="4" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Blood',context.Source)):UnlockSpell(Shout_RunicPower_Blood);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Frost',context.Source)):UnlockSpell(Target_RunicPower_Frost);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Unholy',context.Source)):UnlockSpell(Target_RunicPower_Unholy);UnlockSpellVariant(SpellId('Shout_RunicPower_Blood') or SpellId('Target_RunicPower_Frost') or SpellId('Target_RunicPower_Unholy'),ModifyIconGlow());" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c24351b5-5e1c-4b9b-94bd-5c91279fcfd1" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNIC_POWER_5" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22cfb6c4g8174g4a7ega578gffdfb45259f3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5e0b7675g8f24g414dg9dddg1093322e48ee" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RUNIC_POWER" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Blood',context.Source)):UnlockSpell(Shout_RunicPower_Blood);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Frost',context.Source)):UnlockSpell(Target_RunicPower_Frost);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Unholy',context.Source)):UnlockSpell(Target_RunicPower_Unholy);UnlockSpellVariant(SpellId('Shout_RunicPower_Blood') or SpellId('Target_RunicPower_Frost') or SpellId('Target_RunicPower_Unholy'),ModifyIconGlow());" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="42fb72d1-28e2-4c4e-b996-d2376875ba4d" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNIC_POWER_6" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22cfb6c4g8174g4a7ega578gffdfb45259f3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5e0b7675g8f24g414dg9dddg1093322e48ee" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RUNIC_POWER" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="6" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Blood',context.Source)):UnlockSpell(Shout_RunicPower_Blood);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Frost',context.Source)):UnlockSpell(Target_RunicPower_Frost);IF(HasPassive('OathOfTheEbonBlade_3_Runeforging_Unholy',context.Source)):UnlockSpell(Target_RunicPower_Unholy);UnlockSpellVariant(SpellId('Shout_RunicPower_Blood') or SpellId('Target_RunicPower_Frost') or SpellId('Target_RunicPower_Unholy'),ModifyIconGlow());" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0b1e0e6f-6db2-4ae6-9737-15f6fabb4614" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNIC_POWER_TARGET" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h342b0996gac6ag4bc3gbd2eg0cee35e8b300" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3b3f5524gb14bg4339gb3a2g1a47c8200ee0" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RUNIC_POWER_TARGET" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="ApplyToDead;TickingWithSource" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d72b2e9d-2590-42da-a453-6d198248cc1c" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNIC_POWER_UNHOLY" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a9a4b3f9-4127-44a9-b107-9e9b205f56c1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2eb8cd37g3cacg47bbg94d1g88fa87886daa" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb30fcb4cg5673g4c53g926cg24ee7bdda930" version="1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RUNIC_POWER_UNHOLY" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(SavingThrow,-1d6);UnlockInterrupt(Interrupt_RunicPower_Unholy);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f7ca82b5-bfe1-41a2-a6d5-03ed78930ecb" />
