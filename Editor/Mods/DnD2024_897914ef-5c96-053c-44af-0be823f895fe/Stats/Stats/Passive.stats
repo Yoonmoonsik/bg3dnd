@@ -6747,6 +6747,48 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d61ccd5f-d19d-43eb-9fbb-fd6b8fddd4eb" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_Runeforging_Blood" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha0a77fdcgdf55g4390g9e8fgac0eb7dab67e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0f34b272g0283g4f53ga6f0g7bb6017c7403" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Blood" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not context.HasContextFlag(StatsFunctorContext.OnDamage)):ApplyStatus(SELF,RUNEFORGING_BLOOD,100,-1);IF(context.HasContextFlag(StatsFunctorContext.OnDamage) and HasHPLessThan(1) and Enemy() and Character()):ApplyStatus(SELF,RUNEFORGING_BLOOD,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="28cc33ce-ba1b-44e0-b918-3672e25526b1" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_Runeforging_Frost" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h10c6c8afg6112g4c53gb22dg6943b3dbbacc" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc8257deeg7f48g4711g8d58ga2a0e3a09d33" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d4,Cold)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Cold" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IgnoreResistance(Cold,Resistant);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsWeaponAttack() and not IsMiss() and HasWeaponProperty(WeaponProperties.Light, GetAttackWeapon(context.Source));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(1d4,Cold,,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e2208b73-89f6-482a-959d-81e306cb0aeb" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_Runeforging_Unholy" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4e15e4abg7decg49fegb0c7g9160ae14a0e3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h73951cb7g574ag43b0g8f55g3fb4a5a3d129" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(max(1,CharismaModifier),Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Necrotic" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IgnoreResistance(Necrotic,Resistant);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsWeaponAttack() and not IsMiss() and HasWeaponProperty(WeaponProperties.Heavy, GetAttackWeapon(context.Source));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(max(1,CharismaModifier),Necrotic,,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5e3df1d4-3712-48b9-95ca-8cf2639fb4eb" />
         <field name="Name" type="NameTableFieldDefinition" value="__OATHBREAKER__" />
       </fields>

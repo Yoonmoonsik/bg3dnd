@@ -11732,6 +11732,17 @@
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(BLESSEDWARRIOR_CANTRIP)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="88b45679-7ff7-4758-83ea-859efc3715a2" />
+        <field name="Name" type="NameTableFieldDefinition" value="RUNEFORGING_BLOOD" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2ea8a181-7411-4d55-9d8c-e8a5094d411f" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha0a77fdcgdf55g4390g9e8fgac0eb7dab67e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4f8ef522gb42dg477bg96b8g7ddf8a378cf6" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Blood" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(CharismaGreaterThan(9,context.Source)):TemporaryHP(CharismaModifier+ClassLevel(Paladin));IF(not CharismaGreaterThan(9,context.Source)):TemporaryHP(ClassLevel(Paladin))" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f7ca82b5-bfe1-41a2-a6d5-03ed78930ecb" />
