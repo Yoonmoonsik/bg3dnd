@@ -2341,6 +2341,83 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CACOPHONIC_SHIELD_AURA_6,100,100);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="97fcc4af-32ad-4f81-ab23-859b9dcc4ef5" />
+        <field name="Name" type="NameTableFieldDefinition" value="RemorselessWinter" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(REMORSELESS_WINTER,100,1);" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d6,Cold,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((6d6)/2,Cold,Magical);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and Enemy() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RemorselessWinter" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hefb6a76agffa0g4febg99c5gc351840bc561" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h892140a9g4480g4773gadd9g5f9416d8b256" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(6d6,Cold);Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Cold)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(REMORSELESS_WINTER,100,1)" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" value="961753f4-c345-4bc4-b408-1d5b87a5ab0c" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="7e69275a-c2f7-4665-90d0-dfa5ac65e1de" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Ice_ConeOfCold_L4to5" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Ice_ConeOfCold_L4to5" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="83fb0115-57dd-4cce-ac40-87182b2865e2,,;,,;62e74220-ba87-4fe7-aa99-9d12cab9d654,,;b1f3f86a-a1fc-43f6-8a2b-0110a9f99ead,,;42014429-21fb-412d-bba6-0f8216f5e502,,;,,;43fa5e31-ad7e-47a9-9ca2-f6d40ba8e1cf,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="f4aab3ad-a4ad-48e1-9052-3808e2b65981" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="842f3fd6-e2a8-4cf9-86c3-03217df99c07" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="7d30207d-4c3f-4f01-8e50-aaff803e1992" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Cold" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5ccecdf2-8925-4cfb-b665-19b2aa5a6186" />
+        <field name="Name" type="NameTableFieldDefinition" value="RemorselessWinter_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97fcc4af-32ad-4f81-ab23-859b9dcc4ef5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(7d6,Cold,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((7d6)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(7d6,Cold);Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(7d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_RemorselessWinter" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3839c87e-85ab-4dc9-97ff-45af54bc4447" />
+        <field name="Name" type="NameTableFieldDefinition" value="RemorselessWinter_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97fcc4af-32ad-4f81-ab23-859b9dcc4ef5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(8d6,Cold,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((8d6)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(8d6,Cold);Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(8d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_RemorselessWinter" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="53f4f46e-02f1-431c-aae8-13d7ec902f3a" />
+        <field name="Name" type="NameTableFieldDefinition" value="RemorselessWinter_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97fcc4af-32ad-4f81-ab23-859b9dcc4ef5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(9d6,Cold,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((9d6)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(9d6,Cold);Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(9d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_RemorselessWinter" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c88dd98a-b18a-4359-ba86-0458f32a2c85" />
