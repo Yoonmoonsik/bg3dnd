@@ -20287,6 +20287,211 @@
         <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Necrotic_Paladin_SpitefulSuffering" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="33b4439d-17da-48c7-a4ea-aab82b371fca" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="430caf04-0af1-42df-9ee2-5147da224b13" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcfcdb92fgb6d6g4b8ag85aag2840bdadf113" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0bb0bc12gd2efg456ega545g9608af6b28c0" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Necrotic" enumeration_type_name="Damage Type" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1);GROUND:DealDamage(2d8,Necrotic)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand);IF(not Tagged('CELESTIAL')):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL')):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(SELF,DIVINE_SMITE_CAST,100,1)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(2d8,Necrotic)" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Necrotic)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dee22280-1c98-40d8-90ab-62f4046e1c14" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="33b4439d-17da-48c7-a4ea-aab82b371fca" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1);GROUND:DealDamage(3d8,Necrotic)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand);IF(not Tagged('CELESTIAL')):DealDamage(3d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL')):DealDamage(4d8,Necrotic,Magical,,0,,true,true);ApplyStatus(SELF,DIVINE_SMITE_CAST,100,1)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f0156100-cda1-4822-87b9-71d47d5065b8" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="33b4439d-17da-48c7-a4ea-aab82b371fca" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1);GROUND:DealDamage(4d8,Necrotic)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand);IF(not Tagged('CELESTIAL')):DealDamage(4d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL')):DealDamage(5d8,Necrotic,Magical,,0,,true,true);ApplyStatus(SELF,DIVINE_SMITE_CAST,100,1)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="35b38097-0e46-4238-811e-e39037ecab70" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="33b4439d-17da-48c7-a4ea-aab82b371fca" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1);GROUND:DealDamage(5d8,Necrotic)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand);IF(not Tagged('CELESTIAL')):DealDamage(5d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL')):DealDamage(6d8,Necrotic,Magical,,0,,true,true);ApplyStatus(SELF,DIVINE_SMITE_CAST,100,1)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fe4dc6a2-6ba7-4b17-9391-ea680a9afa57" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="33b4439d-17da-48c7-a4ea-aab82b371fca" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1);GROUND:DealDamage(6d8,Necrotic)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand);IF(not Tagged('CELESTIAL')):DealDamage(6d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL')):DealDamage(7d8,Necrotic,Magical,,0,,true,true);ApplyStatus(SELF,DIVINE_SMITE_CAST,100,1)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2e2ac555-18a8-4660-981e-9864bc95bcdc" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="33b4439d-17da-48c7-a4ea-aab82b371fca" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1);GROUND:DealDamage(7d8,Necrotic)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand);IF(not Tagged('CELESTIAL')):DealDamage(7d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL')):DealDamage(8d8,Necrotic,Magical,,0,,true,true);ApplyStatus(SELF,DIVINE_SMITE_CAST,100,1)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ebe9f31a-68c0-4009-97e7-8d2b605920b7" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Paladin" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="33b4439d-17da-48c7-a4ea-aab82b371fca" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h468cfe9dg639ag4cd6gb6f3g28c6e8859e7a" version="1" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;PaladinsSmite:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Unlock" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="33b4439d-17da-48c7-a4ea-aab82b371fca" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h27ef06c9gfbe4g4f97g873cg95b96e2c78a9" version="1" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="da36c081-43c4-445c-98d6-fa57aad68907" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Unlock_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c2a4b088-4b1d-415e-bbd1-070eada9b784" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Unlock_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="51bb1c64-f091-4781-8e47-0c73e1e13dd8" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Unlock_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="433001c6-9e72-46ff-bc40-ea66d8fc9b55" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Unlock_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="03ddaa71-87b9-4cf9-beba-f5dd035afed4" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Unlock_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="60a79cfe-83c2-405e-bf79-e32f4da3edf7" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Critical_Unlock" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb9e1be0egadcdg4a82g9ab7g405d264279a4" version="1" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="1" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_Critical" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5528e39c-56b1-4010-9481-17bcd26f19f0" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Critical_Unlock_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_Critical_2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="553614a9-8694-492b-8b86-7b053d78348f" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Critical_Unlock_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_Critical_3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0d0e20fa-9598-48ce-af89-87809dc68be8" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Critical_Unlock_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_Critical_4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="29f1aae3-6c72-4f1b-99eb-754368317b71" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Critical_Unlock_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_Critical_5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4326f0c3-36ba-4463-ae1e-3bb1569a1117" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuneStrike_Critical_Unlock_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="44dd7365-8ca9-41bb-9b76-4876951e2b99" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_RuneStrike_Unlock" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_RuneStrike_Critical_6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1f46d6c3-537e-48de-b08f-3a0a2d5fe53a" />

@@ -6101,7 +6101,7 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7002" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(PaladinsSmite,1,0);UnlockSpell(Target_Smite_Divine_Paladin);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Smite_Divine_Paladin'),ModifyIconGlow());UnlockInterrupt(Interrupt_Smite_Divine_PaladinsSmite);UnlockInterrupt(Interrupt_Smite_Divine_Critical_PaladinsSmite);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Smite_Divine,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Critical_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);ActionResource(PaladinsSmite,1,0);UnlockSpell(Target_Smite_Divine_Paladin);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Smite_Divine_Paladin'),ModifyIconGlow());UnlockInterrupt(Interrupt_Smite_Divine_PaladinsSmite);UnlockInterrupt(Interrupt_Smite_Divine_Critical_PaladinsSmite);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6140,7 +6140,10 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7011" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnShortRest;OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="BoostConditions" type="StringTableFieldDefinition" value="not HasPassive('OathOfTheEbonBlade_11_RunicStrikes',context.Source);" />
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):CharacterWeaponDamage(1d8,Radiant);IF(IsMeleeAttack()):CharacterUnarmedDamage(1d8,Radiant);" />
+        <field name="EnabledConditions" type="StringTableFieldDefinition" value="not HasPassive('OathOfTheEbonBlade_11_RunicStrikes', context.Source);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6714,6 +6717,32 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="Tag(UNDEAD);UnlockSpell(Target_DeathCoil);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="503a4052-c18d-42d3-9d7d-ce97e42ddba3" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_RunicSmite" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h468cfe9dg639ag4cd6gb6f3g28c6e8859e7a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h67c8f516g3e69g415egb4fcge3e694e1a31a" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_RuneStrike,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_RuneStrike_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_RuneStrike_Critical_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockInterrupt(Interrupt_RuneStrike);UnlockInterrupt(Interrupt_RuneStrike_Critical);ActionResource(PaladinsSmite,1,0);UnlockSpell(Target_RuneStrike_Paladin);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_RuneStrike_Paladin'),ModifyIconGlow());UnlockInterrupt(Interrupt_RuneStrike_RunicSmite);UnlockInterrupt(Interrupt_RuneStrike_Critical_RunicSmite);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="65379c6a-a4eb-4b47-a8a6-639292637c6c" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_11_RunicStrikes" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1c67f150g1dfag49f3gb8f0g4e77fea60d62" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0df057efgb3fbg4348g82b8g5265970daed1" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RunicStrikes" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7511" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):CharacterWeaponDamage(1d8,Necrotic);IF(IsMeleeAttack()):CharacterUnarmedDamage(1d8,Necrotic);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
