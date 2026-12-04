@@ -506,11 +506,9 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="a46558b8-6576-4011-916e-73eb7a6ccb15" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Ally() and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and not HasStatus('PRAYER_OF_HEALING')" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -519,11 +517,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ae77d92b-072a-4ad2-a9b0-e7c00f5029ff" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -532,11 +527,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="78f73cf9-7a86-4f12-8197-4cde5e75e16e" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -545,11 +537,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="434dcd1e-bc22-4700-93f7-885da99dbbbe" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -558,11 +547,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="72512661-621e-41a3-9218-f88f4a6ff719" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
