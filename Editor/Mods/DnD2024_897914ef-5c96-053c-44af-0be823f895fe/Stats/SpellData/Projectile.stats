@@ -3044,6 +3044,80 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="29af5fc4-4ef0-4587-af61-d41637a824f3" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_Radiant_Explosion" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="ExplodeRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((5d6)/2,Radiant,Magical);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Ally() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_HolyNova" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h677bea54g1eb2g4595gb2f7g1ee92de5409a" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Radiant);" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Radiant" enumeration_type_name="Damage Type" version="1" />
+        <field name="HitEffect" type="GuidObjectTableFieldDefinition" value="78ab57f2-edce-4697-8be4-7bf7c2e76f92" />
+        <field name="ProjectileCount" type="StringTableFieldDefinition" value="1" />
+        <field name="Trajectories" type="StringTableFieldDefinition" value="f3096300-ab26-41ce-a157-c19015add148" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="238bee78-a35e-4822-8839-0235f6922fa9" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_Radiant_Explosion_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="29af5fc4-4ef0-4587-af61-d41637a824f3" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((6d6)/2,Radiant,Magical);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cd0e6744-600c-4026-8280-83a0e7fc6f52" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_Radiant_Explosion_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="29af5fc4-4ef0-4587-af61-d41637a824f3" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(7d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((7d6)/2,Radiant,Magical);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(7d6,Radiant);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f96596ff-c656-4d48-82c1-ba529500d7ef" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_Heal_Explosion" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="ExplodeRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d6);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and Ally() and not Self() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_HolyNova" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h677bea54g1eb2g4595gb2f7g1ee92de5409a" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d6);" />
+        <field name="HitEffect" type="GuidObjectTableFieldDefinition" value="78ab57f2-edce-4697-8be4-7bf7c2e76f92" />
+        <field name="ProjectileCount" type="StringTableFieldDefinition" value="1" />
+        <field name="Trajectories" type="StringTableFieldDefinition" value="f3096300-ab26-41ce-a157-c19015add148" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="af4610f2-07dc-4c07-84dc-ca9ad574bcf6" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_Heal_Explosion_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f96596ff-c656-4d48-82c1-ba529500d7ef" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d6);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d6);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b5440e9e-01cf-48ac-a6a8-5566b730d06c" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_Heal_Explosion_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f96596ff-c656-4d48-82c1-ba529500d7ef" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d6);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d6);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f059f261-5d43-41c4-ae7f-5d038d466672" />

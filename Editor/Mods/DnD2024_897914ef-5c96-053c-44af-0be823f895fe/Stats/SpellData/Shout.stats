@@ -2540,6 +2540,59 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9cf939b7-d71f-4cea-a7be-f478e876a589" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_HolyNova" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h677bea54g1eb2g4595gb2f7g1ee92de5409a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6e42fbafg886eg49fcg9750g732770c37939" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d6,Radiant);RegainHitPoints(3d6);Distance(9)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Radiant);RegainHitPoints(3d6);" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" value="f762efbb-f8f1-493e-b248-2de1567b4bd2" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="696ca795-b290-4158-baef-7e30f9653ad9" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_RadianceOfTheDawn" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Action_Impact_RadianceOfTheDawn" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="2f0d97b9-4a1f-4bf3-a3c2-32efb563d601,,;,,;70ddfd63-fc3f-45f4-b067-75389b85d540,,;90face3a-6607-4b3d-87e6-c6090b069160,,;57e449b3-b712-4508-afcf-f2e91dc473f6,,;,,;84f3727f-aabc-4e34-bf31-c6cd0160bec9,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Radiant" enumeration_type_name="Damage Type" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="33d4ba61-8c76-4138-ac49-c33d279fb9c9" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="11b177e1-ccd8-495d-ad9a-5547a138f540" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="487be209-1ab5-4ebb-b1c6-e7b6afaf4b7c" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9cf939b7-d71f-4cea-a7be-f478e876a589" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant);RegainHitPoints(4d6);Distance(9)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant);RegainHitPoints(4d6);" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_HolyNova" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8ebbef24-0175-4c3c-92df-e0645fcc8754" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="487be209-1ab5-4ebb-b1c6-e7b6afaf4b7c" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(7d6,Radiant);RegainHitPoints(5d6);Distance(9)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(7d6,Radiant);RegainHitPoints(5d6);" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="190cfe8d-7f51-4fdf-82ff-e54eb68d0f82" />
@@ -14270,6 +14323,14 @@
         <field name="UUID" type="IdTableFieldDefinition" value="2ec056b9-178e-437d-bc5c-3b1566e3901a" />
         <field name="Name" type="NameTableFieldDefinition" value="FountOfMoonlight_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="10ba27a0-0f55-4f06-8145-15fa3e46d88f" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="41d18722-cf64-40dd-8892-a87c6c9badd2" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9cf939b7-d71f-4cea-a7be-f478e876a589" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
       </fields>
     </stat_object>

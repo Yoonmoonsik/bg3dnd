@@ -645,6 +645,13 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_GUARDIANOFFAITH", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Shout_HolyNova", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_HOLYNOVA", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Shout_CircleOfPower", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_CIRCLEOFPOWER", 6.0);
