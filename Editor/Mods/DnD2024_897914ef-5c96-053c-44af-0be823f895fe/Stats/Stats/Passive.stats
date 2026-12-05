@@ -4021,6 +4021,66 @@
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,DISPELLING_RECOVERY,100,1)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c36e1e1f-bc9b-4ed8-be6e-cf44a48f27d1" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_3_DisciplineDomainSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he28ff2b2g57d5g4011ga9f8g992bbc2afead" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he4b0fd34ga8e7g4bc0g81cbgb26f20ad9ca4" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ArcaneVigor" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b674506d-cdfd-4e92-b646-150d6ab61b96" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_3_HolyBolt" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb43a314cg3f59g4109g8586g12f3177fd3c6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h31a0cbb8gbc0eg450fgb401ge6f5dd5c54df" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);DealDamage(2d10,Radiant)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_3_HolyBolt" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Projectile_HolyBolt)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0b9d6619-5cca-49e2-9af1-5f67f012a0a5" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_3_Atonement" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd065cd18g5097g4106gb132g443a4836043d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc03cd25fg4e9dg42b6g898agc15bb8d54fb3" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_3_Atonement" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHeal" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HealDoneGreaterThan(0) and IsSpell() and not IsCantrip()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(ATONEMENT,100,2)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8d2c051a-1ff1-43f0-9665-654d44a89d81" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_3_Atonement_DealDamage" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerAttack" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="(HasUseCosts('SpellSlot',true) or HasUseCosts('WarlockSpellSlot',true) or HasUseCosts('ShadowSpellSlot',true))" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(IsSpell() and SpellPowerLevelEqualTo(1)):ApplyStatus(SELF,ATONEMENT_DAMAGE_1,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(2)):ApplyStatus(SELF,ATONEMENT_DAMAGE_2,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(3)):ApplyStatus(SELF,ATONEMENT_DAMAGE_3,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(4)):ApplyStatus(SELF,ATONEMENT_DAMAGE_4,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(5)):ApplyStatus(SELF,ATONEMENT_DAMAGE_5,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(6)):ApplyStatus(SELF,ATONEMENT_DAMAGE_6,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="36608ff9-2917-44b6-8fdb-cd2b927cdf66" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_6_LuminousBarrier" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf90d62fegf7dbg4688gbd7cgb78fb2911ab0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h004deb24g7540g41d0gb6cag7b3278b20446" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_6_LuminousBarrier" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3506" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_LuminousBarrier)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF9ACD32" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="7802f41d-bd65-4255-a3bf-5d50027cc099" />

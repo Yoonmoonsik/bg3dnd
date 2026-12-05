@@ -9641,6 +9641,28 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(DRACONIC_MAJESTY_FEAR,100,10);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="792eaaf1-6e42-4cc6-b9a1-080d4cb66b6f" />
+        <field name="Name" type="NameTableFieldDefinition" value="LuminousBarrier" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SELF,LUMINOUS_BARRIER_CAST,100,1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_6_LuminousBarrier" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf90d62fegf7dbg4688gbd7cgb78fb2911ab0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h004deb24g7540g41d0gb6cag7b3278b20446" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;ChannelDivinity:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="2f0d97b9-4a1f-4bf3-a3c2-32efb563d601,,;,,;8b0e8cb1-4eeb-4a99-b17a-39a97ea86964,,;1cc14005-07f1-4557-9205-188520a03671,,;57e449b3-b712-4508-afcf-f2e91dc473f6,,;,,;84f3727f-aabc-4e34-bf31-c6cd0160bec9,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_PreserveLife" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Action_Impact_PreserveLife" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="1406899b-9de3-426b-9251-9e7d3bfacedf" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="df9ffd5a-deb8-4a27-8e37-e7f688579fd4" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(LUMINOUS_BARRIER,100,-1)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF9ACD32" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="bae7b948-aeb3-41dd-8360-b568a2fe4127" />
