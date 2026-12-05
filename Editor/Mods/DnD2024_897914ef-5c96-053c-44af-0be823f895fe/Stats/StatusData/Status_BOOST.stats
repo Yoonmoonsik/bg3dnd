@@ -5571,6 +5571,37 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3b4d3efd-331e-4c34-bf40-884d7a24c735" />
+        <field name="Name" type="NameTableFieldDefinition" value="SHADOW_WORD_PAIN" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0492240g1ff5g43b9g90fagcfe1709a09bd" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h37d6520ag8eecg452bga684g875962214c89" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d10,Psychic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ShadowWordPain" />
+        <field name="SoundVocalStart" type="EnumerationTableFieldDefinition" value="PAIN" enumeration_type_name="SoundVocalType" version="1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="SHADOW_WORD_PAIN" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="SavingThrow(Ability.Wisdom, SourceSpellDC())" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnTurn" enumeration_type_name="StatusEvent" version="1" />
+        <field name="TooltipSave" type="StringTableFieldDefinition" value="Wisdom" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(1d10,Psychic)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SHADOW_WORD_PAIN_DAMAGE)" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_Cursed" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="ManagedStatusEffectType" type="EnumerationTableFieldDefinition" value="Negative" enumeration_type_name="ManagedStatusEffectType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="abce3470-d943-4e96-b19a-65e94355e16b" />
+        <field name="Name" type="NameTableFieldDefinition" value="SHADOW_WORD_PAIN_DAMAGE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0492240g1ff5g43b9g90fagcfe1709a09bd" version="1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="SHADOW_WORD_PAIN_DAMAGE" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(1d10,Psychic,Magical)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b66947e6-1525-43a0-bb8e-d8ba8fd2e97c" />
         <field name="Name" type="NameTableFieldDefinition" value="SPIRIT_SHROUD_RADIANT" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6afdb7a4gf901g4f68g9fe8g0715a6fbf9f9" version="1" />
@@ -9451,6 +9482,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_INFLICTWOUNDS" />
         <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_INFLICTWOUNDS" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_InflictWounds,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a2fa211d-aa35-4c8a-a077-089ee438afdd" />
+        <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_SHADOWWORDPAIN" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_SHADOWWORDPAIN" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ShadowWordPain,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
       </fields>
@@ -17640,11 +17681,31 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="624fa563-285f-4571-96e9-fd8835b5209c" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_SHADOWWORDPAIN" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_SHADOWWORDPAIN" />
+        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h72ac2298gd6dag4d38g85fdgb3b59d2d5103" version="1" />
+        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Cleric_ShadowWordPain;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3f9e3d3e-0aa3-4c4f-a98f-efebaaaf47f5" />
         <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_INFLICTWOUNDS_UNLOCK" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
         <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_INFLICTWOUNDS_UNLOCK" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_InflictWounds,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f7f65d91-5852-49ac-ae39-81a3af66b5e8" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_SHADOWWORDPAIN_UNLOCK" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_SHADOWWORDPAIN_UNLOCK" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ShadowWordPain,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

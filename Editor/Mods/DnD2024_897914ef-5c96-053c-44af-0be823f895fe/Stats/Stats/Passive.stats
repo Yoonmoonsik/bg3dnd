@@ -13615,6 +13615,18 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0e778305-400f-405f-9b90-4c2408cf5ed1" />
+        <field name="Name" type="NameTableFieldDefinition" value="ShadowTouched_ShadowWordPain" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ac32e50f-fdd1-4d0a-ab55-28b74af2271c" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2d73c0eagf151g4dc5g9fd1gc8f5d65be086" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hba52b7bagbd16g4ecag8123gd2f59c33c39b" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('ShadowTouchedLevel1',1,0,false,false,context.Source) and not (HasStatus('MAGICINITIATE_SHADOWWORDPAIN',context.Source) and HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)) and not (HasPassive('MagicInitiate_Cleric_ShadowWordPain',context.Source) and HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_ShadowWordPain'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,ShadowTouchedLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ShadowWordPain" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SHADOWWORDPAIN_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="12f8dbf9-aa99-443c-9a3d-11e774e5f657" />
         <field name="Name" type="NameTableFieldDefinition" value="ShadowTouched_RayOfSickness" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ac32e50f-fdd1-4d0a-ab55-28b74af2271c" />
@@ -13761,6 +13773,17 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_InflictWounds'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_InflictWounds" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_INFLICTWOUNDS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="707f2c7b-b941-4a71-af16-3efe24e60b57" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Cleric_ShadowWordPain" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5e4c13a7-317c-4ce0-8ba7-08e26648d1e1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h72ac2298gd6dag4d38g85fdgb3b59d2d5103" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_ShadowWordPain'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ShadowWordPain" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SHADOWWORDPAIN_UNLOCK,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
