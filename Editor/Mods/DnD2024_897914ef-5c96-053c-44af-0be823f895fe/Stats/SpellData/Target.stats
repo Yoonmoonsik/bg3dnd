@@ -6488,6 +6488,76 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(4d6, Psychic,Magical,,0,,true,true); ApplyStatus(STAGGERING_SMITE,100,1, , , ,not SavingThrow(Ability.Wisdom, SourceSpellDC()));" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fd4e6d0d-95c2-423a-965d-b2583badbbea" />
+        <field name="Name" type="NameTableFieldDefinition" value="PsychicHorror" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Enchantment" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="DeathType" type="EnumerationTableFieldDefinition" value="Psychic" enumeration_type_name="Death Type" version="1" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Wisdom, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d10,Psychic,Magical);ApplyStatus(PSYCHIC_HORROR,100,10);ApplyStatus(PSYCHIC_HORROR_STUNNED,100,1)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(2d10/2,Psychic,Magical)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_PsychicHorror" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5be78eabgfc84g441bg9798ged85ef51de54" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h24ba38f2gebaeg494aga027g0ca9d1f9992b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d10,Psychic)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d10,Psychic)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Wisdom" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(PSYCHIC_HORROR,100,10);ApplyStatus(PSYCHIC_HORROR_STUNNED,100,1)" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" value="961753f4-c345-4bc4-b408-1d5b87a5ab0c" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d10,Psychic)" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Control_Gen_L1to3_01" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Prepare_Control_Gen_L1to3_01_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Psychic_PhantasmalKiller_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Radiant_PhantasmalKiller_L1to3" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Enemy() and not Dead()" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="554a18f7-952e-494a-b301-7702a85d4bc9,,;,,;ab7b6aac-b3c9-4918-8f17-f777a94dcb5e,,;57211a11-ed0b-46d7-9369-81df25a85df6,,;22dfbbf4-f417-4c84-b39e-2039315961e6,,;,,;5bfbe9f9-4fc3-4f26-b112-43d404db6a89,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalDamage_Internal" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Aggressive" enumeration_type_name="SpellAnimationIntentType" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2fa6b127-6f8a-4150-8be6-6f62b7a85911" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d2ef6b50-243f-478d-85c6-892086a1477e" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="9c82304c-f4cc-4204-b0f0-424867d2c0b4" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Psychic" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="58b27528-7b45-4b88-895d-254e2d1e420d" />
+        <field name="Name" type="NameTableFieldDefinition" value="PsychicHorror_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fd4e6d0d-95c2-423a-965d-b2583badbbea" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(3d10,Psychic,Magical);ApplyStatus(PSYCHIC_HORROR,100,10);ApplyStatus(PSYCHIC_HORROR_STUNNED,100,1)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(3d10/2,Psychic,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Psychic)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d10,Psychic)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_PsychicHorror" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e785b6d8-b514-4c75-8406-e447f9ba4a09" />
+        <field name="Name" type="NameTableFieldDefinition" value="PsychicHorror_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fd4e6d0d-95c2-423a-965d-b2583badbbea" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d10,Psychic,Magical);ApplyStatus(PSYCHIC_HORROR,100,10);ApplyStatus(PSYCHIC_HORROR_STUNNED,100,1)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(4d10/2,Psychic,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d10,Psychic)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d10,Psychic)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_PsychicHorror" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f3a2e98b-4995-4a5a-bcf6-d6a492b43fd4" />
@@ -25554,6 +25624,14 @@
         <field name="UUID" type="IdTableFieldDefinition" value="be9f29fc-d4e7-43bc-8920-20fa3a92df43" />
         <field name="Name" type="NameTableFieldDefinition" value="ShadowWordPain_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="df77ffdb-4f53-458f-bd6e-492e1e30342a" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="19700a61-35e6-43d0-9040-adeb1965a79e" />
+        <field name="Name" type="NameTableFieldDefinition" value="PsychicHorror_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fd4e6d0d-95c2-423a-965d-b2583badbbea" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
       </fields>
     </stat_object>

@@ -5602,6 +5602,18 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f1416278-0a76-40af-acd1-96f6398e32c1" />
+        <field name="Name" type="NameTableFieldDefinition" value="PSYCHIC_HORROR" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="60a09934-feba-4335-b387-f1581fc07702" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PSYCHIC_HORROR" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="RemoveStatus(PSYCHIC_HORROR)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(PSYCHIC_HORROR_STUNNED)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="InitiateCombat;OverheadOnTurn" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b66947e6-1525-43a0-bb8e-d8ba8fd2e97c" />
         <field name="Name" type="NameTableFieldDefinition" value="SPIRIT_SHROUD_RADIANT" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6afdb7a4gf901g4f68g9fe8g0715a6fbf9f9" version="1" />
@@ -9932,6 +9944,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_HOLYNOVA" />
         <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_HOLYNOVA" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_HolyNova,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e9268262-231a-40c7-89dd-71ae42441c95" />
+        <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_PSYCHICHORROR" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_PSYCHICHORROR" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_PsychicHorror,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
       </fields>
