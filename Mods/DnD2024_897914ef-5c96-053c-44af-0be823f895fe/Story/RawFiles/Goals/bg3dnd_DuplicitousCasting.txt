@@ -505,6 +505,13 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BESTOWCURSE", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Target_BolsterFromDeath", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BOLSTERFROMDEATH", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Target_Daylight_Container", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_DAYLIGHT_CONTAINER", 6.0);

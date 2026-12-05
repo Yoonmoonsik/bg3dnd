@@ -10794,6 +10794,74 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6ed87fd8-cf45-4f9e-ada4-d8c0a2f93bc2" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Necromancy" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="1.5" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT');" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SELF,BOLSTER_FROM_DEATH,100,100)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BolsterFromDeath" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8d5c8ce1ge30bg4475ga9c0gd83a082a8d88" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfeac0f9fgdda2g4efdg8131g2036a710291a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="GainTemporaryHitPoints(15);Distance(4.5);DealDamage(2d6,Necrotic)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BOLSTER_FROM_DEATH,100,100)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="c2e8a09c-57d6-405a-845c-63b1c10012c7" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Utility_SpeakWithDead_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Utility_SpeakWithDead_L1to3" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="414bbf02-2918-4f01-83fb-1ddc7a588d88,,;,,;8252328a-66dd-4dc0-bbe0-00eea3204922,,;982d842b-5d44-4ef6-ab33-14d5ae514a50,,;0c5dcc83-fa78-41da-b6a5-440b5ea30936,,;,,;bea988a0-2ec5-40d8-a67e-ffbd7454bc53,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="5d4a5adb-db3a-47ed-9c29-b84e09425921" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="c582c3b6-2758-4d72-81f6-e45f07519a10" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="e7b6ad82-c85a-40ac-9781-cb85f2dffb89" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Necrotic" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d52590c5-9ff8-4006-9b3b-cabacccda5a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6ed87fd8-cf45-4f9e-ada4-d8c0a2f93bc2" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SELF,BOLSTER_FROM_DEATH_4,100,100)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="GainTemporaryHitPoints(20);Distance(4.5);DealDamage(3d6,Necrotic)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BOLSTER_FROM_DEATH_4,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_BolsterFromDeath" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f54240b5-7d54-4775-8683-995488c9fd3a" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6ed87fd8-cf45-4f9e-ada4-d8c0a2f93bc2" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SELF,BOLSTER_FROM_DEATH_5,100,100)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="GainTemporaryHitPoints(25);Distance(4.5);DealDamage(4d6,Necrotic)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BOLSTER_FROM_DEATH_5,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_BolsterFromDeath" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="10974193-7bdd-4a53-a0a7-3780ccfc0f1f" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6ed87fd8-cf45-4f9e-ada4-d8c0a2f93bc2" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SELF,BOLSTER_FROM_DEATH_6,100,100)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="GainTemporaryHitPoints(30);Distance(4.5);DealDamage(5d6,Necrotic)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BOLSTER_FROM_DEATH_6,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_BolsterFromDeath" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d74f04fb-a215-43e1-a6bc-55df612ae048" />
@@ -25801,6 +25869,14 @@
         <field name="Name" type="NameTableFieldDefinition" value="DispelMagic_YMS_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="dab4b3b4-5bce-44ea-a25b-ae4d2aa39c77" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="20b03a1d-78eb-40dc-91b9-63296d800409" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6ed87fd8-cf45-4f9e-ada4-d8c0a2f93bc2" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

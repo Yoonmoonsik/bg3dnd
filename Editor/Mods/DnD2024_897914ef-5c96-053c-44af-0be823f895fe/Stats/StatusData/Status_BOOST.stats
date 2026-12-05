@@ -5626,6 +5626,52 @@
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="TickingWithSource" enumeration_type_name="StatusPropertyFlags" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c9d9e006-93a5-416d-8aa0-6b8aac373c39" />
+        <field name="Name" type="NameTableFieldDefinition" value="BOLSTER_FROM_DEATH" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8d5c8ce1ge30bg4475ga9c0gd83a082a8d88" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb6c06058gcdc2g407fg9b42g2e097c700f32" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(2d6,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BolsterFromDeath" />
+        <field name="StackId" type="StringTableFieldDefinition" value="BOLSTER_FROM_DEATH" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="TemporaryHP(15);ActionResource(Movement,4.5,0);Advantage(SavingThrow,Strength);Advantage(SavingThrow,Dexterity);Advantage(SavingThrow,Constitution);" />
+        <field name="Passives" type="StringTableFieldDefinition" value="BolsterFromDeath" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasTemporaryHP()" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatusEvent" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="46ce8abf-8a7b-4156-8ca7-b80993d244e9" />
+        <field name="Name" type="NameTableFieldDefinition" value="BOLSTER_FROM_DEATH_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c9d9e006-93a5-416d-8aa0-6b8aac373c39" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(3d6,Necrotic)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="TemporaryHP(20);ActionResource(Movement,4.5,0);Advantage(SavingThrow,Strength);Advantage(SavingThrow,Dexterity);Advantage(SavingThrow,Constitution);" />
+        <field name="Passives" type="StringTableFieldDefinition" value="BolsterFromDeath_4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="99b8b380-3c01-446c-b6a9-837c277d27bc" />
+        <field name="Name" type="NameTableFieldDefinition" value="BOLSTER_FROM_DEATH_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c9d9e006-93a5-416d-8aa0-6b8aac373c39" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(4d6,Necrotic)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="TemporaryHP(25);ActionResource(Movement,4.5,0);Advantage(SavingThrow,Strength);Advantage(SavingThrow,Dexterity);Advantage(SavingThrow,Constitution);" />
+        <field name="Passives" type="StringTableFieldDefinition" value="BolsterFromDeath_5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6db634c8-6c3b-437a-a618-4338d116351f" />
+        <field name="Name" type="NameTableFieldDefinition" value="BOLSTER_FROM_DEATH_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c9d9e006-93a5-416d-8aa0-6b8aac373c39" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(5d6,Necrotic)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="TemporaryHP(30);ActionResource(Movement,4.5,0);Advantage(SavingThrow,Strength);Advantage(SavingThrow,Dexterity);Advantage(SavingThrow,Constitution);" />
+        <field name="Passives" type="StringTableFieldDefinition" value="BolsterFromDeath_6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="cb9821dc-2f33-4b0c-90b7-b52ee85d20cb" />
@@ -9578,6 +9624,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_BESTOWCURSE" />
         <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_BESTOWCURSE" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_BestowCurse,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="89fd54f1-3d34-4b57-9d5c-6b4a36dc4730" />
+        <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_BOLSTERFROMDEATH" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_BOLSTERFROMDEATH" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_BolsterFromDeath,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
       </fields>
