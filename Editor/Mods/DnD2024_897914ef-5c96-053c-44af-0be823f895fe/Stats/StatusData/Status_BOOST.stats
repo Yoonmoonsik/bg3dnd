@@ -4875,6 +4875,21 @@
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,HOLY_WEAPON_OFF,100,1);ApplyEquipmentStatus(MeleeOffHand,HOLY_WEAPON_OFF,100,1);ApplyEquipmentStatus(RangedMainHand,HOLY_WEAPON_OFF,100,1);ApplyEquipmentStatus(RangedOffHand,HOLY_WEAPON_OFF,100,1)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ea8690b1-7cd7-47f7-80a2-271e82a1e913" />
+        <field name="Name" type="NameTableFieldDefinition" value="GUIDED_PRAYER" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h380cf07bgab2fg44dcg9321g0803b2f2acf4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfc34ecdeg88e0g45dcg8d6dg244e9b94956d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_GuidedPrayer" />
+        <field name="StackId" type="StringTableFieldDefinition" value="GUIDED_PRAYER" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Advantage(AttackRoll);" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="IsAttack() or IsSpell() or IsUnarmedAttack();" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatusEvent" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c41ad645-49ad-469a-bafe-f403a7a4b082" />

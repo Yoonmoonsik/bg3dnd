@@ -795,6 +795,52 @@
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1db32f24-951e-4cfb-b921-89c660adfe22" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_GuidedPrayer" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Target,context.Observer) and IsAbleToReact(context.Observer) and not HasVerbalComponentBlocked(context.Observer) and HasFunctor(StatsFunctorType.DealDamage) and TotalDamageDoneGreaterThan(0) and HasHPPercentageWithoutTemporaryHPEqualOrLessThan(50,context.Observer) and not Dead(context.Observer) and not AnyEntityIsItem();" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:3;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="GuidedPrayer" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h380cf07bgab2fg44dcg9321g0803b2f2acf4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h71851c5fg27a5g4037g9ad7gad7c4011458a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(8d4)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_GuidedPrayer" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d4+SpellCastingAbilityModifier)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(GUIDED_PRAYER,100,1)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_OBSERVER,Target_GuidedPrayer_Heal,true,true,true);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b46da028-6692-4039-a012-8f5be1cd4421" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_GuidedPrayer_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1db32f24-951e-4cfb-b921-89c660adfe22" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed866545-a25b-47a8-b75f-4fbc714f94ab" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_GuidedPrayer_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1db32f24-951e-4cfb-b921-89c660adfe22" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f2057a86-03c6-4adc-be37-7864f4c23bf4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_GuidedPrayer_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1db32f24-951e-4cfb-b921-89c660adfe22" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="35f87897-c0e5-4a0e-ae7a-19d6129c9d90" />

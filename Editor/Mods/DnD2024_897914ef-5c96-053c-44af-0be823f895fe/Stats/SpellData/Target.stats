@@ -1182,6 +1182,24 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f5820ec1-6da7-4a41-aa77-67427ff53c64" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer_Heal" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c7e3f94b-b631-4ed8-a464-2cee8f69e1f0" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(8d4+SpellCastingAbilityModifier);ApplyStatus(GUIDED_PRAYER,100,1)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d4+SpellCastingAbilityModifier)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipPermanentWarnings" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_GuidedPrayer" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h380cf07bgab2fg44dcg9321g0803b2f2acf4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h71851c5fg27a5g4037g9ad7gad7c4011458a" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3912246a-da51-4ce2-bd0a-98e52fe934b5" />
         <field name="Name" type="NameTableFieldDefinition" value="Regrowth" />
         <field name="Level" type="IntegerTableFieldDefinition" value="3" />

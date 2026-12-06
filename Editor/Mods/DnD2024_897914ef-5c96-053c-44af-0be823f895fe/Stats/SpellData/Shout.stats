@@ -2526,6 +2526,62 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="39ed0ca9-356d-47f8-bffb-176d3328105b" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_GuidedPrayer" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h380cf07bgab2fg44dcg9321g0803b2f2acf4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h71851c5fg27a5g4037g9ad7gad7c4011458a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(8d4)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d4+SpellCastingAbilityModifier)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(GUIDED_PRAYER,100,1)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:3;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="9122eb08-93f1-4010-a275-f5ae3ec7c76e,,;,,;2860e825-ec12-4008-8471-d797fc00abc4,,;b6540e92-9e06-4695-9d8e-552d5eac45c2,,;5301d674-b7da-47b6-b4cf-2802ba33a9e9,,;,,;86b3cf93-21fb-4a3d-bed9-97d0a567d084,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7e9c0420-78b6-4f7e-bf50-fb37204221d0" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="39ed0ca9-356d-47f8-bffb-176d3328105b" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_GuidedPrayer" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer_4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a2d08a83-0f8d-442c-b31f-661c5021e780" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="39ed0ca9-356d-47f8-bffb-176d3328105b" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_GuidedPrayer" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer_5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d5dcd334-d7d8-4432-bfbc-39578cb9cdac" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="39ed0ca9-356d-47f8-bffb-176d3328105b" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_GuidedPrayer" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer_6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c88dd98a-b18a-4359-ba86-0458f32a2c85" />
