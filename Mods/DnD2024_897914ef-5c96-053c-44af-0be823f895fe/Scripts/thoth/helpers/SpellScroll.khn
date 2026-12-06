@@ -38,6 +38,7 @@ local SPELL_CLASS_MAP = {
     Projectile_IceKnife_spellscroll = '1 Druid Sorcerer Wizard',
     Target_Jump_spellscroll = '1 Druid Ranger Sorcerer Wizard Artificer',
     Target_Longstrider_spellscroll = '1 Bard Druid Ranger Wizard Artificer',
+    Target_Moonfire_spellscroll = '1 Druid',
     Target_MageArmor_spellscroll = '1 Sorcerer Wizard',
     Projectile_MagicMissile_spellscroll = '1 Sorcerer Wizard',
     Target_ProtectionFromEvilAndGood_spellscroll = '1 Cleric Druid Paladin Warlock Wizard',
@@ -917,4 +918,5 @@ function IsScrollSpell()
     | SpellId('Target_PsychicHorror_spellscroll')
     | SpellId('Target_ShadowWordPain_spellscroll')
     | SpellId('Target_VoidEruption_spellscroll')
+    | SpellId('Target_Moonfire_spellscroll')
 end

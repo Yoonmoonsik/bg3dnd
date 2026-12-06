@@ -14036,6 +14036,17 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e1958cd7-7295-41e5-a52d-658ce66a6a45" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Druid_Moonfire" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f9f7986d-22e7-4c0a-9bb1-495e8eda64f2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="heaffa6f7g1a85g4c08g9790g8bcc51df803d" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Moonfire'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Moonfire" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_MOONFIRE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="300d6717-7b92-4c7c-bd90-dac7de8916ad" />
         <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Druid_ProtectionFromEvilAndGood" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="f9f7986d-22e7-4c0a-9bb1-495e8eda64f2" />
