@@ -5722,6 +5722,33 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9a5628f8-ca1a-457d-bab9-a426aa28d189" />
+        <field name="Name" type="NameTableFieldDefinition" value="TRANQUILITY_AURA" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he3ad8972g6f38g4d7eg9d4ag6f5bea6cc29f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h55b71f64gf7a1g48beg8722ge60a81e0937c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);RegainHitPoints(2d8)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Tranquility" />
+        <field name="StackId" type="StringTableFieldDefinition" value="TRANQUILITY_AURA" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="18" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(Ally()):ApplyStatus(TRANQUILITY_BUFF)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_Tranquility_Heal)" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="317d9485-e036-452b-8014-fb7c8ff3e468" />
+        <field name="Name" type="NameTableFieldDefinition" value="TRANQUILITY_BUFF" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he3ad8972g6f38g4d7eg9d4ag6f5bea6cc29f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd399cca6g492eg4cb0g8946g0facfd795ccf" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Tranquility" />
+        <field name="StackId" type="StringTableFieldDefinition" value="TRANQUILITY_BUFF" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Bludgeoning,Resistant);Resistance(Piercing,Resistant);Resistance(Slashing,Resistant)" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f1416278-0a76-40af-acd1-96f6398e32c1" />
         <field name="Name" type="NameTableFieldDefinition" value="PSYCHIC_HORROR" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="60a09934-feba-4335-b387-f1581fc07702" />
