@@ -5764,6 +5764,42 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6e5b2b8b-72f9-4b14-99b7-58378395073d" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONSECRATION_AURA" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h67ab0bc9ge3b0g4834ga9a2gc35cfe241bd3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcae1a8a6g3064g423egbdf8g750e8a3ec899" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(1d8,Radiant)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Consecration" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONSECRATION_AURA" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="5" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Enemy() and not (Dead() or HasStatus('KNOCKED_OUT'))):ApplyStatus(CONSECRATION_DAMAGE,100,-1);TARGET:IF(Character() and not Dead() and (Tagged('FIEND') or Tagged('UNDEAD'))):ApplyStatus(DIFFICULT_TERRAIN,100,-1)" />
+        <field name="AuraFlags" type="EnumerationListTableFieldDefinition" value="ShouldCheckLOS" enumeration_type_name="AuraFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="StatusImmunity(SG_Invisible)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="HasStatus('SANCTUARY')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusApplied" enumeration_type_name="StatusEvent" version="1" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="InitiateCombat;BringIntoCombat" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="81b0603e-468a-4d46-b6e9-2864038a8774" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7578efff-f73f-465e-8ae4-24e1ba87903a" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONSECRATION_DAMAGE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h67ab0bc9ge3b0g4834ga9a2gc35cfe241bd3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h431255ebg4d6dg475cga7d4gee8e154b412c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Consecration" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONSECRATION_DAMAGE" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(1d8,Radiant,Magical)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f1416278-0a76-40af-acd1-96f6398e32c1" />
         <field name="Name" type="NameTableFieldDefinition" value="PSYCHIC_HORROR" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="60a09934-feba-4335-b387-f1581fc07702" />
