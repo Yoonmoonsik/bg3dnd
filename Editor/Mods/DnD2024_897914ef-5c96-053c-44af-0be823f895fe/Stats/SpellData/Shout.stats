@@ -2547,7 +2547,11 @@
         <field name="Level" type="IntegerTableFieldDefinition" value="4" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not Enemy() and not Dead()):RegainHitPoints(3d6);" />
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead()" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage(5d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage((5d6)/2,Radiant,Magical);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_HolyNova" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h677bea54g1eb2g4595gb2f7g1ee92de5409a" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6e42fbafg886eg49fcg9750g732770c37939" version="1" />
@@ -2568,6 +2572,7 @@
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Radiant" enumeration_type_name="Damage Type" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="33d4ba61-8c76-4138-ac49-c33d279fb9c9" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="11b177e1-ccd8-495d-ad9a-5547a138f540" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="78ab57f2-edce-4697-8be4-7bf7c2e76f92" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2576,6 +2581,9 @@
         <field name="Name" type="NameTableFieldDefinition" value="HolyNova_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9cf939b7-d71f-4cea-a7be-f478e876a589" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not Enemy() and not Dead()):RegainHitPoints(4d6);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage(6d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage((6d6)/2,Radiant,Magical);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant);RegainHitPoints(4d6);Distance(9)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant);RegainHitPoints(4d6);" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_HolyNova" />
@@ -2588,6 +2596,9 @@
         <field name="Name" type="NameTableFieldDefinition" value="HolyNova_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="487be209-1ab5-4ebb-b1c6-e7b6afaf4b7c" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not Enemy() and not Dead()):RegainHitPoints(5d6);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage(7d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage((7d6)/2,Radiant,Magical);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(7d6,Radiant);RegainHitPoints(5d6);Distance(9)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(7d6,Radiant);RegainHitPoints(5d6);" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
