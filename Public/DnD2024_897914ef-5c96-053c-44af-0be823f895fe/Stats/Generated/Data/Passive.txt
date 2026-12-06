@@ -1088,6 +1088,16 @@ using "BolsterFromDeath"
 data "DescriptionParams" "Distance(4.5);DealDamage(5d6,Necrotic)"
 data "StatsFunctors" "DealDamage(5d6,Necrotic,Magical,,0,,true,true)"
 
+new entry "VoidEruption"
+type "PassiveData"
+data "DisplayName" "hf76b072dg8bc8g40c1gbcb8gbb158413f299;1"
+data "Description" "h6d9aa4b0g73f7g4f6ag91ecgdd09a2e87be8;1"
+data "Icon" "Action_UmbralCloak"
+data "Properties" "Highlighted;OncePerTurn"
+data "StatsFunctorContext" "OnObscurityChanged"
+data "Conditions" "(HasObscuredState(ObscuredState.HeavilyObscured) or HasObscuredState(ObscuredState.LightlyObscured)) and not HasStatus('SEE_INVISIBILITY_REVEAL') and not HasStatus('FAERIE_FIRE') and not HasStatus('BRANDING_SMITE') and Combat();"
+data "StatsFunctors" "IF(context.HasContextFlag(StatsFunctorContext.OnObscurityChanged)):ApplyStatus(INVISIBILITY,100,1);CreateExplosion(Projectile_Shadowblend_Effect);"
+
 new entry "__SANGROMANCY__"
 type "PassiveData"
 

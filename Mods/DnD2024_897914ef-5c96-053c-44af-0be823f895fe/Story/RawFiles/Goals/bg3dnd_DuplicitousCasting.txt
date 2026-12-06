@@ -743,6 +743,13 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_SUMMONCELESTIAL", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Target_VoidEruption", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_VOIDERUPTION", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Wall_BladeBarrier", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BLADEBARRIER", 6.0);

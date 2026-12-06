@@ -11276,6 +11276,55 @@
         <field name="AmountOfTargets" type="StringTableFieldDefinition" value="7" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8eff9392-bc8b-49fd-9e98-a97155917ecd" />
+        <field name="Name" type="NameTableFieldDefinition" value="VoidEruption" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Necromancy" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="36" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="6" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,VOID_ERUPTION,100,10);" />
+        <field name="AoEConditions" type="StringTableFieldDefinition" value="Character() and not Dead()" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d6,Necrotic,Magical)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((5d6)/2,Necrotic,Magical)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_VoidEruption" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9afe6da2gf907g4e17ga89dgd0c11595aad1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h391dcc60g204bg4065gbbeeg25065688ae21" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6);DealDamage(5d6,Necrotic);Distance(18);DealDamage(2d6,Necrotic)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Necrotic)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" value="59f76098-8d48-46f4-aefe-1030341dd7d6" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(VOID_ERUPTION,100,10)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Necrotic_ArmsOfHadar_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Necrotic_ArmsOfHadar_L1to3" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Enemy() and not Dead()" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;7abe77ed-9c77-4eac-872c-5b8caed070b6,,;cb171bda-f065-4520-b470-e447f678ba1f,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell;IsHarmful;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="80a4c9a2-af28-4ba2-bcab-082c9d2ee0e4" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="104d98d3-1402-4fce-bab8-14df357d660e" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="63def50f-b1fa-4394-81f6-539880d4e8a9" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Necrotic" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ccf7569a-59af-4de7-853d-0be755a26f9a" />
+        <field name="Name" type="NameTableFieldDefinition" value="VoidEruption_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8eff9392-bc8b-49fd-9e98-a97155917ecd" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_VoidEruption" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="841a5362-64d5-48ed-96b9-fa4096ee7e54" />
@@ -25633,6 +25682,14 @@
         <field name="Name" type="NameTableFieldDefinition" value="PsychicHorror_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="fd4e6d0d-95c2-423a-965d-b2583badbbea" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d5293e7b-b913-4bc1-8603-83a7f00e2209" />
+        <field name="Name" type="NameTableFieldDefinition" value="VoidEruption_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8eff9392-bc8b-49fd-9e98-a97155917ecd" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

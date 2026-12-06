@@ -4825,6 +4825,19 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3e6c9534-df2a-4347-ab59-72003449f38e" />
+        <field name="Name" type="NameTableFieldDefinition" value="VOID_ERUPTION" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9afe6da2gf907g4e17ga89dgd0c11595aad1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h42993732g48a7g416agb9acg155122064455" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);DealDamage(2d6,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_VoidEruption" />
+        <field name="StackId" type="StringTableFieldDefinition" value="VOID_ERUPTION" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Projectile_VoidEruption_VoidBolt);" />
+        <field name="Passives" type="StringTableFieldDefinition" value="VoidEruption" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6065a0e4-bc61-4453-b8b3-1aed455b9649" />
         <field name="Name" type="NameTableFieldDefinition" value="HOLY_WEAPON" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfdabc05ag93f5gf46eg5efdg957054a772c8" version="1" />
@@ -10064,6 +10077,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_SUMMONCELESTIAL" />
         <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_SUMMONCELESTIAL" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SummonCelestial,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d81fd75a-23cc-45cc-a4ca-4799f39447a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_VOIDERUPTION" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_VOIDERUPTION" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_VoidEruption,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
       </fields>

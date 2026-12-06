@@ -3588,6 +3588,29 @@
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d12,Necrotic)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0a864f3d-3087-44ec-86f3-3b9569797530" />
+        <field name="Name" type="NameTableFieldDefinition" value="VoidEruption_VoidBolt" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a473ad2a-2291-4a5c-8628-7ab3fe044787" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Necromancy" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d6+SpellCastingAbilityModifier,Necrotic,Magical);" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_VoidBolt" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6a3ee353ge712g4ffdgb015g827d0998a5db" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1cb19255gf0cfg4dfcg8834gb4ddf8962a2e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);DealDamage(2d6,Necrotic)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6+SpellCastingAbilityModifier,Necrotic);" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="91b9fd97-964c-4b9a-8f17-d80e4bf63285" />

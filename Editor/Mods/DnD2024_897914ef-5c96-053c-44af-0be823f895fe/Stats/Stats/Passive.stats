@@ -1571,6 +1571,19 @@
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(5d6,Necrotic,Magical,,0,,true,true)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="562fa18a-230c-4e35-ba96-11bee2e234ec" />
+        <field name="Name" type="NameTableFieldDefinition" value="VoidEruption" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf76b072dg8bc8g40c1gbcb8gbb158413f299" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6d9aa4b0g73f7g4f6ag91ecgdd09a2e87be8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_UmbralCloak" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnObscurityChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="(HasObscuredState(ObscuredState.HeavilyObscured) or HasObscuredState(ObscuredState.LightlyObscured)) and not HasStatus('SEE_INVISIBILITY_REVEAL') and not HasStatus('FAERIE_FIRE') and not HasStatus('BRANDING_SMITE') and Combat();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(context.HasContextFlag(StatsFunctorContext.OnObscurityChanged)):ApplyStatus(INVISIBILITY,100,1);CreateExplosion(Projectile_Shadowblend_Effect);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d072693e-a2a3-43e8-b261-a30e2da11694" />
