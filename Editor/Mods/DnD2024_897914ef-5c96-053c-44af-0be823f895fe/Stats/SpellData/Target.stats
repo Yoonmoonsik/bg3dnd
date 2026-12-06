@@ -1180,6 +1180,68 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6c650145gb8f6g4f2cgb974g481236a6d907" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3912246a-da51-4ce2-bd0a-98e52fe934b5" />
+        <field name="Name" type="NameTableFieldDefinition" value="Regrowth" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="36" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d8);ApplyStatus(REGROWTH,100,7)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Regrowth" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2c22571agc345g4c5cgbb72gcbe944cf11c0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8b1ab300g1547g47c6gbdcdg9db903cf702f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(3d8);RegainHitPoints(1d8)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d8)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(REGROWTH,100,7)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Healing_HealingWord_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Healing_HealingWord_L1to3" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Ally() and not Dead()" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="414bbf02-2918-4f01-83fb-1ddc7a588d88,,;,,;2f893fad-98eb-47cf-a524-dd4efd42bc2a,,;ca3147a8-2cf6-45a8-ac9a-1ce0fc11305f,,;0c5dcc83-fa78-41da-b6a5-440b5ea30936,,;,,;bea988a0-2ec5-40d8-a67e-ffbd7454bc53,,;4156d364-d2c0-4a01-908c-3552f78f434d,,;6f0a29b6-0ae8-4ebf-a1e4-8069c4a6ad16,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell;IsConcentration;RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="96a51ac8-2e7e-4718-bb62-dcfd18964a02" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="7a73fa11-81e8-44bc-8653-a0d0ebbecf4b" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="70319a43-6342-4996-811d-dd50df8b3fa1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c33df06c-1272-4b77-a3ca-ff634bd2da26" />
+        <field name="Name" type="NameTableFieldDefinition" value="Regrowth_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3912246a-da51-4ce2-bd0a-98e52fe934b5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Regrowth" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7bf524d7-3cc1-4932-ad4e-b139b083c480" />
+        <field name="Name" type="NameTableFieldDefinition" value="Regrowth_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3912246a-da51-4ce2-bd0a-98e52fe934b5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Regrowth" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4edec66f-5a2b-4843-865c-6521eb90fc18" />
+        <field name="Name" type="NameTableFieldDefinition" value="Regrowth_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3912246a-da51-4ce2-bd0a-98e52fe934b5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Regrowth" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="fd2ab1a3-7ddf-40f5-b598-2802b552aeb6" />
@@ -25796,6 +25858,14 @@
         <field name="Name" type="NameTableFieldDefinition" value="Moonfire_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="1ee96d58-ff34-44d2-bd04-ba75690eeb94" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ea7a6ef5-0766-4225-a10d-a91b14ce29a1" />
+        <field name="Name" type="NameTableFieldDefinition" value="Regrowth_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3912246a-da51-4ce2-bd0a-98e52fe934b5" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
