@@ -237,6 +237,7 @@ local SPELL_CLASS_MAP = {
     Target_ConjureElemental_Container_spellscroll = '5 Druid Wizard',
     Target_DominatePerson_spellscroll = '5 Bard Sorcerer Wizard',
     Target_HoldMonster_spellscroll = '5 Bard Sorcerer Warlock Wizard',
+    Target_Innervate_spellscroll = '5 Druid',
     Target_PlanarBinding_spellscroll = '5 Bard Cleric Druid Warlock Wizard',
     Target_Seeming_spellscroll = '5 Bard Sorcerer Wizard',
     Target_SteelWindStrike_spellscroll = '5 Ranger Wizard',
@@ -921,4 +922,5 @@ function IsScrollSpell()
     | SpellId('Target_VoidEruption_spellscroll')
     | SpellId('Target_Moonfire_spellscroll')
     | SpellId('Target_Regrowth_spellscroll')
+    | SpellId('Target_Innervate_spellscroll')
 end
