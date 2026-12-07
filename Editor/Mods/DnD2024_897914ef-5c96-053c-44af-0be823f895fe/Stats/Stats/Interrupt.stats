@@ -863,6 +863,80 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b8f8723f-47ca-4a9e-833e-7f7ab6cf47b4" />
+        <field name="Name" type="NameTableFieldDefinition" value="__TRANSMUTATION__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c4c8970e-39f9-4525-8118-9451c05331a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc14da53ag392cg41c3gb788gec2c8388268a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6fb442d6g453fg41b8gac71g7443589e068e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="2d6;Distance(18)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AccelerateDecelerate" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self(context.Source,context.Observer) and not HasVerbalComponentBlocked(context.Observer) and IsAttack() and HasDamageEffectFlag(DamageFlags.Hit) and (Enemy(context.Target,context.Observer) or Ally(context.Target,context.Observer)) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,2d6);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-2d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="AccelerateDecelerate" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c4c8970e-39f9-4525-8118-9451c05331a6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="3d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,3d6);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-3d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:2;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ce6dbb0-9aca-4af2-bfe4-888726793694" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="4d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,4d6);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-4d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:3;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="849544fb-0e31-4ff4-a3f0-2aa21b4420b4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="5d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,5d6);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-5d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7f77b1f1-a02c-411a-b9e7-99a39f04f4f4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="6d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,6d6);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-6d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4a6774ac-21e9-4248-b88c-c046773ca589" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="7d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,7d6);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-7d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFA52A2A" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5fa81f45-86d6-4d85-a7ba-7e96c43ca697" />
@@ -4762,6 +4836,14 @@
         <field name="UUID" type="IdTableFieldDefinition" value="e1ffb655-a6d6-4c72-9e50-6df90203c4a3" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AbsorbElements_Spell_MagicInitiate" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="27291652-20dd-44a6-863d-23c5e5e909f9" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;MagicInitiateLevel1:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3bfe2ebd-9a94-409b-8f32-c6079a006129" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_MagicInitiate" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c4c8970e-39f9-4525-8118-9451c05331a6" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;MagicInitiateLevel1:1" />
       </fields>
     </stat_object>
