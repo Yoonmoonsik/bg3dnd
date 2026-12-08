@@ -15165,8 +15165,10 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Skill_Sorcerer_Passive_Metamagic_TwinnedSpell" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;IsToggled;ToggledDefaultAddToHotbar;Temporary" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnActionResourcesChanged;OnCast;OnCastResolved;OnCombatStarted;OnCreate;OnTurn" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(LightningCasterSpellCheck() and HasUseCosts('ActionPoint'),ModifyNumberOfTargets(AdditiveBase,1,false),ModifyUseCosts(Add,BonusActionPoint,1,0));" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnActionResourcesChanged;OnCast;OnCastResolved;OnCombatStarted;OnCreate;OnTurn;OnCombatEnded;OnRound;OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(LightningCasterSpellCheck() and HasUseCosts('ActionPoint'),ModifyNumberOfTargets(AdditiveBase,1,false),ModifyUseCosts(Add,BonusActionPoint,1,0),ModifyIconGlow());" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DUMMY_STATUS,100,0)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DUMMY_STATUS,100,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
