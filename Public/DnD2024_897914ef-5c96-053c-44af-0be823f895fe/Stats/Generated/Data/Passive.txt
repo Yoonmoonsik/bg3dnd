@@ -752,6 +752,13 @@ type "PassiveData"
 using "Absorb_Elements_Spell_Technical_Passive_2"
 data "StatsFunctors" "IF(IsDamageTypeAcid()):ApplyStatus(ABSORB_ELEMENTS_ACID_DAMAGE_6, 100, 2);IF(IsDamageTypeCold()):ApplyStatus(ABSORB_ELEMENTS_COLD_DAMAGE_6, 100, 2);IF(IsDamageTypeFire()):ApplyStatus(ABSORB_ELEMENTS_FIRE_DAMAGE_6, 100, 2);IF(IsDamageTypeLightning()):ApplyStatus(ABSORB_ELEMENTS_LIGHTNING_DAMAGE_6, 100, 2);IF(IsDamageTypeThunder()):ApplyStatus(ABSORB_ELEMENTS_THUNDER_DAMAGE_6, 100, 2);IF(IsDamageTypeAcid() or IsDamageTypeCold() or IsDamageTypeFire() or IsDamageTypeLightning() or IsDamageTypeThunder()):RemoveStatus(ABSORB_ELEMENTS_ACTIVE_SPELL_6)"
 
+new entry "FlameArrows_Ammunition"
+type "PassiveData"
+data "Properties" "IsHidden"
+data "StatsFunctorContext" "OnAttack"
+data "Conditions" "IsRangedWeaponAttack() and not FingerGuns()"
+data "StatsFunctors" "SetStatusDuration(SELF,FLAME_ARROWS,-1,Add)"
+
 new entry "ThornArmor_Passive"
 type "PassiveData"
 data "DisplayName" "h56d01007g7639g76b3g6944ge9e37780bfa3;1"

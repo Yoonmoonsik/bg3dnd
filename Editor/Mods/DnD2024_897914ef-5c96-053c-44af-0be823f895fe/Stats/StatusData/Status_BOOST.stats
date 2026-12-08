@@ -6404,6 +6404,22 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3b768d28-dd3d-41d3-a368-a052ecb5dffe" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLAME_ARROWS" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h35572ee5g5282g4419gbc3dg93bb05571839" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h28f8693fg4c5bg4204g96bcgd99bb429ab72" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Fire)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_FlameArrows" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FLAME_ARROWS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsRangedWeaponAttack() and not FingerGuns()):CharacterWeaponDamage(1d6,Fire);" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FlameArrows_Ammunition" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="RemoveOnLongRest;FreezeDuration" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="IsUnique" type="BoolTableFieldDefinition" value="True" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="8c6d7c03-9920-4c67-8fd4-0b70aa0452d9" />
         <field name="Name" type="NameTableFieldDefinition" value="BLINK_VANISH" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0b7e10d3g9c58g4e4dg902cgfa22329f0ce7" version="2" />

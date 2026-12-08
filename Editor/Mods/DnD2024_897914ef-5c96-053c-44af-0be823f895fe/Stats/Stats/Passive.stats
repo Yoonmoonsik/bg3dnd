@@ -1087,6 +1087,16 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="735b257d-3cdd-473b-b80f-0e3cf8721e1b" />
+        <field name="Name" type="NameTableFieldDefinition" value="FlameArrows_Ammunition" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsRangedWeaponAttack() and not FingerGuns()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="SetStatusDuration(SELF,FLAME_ARROWS,-1,Add)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="16acaa94-b97a-42a5-ac8c-1ff7ecf693fd" />
         <field name="Name" type="NameTableFieldDefinition" value="ThornArmor_Passive" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h56d01007g7639g76b3g6944ge9e37780bfa3" version="1" />
