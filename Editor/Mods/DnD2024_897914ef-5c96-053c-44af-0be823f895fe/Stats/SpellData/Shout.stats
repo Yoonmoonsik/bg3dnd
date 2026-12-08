@@ -1548,6 +1548,54 @@
         <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="3c7b783e-d2ee-4125-9f94-0d48d44fe3e8" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ce3594b9-a86d-4c97-a0ee-0d0fcc6d3820" />
+        <field name="Name" type="NameTableFieldDefinition" value="Backlash" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Backlash" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcbb48c92g777bg43e1g9427gcacacc5b81f7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf6db580dg7b13g4775gba9fg16d18816249a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="4d6;Distance(18);DealDamage(4d6,Force)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d6,Force)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="873bef8c-5839-44e6-bfc8-dcbb0dee1d87" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="9122eb08-93f1-4010-a275-f5ae3ec7c76e,,;,,;2860e825-ec12-4008-8471-d797fc00abc4,,;b6540e92-9e06-4695-9d8e-552d5eac45c2,,;5301d674-b7da-47b6-b4cf-2802ba33a9e9,,;,,;86b3cf93-21fb-4a3d-bed9-97d0a567d084,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_Backlash" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="92443d20-f38b-4fb4-be82-4042beec4ddc" />
+        <field name="Name" type="NameTableFieldDefinition" value="Backlash_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ce3594b9-a86d-4c97-a0ee-0d0fcc6d3820" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="5d6;Distance(18);DealDamage(5d6,Force)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Force)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Backlash" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_Backlash_5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f0faf4a5-5f15-4afa-94be-526d414417fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Backlash_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="92443d20-f38b-4fb4-be82-4042beec4ddc" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="6d6;Distance(18);DealDamage(6d6,Force)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Force)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_Backlash_6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1dac58cb-f995-4f92-a513-3646d4b452c4" />
