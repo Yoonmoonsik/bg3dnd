@@ -8068,7 +8068,7 @@
                     <attribute id="Boosts" type="LSString" value="Proficiency(MartialWeapons)"/>
                     <attribute id="Level" type="uint8" value="3"/>
                     <attribute id="Name" type="LSString" value="BattleSmith"/>
-                    <attribute id="PassivesAdded" type="LSString" value="BattleSmith_3_Spells;BattleSmith_3_BattleReady;BattleSmith_3_SteelDefender;FirearmExpert"/>
+                    <attribute id="PassivesAdded" type="LSString" value="BattleSmith_3_Spells;BattleSmith_3_BattleReady;BattleSmith_3_SteelDefender;BattleSmith_3_SteelDefender_Summon;FirearmExpert"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="Selectors" type="LSString" value="AddSpells(39e366a2-9be2-4867-af1c-76f30039f59e,,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="88bb5c8e-b795-486a-82f0-b2531f396604"/>
@@ -8077,20 +8077,40 @@
                 <node id="Progression">
                     <attribute id="Level" type="uint8" value="5"/>
                     <attribute id="Name" type="LSString" value="BattleSmith"/>
-                    <attribute id="PassivesAdded" type="LSString" value="ExtraAttack"/>
+                    <attribute id="PassivesAdded" type="LSString" value="ExtraAttack;BattleSmith_5_SteelDefender_Summon"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="BattleSmith_3_SteelDefender_Summon"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="Selectors" type="LSString" value="AddSpells(078df756-59cf-4ca8-8058-2e9ef820baf5,,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="88bb5c8e-b795-486a-82f0-b2531f396604"/>
                     <attribute id="UUID" type="guid" value="cb4c1528-389f-4c66-8728-bd87f5253989"/>
                 </node>
                 <node id="Progression">
+                    <attribute id="Level" type="uint8" value="7"/>
+                    <attribute id="Name" type="LSString" value="BattleSmith"/>
+                    <attribute id="PassivesAdded" type="LSString" value="BattleSmith_7_SteelDefender_Summon"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="BattleSmith_5_SteelDefender_Summon"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="88bb5c8e-b795-486a-82f0-b2531f396604"/>
+                    <attribute id="UUID" type="guid" value="695edbeb-1995-417b-8728-afd1d5dc9dbe"/>
+                </node>
+                <node id="Progression">
                     <attribute id="Level" type="uint8" value="9"/>
                     <attribute id="Name" type="LSString" value="BattleSmith"/>
-                    <attribute id="PassivesAdded" type="LSString" value="BattleSmith_9_ArcaneJolt"/>
+                    <attribute id="PassivesAdded" type="LSString" value="BattleSmith_9_ArcaneJolt;BattleSmith_9_SteelDefender_Summon"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="BattleSmith_7_SteelDefender_Summon"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="Selectors" type="LSString" value="AddSpells(4dff084a-e169-4bf0-acf3-a1eaf7da4f32,,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="88bb5c8e-b795-486a-82f0-b2531f396604"/>
                     <attribute id="UUID" type="guid" value="90954edd-bca0-4dfd-b788-1a0c53aae783"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="11"/>
+                    <attribute id="Name" type="LSString" value="BattleSmith"/>
+                    <attribute id="PassivesAdded" type="LSString" value="BattleSmith_11_SteelDefender_Summon"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="BattleSmith_9_SteelDefender_Summon"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="88bb5c8e-b795-486a-82f0-b2531f396604"/>
+                    <attribute id="UUID" type="guid" value="bd4eb658-61a8-40b3-b259-f4ca9784f7f8"/>
                 </node>
                 <node id="Progression">
                     <attribute id="Name" type="LSString" value="__GUNSLINGER__"/>

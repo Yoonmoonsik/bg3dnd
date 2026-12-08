@@ -11705,8 +11705,51 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15105" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SteelDefender,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c1fc8505-91a2-45f4-b7e5-f5fc320cb0e3" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_3_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:IF(not ClassLevelHigherOrEqualThan(5,'Artificer')):Summon(f1662ccf-44cb-4e27-8810-ca2d3eea2adf,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(ClassLevelHigherOrEqualThan(5,'Artificer') and not ClassLevelHigherOrEqualThan(7,'Artificer')):Summon(e88058f6-5409-4eb0-bf2f-36099bd8a47f,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(ClassLevelHigherOrEqualThan(7,'Artificer') and not ClassLevelHigherOrEqualThan(9,'Artificer')):Summon(d818653f-2906-4ccb-a5c4-c8f08c7d36b6,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(ClassLevelHigherOrEqualThan(9,'Artificer') and not ClassLevelHigherOrEqualThan(11,'Artificer')):Summon(0d5ec624-4a25-4f00-8de5-396889c77782,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(ClassLevelHigherOrEqualThan(11,'Artificer')):Summon(d1597cc2-4202-4780-877c-fbf230abb259,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(f1662ccf-44cb-4e27-8810-ca2d3eea2adf,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="aefa0b71-8514-4c45-b749-c4e00c1c7eb1" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_5_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(e88058f6-5409-4eb0-bf2f-36099bd8a47f,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ae0cca8d-aaf2-434a-9d09-babc66d8ef0b" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_7_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(d818653f-2906-4ccb-a5c4-c8f08c7d36b6,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="efe018be-7d20-479d-aab4-3df271986d26" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_9_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(0d5ec624-4a25-4f00-8de5-396889c77782,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="34429cb1-00de-4ed8-a5b3-542c9b89dd0b" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_11_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(d1597cc2-4202-4780-877c-fbf230abb259,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
