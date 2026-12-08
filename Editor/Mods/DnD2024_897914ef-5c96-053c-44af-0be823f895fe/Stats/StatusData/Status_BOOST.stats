@@ -16210,7 +16210,7 @@
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('Armoror_9_ImprovedArmorer',context.Source)):ApplyEquipmentStatus(MeleeMainHand,FORCE_DEMOLISHER,100,-1);IF(HasPassive('Armoror_9_ImprovedArmorer',context.Source)):ApplyEquipmentStatus(MeleeMainHand,FORCE_DEMOLISHER_9,100,-1);" />
         <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
         <field name="IsUnique" type="BoolTableFieldDefinition" value="True" />
-        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(GIANT_STATURE)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(GIANT_STATURE);ApplyEquipmentStatus(MeleeMainHand,FORCE_DEMOLISHER,100,0);ApplyEquipmentStatus(MeleeMainHand,FORCE_DEMOLISHER_9,100,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -16222,7 +16222,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="48be54ff-f4b9-4db3-bce3-58c0138e1c95" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_DefensiveField);IF(HasPassive('Armoror_9_ImprovedArmorer',context.Source)):UnlockInterrupt(Interrupt_Guardian);AttackSpellOverride(Target_ThunderPulse, Target_MainHandAttack);" />
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('Armoror_9_ImprovedArmorer',context.Source)):ApplyEquipmentStatus(MeleeMainHand,THUNDER_PULSE,100,-1);IF(HasPassive('Armoror_9_ImprovedArmorer',context.Source)):ApplyEquipmentStatus(MeleeMainHand,THUNDER_PULSE_9,100,-1);" />
-        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(DEFENSIVE_FIELD)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(DEFENSIVE_FIELD);ApplyEquipmentStatus(MeleeMainHand,THUNDER_PULSE,100,0);ApplyEquipmentStatus(MeleeMainHand,THUNDER_PULSE_9,100,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -16235,7 +16235,7 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Movement,1.5,0);Advantage(Skill, Stealth);AttackSpellOverride(Projectile_LightningLauncher, Projectile_MainHandAttack);" />
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('Armoror_9_ImprovedArmorer',context.Source)):ApplyEquipmentStatus(RangedMainHand,LIGHTNING_LAUNCHER,100,-1);IF(HasPassive('Armoror_9_ImprovedArmorer',context.Source)):ApplyEquipmentStatus(RangedMainHand,LIGHTNING_LAUNCHER_9,100,-1);" />
         <field name="Passives" type="StringTableFieldDefinition" value="LightningLauncher_Passive;" />
-        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(RangedMainHand,LIGHTNING_LAUNCHER,100,0);ApplyEquipmentStatus(RangedMainHand,LIGHTNING_LAUNCHER_9,100,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
