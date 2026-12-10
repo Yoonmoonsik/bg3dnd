@@ -56,7 +56,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="MainHandAttack_OpportunityAttack" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="73cc4333-e07a-4d73-8f53-91543fbc6d2d" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsAttack;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(HasStatus('YSRSLIDFWWADNIWHWIHLY')):SpawnExtraProjectiles(Projectile_MainHandAttack);ApplyStatus(YSRSLIDFWWADNIWHWIHLY_YWNK,100,1);RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(max(1,MainRangedWeapon), MainRangedWeaponDamageType); ExecuteWeaponFunctors(MainHand);CastOffhand[DealDamage(OffhandRangedWeapon, OffhandRangedWeaponDamageType);ExecuteWeaponFunctors(OffHand)]" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(HasStatus('YSRSLIDFWWADNIWHWIHLY')):SpawnExtraProjectiles(Projectile_MainHandAttack);ApplyStatus(YSRSLIDFWWADNIWHWIHLY_YWNK,100,1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -65,7 +66,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="MainHandAttack_OpportunityAttack_Firearm" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="dfe50d36-7285-467d-87df-1274e238fd42" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsAttack;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(HasStatus('YSRSLIDFWWADNIWHWIHLY')):SpawnExtraProjectiles(Projectile_MainHandAttack);ApplyStatus(YSRSLIDFWWADNIWHWIHLY_YWNK,100,1);RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(max(1,MainRangedWeapon), MainRangedWeaponDamageType); ExecuteWeaponFunctors(MainHand);CastOffhand[DealDamage(OffhandRangedWeapon, OffhandRangedWeaponDamageType);ExecuteWeaponFunctors(OffHand)]" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(HasStatus('YSRSLIDFWWADNIWHWIHLY')):SpawnExtraProjectiles(Projectile_MainHandAttack);ApplyStatus(YSRSLIDFWWADNIWHWIHLY_YWNK,100,1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -694,6 +696,42 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="cdbfa965-2bc3-4558-bc99-cdd25fbd02db" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_SorcerousBurst" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a41337f8-63b3-45b0-82c5-bd8ace15421a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Wrath" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="0" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetFloor" type="StringTableFieldDefinition" value="-1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="Attack(AttackType.RangedSpellAttack)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(D8Cantrip),Lightning,Magical);ApplyStatus(WRATH,100,2)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not IsCritical() and HasPassive('PotentCantripPlayer',context.Source)):DealDamage(LevelMapValue(D8Cantrip)/2,Lightning,Magical);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self() and not Dead()" />
+        <field name="ProjectileCount" type="StringTableFieldDefinition" value="1" />
+        <field name="Trajectories" type="StringTableFieldDefinition" value="7a2eea92-5a51-408d-ac76-c45098c87d93" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Wrath" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdacdf270g6a0eg4cb8gac12gd9e0510c8cf7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaf66192ga662g4f92gadd1g8e4336af88d3" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(LevelMapValue(D8Cantrip),Lightning)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(D8Cantrip),Lightning)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="RangedSpellAttack" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(WRATH,100,2)" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Lightning_ChromaticOrbLightning_L1to3" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Enemy() and not Dead()" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;38cdb41c-2eec-4e03-bb31-83cff0346c35,,;85414f5f-b448-4dda-9370-1b6c4b38b561,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;HasVerbalComponent;IsSpell;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalDamage_External" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="a0aead53-5047-4b0f-a31f-ecc89e5599c0" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="fa7b3b8f-3187-45c2-9895-f1ce4c432679" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Lightning" enumeration_type_name="Damage Type" version="1" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -2485,7 +2523,7 @@
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="cb1c210a-6674-4184-a61c-fcc172b3667e" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="f3d3763c-1cbb-4d7a-94da-d9f703b7d67a" />
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Cold" enumeration_type_name="Damage Type" version="1" />
-        <field name="CastTargetHitDelay" type="IntegerTableFieldDefinition" value="100" />
+        <field name="CastTargetHitDelay" type="IntegerTableFieldDefinition" value="300" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3478,6 +3516,29 @@
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d12,Necrotic)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0a864f3d-3087-44ec-86f3-3b9569797530" />
+        <field name="Name" type="NameTableFieldDefinition" value="VoidEruption_VoidBolt" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a473ad2a-2291-4a5c-8628-7ab3fe044787" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Necromancy" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d6+SpellCastingAbilityModifier,Necrotic,Magical);" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_VoidBolt" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6a3ee353ge712g4ffdgb015g827d0998a5db" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1cb19255gf0cfg4dfcg8834gb4ddf8962a2e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);DealDamage(2d6,Necrotic)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6+SpellCastingAbilityModifier,Necrotic);" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="91b9fd97-964c-4b9a-8f17-d80e4bf63285" />
@@ -3977,6 +4038,40 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);DealDamage(1d8,Poison,Magical,,0,,true,true)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="07d2487a-1d28-46ca-9fb8-91a916738125" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyBolt" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="Attack(AttackType.RangedSpellAttack)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d10+WisdomModifier,Radiant,Magical);ApplyStatus(SELF,HOLY_BOLT,100,1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Ally()" />
+        <field name="ProjectileCount" type="StringTableFieldDefinition" value="1" />
+        <field name="Trajectories" type="StringTableFieldDefinition" value="c63c4527-1bdf-4635-ad59-7d7e2f666fa3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_3_HolyBolt" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb43a314cg3f59g4109g8586g12f3177fd3c6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h31a0cbb8gbc0eg450fgb401ge6f5dd5c54df" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);DealDamage(2d10,Radiant)" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Radiant_Gen_L1to3" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Radiant_Gen_L1to3_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Radiant_GuidingBolt_L1to3" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;ChannelDivinity:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;ab7b6aac-b3c9-4918-8f17-f777a94dcb5e,,;57211a11-ed0b-46d7-9369-81df25a85df6,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;HasVerbalComponent;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d10+WisdomModifier,Radiant)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="RangedSpellAttack" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Enemy() and not Dead()" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalDamage_External" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="TargetFloor" type="StringTableFieldDefinition" value="-1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="51422dfb-bc78-42aa-8c63-67e17535d77e" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="79a465b8-6054-47f8-92e4-9c340f96dd77" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Radiant" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c693b6ed-210c-4def-9395-149edd20e6b0" />
@@ -4010,8 +4105,8 @@
         <field name="UUID" type="IdTableFieldDefinition" value="02be33a6-0d31-4c8f-ae6a-489ba1878514" />
         <field name="Name" type="NameTableFieldDefinition" value="CommanderStrike_Attack_D8" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="dc75f60c-beac-4588-a14a-43834eeb8f8f" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(max(1,MainRangedWeapon+1d8), MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);CastOffhand[DealDamage(OffhandRangedWeapon, OffhandRangedWeaponDamageType);ExecuteWeaponFunctors(OffHand)];" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(HasStatus('YSRSLIDFWWADNIWHWIHLY')):SpawnExtraProjectiles(Projectile_MainHandAttack);ApplyStatus(YSRSLIDFWWADNIWHWIHLY_YWNK,100,1);RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(max(1,MainRangedWeapon+1d8), MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);CastOffhand[DealDamage(OffhandRangedWeapon, OffhandRangedWeaponDamageType);ExecuteWeaponFunctors(OffHand)];" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(HasStatus('YSRSLIDFWWADNIWHWIHLY')):SpawnExtraProjectiles(Projectile_MainHandAttack);ApplyStatus(YSRSLIDFWWADNIWHWIHLY_YWNK,100,1)" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4344309ag115dg487bgbdcbg14b10d6f58d1" version="2" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsAttack;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1);CastOffhand[GROUND:DealDamage(OffhandRangedWeapon,OffhandRangedWeaponDamageType);GROUND:ExecuteWeaponFunctors(OffHand)];RemoveStatus(SELF,COMMANDERS_STRIKE);RemoveStatus(COMMANDERS_STRIKE_TARGET);" />
@@ -4514,6 +4609,27 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="88f587ce-6d63-47a0-aac3-705febc1491c" />
+        <field name="Name" type="NameTableFieldDefinition" value="RunicPower_Frost_Explosion" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="54199cdb-a601-4cd7-88e6-6eab94caf844" />
+        <field name="Level" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="DealDamage(2d6,Cold,Magical);" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="3" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="ExplodeRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="1" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellFail" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Enemy() and not Dead();" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="bff0f1e8-c791-4298-9563-c9d03ddfedf9" />
         <field name="Name" type="NameTableFieldDefinition" value="EfreetisFury" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="8b77e7f7-30b3-4b2b-95bc-48080be57dcd" />
@@ -4640,7 +4756,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="1a3ee454-7f4e-4a48-ac31-756e8d28a024" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;" />
         <field name="HitCosts" type="StringTableFieldDefinition" value="SneakAttack_Charge:1" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon+ LevelMapValue(SneakAttack), MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));IF(HasPassive('SanguineThief_3_StealBlood',context.Source) and HasActionResource('StealBlood',1,0,false,false,context.Source)):ApplyStatus(SELF,STEAL_BLOOD,100,1);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon+ LevelMapValue(SneakAttack), MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));IF(HasPassive('SanguineThief_3_StealBlood',context.Source) and HasActionResource('StealBlood',1,0,false,false,context.Source)):ApplyStatus(SELF,STEAL_BLOOD,100,1);IF(HasPassive('Phantom_3_WailsFromTheGrave',context.Source) and HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):ApplyStatus(PHANTOM_WAILS_AURA,100,1);IF(HasPassive('Phantom_3_WailsFromTheGrave',context.Source) and HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):ApplyStatus(SELF,PHANTOM_WAILS,100,1);" />
         <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
       </fields>
     </stat_object>
@@ -4726,7 +4842,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="97b76d30-b7d0-4e9e-ba59-05422db98064" />
         <field name="Name" type="NameTableFieldDefinition" value="Bloodthirst" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="Attack(AttackType.MeleeWeaponAttack);CastOffhand[Attack(AttackType.MeleeOffHandWeaponAttack)]" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);" />
         <field name="Trajectories" type="StringTableFieldDefinition" value="64046453-9e1f-4f1d-a86d-f4dc4acff457,50f2bac9-61a4-489c-c70f-c3881062f2a2,d9e4cf4d-3a9a-d3d5-8ee3-afcf139aa3dc" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2079af54g4157g4073g9d29g852270793d60" version="1" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_SneakAttackProjectile" />
@@ -4742,7 +4858,7 @@
         <field name="SpellEffect" type="GuidObjectTableFieldDefinition" value="62fa9d2f-ec0b-4900-a455-ec9b5e6e3eb4" />
         <field name="SelectedCharacterEffect" type="GuidObjectTableFieldDefinition" value="62fa9d2f-ec0b-4900-a455-ec9b5e6e3eb4" />
         <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Melee" enumeration_type_name="SpellSheathing" version="1" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4782,6 +4898,33 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf1e8a3afg2d52gf821gfb11ge37ef7d60eda" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(HOLD_MONSTER,100,2)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9022accd-f2bc-418e-afb8-846e577952e3" />
+        <field name="Name" type="NameTableFieldDefinition" value="SneakAttack_HexSlinger" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="67cb9002-a680-4fb9-a349-654de1259a34" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc097ac60gc855g4000ga543ga59e1cf6612f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3b783757ge9c6g4cefg9cf3ga77afc2e09d0" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="SneakAttack_HexSlinger_Ranged" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and HasActionResource('HexSlinger',1,0,false,false,context.Source)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="SneakAttack_Charge:1;HexSlinger:1" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon+ LevelMapValue(SneakAttack), MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));ApplyStatus(HEX_SLINGER,100,1);IF(HasPassive('Sinner_9_BorrowedLuck',context.Source) and not HasActionResource('HeroicInspiration',1,0,false,false,context.Source)):ApplyStatus(SELF,HEROIC_INSPIRATION_TEMP,100,-1);" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(HEX_SLINGER,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="08e8a4ec-c2bc-43fb-b6d3-b0987950209f" />
+        <field name="Name" type="NameTableFieldDefinition" value="SneakAttack_HexSlinger_BorrowedLuck" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9022accd-f2bc-418e-afb8-846e577952e3" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfaa721dcg2f5fg48a4ga06ag96331fa54d41" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8f43ebc4g4aa6g468dga194g2a9b6704212e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="SneakAttack_BorrowedLuck_Ranged" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and HasActionResource('HeroicInspiration',1,0,false,false,context.Source)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="SneakAttack_Charge:1;HeroicInspiration:1" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon+ LevelMapValue(SneakAttack), MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));ApplyStatus(HEX_SLINGER,100,1);RemoveStatus(SELF,HEROIC_INSPIRATION_TEMP);" />
       </fields>
     </stat_object>
     <stat_object color="#FF8A2BE2" is_substat="false">
@@ -4889,6 +5032,62 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d10,Psychic);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Archfey_DreadfulStep" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h30f638b6g1b28g3f1fgb8cbge2ee1097d9ae" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a55daa5c-893c-4a1e-96df-91c65ad8ab78" />
+        <field name="Name" type="NameTableFieldDefinition" value="ThunderStep" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2b146f8d-5314-4520-9ef1-e5b0f67e3bbe" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(3d10,Thunder,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((3d10)/2,Thunder,Magical);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d10,Thunder)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ThunderStep" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha267972bgd687g49e8g8f8ag06413e1f3bc9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Thunder" enumeration_type_name="Damage Type" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Thunder_Shatter_L1to3" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="ee3c85ae-0078-4223-9345-c2594535d1f2" />
+        <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="326e77b8-3951-4507-b42a-838533b274e2" />
+        <field name="HitEffect" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Trajectories" type="StringTableFieldDefinition" value="738f5715-9415-4f38-a7d8-5999d8a7e4fd,edb4e94d-2efa-4335-b18a-2125656a3eb7,91b3ac49-bd61-4302-bfdd-aa784f9816fd" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="767c2a79-78e5-40c7-876d-d2ed89f9db96" />
+        <field name="Name" type="NameTableFieldDefinition" value="ThunderStep_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a55daa5c-893c-4a1e-96df-91c65ad8ab78" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d10,Thunder,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((4d10)/2,Thunder,Magical);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d10,Thunder)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d05fc43a-f2b8-4c18-b509-863b4fd7b0ee" />
+        <field name="Name" type="NameTableFieldDefinition" value="ThunderStep_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a55daa5c-893c-4a1e-96df-91c65ad8ab78" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d10,Thunder,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((5d10)/2,Thunder,Magical);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d10,Thunder)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3934d17f-fb0a-4568-aae8-9df6723010ef" />
+        <field name="Name" type="NameTableFieldDefinition" value="ThunderStep_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a55daa5c-893c-4a1e-96df-91c65ad8ab78" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d10,Thunder,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((6d10)/2,Thunder,Magical);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d10,Thunder)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5832,6 +6031,13 @@
         <field name="UUID" type="IdTableFieldDefinition" value="410473ae-1447-4d9c-aceb-ed7ff637b335" />
         <field name="Name" type="NameTableFieldDefinition" value="StarryWisp_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2e4ba987-c778-4a8f-84aa-aec6b9f5bd27" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="afd2c75f-2e45-4789-90e9-08abf63847ce" />
+        <field name="Name" type="NameTableFieldDefinition" value="Wrath_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a41337f8-63b3-45b0-82c5-bd8ace15421a" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

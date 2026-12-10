@@ -17,3 +17,18 @@ function IsThrownWeaponAttack()
     local res = SpellTypeIs(SpellType.Throw) & HasWeaponProperty(WeaponProperties.Thrown, context.HitDescription.ThrownObject) & HasWeaponProperty(WeaponProperties.Light, context.HitDescription.ThrownObject)
     return ConditionResult(res.Result)
 end
+
+function ActionSneakAttack()
+    return SpellId('Target_SneakAttack')
+    | SpellId('Projectile_SneakAttack')
+    | SpellId('Target_SneakAttack_Rakish')
+    | SpellId('Projectile_SneakAttack_Rakish')
+    | SpellId('Target_SneakAttack_Poison')
+    | SpellId('Projectile_SneakAttack_Poison')
+    | SpellId('Target_SneakAttack_Paralytic')
+    | SpellId('Projectile_SneakAttack_Paralytic')
+    | SpellId('Target_SneakAttack_HexSlinger')
+    | SpellId('Projectile_SneakAttack_HexSlinger')
+    | SpellId('Target_SneakAttack_HexSlinger_BorrowedLuck')
+    | SpellId('Projectile_SneakAttack_HexSlinger_BorrowedLuck')
+end

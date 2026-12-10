@@ -32,6 +32,16 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="314f431c-1c0a-428f-997b-26587a4c68e2" />
+        <field name="Name" type="NameTableFieldDefinition" value="PSYCHIC_HORROR_STUNNED" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="960dad73-5352-431a-a15e-1b62b1816cd0" />
+        <field name="StackId" type="StringTableFieldDefinition" value="PSYCHIC_HORROR_STUNNED" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="InitiateCombat;OverheadOnTurn" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="abca3a91-4799-4207-8c26-853b13e37967" />
         <field name="Name" type="NameTableFieldDefinition" value="DREAM" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="2f23a92e-c431-47f6-91fd-04a6e92e2232" />
@@ -59,6 +69,14 @@
         <field name="Name" type="NameTableFieldDefinition" value="HOLD_PERSON" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7e487a04-156c-40d7-89d3-7f219ca98fc5" />
         <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="SavingThrow(Ability.Wisdom, SourceSpellDC(),false,DisadvantageOnHeightenedSpell())" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9ac645ee-e814-44ca-bb1c-b2549351aa13" />
+        <field name="Name" type="NameTableFieldDefinition" value="CURSE_SKIPPED_TURN" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="71478d9f-6f2b-4078-9f83-d6f3769f9c01" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

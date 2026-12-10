@@ -47,6 +47,14 @@ function FightingStyle_GreatWeapon(entity)
     return hasTwohandedWeapon | hasVersatileWeapon
 end
 
+function ExpandedGrip_OneHanded(entity)
+    -- Default to Target, like cpp functions
+    entity = entity or context.Target
+    local hasVersatileWeapon = WieldingWeapon('Versatile', false, false, entity) & WieldingWeapon('Melee', false, false, entity)
+    local hasOffHand = WieldingWeapon('Melee', true, false, entity) | WieldingWeapon('Ammunition', true, false, entity) | HasShieldEquipped(entity)
+    return hasVersatileWeapon & hasOffHand
+end
+
 function PoisonerSaveDC()
     return 8 + context.Source.ProficiencyBonus + math.max(GetModifier(context.Source.Dexterity), GetModifier(context.Source.Intelligence))
 end

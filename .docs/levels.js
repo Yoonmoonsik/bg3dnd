@@ -7,14 +7,14 @@ const LEVEL_T = {
     learn_spell: n => `Learn ${n} spell${n > 1 ? "s" : ""}`, choose: n => `Choose ${n}`,
     skills: n => `${n} skill proficienc${n > 1 ? "ies" : "y"}`, expertise: n => `Expertise in ${n} skill${n > 1 ? "s" : ""}`,
     feat: "Feat", slot: n => `Level ${n} spell slot`, proficiency: "Proficiency", resources: "Resources",
-    cantrip_one: "Cantrip", level_n: n => `Level ${n}`, concentration: "Concentration",
+    cantrip_one: "Cantrip", level_n: n => `Level ${n}`, concentration: "Concentration", table: n => `${n} table`,
   },
   ko: {
     level: "레벨", content: "내용", spells: "주문", actions: "직업 행동", toggle: "토글", learn_cantrip: n => `소마법 ${n}개 습득`,
     learn_spell: n => `주문 ${n}개 습득`, choose: n => `${n}개 선택`,
     skills: n => `기술 숙련 ${n}개`, expertise: n => `기술 통달 ${n}개`,
     feat: "재주", slot: n => `${n}레벨 주문 슬롯`, proficiency: "숙련", resources: "자원",
-    cantrip_one: "소마법", level_n: n => `${n}레벨`, concentration: "집중",
+    cantrip_one: "소마법", level_n: n => `${n}레벨`, concentration: "집중", table: n => `${n} 표`,
   },
 };
 
@@ -69,7 +69,10 @@ function levelItems(l, lang, esc, chip, own, scope) {
   };
   const res = r => r.slot ? `${t("slot")(r.slot)} +${r.count}` : `${L(r.name)} +${r.count}`;
   return [
-    ...l.traits.map(x => `<strong>${esc(L(x.name))}</strong>${x.toggle ? ` <span class="tag from">${esc(t("toggle"))}</span>` : ""}${L(x.desc) ? ` — ${esc(L(x.desc))}` : ""}`),
+    ...l.traits.flatMap(x => [`<strong>${esc(L(x.name))}</strong>${x.toggle ? ` <span class="tag from">${esc(t("toggle"))}</span>` : ""}${L(x.desc) ? ` — ${esc(L(x.desc))}` : ""}`,
+      // A trait's roll table (Spirits from Beyond): numbered entries with a hover preview of each effect.
+      ...(x.table ? [`${esc(t("table")(L(x.name)))}: ${x.table.map(e => `${e.n} <span class="feat-link" tabindex="0">${esc(L(e.name))}`
+        + `<span class="tip" role="tooltip">${esc(L(e.desc))}</span></span>`).join(", ")}`] : [])]),
     // Granted actions that the spell browser has are spells; the rest (Arcane Recovery) are class actions.
     l.spells.some(x => x.id) ? `${esc(t("spells"))}: ${l.spells.filter(x => x.id).map(spell).join(", ")}` : "",
     l.spells.some(x => !x.id) ? `${esc(t("actions"))}: ${l.spells.filter(x => !x.id).map(spell).join(", ")}` : "",

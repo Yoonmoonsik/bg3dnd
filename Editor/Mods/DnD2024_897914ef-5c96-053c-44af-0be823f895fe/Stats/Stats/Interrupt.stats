@@ -6,7 +6,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="b514fde4-524c-4e2b-b3fc-f2eb504bf688" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AttackOfOpportunity" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="6b435f5b-931f-4d26-aa61-656582325124" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);IF(Player(context.Source)):UseSpell(Target_MainHandAttack_OpportunityAttack,true,true,true);IF(not Player(context.Source) and not HasPassive('Sentinel_ZeroSpeed',context.Source)):UseAttack();IF(not Player(context.Source) and HasPassive('Sentinel_ZeroSpeed',context.Source)):UseSpell(Target_Sentinel_AttackOfOpportunity,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Player(context.Source)):UseSpell(Target_MainHandAttack_OpportunityAttack,true,true,true);IF(not Player(context.Source) and not HasPassive('Sentinel_ZeroSpeed',context.Source)):UseAttack();IF(not Player(context.Source) and HasPassive('Sentinel_ZeroSpeed',context.Source)):UseSpell(Target_Sentinel_AttackOfOpportunity,true,true,true);" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Blinded') and not HasStatus('SHOCKING_GRASP') and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP');" />
       </fields>
     </stat_object>
@@ -16,7 +16,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AttackOfOpportunityUnarmed" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b514fde4-524c-4e2b-b3fc-f2eb504bf688" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_UnarmedAttack" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(Target_UnarmedAttack_OpportunityAttack,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(Target_UnarmedAttack_OpportunityAttack,true,true,true);" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
@@ -368,6 +368,74 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="9a2465c7-42b1-4169-9e9c-4c7327d9d1bd" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;MagicInitiateLevel1:1" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER','WILDSHAPE_SEA','DRAGONSHAPE_10'});" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="588820f1-d32b-42a9-8e53-dbddacc51bcf" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_PrayerOfMending" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5f802d0eg990bg423bg8f79g816c656e8e63" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6c650145gb8f6g4f2cgb974g481236a6d907" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);RegainHitPoints(1d8)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_PrayerOfMending" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Ally(context.Target,context.Observer) and HasFunctor(StatsFunctorType.DealDamage) and TotalDamageDoneGreaterThan(0) and not Dead(context.Target) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_TARGET,Target_PrayerOfMending,true,true,true);" />
+        <field name="Stack" type="StringTableFieldDefinition" value="PrayerOfMending" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b5e36bf2-efeb-4a60-a79c-c3b2b3f814cd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Backlash" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcbb48c92g777bg43e1g9427gcacacc5b81f7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf6db580dg7b13g4775gba9fg16d18816249a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="4d6;Distance(18);DealDamage(4d6,Force)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Backlash" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Self(context.Target,context.Observer) and not HasVerbalComponentBlocked(context.Observer) and (not IsAttack() or HasDamageEffectFlag(DamageFlags.Hit)) and not AnyEntityIsItem() and Character(context.Source) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Source);" />
+        <field name="Roll" type="StringTableFieldDefinition" value="CounterspellSavingThrow()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-(4d6+max(IntelligenceModifier,max(WisdomModifier,CharismaModifier))));UseSpell(OBSERVER_SOURCE,Target_Backlash_Dummy,true,true,true);" />
+        <field name="Success" type="StringTableFieldDefinition" value="DealDamage(OBSERVER_SOURCE,4d6,Force,Magical);" />
+        <field name="Failure" type="StringTableFieldDefinition" value="DealDamage(OBSERVER_SOURCE,(4d6)/2,Force,Magical);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="Backlash" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d6,Force)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5f9ddfd7-09bd-49de-8527-bb6db2855030" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Backlash_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b5e36bf2-efeb-4a60-a79c-c3b2b3f814cd" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="5d6;Distance(18);DealDamage(5d6,Force)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-(5d6+max(IntelligenceModifier,max(WisdomModifier,CharismaModifier))));UseSpell(OBSERVER_SOURCE,Target_Backlash_Dummy,true,true,true);" />
+        <field name="Success" type="StringTableFieldDefinition" value="DealDamage(OBSERVER_SOURCE,5d6,Force,Magical);" />
+        <field name="Failure" type="StringTableFieldDefinition" value="DealDamage(OBSERVER_SOURCE,(5d6)/2,Force,Magical);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Force)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="18574f1e-4221-48af-aeb2-0943250813a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Backlash_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b5e36bf2-efeb-4a60-a79c-c3b2b3f814cd" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="6d6;Distance(18);DealDamage(6d6,Force)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-(6d6+max(IntelligenceModifier,max(WisdomModifier,CharismaModifier))));UseSpell(OBSERVER_SOURCE,Target_Backlash_Dummy,true,true,true);" />
+        <field name="Success" type="StringTableFieldDefinition" value="DealDamage(OBSERVER_SOURCE,6d6,Force,Magical);" />
+        <field name="Failure" type="StringTableFieldDefinition" value="DealDamage(OBSERVER_SOURCE,(6d6)/2,Force,Magical);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Force)" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -778,6 +846,148 @@
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1db32f24-951e-4cfb-b921-89c660adfe22" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_GuidedPrayer" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Target,context.Observer) and IsAbleToReact(context.Observer) and not HasVerbalComponentBlocked(context.Observer) and HasFunctor(StatsFunctorType.DealDamage) and TotalDamageDoneGreaterThan(0) and HasHPPercentageWithoutTemporaryHPEqualOrLessThan(50,context.Observer) and not Dead(context.Observer) and not AnyEntityIsItem();" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:3;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="GuidedPrayer" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h380cf07bgab2fg44dcg9321g0803b2f2acf4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h71851c5fg27a5g4037g9ad7gad7c4011458a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(8d4)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_GuidedPrayer" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d4+SpellCastingAbilityModifier)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(GUIDED_PRAYER,100,1)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_OBSERVER,Target_GuidedPrayer_Heal,true,true,true);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b46da028-6692-4039-a012-8f5be1cd4421" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_GuidedPrayer_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1db32f24-951e-4cfb-b921-89c660adfe22" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed866545-a25b-47a8-b75f-4fbc714f94ab" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_GuidedPrayer_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1db32f24-951e-4cfb-b921-89c660adfe22" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f2057a86-03c6-4adc-be37-7864f4c23bf4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_GuidedPrayer_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1db32f24-951e-4cfb-b921-89c660adfe22" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="35f87897-c0e5-4a0e-ae7a-19d6129c9d90" />
+        <field name="Name" type="NameTableFieldDefinition" value="__ILLUSION__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="62c800e1-31c6-4f44-8bc9-9a5c3a077bdd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_MirrorImage" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h72b46baeg6aebg441dg8353g88a660c5321c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6d1fe019g6689g4f01ga38egd64870cc1caf" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_MirrorImage" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Target,context.Observer) and HasInterruptedAttack() and not AnyEntityIsItem() and IsSetInterruptInteresting(1, context.Source) and not HasStatus('SG_Blinded',context.Source) and not Tagged('BLINDSIGHT',context.Source);" />
+        <field name="Roll" type="StringTableFieldDefinition" value="(HasStatus('MIRROR_IMAGE_3',context.Observer) and RollDieAgainstDC(DiceType.d6,3)) or (HasStatus('MIRROR_IMAGE_2',context.Observer) and RollDieAgainstDC(DiceType.d6,3)) or RollDieAgainstDC(DiceType.d6,3)" />
+        <field name="Success" type="StringTableFieldDefinition" value="SetRoll(OBSERVER_TARGET,1);IF(not HasStatus('MIRROR_IMAGE_2',context.Observer) and not HasStatus('MIRROR_IMAGE_3',context.Observer)):RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_1);IF(not HasStatus('MIRROR_IMAGE_3',context.Observer)):RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_2);RemoveStatus(OBSERVER_OBSERVER,MIRROR_IMAGE_3);" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b8f8723f-47ca-4a9e-833e-7f7ab6cf47b4" />
+        <field name="Name" type="NameTableFieldDefinition" value="__TRANSMUTATION__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c4c8970e-39f9-4525-8118-9451c05331a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc14da53ag392cg41c3gb788gec2c8388268a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6fb442d6g453fg41b8gac71g7443589e068e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="2d6;Distance(18)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AccelerateDecelerate" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self(context.Source,context.Observer) and not HasVerbalComponentBlocked(context.Observer) and IsAttack() and HasDamageEffectFlag(DamageFlags.Hit) and (Enemy(context.Target,context.Observer) or Ally(context.Target,context.Observer)) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):ApplyStatus(OBSERVER_TARGET,ACCELERATE_DAMAGE_BONUS_1,100,1);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-2d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="AccelerateDecelerate" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c4c8970e-39f9-4525-8118-9451c05331a6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="3d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):ApplyStatus(OBSERVER_TARGET,ACCELERATE_DAMAGE_BONUS_2,100,1);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-3d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:2;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ce6dbb0-9aca-4af2-bfe4-888726793694" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="4d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):ApplyStatus(OBSERVER_TARGET,ACCELERATE_DAMAGE_BONUS_3,100,1);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-4d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:3;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="849544fb-0e31-4ff4-a3f0-2aa21b4420b4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="5d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):ApplyStatus(OBSERVER_TARGET,ACCELERATE_DAMAGE_BONUS_4,100,1);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-5d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7f77b1f1-a02c-411a-b9e7-99a39f04f4f4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="6d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):ApplyStatus(OBSERVER_TARGET,ACCELERATE_DAMAGE_BONUS_5,100,1);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-6d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4a6774ac-21e9-4248-b88c-c046773ca589" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="451c1030-446c-476f-9403-7071ff2c9a42" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="7d6;Distance(18)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(Enemy(context.Target,context.Observer)):ApplyStatus(OBSERVER_TARGET,ACCELERATE_DAMAGE_BONUS_6,100,1);IF(Ally(context.Target,context.Observer)):AdjustRoll(OBSERVER_TARGET,0-7d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFA52A2A" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5fa81f45-86d6-4d85-a7ba-7e96c43ca697" />
@@ -1094,6 +1304,38 @@
         <field name="Properties" type="StringTableFieldDefinition" value="SetDisadvantage();RemoveStatus(OBSERVER_OBSERVER,ALL_WILL_BE_DUST);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b900818f-4259-4f6a-9802-06cdeea9be35" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_FortifyingSpell_ArcanaDomain" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha56f303eg5910g4d96gb760gc37164bcd62e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3ad1d7afg612bg492bgbc1fga35c7f545a3d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Cleric_DivineSpark_Heal" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and IsSpell() and not IsCantrip() and Ally(context.Target,context.Observer) and not Dead(context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,FORTIFYING_SPELL,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ChannelDivinity:1;" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="38aeaac7-aa3c-4c0d-846b-87b993d389fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TenaciousSpell_ArcanaDomain" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8d085929g7bb9g417eg8850g91c147435cee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9fa285beg4459g499bg99eegd10ebe8f8bb9" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Debuff" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and IsSpell() and Enemy(context.Target,context.Observer) and CanSee(context.Observer,context.Target) and IsFlatValueInterruptInteresting(6) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-1d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ChannelDivinity:1;" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFA0522D" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="468d8269-7090-46eb-aaed-ab7aec258538" />
@@ -1205,7 +1447,7 @@
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
         <field name="Conditions" type="StringTableFieldDefinition" value="HasStatus('COMMANDERS_STRIKE_TARGET_2',context.Target) and HasStatus('COMMANDERS_STRIKE_TARGET',context.Target) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target);" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(OBSERVER_TARGET,Target_CommanderStrike_Attack_D8,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_TARGET,Target_CommanderStrike_Attack_D8,true,true,true);" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
@@ -1217,7 +1459,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="46ecb798-bdc9-4401-b660-be194e0feda8" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h679b8ed8g5188g6efege018gb74b3c65aafc" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="HasStatus('COMMANDERS_STRIKE_TARGET_2',context.Target) and HasStatus('COMMANDERS_STRIKE_TARGET',context.Target) and DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target);" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(OBSERVER_TARGET,Projectile_CommanderStrike_Attack_D8,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_TARGET,Projectile_CommanderStrike_Attack_D8,true,true,true);" />
       </fields>
     </stat_object>
     <stat_object color="#FFA0522D" is_substat="false">
@@ -1488,6 +1730,71 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="01a91b68-447c-4f23-a8a1-d827ac50f6a4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Fools_CruelJest_Attack" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h28b412ceg6cd9g4164ga062gef6424ccaa28" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7f0693f7g3f5ag4b18gbec4gbfef463d6f86" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(LevelMapValue(BardicInspiration)+CharismaModifier,Psychic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Bard_CuttingWords" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and HasInterruptedAttack() and Enemy(context.Source,context.Observer) and not DistanceToEntityGreaterThan(9, context.ObserverPosition, context.Source) and FoolsCruelJestRollFailed() and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_SOURCE,Target_Fools_CruelJest,true,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;BardicInspiration:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0c9324cb-2bd7-4dbf-852f-9fe9396a18c5" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Fools_CruelJest_SavingThrow" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8a89bad5g67e2g43d8g853fge986897bbf50" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hae329e29g5c4ag43a2gbfdag6c6477672abb" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(LevelMapValue(BardicInspiration)+CharismaModifier,Psychic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Bard_CuttingWords" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and HasInterruptedSavingThrow() and not Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and not DistanceToEntityGreaterThan(9, context.ObserverPosition, context.Target) and FoolsCruelJestRollFailed() and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_TARGET,Target_Fools_CruelJest,true,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;BardicInspiration:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7af2aed1-af33-433f-b4e0-b6839924010e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Fools_GallowsHumor" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf15b7fb8gfb81g473bg864cg8d3fa62acefc" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h953b938eg46adg4a19g9334gd40504b46ecd" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_Tasha'sHideousLaughter" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnDeath" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self(context.Target,context.Observer) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="RestoreResource(SELF,BardicInspiration,1,0);ApplyStatus(OBSERVER_OBSERVER,FOOLS_GALLOWS_HUMOR_UNLOCK,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;FoolsGallowsHumor:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="da906ab2-49bc-4e76-9a3a-ea006cf05913" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SavingThrowPenalty_FoolsCruelJest" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="738254d4-c0d1-4cd6-bfaf-fc723c30ed81" />
+        <field name="Properties" type="StringTableFieldDefinition" value="RemoveStatus(OBSERVER_OBSERVER,FOOLS_CRUEL_JEST);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFFFA500" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="362ca22e-3033-471b-a08d-aed956ee49c0" />
@@ -1642,6 +1949,157 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="6d3bdae0-f9d8-4912-a942-09ad17a2df65" />
         <field name="Properties" type="StringTableFieldDefinition" value="IF(not UndeadOrFiend(context.Target)):DealDamage(2d8,Radiant,Magical,,0,,true,true);IF(UndeadOrFiend(context.Target)):DealDamage(3d8,Radiant,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_DIVINE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
         <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;PaladinsSmite:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="46a34711-5066-4e28-b3fe-2c21d3e83cbf" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcfcdb92fgb6d6g4b8ag85aag2840bdadf113" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h687234bfg8035g4ce4ga6b1g089b8cc0d63d" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_1,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b9dc5190-dd93-4d55-9ac9-53f29dad99b8" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_2,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0120531c-cfbd-4980-bd8b-122803008995" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_3,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="074720a1-cf65-47b7-8373-e4668ee1b4f9" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_4,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="27afb9a9-5494-4036-8e67-cfac75c7d788" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_5,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ff6878b-ab41-465b-bfae-3f3add02b9f7" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(7d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(8d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_6,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6d3bdae0-f9d8-4912-a942-09ad17a2df65" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3fb1d851gb6a6g4320gb296gd6ad2a9f8c2e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h687234bfg8035g4ce4ga6b1g089b8cc0d63d" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h9bd20f60gb1edg47ebgb8f6g6fc93029c7c0" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike_Critical" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_1,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="292836bc-179d-456f-b8b4-51c53eb36c0e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_2,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2df6101a-66bd-4523-9370-ccbc14bd90fb" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(4d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_3,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cb01d5ee-29b5-4d90-84a1-39b3dcdd7a0c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(5d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_4,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d6995b91-5109-4113-9932-4e6bd7d779a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(6d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_5,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="867cb63f-de43-440c-bdea-21e42e71aa76" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(7d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(7d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(8d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_6,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5787e7f4-e5ac-4c1b-b424-a1dfe6359ad0" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_RunicSmite" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b073180c-0989-4d9b-a60d-80aab6d9db00" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_1,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;PaladinsSmite:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b94f4da8-b3ad-4d86-875b-877489661d0e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RuneStrike_Critical_RunicSmite" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d60b10b7-386f-49c8-805a-f09f6247ae5a" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(RUNIC_POWER_TARGET,100,1);IF(not Tagged('CELESTIAL',context.Target)):DealDamage(2d8,Necrotic,Magical,,0,,true,true);IF(Tagged('CELESTIAL',context.Target)):DealDamage(3d8,Necrotic,Magical,,0,,true,true);ApplyStatus(INTERRUPT_SMITE_RUNESTRIKE_VFX,100,0);ApplyStatus(OBSERVER_OBSERVER,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1);ApplyStatus(OBSERVER_OBSERVER,DIVINE_SMITE_CAST,100,1);ApplyStatus(OBSERVER_OBSERVER,RUNIC_POWER_1,100,1);IF(HasPassive('MAG_Paladin_SmiteSpellsSupport_Helmet_Passive',context.Source)):ApplyStatus(OBSERVER_OBSERVER,MAG_PALADIN_TEMP_HP,100,-1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;PaladinsSmite:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3d0d7be4-9882-4d90-8067-eb586eee9fee" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RunicPower_Unholy" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="738254d4-c0d1-4cd6-bfaf-fc723c30ed81" />
+        <field name="Properties" type="StringTableFieldDefinition" value="RemoveStatus(OBSERVER_OBSERVER,RUNIC_POWER_UNHOLY);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1956,6 +2414,160 @@
         <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b7ca3779-aaf9-4f3b-9cea-5642c8e1e22e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_MarkOfTheHeretic_Attack" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf2c3a37eg726fg48b2gb599g385c27517e5f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7debfbaag06e1g405fg95e4g2bf25e263ec7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_SoulBranding" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasStatus('MARK_OF_THE_HERETIC_TURN',context.Target) and HasStatus('MARK_OF_THE_HERETIC',context.Target,context.Observer) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_TARGET,Target_MarkOfTheHeretic_Attack,true,true,true);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e93e45d1-e24c-472f-bb06-71960d493c36" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_MarkOfTheHeretic_Unarmed" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b7ca3779-aaf9-4f3b-9cea-5642c8e1e22e" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfdb0feb9g1bf7g4a92g8635gf986328721d2" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_UnarmedAttack" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_TARGET,Target_MarkOfTheHeretic_Unarmed,true,true,true);" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bdbb1db0-14d5-43ac-a351-2e6bf70cbff4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_RebukeTheViolent" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc40bfe9fg1823g41cdg96dege0be8714b82b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcaddebd8g8d2dg4e9dg8a1ag689138edd47e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d10+ClassLevel(Paladin),Radiant);Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Radiant" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Enemy(context.Source,context.Observer) and not Self(context.Target,context.Observer) and not Self(context.Source,context.Target) and IsAttack() and HasDamageEffectFlag(DamageFlags.Hit) and TotalDamageDoneGreaterThan(0) and not DistanceToEntityGreaterThan(9, context.ObserverPosition, context.Source) and not AnyEntityIsItem();" />
+        <field name="Roll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Wisdom, SourceSpellDC(10,context.Observer,Ability.Charisma),,false,context.Source)" />
+        <field name="Success" type="StringTableFieldDefinition" value="DealDamage(OBSERVER_SOURCE,(2d10+ClassLevel(Paladin)),Radiant,Magical,,0,,true,true);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;ChannelOath:1;" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="Failure" type="StringTableFieldDefinition" value="DealDamage(OBSERVER_SOURCE,(2d10+ClassLevel(Paladin))/2,Radiant,Magical,,0,,true,true);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1f482d03-5e36-4818-a63b-13aa11ae47fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AuraOfTheGuardian_5" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h11fe76b8g14adg4051g80a4gf65165de8801" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he72f8489g43a2g4dabga780g011d16763f1b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineGuardian" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Ally(context.Target,context.Observer) and not Self(context.Target,context.Observer) and not Dead(context.Target) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,AURA_OF_THE_GUARDIAN_5,100,1);ApplyStatus(OBSERVER_OBSERVER,AURA_OF_THE_GUARDIAN_DAMAGE_5,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="AuraOfTheGuardian" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6ff4b40c-26a6-4ba1-b7e7-1bcbba2ce624" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AuraOfTheGuardian_10" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8bc6855bg2631g4825g921ag329df13dfcc0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he72f8489g43a2g4dabga780g011d16763f1b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineGuardian" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Ally(context.Target,context.Observer) and not Self(context.Target,context.Observer) and not Dead(context.Target) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,AURA_OF_THE_GUARDIAN_10,100,1);ApplyStatus(OBSERVER_OBSERVER,AURA_OF_THE_GUARDIAN_DAMAGE_10,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="AuraOfTheGuardian" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="74b3587e-ec00-48af-b32f-0723d9cdd859" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AuraOfTheGuardian_15" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e2d72dg013cg4877gb727g1818f045e73d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he72f8489g43a2g4dabga780g011d16763f1b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineGuardian" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Ally(context.Target,context.Observer) and not Self(context.Target,context.Observer) and not Dead(context.Target) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,AURA_OF_THE_GUARDIAN_15,100,1);ApplyStatus(OBSERVER_OBSERVER,AURA_OF_THE_GUARDIAN_DAMAGE_15,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="AuraOfTheGuardian" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="47fc2c94-7603-47d1-8505-f8fe66c4c819" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AuraOfTheGuardian_20" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h480b43f5g0dc2g4491ga971g7fcdb5b8d6be" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he72f8489g43a2g4dabga780g011d16763f1b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineGuardian" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Ally(context.Target,context.Observer) and not Self(context.Target,context.Observer) and not Dead(context.Target) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,AURA_OF_THE_GUARDIAN_20,100,1);ApplyStatus(OBSERVER_OBSERVER,AURA_OF_THE_GUARDIAN_DAMAGE_20,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="AuraOfTheGuardian" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d4b71b9d-db0e-493a-ac1f-f7cee70b17b5" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AuraOfTheGuardian_25" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb7dca7f2gef39g4f8dgaa0cg6472a3c99f56" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he72f8489g43a2g4dabga780g011d16763f1b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineGuardian" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Ally(context.Target,context.Observer) and not Self(context.Target,context.Observer) and not Dead(context.Target) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,AURA_OF_THE_GUARDIAN_25,100,1);ApplyStatus(OBSERVER_OBSERVER,AURA_OF_THE_GUARDIAN_DAMAGE_25,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="AuraOfTheGuardian" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="62e280f0-1a5f-4f91-bafb-87a7b429e1b9" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AuraOfTheGuardian_30" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc7847371g6c5dg4eb4g966eg8ebadaca5ab8" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he72f8489g43a2g4dabga780g011d16763f1b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineGuardian" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPreDamage" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Ally(context.Target,context.Observer) and not Self(context.Target,context.Observer) and not Dead(context.Target) and not DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,AURA_OF_THE_GUARDIAN_30,100,1);ApplyStatus(OBSERVER_OBSERVER,AURA_OF_THE_GUARDIAN_DAMAGE_30,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="AuraOfTheGuardian" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF006400" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="558dcc8c-07ec-4a4c-aa43-80ae550b62ff" />
@@ -2010,9 +2622,9 @@
         <field name="UUID" type="IdTableFieldDefinition" value="2e82c420-2bda-4e98-97c4-fae00669674a" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SneakAttack" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="72661729-cdf5-4b19-8879-80e56bab21a3" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife') and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), Psychic,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));IF(HasPassive('SanguineThief_3_StealBlood',context.Source) and HasActionResource('StealBlood',1,0,false,false,context.Source)):ApplyStatus(SELF,STEAL_BLOOD,100,1);RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife') and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), Psychic,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));IF(HasPassive('SanguineThief_3_StealBlood',context.Source) and HasActionResource('StealBlood',1,0,false,false,context.Source)):ApplyStatus(SELF,STEAL_BLOOD,100,1);IF(HasPassive('Phantom_3_WailsFromTheGrave',context.Source) and HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):ApplyStatus(PHANTOM_WAILS_AURA,100,1);IF(HasPassive('Phantom_3_WailsFromTheGrave',context.Source) and HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):ApplyStatus(SELF,PHANTOM_WAILS,100,1)" />
         <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or SpellId('Projectile_Throw_Soulknife') or (IsThrowAttackRoll() or IsThrownWeaponAttack()) or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and not IsCritical() and not IsKillingBlow() and (HasDamageEffectFlag(DamageFlags.AttackAdvantage) or HasAllyWithinRange('SG_Incapacitated',1.5)) and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and not (SpellId('Projectile_SneakAttack') or SpellId('Target_SneakAttack')) and not AnyEntityIsItem();" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or SpellId('Projectile_Throw_Soulknife') or (IsThrowAttackRoll() or IsThrownWeaponAttack()) or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and not IsCritical() and not IsKillingBlow() and (HasDamageEffectFlag(DamageFlags.AttackAdvantage) or HasAllyWithinRange('SG_Incapacitated',1.5)) and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and not ActionSneakAttack() and not AnyEntityIsItem();" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'}));" />
       </fields>
     </stat_object>
@@ -2021,9 +2633,9 @@
         <field name="UUID" type="IdTableFieldDefinition" value="1a436c88-6091-4fbd-8da8-2f72c4505e64" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SneakAttack_Critical" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="73bc746d-c201-4da7-a561-2f69f26637e5" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife') and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), Psychic,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));IF(HasPassive('SanguineThief_3_StealBlood',context.Source) and HasActionResource('StealBlood',1,0,false,false,context.Source)):ApplyStatus(SELF,STEAL_BLOOD,100,1);RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife') and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), Psychic,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));IF(HasPassive('SanguineThief_3_StealBlood',context.Source) and HasActionResource('StealBlood',1,0,false,false,context.Source)):ApplyStatus(SELF,STEAL_BLOOD,100,1);IF(HasPassive('Phantom_3_WailsFromTheGrave',context.Source) and HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):ApplyStatus(PHANTOM_WAILS_AURA,100,1);IF(HasPassive('Phantom_3_WailsFromTheGrave',context.Source) and HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):ApplyStatus(SELF,PHANTOM_WAILS,100,1)" />
         <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or SpellId('Projectile_Throw_Soulknife') or (IsThrowAttackRoll() or IsThrownWeaponAttack()) or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and IsCritical() and not IsKillingBlow() and (HasDamageEffectFlag(DamageFlags.AttackAdvantage) or HasAllyWithinRange('SG_Incapacitated',1.5)) and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and not (SpellId('Projectile_SneakAttack') or SpellId('Target_SneakAttack')) and not AnyEntityIsItem();" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or SpellId('Projectile_Throw_Soulknife') or (IsThrowAttackRoll() or IsThrownWeaponAttack()) or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and IsCritical() and not IsKillingBlow() and (HasDamageEffectFlag(DamageFlags.AttackAdvantage) or HasAllyWithinRange('SG_Incapacitated',1.5)) and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and not ActionSneakAttack() and not AnyEntityIsItem();" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'}));" />
       </fields>
     </stat_object>
@@ -2032,8 +2644,8 @@
         <field name="UUID" type="IdTableFieldDefinition" value="048f5f3a-a6d4-40e6-8d5e-a27b4ba93796" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SneakAttack_Rakish" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="74903a62-b217-4e08-abe6-ef01ef9ed929" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or (IsThrowAttackRoll() or IsThrownWeaponAttack()) or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and not IsCritical() and not IsKillingBlow() and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and ((HasAdvantage(AttackType.MeleeWeaponAttack) or HasAllyWithinRange('SG_Incapacitated',1.5)) or (not HasEnemyWithinRange('SG_Incapacitated',1.5, nil, 2,context.Source,context.Target) and not HasAllyWithinRange('SG_Incapacitated',1.5, nil,false,context.Source,context.Target))) and not AnyEntityIsItem() and not SpellId('Target_DirtyTrick_Blind');" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or (IsThrowAttackRoll() or IsThrownWeaponAttack()) or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and not IsCritical() and not IsKillingBlow() and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and ((HasAdvantage(AttackType.MeleeWeaponAttack) or HasAllyWithinRange('SG_Incapacitated',1.5)) or (not HasEnemyWithinRange('SG_Incapacitated',1.5, nil, 2,context.Source,context.Target) and not HasAllyWithinRange('SG_Incapacitated',1.5, nil,false,context.Source,context.Target))) and not ActionSneakAttack() and not AnyEntityIsItem() and not SpellId('Target_DirtyTrick_Blind');" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)))" />
         <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'}));" />
       </fields>
@@ -2043,8 +2655,8 @@
         <field name="UUID" type="IdTableFieldDefinition" value="ad3b78ca-a543-46b0-9bff-414f8f117823" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SneakAttack_Rakish_Critical" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c0c4e380-0593-442f-8d3d-964cf85e194d" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or (IsThrowAttackRoll() or IsThrownWeaponAttack()) or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and IsCritical() and not IsKillingBlow() and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and ((HasAdvantage(AttackType.MeleeWeaponAttack) or HasAllyWithinRange('SG_Incapacitated',1.5)) or (not HasEnemyWithinRange('SG_Incapacitated',1.5, nil, 2,context.Source,context.Target) and not HasAllyWithinRange('SG_Incapacitated',1.5, nil,false,context.Source,context.Target))) and not AnyEntityIsItem() and not SpellId('Target_DirtyTrick_Blind');" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or (IsThrowAttackRoll() or IsThrownWeaponAttack()) or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and IsCritical() and not IsKillingBlow() and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and ((HasAdvantage(AttackType.MeleeWeaponAttack) or HasAllyWithinRange('SG_Incapacitated',1.5)) or (not HasEnemyWithinRange('SG_Incapacitated',1.5, nil, 2,context.Source,context.Target) and not HasAllyWithinRange('SG_Incapacitated',1.5, nil,false,context.Source,context.Target))) and not ActionSneakAttack() and not AnyEntityIsItem() and not SpellId('Target_DirtyTrick_Blind');" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)))" />
         <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'}));" />
       </fields>
@@ -2077,7 +2689,7 @@
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
         <field name="Conditions" type="StringTableFieldDefinition" value="not Self(context.Source, context.Observer) and IsAbleToReact(context.Observer) and Enemy(context.Target,context.Observer) and HasDamageEffectFlag(DamageFlags.Hit) and HasFunctor(StatsFunctorType.DealDamage) and not Dead(context.Target) and not DistanceToEntityGreaterThan(9, context.ObserverPosition, context.Target) and HasHPPercentageWithoutTemporaryHPEqualOrLessThan(50, context.Target);" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(OBSERVER_TARGET,Projectile_Bloodthirst,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_TARGET,Projectile_Bloodthirst,true,true,true);" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;Bloodthirst:1;" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Blinded') and not HasStatus('PRONE');" />
@@ -2111,7 +2723,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="2e82c420-2bda-4e98-97c4-fae00669674a" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf03ebf8bg34c6g7279gf339ge110c265fd76" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_DivineStrike_Poison_Melee" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):DealDamage(LevelMapValue(VenomousStrike), Poison,,,0,,true,true);IF(IsRangedAttack()):DealDamage(LevelMapValue(VenomousStrike), Poison,,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):DealDamage(LevelMapValue(VenomousStrike), Poison,,,0,,true,true);IF(IsRangedAttack()):DealDamage(LevelMapValue(VenomousStrike), Poison,,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)))" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2121,7 +2733,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="1a436c88-6091-4fbd-8da8-2f72c4505e64" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h39707f6cg89a4gf582g79d5g3d9319c7eb7e" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_DivineStrike_Poison_Critical" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):DealDamage(LevelMapValue(VenomousStrike), Poison,,,0,,true,true);IF(IsRangedAttack()):DealDamage(LevelMapValue(VenomousStrike), Poison,,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):DealDamage(LevelMapValue(VenomousStrike), Poison,,,0,,true,true);IF(IsRangedAttack()):DealDamage(LevelMapValue(VenomousStrike), Poison,,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)))" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2132,9 +2744,112 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hefd38185g6b16gc2b1g8d72g4dded2c9cc3e" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf1e8a3afg2d52gf821gfb11ge37ef7d60eda" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="SneakAttack_Paralytic_Melee" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or IsThrowAttackRoll() or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and not IsKillingBlow() and (HasDamageEffectFlag(DamageFlags.AttackAdvantage) or HasAllyWithinRange('SG_Incapacitated',1.5)) and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and not (SpellId('Projectile_SneakAttack') or SpellId('Target_SneakAttack')) and not AnyEntityIsItem();" />
-        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(HOLD_MONSTER,100,2,,,,not SavingThrow(Ability.Constitution,ManeuverSaveDC()));IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);RemoveStatus(SELF,ADDITIONAL_SNEAKATTACK_CHARGE);" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and HasDamageEffectFlag(DamageFlags.Hit) and ((WieldingFinesseWeaponInSpecificHand(context.Observer,false) and IsMainHandWeaponAttack()) or (WieldingFinesseWeaponInSpecificHand(context.Observer,true) and IsOffHandAttack()) or IsThrowAttackRoll() or ((WieldingWeapon('Ammunition', false, true, context.Observer) and IsRangedWeaponAttack()) or FingerGuns())) and not IsKillingBlow() and (HasDamageEffectFlag(DamageFlags.AttackAdvantage) or HasAllyWithinRange('SG_Incapacitated',1.5)) and not HasDamageEffectFlag(DamageFlags.AttackDisadvantage) and not ActionSneakAttack() and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(HOLD_MONSTER,100,2,,,,not SavingThrow(Ability.Constitution,ManeuverSaveDC()));IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true)" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8af77e37-d6cb-4f06-85a1-e36ad0efd940" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Phantom_TokensOfTheDeparted" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9a796f61g4672g4080g929dg313b57612314" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h93840be2gb7feg43a5g81cdg046e56cb8160" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Death" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnDeath" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Enemy(context.Target,context.Observer) and not DistanceToEntityGreaterThan(9, context.ObserverPosition, context.Target)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="RestoreResource(SELF,WailsFromTheGrave,1,0)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1c73a38b-af30-4731-b080-c1cb5ffc7556" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SneakAttack_HexSlinger" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2e82c420-2bda-4e98-97c4-fae00669674a" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc097ac60gc855g4000ga543ga59e1cf6612f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3b783757ge9c6g4cefg9cf3ga77afc2e09d0" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="SneakAttack_HexSlinger_Melee" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife') and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), Psychic,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));ApplyStatus(HEX_SLINGER,100,1);IF(HasPassive('Sinner_9_BorrowedLuck',context.Source) and not HasActionResource('HeroicInspiration',1,0,false,false,context.Source)):ApplyStatus(SELF,HEROIC_INSPIRATION_TEMP,100,-1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SneakAttack_Charge:1;HexSlinger:1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and HasActionResource('HexSlinger',1,0,false,false,context.Source) and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'}));" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c4c34844-f9c4-4ffa-9e30-8b59bce328d2" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SneakAttack_HexSlinger_Critical" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1a436c88-6091-4fbd-8da8-2f72c4505e64" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h10a7d576g30dbg4eb2g9790ga065989a098c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3b783757ge9c6g4cefg9cf3ga77afc2e09d0" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="SneakAttack_HexSlinger_Melee" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife') and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), Psychic,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));ApplyStatus(HEX_SLINGER,100,1);IF(HasPassive('Sinner_9_BorrowedLuck',context.Source) and not HasActionResource('HeroicInspiration',1,0,false,false,context.Source)):ApplyStatus(SELF,HEROIC_INSPIRATION_TEMP,100,-1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SneakAttack_Charge:1;HexSlinger:1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and HasActionResource('HexSlinger',1,0,false,false,context.Source) and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'}));" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bfa09a35-cf7b-4da5-be5d-205244ec9369" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SneakAttack_HexSlinger_BorrowedLuck" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1c73a38b-af30-4731-b080-c1cb5ffc7556" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfaa721dcg2f5fg48a4ga06ag96331fa54d41" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8f43ebc4g4aa6g468dga194g2a9b6704212e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="SneakAttack_BorrowedLuck_Melee" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife') and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), Psychic,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));ApplyStatus(HEX_SLINGER,100,1);RemoveStatus(SELF,HEROIC_INSPIRATION_TEMP);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SneakAttack_Charge:1;HeroicInspiration:1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and HasActionResource('HeroicInspiration',1,0,false,false,context.Source) and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'}));" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d464d1c8-23bb-47fd-965e-2816ef4c970c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SneakAttack_HexSlinger_BorrowedLuck_Critical" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c4c34844-f9c4-4ffa-9e30-8b59bce328d2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9e341241g2aefg44f6g9ac7g598e6c8b68e5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8f43ebc4g4aa6g468dga194g2a9b6704212e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="SneakAttack_BorrowedLuck_Melee" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack())):DealDamage(LevelMapValue(SneakAttack), MainMeleeWeaponDamageType,Magical,,0,,true,true);IF(IsRangedAttack() and not (IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife') and not FingerGuns()):DealDamage(LevelMapValue(SneakAttack), MainRangedWeaponDamageType,Magical,,0,,true,true);IF((IsThrowAttackRoll() or IsThrownWeaponAttack()) and not SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), ThrownWeaponDamageType,Magical,,0,,true,true);IF(FingerGuns()):DealDamage(LevelMapValue(SneakAttack), Force,Magical,,0,,true,true);IF(SpellId('Projectile_Throw_Soulknife')):DealDamage(LevelMapValue(SneakAttack), Psychic,Magical,,0,,true,true);IF(HasPassive('MAG_ForcefulSneakAttack_Passive', context.Source)):DealDamage(1d4, Force,Magical,,0,,true,true);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));ApplyStatus(HEX_SLINGER,100,1);RemoveStatus(SELF,HEROIC_INSPIRATION_TEMP);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SneakAttack_Charge:1;HeroicInspiration:1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="HasActionResource('SneakAttack_Charge',1,0,false,false,context.Source) and HasActionResource('HeroicInspiration',1,0,false,false,context.Source) and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'}));" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ead921fd-d37d-4607-9f65-9cc4c08277ff" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_HexSlinger_DeadMan_Miss" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd4017706gbbf9g4d04g8245gf9c4a02b4b51" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hef70da52gd853g49e3gaf62geb41bf295c03" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedAttack() and Self(context.Observer,context.Source) and not IsInterruptedRollSuccess() and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_OBSERVER,99);RemoveStatus(OBSERVER_OBSERVER,HEX_SLINGER_DEAD_MAN);" />
+        <field name="Stack" type="StringTableFieldDefinition" value="HexSlingerDeadMan" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5f7cbaab-49c1-4978-b45d-706569963038" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_HexSlinger_DeadMan_Hit" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd4017706gbbf9g4d04g8245gf9c4a02b4b51" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hef70da52gd853g49e3gaf62geb41bf295c03" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedAttack() and Self(context.Observer,context.Source) and IsInterruptedRollSuccess() and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="SetRoll(20);RemoveStatus(OBSERVER_OBSERVER,HEX_SLINGER_DEAD_MAN);" />
+        <field name="Stack" type="StringTableFieldDefinition" value="HexSlingerDeadMan" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
     <stat_object color="#FF483D8B" is_substat="false">
@@ -3003,7 +3718,7 @@
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self(context.Target, context.Observer) and Ally(context.Target, context.Observer) and HasDamageEffectFlag(DamageFlags.Hit) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target) and not HasStatus('SG_Blinded') and not HasStatus('SG_Prone') and not HasStatus('SG_Incapacitated') and not HasStatus('SG_Restrained');" />
-        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,INTERRUPT_FIGHTINGSTYLE_PROTECTION,100,0);ApplyStatus(OBSERVER_TARGET,LAY_DOWN_THE_LAW,100,-1);IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);IF(not HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack,true,true,true);IF(HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack_Firearm,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_TARGET,INTERRUPT_FIGHTINGSTYLE_PROTECTION,100,0);ApplyStatus(OBSERVER_TARGET,LAY_DOWN_THE_LAW,100,-1);IF(not HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack,true,true,true);IF(HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack_Firearm,true,true,true);" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;Risk:1;" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
@@ -3280,7 +3995,7 @@
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
         <field name="Conditions" type="StringTableFieldDefinition" value="CanSee(context.Observer, context.Source) and IsAbleToReact(context.Observer) and Ally(context.Target, context.Observer) and not Ally(context.Source, context.Observer) and HasStringInSpellRoll('Attack') and not IsSpell() and not DistanceToEntityGreaterThan(2, context.ObserverPosition, context.Source) and not AnyEntityIsItem();" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(OBSERVER_SOURCE,Target_MainHandAttack_OpportunityAttack,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_SOURCE,Target_MainHandAttack_OpportunityAttack,true,true,true);" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Blinded') and not HasStatus('PRONE');" />
@@ -3295,7 +4010,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he03aadf1g28cbg5549g778fgff77ace6f7ba" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_SlashingFlourish_Ranged" />
         <field name="Conditions" type="StringTableFieldDefinition" value="CanSee(context.Observer, context.Source) and IsAbleToReact(context.Observer) and Ally(context.Target, context.Observer) and not Ally(context.Source, context.Observer) and HasStringInSpellRoll('Attack') and not IsSpell() and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Source) and not AnyEntityIsItem();" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);IF(not HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack,true,true,true);IF(HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack_Firearm,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(not HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack,true,true,true);IF(HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack_Firearm,true,true,true);" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
@@ -3335,7 +4050,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="5c5be7c4-6129-40f1-8742-ac122bdefd36" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3b16b3ffg2270g1432g326dg3d651266daf9" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="CanSee(context.Observer, context.Source) and IsAbleToReact(context.Observer) and not Self(context.Source, context.Observer) and Enemy(context.Source, context.Observer) and IsSpell() and not Uninterruptible() and not HasStringInSpellRoll('WeaponAttack') and not AnyEntityIsItem() and not SpellId('Shout_END_Gale_ActivateNethereseOrb') and CounterspellCheck(context.Observer, context.Source) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Source);" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);IF(not HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack,true,true,true);IF(HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack_Firearm,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(not HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack,true,true,true);IF(HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack_Firearm,true,true,true);" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -3459,7 +4174,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Sentinel" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c98fe60c-62b6-4aa7-9d25-c49620bc56f0" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h66f57535g5983g0759gbf5cg97ae51f83d6f" version="1" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(OBSERVER_SOURCE,Target_Sentinel_AttackOfOpportunity,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_SOURCE,Target_Sentinel_AttackOfOpportunity,true,true,true);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3472,7 +4187,7 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
         <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self(context.Source, context.Observer) and Enemy(context.Source, context.Observer) and IsDisengageAction() and not DistanceToEntityGreaterThan(2, context.ObserverPosition, context.Source) and not AnyEntityIsItem();" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(OBSERVER_SOURCE,Target_Sentinel_AttackOfOpportunity,true,true,true);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_SOURCE,Target_Sentinel_AttackOfOpportunity,true,true,true);" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -3742,7 +4457,7 @@
         <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self() and not Item() and IsSpell() and Self(context.Source,context.Observer) and HasFunctor(StatsFunctorType.DealDamage) and SpellDamageTypeIs(DamageType.Radiant) and not Dead(context.Target) and not AnyEntityIsItem();" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self() and not Item() and IsSpell() and Self(context.Source,context.Observer) and HasFunctor(StatsFunctorType.DealDamage) and SpellDamageTypeIs(DamageType.Radiant) and TotalDamageDoneGreaterThan(0) and not Dead(context.Target) and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(1d6,Radiant,Magical,,0,,true,true);" />
         <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice06:1;SpellfireAdeptTurn:1;" />
         <field name="Stack" type="StringTableFieldDefinition" value="FueledSpellfire" />
@@ -3837,7 +4552,7 @@
         <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self() and not Item() and IsSpell() and Self(context.Source,context.Observer) and HasFunctor(StatsFunctorType.DealDamage) and IsSpellOfSchool(SpellSchool.Evocation) and not Dead(context.Target) and not AnyEntityIsItem();" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self() and not Item() and IsSpell() and Self(context.Source,context.Observer) and HasFunctor(StatsFunctorType.DealDamage) and IsSpellOfSchool(SpellSchool.Evocation) and TotalDamageDoneGreaterThan(0) and not Dead(context.Target) and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="IF(SpellDamageTypeIs(DamageType.Acid)):DealDamage(1d6,Acid,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Bludgeoning)):DealDamage(1d6,Bludgeoning,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Cold)):DealDamage(1d6,Cold,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Fire)):DealDamage(1d6,Fire,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Force)):DealDamage(1d6,Force,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Lightning)):DealDamage(1d6,Lightning,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Necrotic)):DealDamage(1d6,Necrotic,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Piercing)):DealDamage(1d6,Piercing,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Poison)):DealDamage(1d6,Poison,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Psychic)):DealDamage(1d6,Psychic,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Radiant)):DealDamage(1d6,Radiant,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Slashing)):DealDamage(1d6,Slashing,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Thunder)):DealDamage(1d6,Thunder,Magical,,0,,true,true);" />
         <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice06:1;EvocationAdeptTurn:1;" />
         <field name="Stack" type="StringTableFieldDefinition" value="FueledEvocation" />
@@ -3961,7 +4676,7 @@
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Enemy(context.Source,context.Observer) and IsMeleeAttack() and not IsMiss() and not HasStatus('INVISIBILITY') and not AnyEntityIsItem() and not DistanceToEntityGreaterThan(2, context.ObserverPosition, context.Source) and HasLastAttackTriggered();" />
-        <field name="Properties" type="StringTableFieldDefinition" value="IF(ClassLevelHigherOrEqualThan(1,'Rogue',context.Observer)):ApplyStatus(OBSERVER_OBSERVER,ADDITIONAL_SNEAKATTACK_CHARGE,100,1);UseSpell(SWAP,Target_MainHandAttack_OpportunityAttack,true,true,true);ApplyStatus(OBSERVER_OBSERVER,INTERRUPT_RIPOSTE,100,0);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(SWAP,Target_MainHandAttack_OpportunityAttack,true,true,true);ApplyStatus(OBSERVER_OBSERVER,INTERRUPT_RIPOSTE,100,0);" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasAnyStatus({'SG_Polymorph','SG_Blinded'}) or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
@@ -4015,7 +4730,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hac21fc5bg9d5cg705egede3g663945541420" version="2" />
         <field name="Icon" type="StringTableFieldDefinition" value="Human_HeroicInspiration" />
         <field name="Cost" type="StringTableFieldDefinition" value="HeroicInspiration:1;" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and (HasInterruptedAttack() and Self(context.Observer,context.Source) and IsRerollInterruptInteresting(context.Source)) and not AnyEntityIsItem()" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and (HasInterruptedAttack() and Self(context.Observer,context.Source) and IsRerollInterruptInteresting(context.Source)) and not (SpellId('Target_SneakAttack_HexSlinger_BorrowedLuck') or SpellId('Projectile_SneakAttack_HexSlinger_BorrowedLuck')) and not AnyEntityIsItem()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4172,6 +4887,14 @@
         <field name="UUID" type="IdTableFieldDefinition" value="e1ffb655-a6d6-4c72-9e50-6df90203c4a3" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AbsorbElements_Spell_MagicInitiate" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="27291652-20dd-44a6-863d-23c5e5e909f9" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;MagicInitiateLevel1:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3bfe2ebd-9a94-409b-8f32-c6079a006129" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AccelerateDecelerate_MagicInitiate" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c4c8970e-39f9-4525-8118-9451c05331a6" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;MagicInitiateLevel1:1" />
       </fields>
     </stat_object>

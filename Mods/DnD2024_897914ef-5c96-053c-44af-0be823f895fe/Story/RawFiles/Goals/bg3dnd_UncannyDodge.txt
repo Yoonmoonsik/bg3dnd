@@ -1,0 +1,19 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+//Uncanny Dodge: halve every damage instance of the hit for 0.5 seconds of real time
+IF
+StatusApplied(_Character, "UNCANNY_DODGE_REDUCE_DAMAGE", _, _)
+THEN
+ApplyStatus(_Character, "UNCANNY_DODGE_DAMAGE_REDUCTION", 6.0);
+RealtimeObjectTimerLaunch(_Character, "UncannyDodge_DamageReduction", 500);
+
+IF
+ObjectTimerFinished(_Character, "UncannyDodge_DamageReduction")
+THEN
+RemoveStatus(_Character, "UNCANNY_DODGE_DAMAGE_REDUCTION", NULL_00000000-0000-0000-0000-000000000000);
+EXITSECTION
+
+ENDEXITSECTION

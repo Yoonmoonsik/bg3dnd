@@ -55,7 +55,7 @@
                 </node>
                 <node id="Feat">
                     <attribute id="Name" type="FixedString" value="ConjurationAdept"/>
-                    <attribute id="PassivesAdded" type="LSString" value="ConjurationAdept;ConjurationAdept_PersistentConjuration;ConjurationAdept_PersistentConjuration_Remove"/>
+                    <attribute id="PassivesAdded" type="LSString" value="ConjurationAdept;ConjurationAdept_PersistentConjuration"/>
                     <attribute id="Selectors" type="LSString" value="SelectAbilities(e9912c21-bfdf-4c75-ab58-0750e257e76c,1,1,INT_WIS_CHA);"/>
                     <attribute id="UUID" type="guid" value="1c3724e4-ebdc-40eb-812c-788c03327a44"/>
                 </node>
@@ -201,6 +201,13 @@
                     <attribute id="UUID" type="guid" value="b9ad151e-d130-435e-b9bd-05eb2c614399"/>
                 </node>
                 <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="ExpandedGrip"/>
+                    <attribute id="PassivesAdded" type="LSString" value="ExpandedGrip"/>
+                    <attribute id="Requirements" type="LSString" value="FeatRequirementAbilityGreaterEqual(&apos;Strength&apos;,13)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectAbilities(b094c61b-6d4b-4fcf-ab75-72c1ed0677ec,1,1,STR_DEX_CON)"/>
+                    <attribute id="UUID" type="guid" value="beb86716-1560-4d9f-91dd-80c44334dd23"/>
+                </node>
+                <node id="Feat">
                     <attribute id="Name" type="FixedString" value="FadeAway"/>
                     <attribute id="PassivesAdded" type="LSString" value="FadeAway"/>
                     <attribute id="Requirements" type="LSString" value="Tagged(&apos;GNOME&apos;,context.Source)"/>
@@ -315,10 +322,23 @@
                     <attribute id="UUID" type="guid" value="0de08fff-ab18-442f-a0b1-f53e7be04c03"/>
                 </node>
                 <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="HeroicRush"/>
+                    <attribute id="PassivesAdded" type="LSString" value="HeroicRush;HeroicRush_VictoriousInspiration"/>
+                    <attribute id="Selectors" type="LSString" value="SelectAbilities(1baa6c04-8cd1-4049-bdad-4bed4abbf461,1,1,CON_CHA)"/>
+                    <attribute id="UUID" type="guid" value="bba651d9-e87f-41bd-95d2-4d532457ba9f"/>
+                </node>
+                <node id="Feat">
                     <attribute id="Name" type="FixedString" value="HotStreak"/>
                     <attribute id="PassivesAdded" type="LSString" value="HotStreak"/>
                     <attribute id="Selectors" type="LSString" value="SelectAbilities(97979fce-ecc2-4a11-a94b-af5c5a5da3bd,1,1,INT)"/>
                     <attribute id="UUID" type="guid" value="a738236b-f7f2-40e5-9597-9b2e49b64a2f"/>
+                </node>
+                <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="HulkingFigure"/>
+                    <attribute id="PassivesAdded" type="LSString" value="HulkingFigure"/>
+                    <attribute id="Requirements" type="LSString" value="FeatRequirementAbilityGreaterEqual(&apos;Strength&apos;,13)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectAbilities(111c055b-ddcf-430e-a5b0-1a0a598e203a,1,1,STR_CON)"/>
+                    <attribute id="UUID" type="guid" value="63cb3198-9792-4b85-8945-1d3a4ffc31ca"/>
                 </node>
                 <node id="Feat">
                     <attribute id="Name" type="FixedString" value="InfernalConstitution"/>
@@ -346,6 +366,12 @@
                     <attribute id="PassivesAdded" type="LSString" value="LightlyArmored"/>
                     <attribute id="Selectors" type="LSString" value="SelectAbilities(499230af-5946-4680-a7ee-4d76d421f2ef,1,1,STR_DEX)"/>
                     <attribute id="UUID" type="guid" value="b441c722-e4d4-4702-861a-039bfd77c124"/>
+                </node>
+                <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="LightningCaster"/>
+                    <attribute id="PassivesAdded" type="LSString" value="LightningCaster"/>
+                    <attribute id="Selectors" type="LSString" value="SelectAbilities(e9912c21-bfdf-4c75-ab58-0750e257e76c,1,1,INT_WIS_CHA)"/>
+                    <attribute id="UUID" type="guid" value="c570a903-eac5-4c4a-b9a9-d4cae1086526"/>
                 </node>
                 <node id="Feat">
                     <attribute id="Name" type="FixedString" value="LordlyResolve"/>
@@ -464,6 +490,13 @@
                     <attribute id="PassivesAdded" type="LSString" value="Nimbleness"/>
                     <attribute id="Selectors" type="LSString" value="SelectAbilities(b54e54c7-fc1d-4fbf-9fae-83c89a196da7,1,1,DEX)"/>
                     <attribute id="UUID" type="guid" value="46557a4e-aa90-4ce8-b9e5-a7f5a1603cea"/>
+                </node>
+                <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="NimblePhysique"/>
+                    <attribute id="PassivesAdded" type="LSString" value="NimblePhysique"/>
+                    <attribute id="Requirements" type="LSString" value="FeatRequirementAbilityGreaterEqual(&apos;Dexterity&apos;,13)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectAbilities(b094c61b-6d4b-4fcf-ab75-72c1ed0677ec,1,1,STR_DEX_CON)"/>
+                    <attribute id="UUID" type="guid" value="a10ac4bb-eb6f-4814-ac9a-2fd2c8741b48"/>
                 </node>
                 <node id="Feat">
                     <attribute id="Name" type="FixedString" value="OrcishFury"/>
@@ -592,6 +625,13 @@
                     <attribute id="Requirements" type="LSString" value="HasStatus(&apos;STRIKE_OF_THE_GIANTS_STORM&apos;,context.Source)"/>
                     <attribute id="Selectors" type="LSString" value="SelectAbilities(625c82c2-9b61-4a92-870e-f399190f910e,1,1,STR_WIS_CHA);"/>
                     <attribute id="UUID" type="guid" value="27b841d6-f006-46a6-bcee-3f1dca5f3fdc"/>
+                </node>
+                <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="SpearExpert"/>
+                    <attribute id="PassivesAdded" type="LSString" value="SpearExpert"/>
+                    <attribute id="Requirements" type="LSString" value="FeatRequirementAbilityGreaterEqualSD(13)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectAbilities(6d654412-8e96-42c9-ada0-6a1d251c4a30,1,1,STR_DEX)"/>
+                    <attribute id="UUID" type="guid" value="da74c2b8-033c-425a-871e-8857ee5eb199"/>
                 </node>
                 <node id="Feat">
                     <attribute id="Name" type="FixedString" value="SpellfireAdept"/>

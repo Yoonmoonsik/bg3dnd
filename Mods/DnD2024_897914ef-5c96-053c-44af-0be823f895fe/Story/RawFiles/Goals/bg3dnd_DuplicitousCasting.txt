@@ -274,6 +274,13 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_WORDOFRADIANCE", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Shout_AccelerateDecelerate", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_ACCELERATEDECELERATE", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Target_Bane", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BANE", 6.0);
@@ -354,6 +361,13 @@ AND
 IsSpellActive(_Cleric, "Target_Sanctuary", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_SANCTUARY", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
+IsSpellActive(_Cleric, "Target_ShadowWordPain", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_SHADOWWORDPAIN", 6.0);
 
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
@@ -505,9 +519,23 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BESTOWCURSE", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Target_BolsterFromDeath", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_BOLSTERFROMDEATH", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Target_Daylight_Container", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_DAYLIGHT_CONTAINER", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
+IsSpellActive(_Cleric, "Target_DispelMagic_YMS", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_DISPELMAGIC_YMS", 6.0);
 
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
@@ -543,6 +571,13 @@ AND
 IsSpellActive(_Cleric, "Zone_LaeralsSilverLance", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_LAERALSSILVERLANCE", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
+IsSpellActive(_Cleric, "Shout_PrayerOfMending", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_PRAYEROFMENDING", 6.0);
 
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
@@ -624,6 +659,20 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_GUARDIANOFFAITH", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Shout_HolyNova", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_HOLYNOVA", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
+IsSpellActive(_Cleric, "Target_PsychicHorror", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_PSYCHICHORROR", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Shout_CircleOfPower", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_CIRCLEOFPOWER", 6.0);
@@ -697,6 +746,13 @@ AND
 IsSpellActive(_Cleric, "Target_SummonCelestial", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_SUMMONCELESTIAL", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
+IsSpellActive(_Cleric, "Target_VoidEruption", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_VOIDERUPTION", 6.0);
 
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)

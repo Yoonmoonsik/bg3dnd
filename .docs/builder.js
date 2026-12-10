@@ -19,7 +19,7 @@ const T = {
     expertise: "Expertise", ability: "Ability bonus", passive: "Choose",
     feat_choice: "Feat options", feat_skills: "Feat skill proficiency", feat_expertise: "Feat expertise",
     summary: "Summary", hp: "Hit Points", total: "Total level", saves: "Saving Throw Proficiencies", skills: "Skills",
-    prof: "Equipment Proficiencies", traits: "Features", slots: "Spell Slots", pact: "Warlock Spell Slots", resources: "Resources",
+    prof: "Equipment Proficiencies", traits: "Features", slots: "Spell Slots", pact: "Warlock Spell Slots", resources: "Resources", table: n => `${n} table`,
     choices: "Choices", feats: "Feats", none: "—", caster_level: n => `caster level ${n}`,
     has_skill: "You already have this skill.", has_passive: "You already have this.", has_spell: "You already know this spell.", not_prof: "You can only take expertise in a skill you are proficient in.",
     level1_bonus: "Level 1 bonus", spell_lv: n => `Level ${n} Spells`, actions: "Actions", hp_bonus: n => `max HP boosts +${n}`, slot_lv: (l, n) => `Level ${l}: ${n}`, save_prof: "Saving Throw Proficiencies",
@@ -44,7 +44,7 @@ const T = {
     expertise: "전문화", ability: "능력치 보너스", passive: "선택",
     feat_choice: "재주 선택지", feat_skills: "재주 기술 숙련", feat_expertise: "재주 전문화",
     summary: "요약", hp: "생명력", total: "총 레벨", saves: "내성 굴림 숙련", skills: "기술",
-    prof: "장비 숙련", traits: "기능", slots: "주문 슬롯", pact: "워락 주문 슬롯", resources: "자원",
+    prof: "장비 숙련", traits: "기능", slots: "주문 슬롯", pact: "워락 주문 슬롯", resources: "자원", table: n => `${n} 표`,
     choices: "선택", feats: "재주", none: "—", caster_level: n => `시전자 레벨 ${n}`,
     has_skill: "이미 가지고 있는 기술입니다.", has_passive: "이미 가지고 있습니다.", has_spell: "이미 알고 있는 주문입니다.", not_prof: "숙련되지 않은 기술은 선택할 수 없습니다.",
     level1_bonus: "1레벨 보너스", spell_lv: n => `${n}레벨 주문`, actions: "행동", hp_bonus: n => `최대 생명력 증가 +${n}`, slot_lv: (l, n) => `${l}레벨 ${n}개`, save_prof: "내성 굴림 숙련",
@@ -359,6 +359,9 @@ function nodeBlock(src, node, r, e) {
   const parts = [];
   const got = [...node.traits.map(x => [L(x.name), L(x.desc)]), ...node.spells.map(id => [spellName(id), spellDesc(id)])];
   if (got.length) parts.push(`<p class="mini">${esc(t("granted"))}: ${tipSpans(got)}</p>`);
+  // A trait's roll table (Spirits from Beyond): numbered entries, each effect in a hover tooltip.
+  node.traits.filter(x => x.table).forEach(x =>
+    parts.push(`<p class="mini">${esc(t("table")(L(x.name)))}: ${tipSpans(x.table.map(e => [`${e.n} ${L(e.name)}`, L(e.desc)]))}</p>`));
   // Action resources this level adds (Superiority Die +1 …); spell slots are in the summary.
   const res = new Map();
   node.resources.filter(x => !/SpellSlot$/.test(x.id) && resCond(x.if, r.tl.length, r.scores))

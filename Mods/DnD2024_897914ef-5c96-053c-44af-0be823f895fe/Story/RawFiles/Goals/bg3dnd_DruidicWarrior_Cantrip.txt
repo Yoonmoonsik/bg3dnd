@@ -365,6 +365,31 @@ THEN
 ApplyStatus(_Player, "DRUIDICWARRIOR_CANTRIP", 6.0, 1, _Player);
 OpenMessageBox(_Player, _Msg);
 ApplyStatus(_Player, "MAGICINITIATE_THUNDERCLAP", -1.0, 1, _Player);
+
+IF
+StartedPreviewingSpell((CHARACTER)_Player,"Projectile_Wrath",_, _)
+AND
+HasActiveStatus(_Player, "DRUIDICWARRIOR_CANTRIP_START", 1)
+AND
+NOT HasActiveStatus(_Player, "MAGICINITIATE_CLERIC_CANTRIP_START", 1)
+AND
+NOT HasActiveStatus(_Player, "MAGICINITIATE_DRUID_CANTRIP_START", 1)
+AND
+NOT HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+NOT HasActiveStatus(_Player, "LFO_MAGICINITIATE_CLERIC_CANTRIP_START", 1)
+AND
+NOT HasActiveStatus(_Player, "LFO_MAGICINITIATE_DRUID_CANTRIP_START", 1)
+AND
+NOT HasActiveStatus(_Player, "LFO_MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+NOT HasActiveStatus(_Player, "MAGICINITIATE_WRATH", 1)
+AND
+ResolveTranslatedString("h9d44a203g4f24g48e6gaee6g05715d7fa8e7", _Msg)
+THEN
+ApplyStatus(_Player, "DRUIDICWARRIOR_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, _Msg);
+ApplyStatus(_Player, "MAGICINITIATE_WRATH", -1.0, 1, _Player);
 EXITSECTION
 
 ENDEXITSECTION

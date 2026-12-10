@@ -25,6 +25,26 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="192c9c48-1c2c-4209-a8c6-6a1ea208352a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Dodge_BonusAction" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8940d1db-6644-425e-9f8d-8810cf5ed840" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb986dfa5g027fg4e29g9d2dg7457d6eb7f86" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_UncannyDodge" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="af5cd935-2a7d-40e3-a51b-fb28651bc02b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Dodge_BonusAction_NimblePhysique" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="192c9c48-1c2c-4209-a8c6-6a1ea208352a" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7b35babeg3bedg4da1ga1cage683cb7e812a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h236831fcga18fg44d1g8cd5g67e897192f77" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not Immobilized() and not WearingArmor(context.Source) and not HasShieldEquipped(context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="7650d474-9c29-4266-81e9-c4037701bbb7" />
         <field name="Name" type="NameTableFieldDefinition" value="Disengage_BonusAction_Temp" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="701b4f79-15bf-4da8-a70b-bfe613bee61f" />
@@ -486,11 +506,9 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="a46558b8-6576-4011-916e-73eb7a6ccb15" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Ally() and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and not HasStatus('PRAYER_OF_HEALING')" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -499,11 +517,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ae77d92b-072a-4ad2-a9b0-e7c00f5029ff" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -512,11 +527,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="78f73cf9-7a86-4f12-8197-4cde5e75e16e" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -525,11 +537,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="434dcd1e-bc22-4700-93f7-885da99dbbbe" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -538,11 +547,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="PrayerOfHealing_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="72512661-621e-41a3-9218-f88f4a6ff719" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier);ShortRest();" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="CanShortRest('NotEnoughResources')" />
-        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnTurn;OnCombatEnded" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1316,6 +1322,72 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(2d4)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="19615bef-cafd-4e9b-9c79-54c5733b7584" />
+        <field name="Name" type="NameTableFieldDefinition" value="PrayerOfMending" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PRAYER_OF_MENDING,100,10)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_PrayerOfMending" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5f802d0eg990bg423bg8f79g816c656e8e63" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb54c1ae5g0a0cg4d49ga780g1ef3a70e672b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);RegainHitPoints(1d8);5" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(PRAYER_OF_MENDING,100,10)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="c060f66a-2917-4bcf-afc9-a5b785370c83" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Healing_PrayerOfHealing_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Healing_PrayerOfHealing_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="414bbf02-2918-4f01-83fb-1ddc7a588d88,,;,,;7abe77ed-9c77-4eac-872c-5b8caed070b6,,;cb171bda-f065-4520-b470-e447f678ba1f,,;0c5dcc83-fa78-41da-b6a5-440b5ea30936,,;,,;bea988a0-2ec5-40d8-a67e-ffbd7454bc53,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="1406899b-9de3-426b-9251-9e7d3bfacedf" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="df9ffd5a-deb8-4a27-8e37-e7f688579fd4" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="3c7b783e-d2ee-4125-9f94-0d48d44fe3e8" />
+        <field name="VocalComponentSound" type="StringTableFieldDefinition" value="Vocal_Component_Prayer" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4c7129a1-571d-43b1-b8af-c74b4a3fc4ad" />
+        <field name="Name" type="NameTableFieldDefinition" value="PrayerOfMending_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="19615bef-cafd-4e9b-9c79-54c5733b7584" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PRAYER_OF_MENDING_4,100,10)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);RegainHitPoints(1d8);6" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(PRAYER_OF_MENDING_4,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_PrayerOfMending" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c7de5f9c-82b1-470c-a3fa-1de8efad1601" />
+        <field name="Name" type="NameTableFieldDefinition" value="PrayerOfMending_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="19615bef-cafd-4e9b-9c79-54c5733b7584" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PRAYER_OF_MENDING_5,100,10)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);RegainHitPoints(1d8);7" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(PRAYER_OF_MENDING_5,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_PrayerOfMending" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="614c4952-4ed2-45bb-9ec6-a5449ce1c3d4" />
+        <field name="Name" type="NameTableFieldDefinition" value="PrayerOfMending_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="19615bef-cafd-4e9b-9c79-54c5733b7584" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PRAYER_OF_MENDING_6,100,10)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);RegainHitPoints(1d8);8" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(PRAYER_OF_MENDING_6,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_PrayerOfMending" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="832c44cf-0f3d-4900-b35f-2b8537a41359" />
@@ -1418,6 +1490,110 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_AlustrielsMooncloak" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c88a6b25-870d-428c-bca2-40e887b1dae4" />
+        <field name="Name" type="NameTableFieldDefinition" value="__ABJURATION SLEVEL 6__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fb717cb3-5081-4034-8f6a-52b932cc69ab" />
+        <field name="Name" type="NameTableFieldDefinition" value="Tranquility" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="6" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="18" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(TRANQUILITY_AURA,100,10)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Tranquility" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he3ad8972g6f38g4d7eg9d4ag6f5bea6cc29f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h55b71f64gf7a1g48beg8722ge60a81e0937c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);RegainHitPoints(2d8)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(TRANQUILITY_AURA,100,10)" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Healing_ActivateAuraOfVitality_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Paladin_AuraOfVitality_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="03496c4a-49e0-4132-b585-3e5ecd1ad8e5,,;,,;5e7e63e1-0e69-46e7-ade7-fe3dadcc9184,,;e9ad50df-e7f1-43a0-b782-4c08f92b0f5a,,;a9682ef9-5d9e-4ac0-8144-2c7fe6eb868c,,;,,;32fb4d91-7fde-4b05-9144-ea87b9a4284a,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="747ac7e5-c52e-4e5a-be78-1f9de85b55ea" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="8265c6d6-662a-40fe-888b-024af0e2b1b9" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="58669880-cf80-4035-a110-6ed220f5fd7f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Tranquility_Heal" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="18" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Ally() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Tranquility" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5e2e8b64g8f6dg45baga7bega6cce12391ed" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9219577egd149g4b60ga497g5997263167e0" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);RegainHitPoints(2d8)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier)" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Healing_MassHealingWord_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Healing_MassHealingWord_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="414bbf02-2918-4f01-83fb-1ddc7a588d88,,;,,;7abe77ed-9c77-4eac-872c-5b8caed070b6,,;cb171bda-f065-4520-b470-e447f678ba1f,,;0c5dcc83-fa78-41da-b6a5-440b5ea30936,,;,,;bea988a0-2ec5-40d8-a67e-ffbd7454bc53,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="88532675-7be6-4a54-b750-90e6a8f2c012" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="47f3994a-396b-40ac-a063-aa9ed71dc523" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="3c7b783e-d2ee-4125-9f94-0d48d44fe3e8" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ce3594b9-a86d-4c97-a0ee-0d0fcc6d3820" />
+        <field name="Name" type="NameTableFieldDefinition" value="Backlash" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Backlash" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcbb48c92g777bg43e1g9427gcacacc5b81f7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf6db580dg7b13g4775gba9fg16d18816249a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="4d6;Distance(18);DealDamage(4d6,Force)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d6,Force)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="873bef8c-5839-44e6-bfc8-dcbb0dee1d87" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="9122eb08-93f1-4010-a275-f5ae3ec7c76e,,;,,;2860e825-ec12-4008-8471-d797fc00abc4,,;b6540e92-9e06-4695-9d8e-552d5eac45c2,,;5301d674-b7da-47b6-b4cf-2802ba33a9e9,,;,,;86b3cf93-21fb-4a3d-bed9-97d0a567d084,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_Backlash" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="92443d20-f38b-4fb4-be82-4042beec4ddc" />
+        <field name="Name" type="NameTableFieldDefinition" value="Backlash_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ce3594b9-a86d-4c97-a0ee-0d0fcc6d3820" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="5d6;Distance(18);DealDamage(5d6,Force)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Force)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Backlash" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_Backlash_5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f0faf4a5-5f15-4afa-94be-526d414417fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Backlash_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="92443d20-f38b-4fb4-be82-4042beec4ddc" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="6d6;Distance(18);DealDamage(6d6,Force)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Force)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_Backlash_6" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -2196,6 +2372,77 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b3efe206-c1a9-46dd-97aa-bfffe72b037a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Consecration" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="2" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CONSECRATION_AURA,100,10)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Consecration" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h67ab0bc9ge3b0g4834ga9a2gc35cfe241bd3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcae1a8a6g3064g423egbdf8g750e8a3ec899" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(1d8,Radiant)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONSECRATION_AURA,100,10)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Radiant_Gen_L1to3" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Radiant_Gen_L1to3_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Radiant_SpiritGuardian_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Radiant_SpiritGuardian_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="03496c4a-49e0-4132-b585-3e5ecd1ad8e5,,;,,;5e7e63e1-0e69-46e7-ade7-fe3dadcc9184,5e7e63e1-0e69-46e7-ade7-fe3dadcc9184,5e7e63e1-0e69-46e7-ade7-fe3dadcc9184;e9ad50df-e7f1-43a0-b782-4c08f92b0f5a,,;a9682ef9-5d9e-4ac0-8144-2c7fe6eb868c,,;,,;32fb4d91-7fde-4b05-9144-ea87b9a4284a,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell;IsConcentration;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Radiant" enumeration_type_name="Damage Type" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="58e2a610-eed0-40f9-ae24-75fbf9377241" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="3a86e372-52f6-4f01-a9bb-97d9eba9e222" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d6ea7c7c-5de2-48a6-bb57-ebfc5bf571ee" />
+        <field name="Name" type="NameTableFieldDefinition" value="Consecration_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b3efe206-c1a9-46dd-97aa-bfffe72b037a" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Consecration" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ad974943-6ae0-4576-b718-8e7bf74439aa" />
+        <field name="Name" type="NameTableFieldDefinition" value="Consecration_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b3efe206-c1a9-46dd-97aa-bfffe72b037a" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Consecration" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a3153968-7c6e-4edd-bad6-22d40943c863" />
+        <field name="Name" type="NameTableFieldDefinition" value="Consecration_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b3efe206-c1a9-46dd-97aa-bfffe72b037a" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Consecration" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ebc584b5-4781-4193-9324-0debaebae35f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Consecration_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b3efe206-c1a9-46dd-97aa-bfffe72b037a" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Consecration" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a1e7fb48-4a49-41de-ba17-b0ef5ac27dfe" />
         <field name="Name" type="NameTableFieldDefinition" value="FlameBlade" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="e25f75dd-ff6f-4233-98a4-398f539c1066" />
@@ -2321,6 +2568,139 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CACOPHONIC_SHIELD_AURA_6,100,100);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="97fcc4af-32ad-4f81-ab23-859b9dcc4ef5" />
+        <field name="Name" type="NameTableFieldDefinition" value="RemorselessWinter" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(REMORSELESS_WINTER,100,1);" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d6,Cold,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((6d6)/2,Cold,Magical);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and Enemy() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RemorselessWinter" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hefb6a76agffa0g4febg99c5gc351840bc561" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h892140a9g4480g4773gadd9g5f9416d8b256" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(6d6,Cold);Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Cold)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(REMORSELESS_WINTER,100,1)" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" value="961753f4-c345-4bc4-b408-1d5b87a5ab0c" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="7e69275a-c2f7-4665-90d0-dfa5ac65e1de" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Ice_ConeOfCold_L4to5" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Ice_ConeOfCold_L4to5" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="83fb0115-57dd-4cce-ac40-87182b2865e2,,;,,;62e74220-ba87-4fe7-aa99-9d12cab9d654,,;b1f3f86a-a1fc-43f6-8a2b-0110a9f99ead,,;42014429-21fb-412d-bba6-0f8216f5e502,,;,,;43fa5e31-ad7e-47a9-9ca2-f6d40ba8e1cf,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="f4aab3ad-a4ad-48e1-9052-3808e2b65981" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="842f3fd6-e2a8-4cf9-86c3-03217df99c07" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="7d30207d-4c3f-4f01-8e50-aaff803e1992" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Cold" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5ccecdf2-8925-4cfb-b665-19b2aa5a6186" />
+        <field name="Name" type="NameTableFieldDefinition" value="RemorselessWinter_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97fcc4af-32ad-4f81-ab23-859b9dcc4ef5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(7d6,Cold,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((7d6)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(7d6,Cold);Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(7d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_RemorselessWinter" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3839c87e-85ab-4dc9-97ff-45af54bc4447" />
+        <field name="Name" type="NameTableFieldDefinition" value="RemorselessWinter_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97fcc4af-32ad-4f81-ab23-859b9dcc4ef5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(8d6,Cold,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((8d6)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(8d6,Cold);Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(8d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_RemorselessWinter" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="53f4f46e-02f1-431c-aae8-13d7ec902f3a" />
+        <field name="Name" type="NameTableFieldDefinition" value="RemorselessWinter_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97fcc4af-32ad-4f81-ab23-859b9dcc4ef5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(9d6,Cold,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((9d6)/2,Cold,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(9d6,Cold);Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(9d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_RemorselessWinter" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="39ed0ca9-356d-47f8-bffb-176d3328105b" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_GuidedPrayer" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h380cf07bgab2fg44dcg9321g0803b2f2acf4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h71851c5fg27a5g4037g9ad7gad7c4011458a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(8d4)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d4+SpellCastingAbilityModifier)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(GUIDED_PRAYER,100,1)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:3;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="9122eb08-93f1-4010-a275-f5ae3ec7c76e,,;,,;2860e825-ec12-4008-8471-d797fc00abc4,,;b6540e92-9e06-4695-9d8e-552d5eac45c2,,;5301d674-b7da-47b6-b4cf-2802ba33a9e9,,;,,;86b3cf93-21fb-4a3d-bed9-97d0a567d084,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7e9c0420-78b6-4f7e-bf50-fb37204221d0" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="39ed0ca9-356d-47f8-bffb-176d3328105b" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_GuidedPrayer" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer_4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a2d08a83-0f8d-442c-b31f-661c5021e780" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="39ed0ca9-356d-47f8-bffb-176d3328105b" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_GuidedPrayer" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer_5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d5dcd334-d7d8-4432-bfbc-39578cb9cdac" />
+        <field name="Name" type="NameTableFieldDefinition" value="GuidedPrayer_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="39ed0ca9-356d-47f8-bffb-176d3328105b" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_GuidedPrayer" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer_6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c88dd98a-b18a-4359-ba86-0458f32a2c85" />
@@ -2388,6 +2768,70 @@
         <field name="Name" type="NameTableFieldDefinition" value="FountOfMoonlight_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="e65b22b0-c78f-45fe-9e8e-88a9c0789966" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9cf939b7-d71f-4cea-a7be-f478e876a589" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not Enemy() and not Dead()):RegainHitPoints(3d6);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead()" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage(5d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage((5d6)/2,Radiant,Magical);" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_HolyNova" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h677bea54g1eb2g4595gb2f7g1ee92de5409a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6e42fbafg886eg49fcg9750g732770c37939" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d6,Radiant);RegainHitPoints(3d6);Distance(9)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Radiant);RegainHitPoints(3d6);" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" value="f762efbb-f8f1-493e-b248-2de1567b4bd2" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="696ca795-b290-4158-baef-7e30f9653ad9" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_RadianceOfTheDawn" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Action_Impact_RadianceOfTheDawn" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="2f0d97b9-4a1f-4bf3-a3c2-32efb563d601,,;,,;70ddfd63-fc3f-45f4-b067-75389b85d540,,;90face3a-6607-4b3d-87e6-c6090b069160,,;57e449b3-b712-4508-afcf-f2e91dc473f6,,;,,;84f3727f-aabc-4e34-bf31-c6cd0160bec9,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Radiant" enumeration_type_name="Damage Type" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="33d4ba61-8c76-4138-ac49-c33d279fb9c9" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="11b177e1-ccd8-495d-ad9a-5547a138f540" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="78ab57f2-edce-4697-8be4-7bf7c2e76f92" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="487be209-1ab5-4ebb-b1c6-e7b6afaf4b7c" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9cf939b7-d71f-4cea-a7be-f478e876a589" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not Enemy() and not Dead()):RegainHitPoints(4d6);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage(6d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage((6d6)/2,Radiant,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant);RegainHitPoints(4d6);Distance(9)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant);RegainHitPoints(4d6);" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_HolyNova" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8ebbef24-0175-4c3c-92df-e0645fcc8754" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="487be209-1ab5-4ebb-b1c6-e7b6afaf4b7c" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not Enemy() and not Dead()):RegainHitPoints(5d6);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage(7d6,Radiant,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="IF(Enemy() and not Dead()):DealDamage((7d6)/2,Radiant,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(7d6,Radiant);RegainHitPoints(5d6);Distance(9)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(7d6,Radiant);RegainHitPoints(5d6);" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
@@ -4590,6 +5034,15 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="293ca711-d8b3-48b5-b61a-2af499127340" />
+        <field name="Name" type="NameTableFieldDefinition" value="MirrorImage" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="50e9a6d6-857a-4f18-a1bb-7f29e83e1cbf" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8f83803dg8bccg464fg847dgd190158e06c9" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h30f32badgc2c9g4a42ga033gf98d67e96ecd" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="2c98a39c-a044-41c5-adf6-22d816ba7b18" />
         <field name="Name" type="NameTableFieldDefinition" value="ShadowBlade_Class" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="73051268-f0b9-4cb4-bac0-f7aed9958e24" />
@@ -5200,6 +5653,98 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_SHROUD_COLD_5,100,10);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="708c49b6-1d29-4ce6-8685-b3e92c3c8562" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="1" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Necromancy" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_1,100,10);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_VampiricBlood" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hed7efe9dgbacfg487dg91c6g8d92149ca6fa" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfed9e192g25bbg429bga252g1fe15983b218" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(1d6)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_1,100,10)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="d26ba28d-3878-4265-997f-7250f51ad8e3" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Healing_FalseLife_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Healing_FalseLife_L1to3" />
+        <field name="VocalComponentSound" type="StringTableFieldDefinition" value="Vocal_Component_BoostMaxHP" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="414bbf02-2918-4f01-83fb-1ddc7a588d88,,;,,;4156d364-d2c0-4a01-908c-3552f78f434d,,;6f0a29b6-0ae8-4ebf-a1e4-8069c4a6ad16,,;0c5dcc83-fa78-41da-b6a5-440b5ea30936,,;,,;bea988a0-2ec5-40d8-a67e-ffbd7454bc53,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="1162f3ba-ed65-4cd0-9e1f-5882414c0097" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="fb2cd1f1-3fb7-4efc-87cc-61f08868f567" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cb3c44f3-68a8-4ef7-8db4-4bad97f8570d" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="708c49b6-1d29-4ce6-8685-b3e92c3c8562" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_2,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(2d6)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_2,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_VampiricBlood" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5221c218-3bbb-41e2-b21f-5894ef38efd8" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="708c49b6-1d29-4ce6-8685-b3e92c3c8562" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_3,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(3d6)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_3,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_VampiricBlood" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0dc93a50-369f-4b43-8460-332cef470fd2" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="708c49b6-1d29-4ce6-8685-b3e92c3c8562" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_4,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(4d6)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_4,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_VampiricBlood" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="226f9970-9c02-42b3-8bdd-b572f11ecc7b" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="708c49b6-1d29-4ce6-8685-b3e92c3c8562" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_5,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(5d6)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_5,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_VampiricBlood" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e5a2d8fc-799c-4fa9-b26d-8837f3966e81" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="708c49b6-1d29-4ce6-8685-b3e92c3c8562" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_6,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(6d6)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(VAMPIRIC_BLOOD_6,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_VampiricBlood" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="725b3161-6bf5-48be-9173-8ba985a26c8c" />
@@ -5412,6 +5957,82 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="8ed8fd4c-0192-4052-9ee2-b618a8bdfde6" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="18" />
         <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7a5d806e-53d9-4de0-988f-d915ece2568a" />
+        <field name="Name" type="NameTableFieldDefinition" value="AccelerateDecelerate" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="1" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Transmutation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AccelerateDecelerate" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc14da53ag392cg41c3gb788gec2c8388268a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6fb442d6g453fg41b8gac71g7443589e068e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="2d6;Distance(18)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:1;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="9122eb08-93f1-4010-a275-f5ae3ec7c76e,,;,,;2860e825-ec12-4008-8471-d797fc00abc4,,;b6540e92-9e06-4695-9d8e-552d5eac45c2,,;5301d674-b7da-47b6-b4cf-2802ba33a9e9,,;,,;86b3cf93-21fb-4a3d-bed9-97d0a567d084,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_AccelerateDecelerate" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="97bc01ff-7bce-400d-b12c-e3483da7c3aa" />
+        <field name="Name" type="NameTableFieldDefinition" value="AccelerateDecelerate_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7a5d806e-53d9-4de0-988f-d915ece2568a" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="3d6;Distance(18)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:2;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_AccelerateDecelerate" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_AccelerateDecelerate_2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="636acca6-bd5e-44b6-9e6e-0626156e11c7" />
+        <field name="Name" type="NameTableFieldDefinition" value="AccelerateDecelerate_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97bc01ff-7bce-400d-b12c-e3483da7c3aa" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="4d6;Distance(18)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:3;" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_AccelerateDecelerate_3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="35077874-ed6c-4c24-afdd-94ea97c38a5c" />
+        <field name="Name" type="NameTableFieldDefinition" value="AccelerateDecelerate_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97bc01ff-7bce-400d-b12c-e3483da7c3aa" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="5d6;Distance(18)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_AccelerateDecelerate_4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8ab1215e-3960-4642-87f0-6b499b562465" />
+        <field name="Name" type="NameTableFieldDefinition" value="AccelerateDecelerate_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97bc01ff-7bce-400d-b12c-e3483da7c3aa" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="6d6;Distance(18)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_AccelerateDecelerate_5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1204ccbc-3ca0-4f3e-ae2a-3c9a9c7d0b44" />
+        <field name="Name" type="NameTableFieldDefinition" value="AccelerateDecelerate_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97bc01ff-7bce-400d-b12c-e3483da7c3aa" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="7d6;Distance(18)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_AccelerateDecelerate_6" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9391,6 +10012,28 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(DRACONIC_MAJESTY_FEAR,100,10);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="792eaaf1-6e42-4cc6-b9a1-080d4cb66b6f" />
+        <field name="Name" type="NameTableFieldDefinition" value="LuminousBarrier" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SELF,LUMINOUS_BARRIER_CAST,100,1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_6_LuminousBarrier" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf90d62fegf7dbg4688gbd7cgb78fb2911ab0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h004deb24g7540g41d0gb6cag7b3278b20446" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;ChannelDivinity:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="2f0d97b9-4a1f-4bf3-a3c2-32efb563d601,,;,,;8b0e8cb1-4eeb-4a99-b17a-39a97ea86964,,;1cc14005-07f1-4557-9205-188520a03671,,;57e449b3-b712-4508-afcf-f2e91dc473f6,,;,,;84f3727f-aabc-4e34-bf31-c6cd0160bec9,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_PreserveLife" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Action_Impact_PreserveLife" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="1406899b-9de3-426b-9251-9e7d3bfacedf" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="df9ffd5a-deb8-4a27-8e37-e7f688579fd4" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(LUMINOUS_BARRIER,100,-1)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF9ACD32" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="bae7b948-aeb3-41dd-8360-b568a2fe4127" />
@@ -10386,12 +11029,38 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="78a16131-93c6-4b9c-b1b2-021425a6dbbd" />
-        <field name="Name" type="NameTableFieldDefinition" value="Dreadful_Aspect" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e645e679-7658-4a1d-863a-db3bf432dbb8" />
+        <field name="Name" type="NameTableFieldDefinition" value="DreadfulAspect_PC" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="1217923a-b2c2-4676-839a-41c54ec18a19" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(DREADFUL_ASPECT,100,10);" />
-        <field name="UseCosts" type="StringTableFieldDefinition" value="ChannelOath:1;" />
-        <field name="RechargeValues" type="StringTableFieldDefinition" value="5-6" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(SELF,DIVINE_SMITE_CAST);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(DREADFULASPECT_PC,100,10);" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="HasStatus('DIVINE_SMITE_CAST')" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7805c9d6g40e8g4e90g9c82ga087e40ecc8e" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DREADFULASPECT_PC,100,10);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ChannelOath:1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a61474f0-e5be-494a-86f9-052c9505c8ce" />
+        <field name="Name" type="NameTableFieldDefinition" value="RunicPower_Blood" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('RUNIC_POWER_1')):RegainHitPoints(2d8);IF(HasStatus('RUNIC_POWER_2')):RegainHitPoints(3d8);IF(HasStatus('RUNIC_POWER_3')):RegainHitPoints(4d8);IF(HasStatus('RUNIC_POWER_4')):RegainHitPoints(5d8);IF(HasStatus('RUNIC_POWER_5')):RegainHitPoints(6d8);IF(HasStatus('RUNIC_POWER_6')):RegainHitPoints(7d8);RemoveStatus(SELF,RUNIC_POWER_1);RemoveStatus(SELF,RUNIC_POWER_2);RemoveStatus(SELF,RUNIC_POWER_3);RemoveStatus(SELF,RUNIC_POWER_4);RemoveStatus(SELF,RUNIC_POWER_5);RemoveStatus(SELF,RUNIC_POWER_6)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Blood" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hafb03fa9g42c6g486dgbc50g9b5b4fd7e5db" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h65a94945g6d3bg4344g92e9g377693186d2c" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_SecondWind" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Action_Impact_SecondWind" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ChannelOath:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="9122eb08-93f1-4010-a275-f5ae3ec7c76e,,;,,;9fb11cca-02d4-4d2f-955f-2826c0553b17,,;5103d398-d8de-4aa4-9633-db2e1b7f6254,,;5301d674-b7da-47b6-b4cf-2802ba33a9e9,,;,,;86b3cf93-21fb-4a3d-bed9-97d0a567d084,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="bd833cb2-2d28-4533-bfdf-67e4f77dd10f" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="bc392fbd-4ca6-4066-954b-169eb0b963e0" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10471,6 +11140,20 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="c218f05b-1e12-4298-beff-e4d33a5fa5a5" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="c12123a3-78d0-4d7d-a14f-54d84f61c5ea" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dd9f5960-c5fb-4d00-9286-5058451d93a1" />
+        <field name="Name" type="NameTableFieldDefinition" value="EmissaryOfPeace" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ad3cc122-fe98-4079-83b9-ca0ba2bdf1ed" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(EMISSARY_OF_PEACE,100,100);" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Persuasion" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1b2b139bg496dg40d2g99a9gbe6bb27dd321" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbad50b98g5976g46a6gb4b1gdd16cf6f6df0" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(EMISSARY_OF_PEACE,100,100);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;ChannelOath:1;" />
       </fields>
     </stat_object>
     <stat_object color="#FF006400" is_substat="false">
@@ -10807,6 +11490,289 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a55dbd30-0809-41e2-845c-a7273059899f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a402cd81-dedd-4188-b774-d09ae71d9ea0" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead_Acrobatics;Shout_Phantom_WhispersOfTheDead_AnimalHandling;Shout_Phantom_WhispersOfTheDead_Arcana;Shout_Phantom_WhispersOfTheDead_Athletics;Shout_Phantom_WhispersOfTheDead_Deception;Shout_Phantom_WhispersOfTheDead_History;Shout_Phantom_WhispersOfTheDead_Insight;Shout_Phantom_WhispersOfTheDead_Intimidation;Shout_Phantom_WhispersOfTheDead_Investigation;Shout_Phantom_WhispersOfTheDead_Medicine;Shout_Phantom_WhispersOfTheDead_Nature;Shout_Phantom_WhispersOfTheDead_Perception;Shout_Phantom_WhispersOfTheDead_Performance;Shout_Phantom_WhispersOfTheDead_Persuasion;Shout_Phantom_WhispersOfTheDead_Religion;Shout_Phantom_WhispersOfTheDead_SleightOfHand;Shout_Phantom_WhispersOfTheDead_Stealth;Shout_Phantom_WhispersOfTheDead_Survival;" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8185e298gf80ag4003gab4egcbd35a271233" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Skilled" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="315a436e-b003-4f73-a5ac-f042a9fecea3" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Acrobatics" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2bf378c3-a02c-4d4e-8c1c-c702fecef76d" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h50a6dc6cgd259g4489g80aagd466736f6a25" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Acrobatics" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_ACROBATICS,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Acrobatics,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a970d094-bda8-4e22-b1cb-767a0c6a75a0" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_AnimalHandling" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="be72add6-5896-425d-8e44-40406e14e980" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hba6f99b3g5733g47dagb4cfg4a92c19891ab" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="AnimalHandling" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_ANIMALHANDLING,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Animalhandling,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6e534205-723a-43c5-a890-86ba7613885f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Arcana" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c189c758-95b3-4f61-9043-cee5a46e2cd4" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbbc804edg8fe9g4ab4gaefeg827b51b584f5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Arcana" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_ARCANA,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Arcana,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="88d44965-09f7-4b17-a777-76122f810eeb" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Athletics" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="99f0e9e9-9365-4c89-87b4-11819f1e8ded" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h914590cag3638g4e7dg8dafg0b0a53555366" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Athletics" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_ATHLETICS,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Athletics,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8294cd4c-99b7-44a6-a952-aa076c171a93" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Deception" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="063b9f93-cf08-40df-939b-4d49c93d6ef7" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbcf2f45cg9d60g46e0g936cg3d4515392188" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Deception" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_DECEPTION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Deception,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8ebfff9d-8250-4d05-97a6-e3bb9def0b97" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_History" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ff661e43-00ea-486b-9d52-a2c8b64ba39a" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb580c1edgdca5g4361ga036gd153da558e48" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="History" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_HISTORY,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.History,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="09000ddf-b4e2-4f36-b439-4c36688541df" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Insight" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c47a851f-9346-4026-907f-a28c3c5983ba" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1a75cafagf817g4b30gab44ge365aecb2e53" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Insight" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_INSIGHT,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Insight,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9f1bae41-972e-448a-84f6-05894530ace3" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Intimidation" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c004ef1e-08a7-40d9-b78e-e165e449e252" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc2f6fd23g54cfg429dg91ffgb64d332c8366" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Intimidation" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_INTIMIDATION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Intimidation,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="06c14247-21cf-49b2-9886-e0d624b3d740" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Investigation" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e86c1349-22ef-461b-a04f-2cf6612c2c29" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4e3c8ca1gfa0dg4a93gacd4g3fc6cf99cc4c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Investigation" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_INVESTIGATION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Investigation,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ffab7a5a-cc9d-430f-beec-fdda2c64a5fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Medicine" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dc2a84ae-2c26-46cb-ac4d-20e9f12e3ce7" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf59e826dgca92g49acg8b30g1600b277245f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Medicine" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_MEDICINE,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Medicine,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ad5fbf9f-c6f2-49df-b568-9b31d5803e90" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Nature" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8a6a45ee-99d7-426b-ab44-64887c5433fd" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hace4d97eg8007g44cag9133g44833b1b2827" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Nature" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_NATURE,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Nature,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="149c462a-8a85-4b4f-bfad-b5700399dd00" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Perception" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ad6ab24f-0838-4d54-a7c8-f20f426ea0ee" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5e910894gf972g4eecga313g71479e3e06a9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Perception" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_PERCEPTION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Perception,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c1c1b3d7-74db-41a7-bec0-204d0e0dad96" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Performance" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f6a11452-9d4f-49fc-8ea9-599fd3e17b1b" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hae2eb22bg6d68g46f2g9535gcf7c1418b9ee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Performance" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_PERFORMANCE,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Performance,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7c35f65c-e14b-4a3e-a57b-8923c6d9d760" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Persuasion" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d3a5b5d6-4033-4426-90ec-457a9482bf18" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h320f4d4ag4d8bg4afeg9606g3ba58dc82047" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Persuasion" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_PERSUASION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Persuasion,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="708e1e24-20e6-43e5-944f-3bd791e6ec5c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Religion" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8b5aa04-ec16-47d6-97bb-07f8002e9256" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hac2cec57g833ag4275g9b3eg1e96a73b5be4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Religion" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_RELIGION,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Religion,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="207b30c9-c6f6-4c7d-9496-bd3143a06353" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_SleightOfHand" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c225c0a5-c719-42a1-b2f3-e9b54e5f1258" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h65a05adcg3b87g472eg90d4gc84f41733eb7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="SleightOfHand" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_SLEIGHTOFHAND,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.SleightOfHand,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ba88de00-25b5-4b29-81c1-43ce9585c19c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Stealth" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="efb540ad-66d7-4812-acc1-c6efa64a2877" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h17e42e50gb6a0g4054g8227gc4370a372457" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Stealth" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_STEALTH,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Stealth,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a9a45994-6fef-46c9-8db9-c479d292d85b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_WhispersOfTheDead_Survival" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="31c6f967-525c-44fe-97c6-c1d8feb99493" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_Phantom_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0aa7e2e6g3fcbg4737g8ab1ga47ee4d8340b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3e8b721eg7b72g4587gaa07g05674acda040" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Survival" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PHANTOM_WHISPERS_SURVIVAL,100,-1)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Survival,context.Source)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF483D8B" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="42d1dbf6-e8c9-46ed-853d-3a4f9dc11a59" />
@@ -10852,6 +11818,22 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Stealth;Invisible" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2cb3f9ae-e317-4f80-8468-a2c620305dce" />
+        <field name="Name" type="NameTableFieldDefinition" value="JinxWeapon" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a7e7db4a-eed4-4599-8760-9c6e1a13d723" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3c5d45adg9006g4dd2g9dc2g9e1785f635f1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h29a452b0g2593g4fa6g89ceg70968713e45d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_CrossbowExpert_WoundingAim" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="IsWeaponOfProficiencyGroup('HandCrossbows', GetItemInEquipmentSlot(EquipmentSlot.RangedMainHand))" />
+        <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnEquip;OnUnequip" enumeration_type_name="StatusEvent" version="1" />
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Ranged" enumeration_type_name="SpellSheathing" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyEquipmentStatus(RangedMainHand,JINX_WEAPON,100,-1);" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(JINX_WEAPON,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10988,7 +11970,7 @@
         <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
         <field name="WeaponType" type="EnumerationListTableFieldDefinition" value="Melee" enumeration_type_name="WeaponFlags" version="1" />
         <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Aggressive" enumeration_type_name="SpellAnimationIntentType" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not Unarmed()" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="IsWeaponOfProficiencyGroup('Battleaxes|Daggers|Glaives|Greataxes|Greatswords|Halberds|Handaxes|Javelins|Longswords|Morningstars|Pikes|Rapiers|Scimitars|Shortswords|Sickles|Spears|Tridents|Warpicks', GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="747ac7e5-c52e-4e5a-be78-1f9de85b55ea" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="b6e820ae-027d-43ff-9a11-8b278ffb9e56" />
         <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Melee" enumeration_type_name="SpellSheathing" version="1" />
@@ -11716,7 +12698,7 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6588104f-fddd-4d9c-a5ed-b80d1497183f" />
         <field name="Name" type="NameTableFieldDefinition" value="ExperimentalElixir" />
-        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_EE_Healing;Shout_EE_Speed;Shout_EE_Heroism;Shout_EE_Flying;Shout_EE_Invisibility;Shout_EE_PeerlessFocus;Shout_EE_Vigilance;Shout_EE_Bloodlust;Shout_EE_HillGiantStrength;Shout_EE_Colossus;Shout_EE_FeatherFall;Shout_EE_GloriousVaulting;Shout_EE_Resource_1;Shout_EE_Resource_2;Shout_EE_Resource_3;Shout_EE_Resource_4;Shout_EE_Resource_5;Shout_EE_Resource_6;" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_EE_Healing;Shout_EE_Speed;Shout_EE_Heroism;Shout_EE_Flying;Shout_EE_Invisibility;Shout_EE_PeerlessFocus;Shout_EE_Vigilance;Shout_EE_Bloodlust;Shout_EE_HillGiantStrength;Shout_EE_Colossus;Shout_EE_FeatherFall;Shout_EE_GloriousVaulting;" />
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ExperimentalAlchemy" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8311da6cg85dcge0b9g13bage6ae62239bea" version="1" />
@@ -11871,9 +12853,21 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9f33c24c-b99d-4153-94eb-6d40602a3e4b" />
+        <field name="Name" type="NameTableFieldDefinition" value="ExperimentalElixir_SpellSlot" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6588104f-fddd-4d9c-a5ed-b80d1497183f" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_EE_Resource_1;Shout_EE_Resource_2;Shout_EE_Resource_3;Shout_EE_Resource_4;Shout_EE_Resource_5;Shout_EE_Resource_6;" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf5433434g6271ge302gedbbg79fd7c7dccbb" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha1067a6cgae19gc777g9b10ga4a25d7058be" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="SpellSlotsGroup:1:1:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="62be23fb-3bef-4a5e-b43c-3b1999e264de" />
         <field name="Name" type="NameTableFieldDefinition" value="EE_Resource_1" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9a00081a-e2db-435f-9721-a0805bc385af" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ExperimentalElixir_SpellSlot" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RestoreResource(SELF,ExperimentalElixir,1,0);" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ExperimentalAlchemy" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf5433434g6271ge302gedbbg79fd7c7dccbb" version="1" />
@@ -12327,7 +13321,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="497ba02f-a777-4240-9fd2-9f8194a31062" />
         <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Druid_Cantrip" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="1d3388f0-3d3d-4bdf-8bf5-fd9a6b22e86b" />
-        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_Frostbite;Target_Guidance;Projectile_PoisonSpray;Target_PrimalSavagery;Shout_ProduceFlame;Target_Resistance;Shout_Shillelagh;Target_SpareTheDying;Projectile_StarryWisp;Target_ThornWhip;Shout_Thunderclap;" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_Frostbite;Target_Guidance;Projectile_PoisonSpray;Target_PrimalSavagery;Shout_ProduceFlame;Target_Resistance;Shout_Shillelagh;Target_SpareTheDying;Projectile_StarryWisp;Target_ThornWhip;Shout_Thunderclap;Projectile_Wrath;" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3be2808fgdf36g2f49g651dgd7072fe1c369" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb18213feg1443g46dfg66c8g43152a53cf75" version="3" />
       </fields>
@@ -12347,7 +13341,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="e862e573-d3c0-4630-9349-5404644c76a7" />
         <field name="Name" type="NameTableFieldDefinition" value="PactOfTheTome_Cantrip" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="1d3388f0-3d3d-4bdf-8bf5-fd9a6b22e86b" />
-        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Projectile_AcidSplash;Shout_BladeWard;Projectile_BloodBolt;Target_BoomingBlade_ClassSpell;Target_BurstingSinew;Target_ChillTouch;Target_DancingLights;Projectile_EldritchBlast;Shout_FingerGuns;Projectile_FireBolt;Target_Friends;Target_FrightfulStart;Target_Frostbite;Target_GreenFlameBlade;Target_Guidance;Target_Hellfire;Target_HolyWord;Target_Light;Target_MageHand;Target_MindSliver;Target_MinorIllusion;Projectile_PoisonSpray;Shout_Prestidigitation_Dummy;Target_PrimalSavagery;Shout_ProduceFlame;Projectile_RayOfFrost;Target_Resistance;Target_SacredFlame;Shout_Shillelagh;Target_ShockingGrasp;Projectile_SorcerousBurst_Dummy;Target_SpareTheDying;Projectile_StarryWisp;Shout_SwordBurst;Shout_Thaumaturgy;Target_ThornWhip;Shout_Thunderclap;Target_TollTheDead;Target_TrueStrike_Dummy;Target_VengefulBlade;Target_ViciousMockery;Shout_WordOfRadiance;" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Projectile_AcidSplash;Shout_BladeWard;Projectile_BloodBolt;Target_BoomingBlade_ClassSpell;Target_BurstingSinew;Target_ChillTouch;Target_DancingLights;Projectile_EldritchBlast;Shout_FingerGuns;Projectile_FireBolt;Target_Friends;Target_FrightfulStart;Target_Frostbite;Target_GreenFlameBlade;Target_Guidance;Target_Hellfire;Target_HolyWord;Target_Light;Target_MageHand;Target_MindSliver;Target_MinorIllusion;Projectile_PoisonSpray;Shout_Prestidigitation_Dummy;Target_PrimalSavagery;Shout_ProduceFlame;Projectile_RayOfFrost;Target_Resistance;Target_SacredFlame;Shout_Shillelagh;Target_ShockingGrasp;Projectile_SorcerousBurst_Dummy;Target_SpareTheDying;Projectile_StarryWisp;Shout_SwordBurst;Shout_Thaumaturgy;Target_ThornWhip;Shout_Thunderclap;Target_TollTheDead;Target_TrueStrike_Dummy;Target_VengefulBlade;Target_ViciousMockery;Shout_WordOfRadiance;Projectile_Wrath;" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_PactOfTheTome" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdf8112dfgd5ddg43f2g923fg9c22837a9136" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7c130582g00ecg4530gb10cgc2b455501996" version="1" />
@@ -12406,10 +13400,26 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="80dd4c49-7448-4c17-a153-1ab9fd2bfdc8" />
+        <field name="Name" type="NameTableFieldDefinition" value="AccelerateDecelerate_Dummy" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7a5d806e-53d9-4de0-988f-d915ece2568a" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Radiant_Gen_L1to3" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Radiant_Gen_L1to3_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Buff_BladeWard_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Buff_BladeWard_L1to3" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="03496c4a-49e0-4132-b585-3e5ecd1ad8e5,,;,,;4156d364-d2c0-4a01-908c-3552f78f434d,,;6f0a29b6-0ae8-4ebf-a1e4-8069c4a6ad16,,;a9682ef9-5d9e-4ac0-8144-2c7fe6eb868c,,;,,;32fb4d91-7fde-4b05-9144-ea87b9a4284a,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="33302a46-4a12-41dd-8845-6b7314d50022" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="1a4b0423-005b-4577-b376-815a08809675" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a9079b4e-65e8-4b23-a7f7-c7907ef0ace6" />
         <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Cleric_Spell" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="1d3388f0-3d3d-4bdf-8bf5-fd9a6b22e86b" />
-        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_Bane;Target_Bless;Target_BloodbaneRune_Dummy;Target_BoilBlood_Dummy;Target_Command_Dummy;Target_CreateDestroyWater_Dummy;Target_CureWounds;Projectile_GuidingBolt;Target_HealingWord;Target_InflictWounds;Target_ProtectionFromEvilAndGood;Target_Sanctuary;Target_ShieldOfFaith;Projectile_Wardaway;" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_AccelerateDecelerate_Dummy;Target_Bane;Target_Bless;Target_BloodbaneRune_Dummy;Target_BoilBlood_Dummy;Target_Command_Dummy;Target_CreateDestroyWater_Dummy;Target_CureWounds;Projectile_GuidingBolt;Target_HealingWord;Target_InflictWounds;Target_ProtectionFromEvilAndGood;Target_Sanctuary;Target_ShadowWordPain;Target_ShieldOfFaith;Projectile_Wardaway;" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h948ef541g3485gbf64g5f3ag0b03af06a06a" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0452adf6gbffcga716g8490gdad124c18bb6" version="3" />
       </fields>
@@ -12419,7 +13429,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="8420244e-5360-4017-8b57-3dab91d3e07f" />
         <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Druid_Spell" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="497ba02f-a777-4240-9fd2-9f8194a31062" />
-        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_AbsorbElements_Dummy;Target_AnimalFriendship;Shout_BloodRush_Dummy;Target_BoilBlood_Dummy;Target_CharmPerson;Target_Consumption_Dummy;Target_CreateDestroyWater_Dummy;Target_CureWounds;Shout_EarthTremor;Target_Entangle;Target_FaerieFire;Target_FogCloud;Target_Goodberry;Target_HealingWord;Projectile_IceKnife;Target_Jump;Target_Longstrider;Target_ProtectionFromEvilAndGood;Target_ShroudBlood_Dummy;Shout_SpeakWithAnimals;Target_ThornArmor;Zone_Thunderwave;" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_AbsorbElements_Dummy;Target_AnimalFriendship;Shout_BloodRush_Dummy;Target_BoilBlood_Dummy;Target_CharmPerson;Target_Consumption_Dummy;Target_CreateDestroyWater_Dummy;Target_CureWounds;Shout_EarthTremor;Target_Entangle;Target_FaerieFire;Target_FogCloud;Target_Goodberry;Target_HealingWord;Projectile_IceKnife;Target_Jump;Target_Longstrider;Target_Moonfire;Target_ProtectionFromEvilAndGood;Target_ShroudBlood_Dummy;Shout_SpeakWithAnimals;Target_ThornArmor;Zone_Thunderwave;" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc1a2947cg6d72g0cb9g22eagc5ff105e4237" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he3771dbcg23f0g570dg2d5egf79cec30d589" version="3" />
       </fields>
@@ -12429,7 +13439,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="a31d6179-c93f-4153-9ac5-dcdba4879811" />
         <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Wizard_Spell" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5fa7a877-3096-40a2-9d25-3f37c0fa4db6" />
-        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_AbsorbElements_Dummy;Target_BodyWarpingOfGorgoroth;Zone_BurningHands;Projectile_Catapult;Target_CharmPerson;Projectile_ChromaticOrb_Dummy;Shout_CloakOfShadow;Zone_ColorSpray;Target_Consumption_Dummy;Shout_CrimsonLash_Dummy;Shout_EarthTremor;Shout_ExpeditiousRetreat;Shout_FalseLife;Shout_FeatherFall;Target_FindFamiliar_Dummy;Target_FogCloud;Shout_FrostNova;Target_Grease;Target_HellsLash;Projectile_IceKnife;Target_Jump;Target_Longstrider;Target_MageArmor;Projectile_MagicMissile;Target_ProtectionFromEvilAndGood;Projectile_RayOfSickness;Shout_Shield_Dummy;Target_ShroudBlood_Dummy;Target_Sleep;Projectile_SpellfireFlare;Target_HideousLaughter;Zone_Thunderwave;Shout_TideOfDarkness;Target_UmbralTendril;Target_VibratingHumors_Dummy;Projectile_Wardaway;Projectile_WitchBolt;" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_AbsorbElements_Dummy;Shout_AccelerateDecelerate_Dummy;Target_BodyWarpingOfGorgoroth;Zone_BurningHands;Projectile_Catapult;Target_CharmPerson;Projectile_ChromaticOrb_Dummy;Shout_CloakOfShadow;Zone_ColorSpray;Target_Consumption_Dummy;Shout_CrimsonLash_Dummy;Shout_EarthTremor;Shout_ExpeditiousRetreat;Shout_FalseLife;Shout_FeatherFall;Target_FindFamiliar_Dummy;Target_FogCloud;Shout_FrostNova;Target_Grease;Target_HellsLash;Projectile_IceKnife;Target_Jump;Target_Longstrider;Target_MageArmor;Projectile_MagicMissile;Target_ProtectionFromEvilAndGood;Projectile_RayOfSickness;Shout_Shield_Dummy;Target_ShroudBlood_Dummy;Target_Sleep;Projectile_SpellfireFlare;Zone_TashasCausticBrew;Target_HideousLaughter;Zone_Thunderwave;Shout_TideOfDarkness;Target_UmbralTendril;Target_VibratingHumors_Dummy;Projectile_Wardaway;Projectile_WitchBolt;" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc6335af1g4129g0308g8518g3cb980ec4a55" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hffa4fb6cg516eg4f17g0656geecaebcd5045" version="3" />
       </fields>
@@ -13652,6 +14662,14 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="41d18722-cf64-40dd-8892-a87c6c9badd2" />
+        <field name="Name" type="NameTableFieldDefinition" value="HolyNova_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9cf939b7-d71f-4cea-a7be-f478e876a589" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="50798be8-74d8-4c99-bdc0-7a8d025ccb33" />
         <field name="Name" type="NameTableFieldDefinition" value="ShadowOfMoil_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="f68dd71b-9c3e-4a47-901a-d81374d55b51" />
@@ -13922,6 +14940,28 @@
         <field name="Name" type="NameTableFieldDefinition" value="FrostNova_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="144287ae-028c-4101-ab14-4250dfba8c1a" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b26e5327-fb34-4175-b800-90ac0295e941" />
+        <field name="Name" type="NameTableFieldDefinition" value="PrayerOfMending_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="19615bef-cafd-4e9b-9c79-54c5733b7584" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ca61c36f-8622-4b1e-832d-a7424e7bd828" />
+        <field name="Name" type="NameTableFieldDefinition" value="Tranquility_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fb717cb3-5081-4034-8f6a-52b932cc69ab" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="05429a5d-954f-43c6-ab03-b47127a5475a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Consecration_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b3efe206-c1a9-46dd-97aa-bfffe72b037a" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

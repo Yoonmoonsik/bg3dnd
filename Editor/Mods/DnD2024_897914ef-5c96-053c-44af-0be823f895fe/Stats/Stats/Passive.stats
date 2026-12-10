@@ -1087,6 +1087,16 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="735b257d-3cdd-473b-b80f-0e3cf8721e1b" />
+        <field name="Name" type="NameTableFieldDefinition" value="FlameArrows_Ammunition" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsRangedWeaponAttack() and not FingerGuns()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="SetStatusDuration(SELF,FLAME_ARROWS,-1,Add)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="16acaa94-b97a-42a5-ac8c-1ff7ecf693fd" />
         <field name="Name" type="NameTableFieldDefinition" value="ThornArmor_Passive" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h56d01007g7639g76b3g6944ge9e37780bfa3" version="1" />
@@ -1199,7 +1209,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="37d7c097-2e1b-43a7-8572-eee874d87a6c" />
         <field name="Name" type="NameTableFieldDefinition" value="TrueStrikeOwner" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(MeleeOffHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(RangedMainHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(RangedOffHand,YMS_TRUE_STRIKE_OFF,100,1)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(MeleeOffHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(RangedMainHand,YMS_TRUE_STRIKE_OFF,100,1);ApplyEquipmentStatus(RangedOffHand,YMS_TRUE_STRIKE_OFF,100,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1528,6 +1538,60 @@
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsAttack() and HasDamageEffectFlag(DamageFlags.Hit) and not IsMiss();" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(HasStatus('SPIRIT_SHROUD_COLD',context.Source) and HasStatus('SPIRIT_SHROUD_TARGET',context.Target,context.Source)):DealDamage(1d8,Cold,Magical,,0,,true,true);IF(HasStatus('SPIRIT_SHROUD_COLD_5',context.Source) and HasStatus('SPIRIT_SHROUD_TARGET',context.Target,context.Source)):DealDamage(2d8,Cold,Magical,,0,,true,true);IF((HasStatus('SPIRIT_SHROUD_TARGET',context.Target,context.Source)) and (HasStatus('SPIRIT_SHROUD_COLD',context.Source) or HasStatus('SPIRIT_SHROUD_COLD_5',context.Source))):ApplyStatus(SPIRIT_SHROUD_NO_HEAL,100,1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="eae6f74d-d000-4b6d-a553-a4843b48c4d6" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8d5c8ce1ge30bg4475ga9c0gd83a082a8d88" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb6c06058gcdc2g407fg9b42g2e097c700f32" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(2d6,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BolsterFromDeath" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAttack() and HasDamageEffectFlag(DamageFlags.Hit) and not IsMiss();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(2d6,Necrotic,Magical,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4f9667fa-f512-4e88-ac47-1ca6aa3fb862" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="eae6f74d-d000-4b6d-a553-a4843b48c4d6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(3d6,Necrotic)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(3d6,Necrotic,Magical,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="06fe71e9-7ce1-4166-9217-21f0c7e7beba" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="eae6f74d-d000-4b6d-a553-a4843b48c4d6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(4d6,Necrotic)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(4d6,Necrotic,Magical,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8a1ac05f-918c-4926-850e-5df749c8e48c" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsterFromDeath_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="eae6f74d-d000-4b6d-a553-a4843b48c4d6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);DealDamage(5d6,Necrotic)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(5d6,Necrotic,Magical,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="562fa18a-230c-4e35-ba96-11bee2e234ec" />
+        <field name="Name" type="NameTableFieldDefinition" value="VoidEruption" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf76b072dg8bc8g40c1gbcb8gbb158413f299" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6d9aa4b0g73f7g4f6ag91ecgdd09a2e87be8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_UmbralCloak" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnObscurityChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="(HasObscuredState(ObscuredState.HeavilyObscured) or HasObscuredState(ObscuredState.LightlyObscured)) and not HasStatus('SEE_INVISIBILITY_REVEAL') and not HasStatus('FAERIE_FIRE') and not HasStatus('BRANDING_SMITE') and Combat();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(context.HasContextFlag(StatsFunctorContext.OnObscurityChanged)):ApplyStatus(INVISIBILITY,100,1);CreateExplosion(Projectile_Shadowblend_Effect);" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -2843,6 +2907,46 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Movement, 1.5, 0);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="49edfe5c-8c47-4c79-952a-c33acec18f37" />
+        <field name="Name" type="NameTableFieldDefinition" value="Fools_3_AntagonisticAntics" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h54e06760gf86dg4564g9392g7b9ebd35cb0e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf086f2c7gd982g400dgbe5fg0659785e3d1c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_ViciousMockery" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="2603" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="FoolsAntagonisticAntics()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,FOOLS_ANTAGONISTIC_ANTICS,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6c7289b0-8c6b-4648-b4ae-14f944eae022" />
+        <field name="Name" type="NameTableFieldDefinition" value="Fools_3_CruelJest" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha3051cf5ga434g4e09gaf97g752bafc6e009" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9a73ab0egc783g4d60g8f40g47ed48422755" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(LevelMapValue(BardicInspiration)+CharismaModifier,Psychic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Bard_CuttingWords" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="2603" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_Fools_CruelJest_Attack);UnlockInterrupt(Interrupt_Fools_CruelJest_SavingThrow);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="15e46e06-ab00-4afe-bc42-29d9801c4bca" />
+        <field name="Name" type="NameTableFieldDefinition" value="Fools_6_GallowsHumor" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf15b7fb8gfb81g473bg864cg8d3fa62acefc" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h953b938eg46adg4a19g9334gd40504b46ecd" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_Tasha'sHideousLaughter" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="2606" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_Fools_GallowsHumor);ActionResource(FoolsGallowsHumor,1,0);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFFFD700" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="66fe610b-11db-4906-b6ba-d2ed0a595376" />
@@ -3884,6 +3988,122 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3506" />
       </fields>
     </stat_object>
+    <stat_object color="#FFFFD700" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7d3097ce-dcfd-4253-bc3c-7e239eec4e6e" />
+        <field name="Name" type="NameTableFieldDefinition" value="__ARCANA DOMAIN__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8b7625ff-5ed6-49cd-aef9-ccefcb005a43" />
+        <field name="Name" type="NameTableFieldDefinition" value="ArcanaDomain_3_ArcanaDomainSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3ad8a468g7632g4d42gabbdg5890a5a250a0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbf92fa7eg9beeg4191g8414gb8ebddf94fa1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_FeatherFall" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="950b8eef-deab-49ce-829f-fa6b48e279bc" />
+        <field name="Name" type="NameTableFieldDefinition" value="ArcanaDomain_3_ModifyMagic" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h506ca621g12a8g4d61ga260g0fd5dcfd163e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h77c35a5cg53f3g483dgbea8g41b74a75352f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Magical" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_FortifyingSpell_ArcanaDomain);UnlockInterrupt(Interrupt_TenaciousSpell_ArcanaDomain);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="12576a2f-c9c7-43bf-bdff-e9b4d3c5fd69" />
+        <field name="Name" type="NameTableFieldDefinition" value="ArcanaDomain_3_StudentOfArcana" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf013f5c8ge7fcg4956gb9ecgf46fe96fab87" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="habc13f73g7455g47e4ga9a4gae9be23747c4" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Arcana" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ProficiencyBonus(Skill,Arcana);ExpertiseBonus(Arcana);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="56bd768c-12d3-412a-8593-092654d0d126" />
+        <field name="Name" type="NameTableFieldDefinition" value="ArcanaDomain_6_DispellingRecovery" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h86bbb65bg9147g4df5g8cf8gb3d7ae25f6e7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h251a48bag63feg4e23g8f33g3d6a8f00b44d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_DispelMagic" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3506" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_DispellingRecovery_ArcanaDomain);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsSpell() and (HasUseCosts('SpellSlot',true) or HasUseCosts('WarlockSpellSlot',true) or HasUseCosts('ShadowSpellSlot',true)) and not CreateSorceryPoints() and not ArcaneWard() and not RangersCompanion() and not ConvertingSpellSlotsToFocusPoints() and not FontOfInspiration() and not Tagged('IN_CAMP');" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,DISPELLING_RECOVERY,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c36e1e1f-bc9b-4ed8-be6e-cf44a48f27d1" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_3_DisciplineDomainSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he28ff2b2g57d5g4011ga9f8g992bbc2afead" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he4b0fd34ga8e7g4bc0g81cbgb26f20ad9ca4" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ArcaneVigor" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b674506d-cdfd-4e92-b646-150d6ab61b96" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_3_HolyBolt" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb43a314cg3f59g4109g8586g12f3177fd3c6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h31a0cbb8gbc0eg450fgb401ge6f5dd5c54df" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18);DealDamage(2d10,Radiant)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_3_HolyBolt" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Projectile_HolyBolt)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0b9d6619-5cca-49e2-9af1-5f67f012a0a5" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_3_Atonement" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd065cd18g5097g4106gb132g443a4836043d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc03cd25fg4e9dg42b6g898agc15bb8d54fb3" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_3_Atonement" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHeal" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HealDoneGreaterThan(0) and IsSpell() and not IsCantrip()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(ATONEMENT,100,2)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8d2c051a-1ff1-43f0-9665-654d44a89d81" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_3_Atonement_DealDamage" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerAttack" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="(HasUseCosts('SpellSlot',true) or HasUseCosts('WarlockSpellSlot',true) or HasUseCosts('ShadowSpellSlot',true))" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(IsSpell() and SpellPowerLevelEqualTo(1)):ApplyStatus(SELF,ATONEMENT_DAMAGE_1,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(2)):ApplyStatus(SELF,ATONEMENT_DAMAGE_2,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(3)):ApplyStatus(SELF,ATONEMENT_DAMAGE_3,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(4)):ApplyStatus(SELF,ATONEMENT_DAMAGE_4,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(5)):ApplyStatus(SELF,ATONEMENT_DAMAGE_5,100,1);IF(IsSpell() and SpellPowerLevelEqualTo(6)):ApplyStatus(SELF,ATONEMENT_DAMAGE_6,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="36608ff9-2917-44b6-8fdb-cd2b927cdf66" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisciplineDomain_6_LuminousBarrier" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf90d62fegf7dbg4688gbd7cgb78fb2911ab0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h004deb24g7540g41d0gb6cag7b3278b20446" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="DisciplineDomain_6_LuminousBarrier" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3506" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_LuminousBarrier)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF9ACD32" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="7802f41d-bd65-4255-a3bf-5d50027cc099" />
@@ -4022,6 +4242,17 @@
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h42747aa1gfba1g4fcdg8b28g70217b5d180d" version="2" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Frostbite" />
         <field name="Boosts" type="StringTableFieldDefinition" value="Skill(Arcana,WisdomModifier);Skill(Nature,WisdomModifier);UnlockSpell(Target_Frostbite);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="900d81e8-df50-4c54-94a8-e7e028aa89c2" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cleric_PrimalOrder_Magician_12" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8bef4cb7-a796-4437-9ee9-8a06e57aeaae" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h29963d7bg6255g4fb6g8ecdga5bf2b228258" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hdacdf270g6a0eg4cb8gac12gd9e0510c8cf7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Wrath" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Skill(Arcana,WisdomModifier);Skill(Nature,WisdomModifier);UnlockSpell(Projectile_Wrath);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5371,7 +5602,8 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd8a574dage906g4af9g92f1g1c532d7e9d70" version="2" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h98c8bddbge30fgeb55gb667gd793986d0ded" version="1" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="6001" />
-        <field name="BoostConditions" type="StringTableFieldDefinition" value="not WearingArmor(context.Source) and not HasShieldEquipped(context.Source) and IsDexterityGreaterThanStrength() and not HasShillelaghMainHand();" />
+        <field name="BoostConditions" type="StringTableFieldDefinition" value="not WearingArmor(context.Source) and not HasShieldEquipped(context.Source) and IsDexterityGreaterThanStrength() and not HasShillelaghMainHand() and not HasStatus('YMS_TRUE_STRIKE_OWNER',context.Source);" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnStatusApply;OnStatusRemove;OnEquip;OnShortRest;OnCreate;OnLongRest;OnInventoryChanged;OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5984,6 +6216,18 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="569c5d09-a68a-401b-91a0-90279ebaad6f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Paladin_1_LayOnHands" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h67c04a06g3568g4c27g9f74g7c124339fa40" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc485c21eg3ba1g4311g9fd3g49d64dff3a62" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_LayOnHands_BigHeal" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7001" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_LayOnHands);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="7097b00f-39c7-4af5-ae77-e3555986f7e0" />
         <field name="Name" type="NameTableFieldDefinition" value="Paladin_2_PaladinsSmite" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h77c3bd23ge0bdg1ed9gc503g1a06cc920d08" version="2" />
@@ -5992,7 +6236,7 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7002" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(PaladinsSmite,1,0);UnlockSpell(Target_Smite_Divine_Paladin);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Smite_Divine_Paladin'),ModifyIconGlow());UnlockInterrupt(Interrupt_Smite_Divine_PaladinsSmite);UnlockInterrupt(Interrupt_Smite_Divine_Critical_PaladinsSmite);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Smite_Divine,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Critical_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);ActionResource(PaladinsSmite,1,0);UnlockSpell(Target_Smite_Divine_Paladin);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Smite_Divine_Paladin'),ModifyIconGlow());UnlockInterrupt(Interrupt_Smite_Divine_PaladinsSmite);UnlockInterrupt(Interrupt_Smite_Divine_Critical_PaladinsSmite);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6031,7 +6275,10 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7011" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnShortRest;OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="BoostConditions" type="StringTableFieldDefinition" value="not HasPassive('OathOfTheEbonBlade_11_RunicStrikes',context.Source);" />
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):CharacterWeaponDamage(1d8,Radiant);IF(IsMeleeAttack()):CharacterUnarmedDamage(1d8,Radiant);" />
+        <field name="EnabledConditions" type="StringTableFieldDefinition" value="not HasPassive('OathOfTheEbonBlade_11_RunicStrikes', context.Source);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6410,6 +6657,442 @@
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC;ToggledDefaultOn;IsToggled" enumeration_type_name="PassiveFlags" version="1" />
         <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(AURA_OF_THE_SENTINEL, 100, -1);" />
         <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(AURA_OF_THE_SENTINEL)" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FFFFA500" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="43413920-2fa8-4d40-8354-0f268e2a6dde" />
+        <field name="Name" type="NameTableFieldDefinition" value="__OATHOFZEAL__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7ba67823-f779-440d-81f1-a2ab85f8d953" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfZeal_3_OathOfZealSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he2e65e26g02b8g481fg9a12g17afcc037edd" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6d1fb2b3gd3b0g4e1eg8298g67b5080c61ef" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEvilAndGood" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="486daca5-2af2-42d5-8475-910fcd8e84d2" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfZeal_3_Tenets" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h67d8903bg794dg48b5gbfccgaa268584b38c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc9776de3g5f07g4fb9gb267g79fe4b269cad" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_InquisitorsMight" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="49980d2e-50ab-4a47-a272-3309280104b8" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfZeal_3_MarkOfTheHeretic" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3bdbcbbcgcd36g490cgb117g8787f662edd9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he62f7601ga51fg474cg994dgc18064462121" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_SoulBranding" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_MarkOfTheHeretic);UnlockInterrupt(Interrupt_MarkOfTheHeretic_Attack);UnlockInterrupt(Interrupt_MarkOfTheHeretic_Unarmed);IF(HasStatus('MARK_OF_THE_HERETIC',context.Target,context.Source) and (IsWeaponAttack() or IsUnarmedAttack())):ReduceCriticalAttackThreshold(1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a0583fb1-ccde-4743-a8b2-7067f43fea19" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfZeal_MarkOfTheHeretic_TurnStart" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnTurn" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,MARK_OF_THE_HERETIC_TURN,100,1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="75f556ee-b85e-4de6-914a-f018f9926697" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfZeal_7_AuraOfClarity" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdfd9e3fagd6d7g410ag8f39gea25befc6180" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd6c5c497ge3cdg4902g8b04gc0ed30609a4e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_TheThirdEye_SeeInvisibility" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7507" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="552022c6-332d-43d4-9fba-bfc09860f2ce" />
+        <field name="Name" type="NameTableFieldDefinition" value="__OATHOFTHEHOLY__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="920634ab-5d29-45f1-b864-c0c6c4adb5c6" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheHoly_3_OathOfTheHolySpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9d1f4a6cg2e7bg4c58g8a3dg6f0b2c9e1d47" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc4e7a91bg5d2fg4e03gb6a8g1d9f3c7b2e56" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_CureWounds" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8fa1348e-d02f-40ca-8a83-4a0515030af9" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheHoly_3_Tenets" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7b2e9c4dg1a6fg4d82g9c3eg5f8a1b7d0c29" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he1c8f3a5g6b9dg4a27g8e4cg0d7b2f9a6e14" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_BeaconOfHope" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="78314122-c29c-4ca3-9cf2-ae419ce23a7f" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheHoly_3_BeaconOfLight" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2f6d8b1eg4c9ag4e75gb0d3g8a1c6e4f9b72" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8c3a5f7dg0e2bg4b19ga6d4g3f9e1c8b7a05" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_BeaconOfLight" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_BeaconOfLight);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bbfd942f-377b-4697-9452-26ae71f32f46" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheHoly_7_LightbringersAura" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4d9b2f6ag3e8cg4f51gb7a1g0c6e9d2b8f34" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf0a7c3e8g9d1bg4a46g8f2cg5b3e7a1d6c90" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(1d6)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_BeaconOfLight" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7507" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHeal" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HealDoneGreaterThan(0) and (IsSpell() or SpellId('Target_LayOnHands_SmallHeal') or SpellId('Target_LayOnHands_BigHeal')) and HasStatus('BLOODED',context.Target) and (Self() or HasStatus('AURA_OF_PROTECTION_BUFF',context.Target,context.Source));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e4cd2270-100d-4446-82f3-6c29ae99f474" />
+        <field name="Name" type="NameTableFieldDefinition" value="__OATHOFREDEMPTION__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7e8d48d7-29e4-40bf-bacb-6b3c34650ec0" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_3_OathOfRedemptionSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5f924cc4g29c7g455ag8d5agcd03ee73099c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h950ab874g44dfg4effg925cg6ac26d298c1c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_Sanctuary" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ba696b6-c68a-48c5-ba21-b91fdf776cb4" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_3_Tenets" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4492e7ffg317ag499ag9b4bgdad59db62036" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6ad0fba0gd835g444fgb2b7g0c72e92140f1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_CalmEmotions" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d88571c0-7871-4d88-8d1b-1f05855b902e" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_3_EmissaryOfPeace" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1b2b139bg496dg40d2g99a9gbe6bb27dd321" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbad50b98g5976g46a6gb4b1gdd16cf6f6df0" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Persuasion" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_EmissaryOfPeace);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed6ea51d-a3a3-4944-912b-49163e86829d" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_3_RebukeTheViolent" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc40bfe9fg1823g41cdg96dege0be8714b82b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcaddebd8g8d2dg4e9dg8a1ag689138edd47e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d10+ClassLevel(Paladin),Radiant);Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Radiant" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_RebukeTheViolent);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="220c028f-2e1c-4ff8-9f2d-9886aab271d7" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfRedemption_7_AuraOfTheGuardian" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7d08fc06g9904g4bf6g87c3g35b1da6b2b5d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he72f8489g43a2g4dabga780g011d16763f1b" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineGuardian" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7507" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_AuraOfTheGuardian_5);UnlockInterrupt(Interrupt_AuraOfTheGuardian_10);UnlockInterrupt(Interrupt_AuraOfTheGuardian_15);UnlockInterrupt(Interrupt_AuraOfTheGuardian_20);UnlockInterrupt(Interrupt_AuraOfTheGuardian_25);UnlockInterrupt(Interrupt_AuraOfTheGuardian_30);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="77962dde-dd94-4f70-80d2-f4c8bb45f7d8" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_DeathCoil" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1e75a75bgc964g4ff9g8affg2908abb957d8" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heb34ce55g390ag4b0fgb0c6g2ef98b87db93" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_SpitefulSuffering" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Tag(UNDEAD);UnlockSpell(Target_DeathCoil);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="503a4052-c18d-42d3-9d7d-ce97e42ddba3" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_RunicSmite" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h468cfe9dg639ag4cd6gb6f3g28c6e8859e7a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h67c8f516g3e69g415egb4fcge3e694e1a31a" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_RuneStrike,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_RuneStrike_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_RuneStrike_Critical_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockInterrupt(Interrupt_RuneStrike);UnlockInterrupt(Interrupt_RuneStrike_Critical);ActionResource(PaladinsSmite,1,0);UnlockSpell(Target_RuneStrike_Paladin);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_RuneStrike_Paladin'),ModifyIconGlow());UnlockInterrupt(Interrupt_RuneStrike_RunicSmite);UnlockInterrupt(Interrupt_RuneStrike_Critical_RunicSmite);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="61269301-bd0a-4348-b12c-b1dbc06bcfe5" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_7_AuraOfDeathlyEndurance" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5cdfa118g2089g47cdg8533g011e15c8de76" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h10e28227ge370g4c1bg8028gaecfa82f97aa" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_AuraOfWarding" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7507" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="65379c6a-a4eb-4b47-a8a6-639292637c6c" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_11_RunicStrikes" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1c67f150g1dfag49f3gb8f0g4e77fea60d62" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0df057efgb3fbg4348g82b8g5265970daed1" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RunicStrikes" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7511" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):CharacterWeaponDamage(1d8,Necrotic);IF(IsMeleeAttack()):CharacterUnarmedDamage(1d8,Necrotic);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d61ccd5f-d19d-43eb-9fbb-fd6b8fddd4eb" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_Runeforging_Blood" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha0a77fdcgdf55g4390g9e8fgac0eb7dab67e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0f34b272g0283g4f53ga6f0g7bb6017c7403" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Blood" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not context.HasContextFlag(StatsFunctorContext.OnDamage)):ApplyStatus(SELF,RUNEFORGING_BLOOD,100,-1);IF(context.HasContextFlag(StatsFunctorContext.OnDamage) and HasHPLessThan(1) and Enemy() and Character()):ApplyStatus(SELF,RUNEFORGING_BLOOD,100,-1)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_VampiricBlood,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(5,'Paladin')):UnlockSpell(Target_SpiritualWeapon,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(9,'Paladin')):UnlockSpell(Target_LeechingStrike,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="28cc33ce-ba1b-44e0-b918-3672e25526b1" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_Runeforging_Frost" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h10c6c8afg6112g4c53gb22dg6943b3dbbacc" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc8257deeg7f48g4711g8d58ga2a0e3a09d33" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d4,Cold)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Cold" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IgnoreResistance(Cold,Resistant);UnlockSpell(Target_ChainsOfIce,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(5,'Paladin')):UnlockSpell(Zone_Frostscythe,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(9,'Paladin')):UnlockSpell(Shout_RemorselessWinter,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsWeaponAttack() and not IsMiss() and HasWeaponProperty(WeaponProperties.Light, GetAttackWeapon(context.Source));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(1d4,Cold,,,0,,true,true)" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e2208b73-89f6-482a-959d-81e306cb0aeb" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_Runeforging_Unholy" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4e15e4abg7decg49fegb0c7g9160ae14a0e3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h73951cb7g574ag43b0g8f55g3fb4a5a3d129" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(max(1,CharismaModifier),Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Necrotic" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IgnoreResistance(Necrotic,Resistant);UnlockSpell(Target_ScourgeStrike,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(5,'Paladin')):UnlockSpell(Projectile_RayOfEnfeeblement,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);IF(ClassLevelHigherOrEqualThan(9,'Paladin')):UnlockSpell(Target_BestowCurse,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsWeaponAttack() and not IsMiss() and HasWeaponProperty(WeaponProperties.Heavy, GetAttackWeapon(context.Source));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(max(1,CharismaModifier),Necrotic,,,0,,true,true)" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c50d825b-ed26-4ff5-bcfe-402ef5552e52" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_RunicPower" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22cfb6c4g8174g4a7ega578gffdfb45259f3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h119b85a8g6df8g421fgbaffgd67775999d05" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(2d6,Cold)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9537cb58-a3a0-4601-8bfa-2728a9a64a58" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_OathOfTheEbonBladeSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h11a101ebgeaeeg4e37gabb2g479859e7cd03" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6709c16fg95e3g479cgad11gc2dfded58d0d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DeathGrip" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="37707da4-0f00-4846-b22d-55cce9fa7e07" />
+        <field name="Name" type="NameTableFieldDefinition" value="DeathAndDecay" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="had4d1764gcf9fg4647gbdd5g049c31eb3548" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h07a9dac8ga3d4g4328gb7afgc4fc4376be4f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DeathAndDecay" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasStatus('DEATH_AND_DECAY',context.Target,context.Source) and IsAttack() and HasDamageEffectFlag(DamageFlags.Hit)" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(1d6,Necrotic,Magical,,0,,true,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="de8b2ed4-32ad-4fa1-b373-6b48388465f5" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_1" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a263009f-ce48-444a-9a60-4c87f6453922" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_2" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(2d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b7d112a8-cfe7-4899-bb36-7c4e2206b29f" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_3" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(3d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ae4a29ff-764f-4989-90e0-a38616fe83a3" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_4" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(4d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="51226d98-102b-4842-be3d-69921ab001e6" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_5" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(5d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e7ee4180-f12a-47bd-b716-a56a7b8e9930" />
+        <field name="Name" type="NameTableFieldDefinition" value="VampiricBlood_6" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHealed" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(6d6)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5e3df1d4-3712-48b9-95ca-8cf2639fb4eb" />
+        <field name="Name" type="NameTableFieldDefinition" value="__OATHBREAKER__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="53652cf8-37eb-45b8-b07e-3c235e562a67" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_OathbreakerSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hae18f105g3d99g4821ga6d2g4b046b4f6e5f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h29c09c4fg380fg481dg89a2g1586ddb1d75b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_HellishRebuke" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="751f1f1e-18f5-458d-987e-df001c3d61fa" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_Tenets" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h88729bccg4f7fg4aafgaea5g59191331cb42" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h87b76538g5c57g40a3ga660g0b9b0dfbb6ba" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_SpitefulSuffering" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5908670c-14a0-4c35-8b9e-d67579ea401d" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_ConjureUndead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hda9c4569ga8cfg4d23gb9abg9b191eb135d7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h321bba81g747fg488ega7c4g3027862669fa" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_ControlUndead" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureUndead);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="124077fa-9e4a-43bf-8596-de2f4b99c29a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_DreadfulAspect" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2c2c51e7gbd30g40a8g9cd6gfa258ebf2445" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7805c9d6g40e8g4e90g9c82ga087e40ecc8e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DreadfulAspect" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_DreadfulAspect_PC);IF(HasStatus('DIVINE_SMITE_CAST',context.Source)):UnlockSpellVariant(SpellId('Shout_DreadfulAspect_PC'),ModifyIconGlow());" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3ece204b-0f17-433b-b3a5-650f64bce50e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_7_AuraOfHate" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h927a9140g56d3g460fg9314g40fbd232b361" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb2673697g4927g4651gb4dcgf3d77c581b16" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(max(1,CharismaModifier),Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_AuraOfHate" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7507" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
       </fields>
     </stat_object>
     <stat_object color="#FF006400" is_substat="false">
@@ -6877,6 +7560,8 @@
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Skilled" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9001" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnTurn" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -7388,6 +8073,62 @@
     </stat_object>
     <stat_object color="#FF483D8B" is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f70f1e7e-9b77-4c0c-99e0-679ab878ec1a" />
+        <field name="Name" type="NameTableFieldDefinition" value="__PHANTOM__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="28631c2f-1c9c-4713-87ae-c12d3e8204e8" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_3_WailsFromTheGrave" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h30ce86ecgc166g4ce4g98a2gf7b222f0bf8c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1c7e1169g5236g4d2cga429gf2fe24e1875e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(LevelMapValue(WailsFromTheGrave),Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Phantom_3_WailsFromTheGrave" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9703" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',13,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',15,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',17,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',19,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',21,context.Source)):ActionResource(WailsFromTheGrave,1,0);IF(AbilityGreaterThan('Dexterity',23,context.Source)):ActionResource(WailsFromTheGrave,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e376fe17-7705-4737-824c-05235207ca33" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_3_WhispersOfTheDead" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8185e298gf80ag4003gab4egcbd35a271233" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h845a8394g89f7g4d28g9c02ga173ed153c37" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Skilled" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9703" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_Phantom_WhispersOfTheDead);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fbab622d-3896-49e6-8830-b881bff9ff66" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_9_TokensOfTheDeparted" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9a796f61g4672g4080g929dg313b57612314" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1800d219g8029g427dgbb57g81e54329e245" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Death" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9709" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WailsFromTheGrave,2,0);IF(HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):Advantage(DeathSavingThrow);IF(HasActionResource('WailsFromTheGrave',1,0,false,false,context.Source)):Advantage(SavingThrow,Constitution);UnlockInterrupt(Interrupt_Phantom_TokensOfTheDeparted);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cd2f1c5c-fd49-476d-80cd-82c30167540a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Phantom_9_VoiceOfDeath" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2d4ccb35g88edg491bgb806g17e720b67b3b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7d70ede3g28b3g48b9g949ag1f801656e0a1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_SpeakWithDead" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9709" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SpeakWithDead,Singular,,UntilShortRest,Dexterity);" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF483D8B" is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="fac0a9f3-6717-43ca-80e3-e174a5ff4b1f" />
         <field name="Name" type="NameTableFieldDefinition" value="__BLADE OF RADIANCE__" />
       </fields>
@@ -7540,6 +8281,59 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9609" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_SneakAttack_Paralytic);UnlockSpell(Target_SneakAttack_Paralytic);UnlockSpell(Projectile_SneakAttack_Paralytic);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="46c42412-7e21-476b-ad5b-97674c66582c" />
+        <field name="Name" type="NameTableFieldDefinition" value="__SINNER__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="df631efd-b85e-4d74-84d7-afee0ada2982" />
+        <field name="Name" type="NameTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc097ac60gc855g4000ga543ga59e1cf6612f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9e043be2g29e4g4e8egb19fg2841217040ce" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9603" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnShortRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',13,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',15,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',17,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',19,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',21,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',23,context.Source)):ActionResource(HexSlinger,1,0);UnlockSpell(Target_SneakAttack_HexSlinger);UnlockSpell(Projectile_SneakAttack_HexSlinger);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger_Critical);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="27ba5cf2-f5d7-405b-a4ef-62d21c67ae69" />
+        <field name="Name" type="NameTableFieldDefinition" value="Sinner_3_GetJinxed" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha0e56256g886dg44dbg8922ga3fd3aa8ff97" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8a9497cag7896g415dga94bg879145966083" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9603" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_JinxWeapon);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="69eacd79-32ac-4273-82e7-906ebf219b35" />
+        <field name="Name" type="NameTableFieldDefinition" value="Sinner_9_BorrowedLuck" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfaa721dcg2f5fg48a4ga06ag96331fa54d41" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcc98fea5g49f7g4d8fg9601g34a4b98a04ea" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Sinner_9_BorrowedLuck" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9609" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SneakAttack_HexSlinger_BorrowedLuck);UnlockSpell(Projectile_SneakAttack_HexSlinger_BorrowedLuck);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger_BorrowedLuck);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger_BorrowedLuck_Critical);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="24ae4d1e-5530-46a4-b6b8-006540262055" />
+        <field name="Name" type="NameTableFieldDefinition" value="HexSlinger_SnakeEyes_Backlash" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Enemy(context.Source,context.Target);" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(SELF,2d6,Psychic,Magical)" />
       </fields>
     </stat_object>
     <stat_object color="#FFDC143C" is_substat="false">
@@ -9151,13 +9945,25 @@
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="aaf37059-a31b-477b-9187-203d92bad27e" />
-        <field name="Name" type="NameTableFieldDefinition" value="Abjurer_10_SpellResistance" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h10610632ga6adg4008g9f19gd91b9cbee9d4" version="2" />
+        <field name="Name" type="NameTableFieldDefinition" value="Abjurer_10_SpellBreaker" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h188c9f01g95bag41d0g838bg0eef05508a67" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha798ee23gc1b7gfd05g86c0ga477ff4d0a9d" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_MagicCircle" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="12110" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="SpellResistance(Resistant);IF(IsSpell()):Advantage(AllSavingThrows);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="55bc5f4b-9609-4c18-98ab-57c4a01b220a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Abjurer_10_SpellBreaker_BonusAction" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h92996635gfebag424cg8bc5gbf83f26e2429" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h50200444gff7ag4810gabc2gaf600e43a7b7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_DispelMagic" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultAddToHotbar;MetaMagic;Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpellVariant(SpellId('Target_DispelMagic_YMS') or SpellId('Target_DispelMagic_YMS_4') or SpellId('Target_DispelMagic_YMS_5') or SpellId('Target_DispelMagic_YMS_6'),ModifyUseCosts(Replace,BonusActionPoint,1,0,ActionPoint),ModifyIconGlow());" />
+        <field name="ToggleOffContext" type="EnumerationListTableFieldDefinition" value="OnCastResolved" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
     <stat_object color="#FF0000FF" is_substat="false">
@@ -10729,7 +11535,7 @@
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ExperimentalAlchemy" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15103" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ExperimentalElixir);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ExperimentalElixir);UnlockSpell(Shout_ExperimentalElixir_SpellSlot,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10741,7 +11547,7 @@
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Acid" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15105" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsSpell() and IsDamageTypeAcid()):DamageBonus(IntelligenceModifier,Acid);IF(IsSpell() and IsDamageTypeFire()):DamageBonus(IntelligenceModifier,Fire);IF(IsSpell() and IsDamageTypeNecrotic()):DamageBonus(IntelligenceModifier,Necrotic);IF(IsSpell() and IsDamageTypePoison()):DamageBonus(IntelligenceModifier,Poison);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsSpell() and IsDamageTypeAcid()):DamageBonus(IntelligenceModifier,Acid);IF(IsSpell() and IsDamageTypeFire()):DamageBonus(IntelligenceModifier,Fire);IF(IsSpell() and IsDamageTypePoison()):DamageBonus(IntelligenceModifier,Poison);" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHeal" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="HealDoneGreaterThan(0) and IsSpell() and not IsCantrip();" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(IntelligenceModifier)" />
@@ -10910,7 +11716,52 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_EndGameAlly_SteelWatcherSummon" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15105" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SteelDefender);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SteelDefender,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c1fc8505-91a2-45f4-b7e5-f5fc320cb0e3" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_3_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(f1662ccf-44cb-4e27-8810-ca2d3eea2adf,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="aefa0b71-8514-4c45-b749-c4e00c1c7eb1" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_5_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(e88058f6-5409-4eb0-bf2f-36099bd8a47f,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ae0cca8d-aaf2-434a-9d09-babc66d8ef0b" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_7_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(d818653f-2906-4ccb-a5c4-c8f08c7d36b6,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="efe018be-7d20-479d-aab4-3df271986d26" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_9_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(0d5ec624-4a25-4f00-8de5-396889c77782,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="34429cb1-00de-4ed8-a5b3-542c9b89dd0b" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_11_SteelDefender_Summon" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="GROUND:Summon(d1597cc2-4202-4780-877c-fbf230abb259,Permanent,,,'SteelDefenderStack',UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11486,22 +12337,12 @@
         <field name="Name" type="NameTableFieldDefinition" value="ConjurationAdept_PersistentConjuration" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb918b251g0181g4dafg824dg084392e05771" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha2e5e8a6g475cg4e4egb2bag3f0870d0f83b" version="1" />
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureElemental" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ThoughtShield_PsychicResistance" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="HasSpellFlag(SpellFlags.Concentration) and IsSpellOfSchool(SpellSchool.Conjuration)" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,PERSISTENT_CONJURATION,100,-1)" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="b23208a5-baa5-4b35-868d-b5fccab3d90d" />
-        <field name="Name" type="NameTableFieldDefinition" value="ConjurationAdept_PersistentConjuration_Remove" />
-        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="HasSpellFlag(SpellFlags.Concentration) and not IsSpellOfSchool(SpellSchool.Conjuration)" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,PERSISTENT_CONJURATION)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,PERSISTENT_CONJURATION,100,-1,,,,,true)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12842,6 +13683,18 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0e778305-400f-405f-9b90-4c2408cf5ed1" />
+        <field name="Name" type="NameTableFieldDefinition" value="ShadowTouched_ShadowWordPain" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ac32e50f-fdd1-4d0a-ab55-28b74af2271c" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2d73c0eagf151g4dc5g9fd1gc8f5d65be086" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hba52b7bagbd16g4ecag8123gd2f59c33c39b" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('ShadowTouchedLevel1',1,0,false,false,context.Source) and not (HasStatus('MAGICINITIATE_SHADOWWORDPAIN',context.Source) and HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)) and not (HasPassive('MagicInitiate_Cleric_ShadowWordPain',context.Source) and HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_ShadowWordPain'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,ShadowTouchedLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ShadowWordPain" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SHADOWWORDPAIN_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="12f8dbf9-aa99-443c-9a3d-11e774e5f657" />
         <field name="Name" type="NameTableFieldDefinition" value="ShadowTouched_RayOfSickness" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ac32e50f-fdd1-4d0a-ab55-28b74af2271c" />
@@ -12889,6 +13742,17 @@
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_BANE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="062230c9-566e-458c-a09f-1cbbd03bbd6e" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Cleric_AccelerateDecelerate" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5e4c13a7-317c-4ce0-8ba7-08e26648d1e1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h87a9a26bgf664g4a5bg8db5g68c70ae71a53" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_AccelerateDecelerate_MagicInitiate);" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AccelerateDecelerate" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ACCELERATEDECELERATE_UNLOCK,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12988,6 +13852,17 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_InflictWounds'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_InflictWounds" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_INFLICTWOUNDS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="707f2c7b-b941-4a71-af16-3efe24e60b57" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Cleric_ShadowWordPain" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5e4c13a7-317c-4ce0-8ba7-08e26648d1e1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h72ac2298gd6dag4d38g85fdgb3b59d2d5103" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_ShadowWordPain'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ShadowWordPain" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SHADOWWORDPAIN_UNLOCK,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -13227,6 +14102,17 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e1958cd7-7295-41e5-a52d-658ce66a6a45" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Druid_Moonfire" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f9f7986d-22e7-4c0a-9bb1-495e8eda64f2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="heaffa6f7g1a85g4c08g9790g8bcc51df803d" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Moonfire'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Moonfire" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_MOONFIRE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="300d6717-7b92-4c7c-bd90-dac7de8916ad" />
         <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Druid_ProtectionFromEvilAndGood" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="f9f7986d-22e7-4c0a-9bb1-495e8eda64f2" />
@@ -13293,6 +14179,17 @@
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ABSORBELEMENTS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="89e7de11-bdcc-4e13-b417-1ed3b76fc041" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Wizard_AccelerateDecelerate" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0083a968-78aa-420e-9bc1-336e8de956b1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h87a9a26bgf664g4a5bg8db5g68c70ae71a53" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_AccelerateDecelerate_MagicInitiate);" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AccelerateDecelerate" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ACCELERATEDECELERATE_UNLOCK,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -13623,6 +14520,17 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_SpellfireFlare'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_SpellfireFlare" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SPELLFIREFLARE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6704e09f-049d-482f-8adc-7333685b8da2" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Wizard_TashasCausticBrew" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0083a968-78aa-420e-9bc1-336e8de956b1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h616157acg7a4cg44dfg8737gcae5f9a734ad" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Zone_TashasCausticBrew'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_TashasCausticBrew" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_TASHASCAUSTICBREW_UNLOCK,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -14235,6 +15143,111 @@
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_SwiftWitchcraft);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Skill_Sorcerer_Passive_Metamagic_QuickenedSpell" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a3dd3fae-678d-4ef8-b84a-b64a641340dd" />
+        <field name="Name" type="NameTableFieldDefinition" value="__GRIM HOLLOW PLAYERS GUIDE__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8fa1f1b8-92eb-4285-a516-216a8c0292de" />
+        <field name="Name" type="NameTableFieldDefinition" value="ExpandedGrip" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5ee99b8bg9e8ag4e7dgbf88g142174a9fda2" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he879b9abg2933g4e57gb17bg4310c448c635" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_FightingStyle_Duelling" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(ExpandedGrip_OneHanded(context.Source)):CharacterWeaponDamage(1);CannotBeDisarmed();StatusImmunity(DISARM);StatusImmunity(DISARM_STEAL);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4f78259b-97a8-4e02-9ed2-54d380f11e49" />
+        <field name="Name" type="NameTableFieldDefinition" value="HulkingFigure" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5cf0bfbgeb56g4e87gbbfcg30751cb4e80a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hda49c1d6g59d6g4b2ag9d00g8f35f0910a5f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d4,Bludgeoning)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Enlarge" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsMeleeUnarmedAttack() and HasDamageEffectFlag(DamageFlags.Hit);" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(IsMeleeUnarmedAttack() and not HasPassive('ElementalAttunement_Acid',context.Source) and not HasPassive('ElementalAttunement_Cold',context.Source) and not HasPassive('ElementalAttunement_Fire',context.Source) and not HasPassive('ElementalAttunement_Lightning',context.Source) and not HasPassive('ElementalAttunement_Thunder',context.Source) and not HasPassive('KiEmpoweredStrikes',context.Source) and not HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(1d4,Bludgeoning,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Acid',context.Source)):DealDamage(1d4,Acid,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Cold',context.Source)):DealDamage(1d4,Cold,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Fire',context.Source)):DealDamage(1d4,Fire,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Lightning',context.Source)):DealDamage(1d4,Lightning,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Thunder',context.Source)):DealDamage(1d4,Thunder,,,0,,true,true);IF(IsMeleeUnarmedAttack() and (HasPassive('KiEmpoweredStrikes',context.Source) or HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source))):DealDamage(1d4,Force,,,0,,true,true);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsStrengthModifierPositive()):Skill(Intimidation,StrengthModifier);IF(IsStrengthModifierPositive()):Skill(Performance,StrengthModifier);IF(IsStrengthModifierPositive()):Skill(Persuasion,StrengthModifier);ObjectSize(+1);ScaleMultiplier(1.33);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="181fbdba-00d6-4d42-a236-6ffc3a319f46" />
+        <field name="Name" type="NameTableFieldDefinition" value="LightningCaster" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h413a56d4gb643g489ega0c0g4249d643b216" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9f994041g458fg4ea9g8699ga041d122d5a5" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Skill_Sorcerer_Passive_Metamagic_TwinnedSpell" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;IsToggled;ToggledDefaultAddToHotbar;Temporary" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnActionResourcesChanged;OnCast;OnCastResolved;OnCombatStarted;OnCreate;OnTurn;OnCombatEnded;OnRound;OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(LightningCasterSpellCheck() and HasUseCosts('ActionPoint'),ModifyNumberOfTargets(AdditiveBase,1,false),ModifyUseCosts(Add,BonusActionPoint,1,0),ModifyIconGlow());" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DUMMY_STATUS,100,0)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DUMMY_STATUS,100,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d8ae19fe-f816-44e6-baaa-d6a680658dec" />
+        <field name="Name" type="NameTableFieldDefinition" value="NimblePhysique" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd447553dg7933g4df3gb34bge887e35be0f8" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6ddb2b2fgb2a6g430agb821ge838261d4351" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Dodge" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_Dodge_BonusAction_NimblePhysique);IF(HasStatus('SG_Restrained',context.Source)):Advantage(AttackRoll);IF(HasStatus('SG_Restrained',context.Target)):Disadvantage(AttackTarget);" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4550fae5-1975-4f45-8c9c-d0f3731d28e6" />
+        <field name="Name" type="NameTableFieldDefinition" value="__NORTHLANDS WORLDBOOK__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b4dccbae-0deb-44ff-9ba2-e84f49e92242" />
+        <field name="Name" type="NameTableFieldDefinition" value="HeroicRush" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h47ba9748g2801g48b8g80e5g8863f8f76796" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h77c9bf7dg2e7eg4daeg8ae7g2fb9333ffe87" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Human_HeroicInspiration" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsCritical();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,HEROIC_RUSH_TRIUMPHANT_BOOST,100,2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="562d9451-de25-46a5-b89c-1347c4c9ca16" />
+        <field name="Name" type="NameTableFieldDefinition" value="HeroicRush_VictoriousInspiration" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9160cf2cg00a9g4a9fgbb59g2c43a1fe465a" version="1" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsKillingBlow() and IsAttack() and Character();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,HEROIC_RUSH_VICTORIOUS_INSPIRATION,100,1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ecd8f078-2e5a-4fed-aa9e-e7e5856178ee" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpearExpert" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4ba5836eg38e1g490cg96c1g2c77b28f69ee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4bb7da03g3678g438ag9e5dgb959c98aff3e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_PolearmMaster_AttackOfOpportunity" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(SpearExpertHoldingWeapon(context.Source)):AC(1);IF(SpearExpertAttackWeapon(context.Source)):CharacterWeaponDamage(ProficiencyBonus/2);" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">

@@ -1,0 +1,33 @@
+-- Lightning Caster (Dual Target): player cantrips that deal damage to a single creature.
+-- Left out: area cantrips (Acid Splash, Bursting Sinew, Sword Burst, Thunderclap, Word of Radiance),
+-- multi-target ones (Eldritch Blast) and weapon-attack cantrips (Booming Blade, Green-Flame Blade,
+-- True Strike, Vengeful Blade). Containers are never cast, so list their children.
+
+function LightningCasterSpellCheck()
+    return SpellId('Projectile_BloodBolt')
+     | SpellId('Projectile_FireBolt')
+     | SpellId('Projectile_PoisonSpray')
+     | SpellId('Projectile_ProduceFlame_Hurl')
+     | SpellId('Projectile_RayOfFrost')
+     | SpellId('Projectile_SorcerousBurst_1')
+     | SpellId('Projectile_SorcerousBurst_2')
+     | SpellId('Projectile_SorcerousBurst_3')
+     | SpellId('Projectile_SorcerousBurst_4')
+     | SpellId('Projectile_SorcerousBurst_5')
+     | SpellId('Projectile_SorcerousBurst_6')
+     | SpellId('Projectile_SorcerousBurst_7')
+     | SpellId('Projectile_StarryWisp')
+     | SpellId('Projectile_StarryWisp_MoonDruid')
+     | SpellId('Projectile_Wrath')
+     | SpellId('Target_ChillTouch')
+     | SpellId('Target_Frostbite')
+     | SpellId('Target_Hellfire')
+     | SpellId('Target_HolyWord')
+     | SpellId('Target_MindSliver')
+     | SpellId('Target_PrimalSavagery')
+     | SpellId('Target_SacredFlame')
+     | SpellId('Target_ShockingGrasp')
+     | SpellId('Target_ThornWhip')
+     | SpellId('Target_TollTheDead')
+     | SpellId('Target_ViciousMockery')
+end
