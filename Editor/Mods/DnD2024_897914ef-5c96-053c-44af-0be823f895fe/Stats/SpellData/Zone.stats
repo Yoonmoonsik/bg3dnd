@@ -1866,6 +1866,82 @@
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(7d6,Poison);" />
       </fields>
     </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="57acaed2-5298-4f74-9418-1df92c7b2f75" />
+        <field name="Name" type="NameTableFieldDefinition" value="__NECROMANCY__SLEVEL__4__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="00b43c17-1db3-41bb-8355-9998b976c17c" />
+        <field name="Name" type="NameTableFieldDefinition" value="FesteringBlast" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Necromancy" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SurfaceType" type="EnumerationTableFieldDefinition" value="Sentinel" enumeration_type_name="Surface Type" version="1" />
+        <field name="SurfaceLifetime" type="IntegerTableFieldDefinition" value="0" />
+        <field name="SurfaceGrowStep" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SurfaceGrowInterval" type="IntegerTableFieldDefinition" value="10" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d10,Poison,Magical);ApplyStatus(FESTERING_BLAST,100,10);ApplyStatus(FESTERING_BLAST_DAMAGE,100,10);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Dead() and not (HasPassive('SculptSpells', context.Source) and Ally()) and not Tagged('INVISIBLE_HELPER')" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_FesteringBlast" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc286c6ccgd41eg461ag829dgaa537c06cc8b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1d4fcc85g8642g42f8gb6fag19b78b44f9f7" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d10,Poison);Distance(18);Distance(3);DealDamage(2d10,Poison)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d10,Poison)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(FESTERING_BLAST,100,10)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d10,Poison)" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Item_ChromaticAttunement_Poison" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Poison_Gen_L1to3_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_BreathWeapon_Poison" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Poison_CloudKill_L4to5" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="Shape" type="StringTableFieldDefinition" value="Square" />
+        <field name="FrontOffset" type="IntegerTableFieldDefinition" value="-2" />
+        <field name="Range" type="IntegerTableFieldDefinition" value="18" />
+        <field name="Base" type="IntegerTableFieldDefinition" value="3" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Enemy() and not Dead()" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;d30d2b40-c45a-45bd-94d7-9b2baaf0f77b,,;a601b33c-5320-455d-b4d4-74d6dc35b757,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalDamage_External" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="61249cfa-bb68-4fd4-9517-b527fe7dbdce" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="0f7a84af-c9d0-4d6c-962e-aad9415d4321" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="41c997d7-a298-482c-befb-bdedc4c78d3e" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Poison" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2734912a-b2d8-4b1b-8d7c-f92012658183" />
+        <field name="Name" type="NameTableFieldDefinition" value="FesteringBlast_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="00b43c17-1db3-41bb-8355-9998b976c17c" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d10,Poison,Magical);ApplyStatus(FESTERING_BLAST,100,10);ApplyStatus(FESTERING_BLAST_DAMAGE,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d10,Poison);Distance(18);Distance(3);DealDamage(2d10,Poison)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d10,Poison)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Zone_FesteringBlast" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bff48a49-cc69-4a2d-8ea2-4eb5127ff824" />
+        <field name="Name" type="NameTableFieldDefinition" value="FesteringBlast_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2734912a-b2d8-4b1b-8d7c-f92012658183" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d10,Poison,Magical);ApplyStatus(FESTERING_BLAST,100,10);ApplyStatus(FESTERING_BLAST_DAMAGE,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d10,Poison);Distance(18);Distance(3);DealDamage(2d10,Poison)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d10,Poison)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Zone_FesteringBlast" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFA52A2A" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="0b7b2417-a684-4000-b3a8-46d0dba784bf" />
@@ -2452,6 +2528,14 @@
         <field name="UUID" type="IdTableFieldDefinition" value="f8d99e43-a186-43cc-acf4-9682ba5cccb6" />
         <field name="Name" type="NameTableFieldDefinition" value="RimesBindingIce_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c9897b0e-28cd-4945-9b8a-c27b37d4e9ad" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="110005ac-01a2-414f-816a-3a9b2fcdca6e" />
+        <field name="Name" type="NameTableFieldDefinition" value="FesteringBlast_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="00b43c17-1db3-41bb-8355-9998b976c17c" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
       </fields>
     </stat_object>

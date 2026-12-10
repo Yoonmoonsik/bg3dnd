@@ -5977,6 +5977,36 @@
         <field name="Passives" type="StringTableFieldDefinition" value="BolsterFromDeath_6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b4974619-5c8d-40e4-a2c8-9530c5967c73" />
+        <field name="Name" type="NameTableFieldDefinition" value="FESTERING_BLAST" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c55d0a13-1ef8-48a2-9c94-fba4f93072d3" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc286c6ccgd41eg461ag829dgaa537c06cc8b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h01aea4f0g5db3g4e20gb95fg6324015f32e0" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d10,Poison)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_FesteringBlast" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FESTERING_BLAST" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="SavingThrow(Ability.Constitution,SourceSpellDC())" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnTurn" enumeration_type_name="StatusEvent" version="1" />
+        <field name="TooltipSave" type="StringTableFieldDefinition" value="Constitution" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(2d10,Poison)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(FESTERING_BLAST_DAMAGE)" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_Poisoned;SG_Condition" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="db2f66bd-3e99-4a85-8a6b-aacc5e09ad2a" />
+        <field name="Name" type="NameTableFieldDefinition" value="FESTERING_BLAST_DAMAGE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc286c6ccgd41eg461ag829dgaa537c06cc8b" version="1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FESTERING_BLAST_DAMAGE" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(HasStatus('FESTERING_BLAST')):DealDamage(2d10,Poison,Magical)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="cb9821dc-2f33-4b0c-90b7-b52ee85d20cb" />

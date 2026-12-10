@@ -206,6 +206,7 @@ local SPELL_CLASS_MAP = {
     Target_CharmMonster_spellscroll = '4 Bard Druid Sorcerer Warlock Wizard',
     Target_ConjureElementals_Minor_Container_spellscroll = '4 Druid Wizard',
     Teleportation_DimensionDoor_spellscroll = '4 Bard Sorcerer Warlock Wizard',
+    Zone_FesteringBlast_spellscroll = '4 Druid Sorcerer Warlock Wizard',
     Shout_FireShield_spellscroll = '4 Druid Sorcerer Wizard',
     Shout_FireShield_Chill_spellscroll = '4 Druid Sorcerer Wizard',
     Shout_FireShield_Warm_spellscroll = '4 Druid Sorcerer Wizard',
@@ -931,4 +932,5 @@ function IsScrollSpell()
     | SpellId('Target_Innervate_spellscroll')
     | SpellId('Shout_Tranquility_spellscroll')
     | SpellId('Shout_Consecration_spellscroll')
+    | SpellId('Zone_FesteringBlast_spellscroll')
 end
