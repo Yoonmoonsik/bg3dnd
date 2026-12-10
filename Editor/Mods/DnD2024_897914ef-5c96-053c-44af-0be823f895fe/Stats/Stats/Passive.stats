@@ -11547,7 +11547,7 @@
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Acid" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15105" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsSpell() and IsDamageTypeAcid()):DamageBonus(IntelligenceModifier,Acid);IF(IsSpell() and IsDamageTypeFire()):DamageBonus(IntelligenceModifier,Fire);IF(IsSpell() and IsDamageTypeNecrotic()):DamageBonus(IntelligenceModifier,Necrotic);IF(IsSpell() and IsDamageTypePoison()):DamageBonus(IntelligenceModifier,Poison);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsSpell() and IsDamageTypeAcid()):DamageBonus(IntelligenceModifier,Acid);IF(IsSpell() and IsDamageTypeFire()):DamageBonus(IntelligenceModifier,Fire);IF(IsSpell() and IsDamageTypePoison()):DamageBonus(IntelligenceModifier,Poison);" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHeal" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="HealDoneGreaterThan(0) and IsSpell() and not IsCantrip();" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(IntelligenceModifier)" />
