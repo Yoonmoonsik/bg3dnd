@@ -14524,6 +14524,17 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6704e09f-049d-482f-8adc-7333685b8da2" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Wizard_TashasCausticBrew" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0083a968-78aa-420e-9bc1-336e8de956b1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h616157acg7a4cg44dfg8737gcae5f9a734ad" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Zone_TashasCausticBrew'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_TashasCausticBrew" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_TASHASCAUSTICBREW_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6234a6ab-d53e-47dd-825c-1f57b66ba148" />
         <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Wizard_HideousLaughter" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="0083a968-78aa-420e-9bc1-336e8de956b1" />

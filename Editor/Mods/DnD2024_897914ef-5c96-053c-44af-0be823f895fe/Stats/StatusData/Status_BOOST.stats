@@ -4293,6 +4293,89 @@
         <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="62318bbf-d36a-497c-91a4-bda8f7fb7af7" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e5fcc8ee-4adb-4bdb-8829-1863484d0012" />
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_0" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9dcbadd0-88ba-4ac6-91a3-bfbc5dd84530" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dee0ea21-96d7-4586-be7b-11bef4f0b9f6" />
+        <field name="Name" type="NameTableFieldDefinition" value="TASHAS_CAUSTIC_BREW" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="68a2a9b8-722b-4f51-8a1b-16b14a3f69f2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcaaa7345gda2eg432dgb83cg1ce405fead69" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbd44e535g1a5bg4569g8307g696b626eb8f6" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d4,Acid)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_TashasCausticBrew" />
+        <field name="StackId" type="StringTableFieldDefinition" value="TASHAS_CAUSTIC_BREW" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(2d4,Acid,Magical)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(2d4,Acid)" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_Condition;SG_Helpable_Condition" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="SoundStart" type="StringTableFieldDefinition" value="Misc_Status_Acid_Enter" />
+        <field name="SoundLoop" type="StringTableFieldDefinition" value="Misc_Status_Acid_MO" />
+        <field name="SoundStop" type="StringTableFieldDefinition" value="Misc_Status_Acid_MO_Stop" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="4ca0dc53-1568-4bfd-8680-67086fea6451" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="225abfd4-c12a-4132-9df2-32fdfd40ab00" />
+        <field name="Name" type="NameTableFieldDefinition" value="TASHAS_CAUSTIC_BREW_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dee0ea21-96d7-4586-be7b-11bef4f0b9f6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d4,Acid)" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="2" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(4d4,Acid,Magical)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(4d4,Acid)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="64fcb435-64d6-4be5-ab4a-b697f0c8158b" />
+        <field name="Name" type="NameTableFieldDefinition" value="TASHAS_CAUSTIC_BREW_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dee0ea21-96d7-4586-be7b-11bef4f0b9f6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d4,Acid)" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="3" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(6d4,Acid,Magical)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(6d4,Acid)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c24f640b-5e2b-438f-a97f-878ad9821bc1" />
+        <field name="Name" type="NameTableFieldDefinition" value="TASHAS_CAUSTIC_BREW_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dee0ea21-96d7-4586-be7b-11bef4f0b9f6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(8d4,Acid)" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="4" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(8d4,Acid,Magical)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(8d4,Acid)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="140a0263-ffc4-47d6-bb63-ac8d06d68d52" />
+        <field name="Name" type="NameTableFieldDefinition" value="TASHAS_CAUSTIC_BREW_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dee0ea21-96d7-4586-be7b-11bef4f0b9f6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(10d4,Acid)" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(10d4,Acid,Magical)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(10d4,Acid)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f297058b-28f7-4e85-af24-851f6f213aaa" />
+        <field name="Name" type="NameTableFieldDefinition" value="TASHAS_CAUSTIC_BREW_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dee0ea21-96d7-4586-be7b-11bef4f0b9f6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(12d4,Acid)" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(12d4,Acid,Magical)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(12d4,Acid)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c49bbfa0-f7f1-44da-8861-e00f4dbfddf6" />
@@ -18302,6 +18385,26 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
         <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_SPELLFIREFLARE_UNLOCK" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Projectile_SpellfireFlare,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e83f3e5f-06ea-41e1-9f3a-81c234e9b381" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_TASHASCAUSTICBREW" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_TASHASCAUSTICBREW" />
+        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h616157acg7a4cg44dfg8737gcae5f9a734ad" version="1" />
+        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Wizard_TashasCausticBrew;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fd902179-7896-4ac8-8b32-09cd47bf3532" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_TASHASCAUSTICBREW_UNLOCK" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_TASHASCAUSTICBREW_UNLOCK" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Zone_TashasCausticBrew,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
