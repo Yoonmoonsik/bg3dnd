@@ -186,6 +186,12 @@ data "Properties" "IsHidden"
 data "StatsFunctorContext" "OnCombatStarted"
 data "StatsFunctors" "RemoveStatus(DASH);RemoveStatus(DASH_STACKED);RemoveStatus(DASH_STACKED_2);"
 
+new entry "TrackActionSpent"
+type "PassiveData"
+data "Properties" "IsHidden"
+data "StatsFunctorContext" "OnCast"
+data "StatsFunctors" "IF(HasUseCosts('ActionPoint',true)):ApplyStatus(SELF,ACTION_SPENT,100,1)"
+
 new entry "ExtraAttack_Warmagic"
 type "PassiveData"
 using "ExtraAttack"
