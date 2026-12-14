@@ -2329,6 +2329,12 @@ new entry "Target___CONJURATION__SLEVEL_4__"
 type "SpellData"
 data "SpellType" "Target"
 
+new entry "Target_GuardianOfFaith"
+type "SpellData"
+data "SpellType" "Target"
+using "Target_GuardianOfFaith"
+data "SpellProperties" "GROUND:IF(Tagged('ALIGN_GOOD',context.Source) and HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(4c90b3c1-55dd-4b7e-b08f-8d7cc15f8d41, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK,GUARDIAN_OF_FAITH_RADIANT_SOUL);GROUND:IF(Tagged('ALIGN_GOOD',context.Source) and not HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(4c90b3c1-55dd-4b7e-b08f-8d7cc15f8d41, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(not Tagged('ALIGN_GOOD',context.Source) and not Tagged('ALIGN_EVIL',context.Source) and HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(d243badc-a763-4d9e-8037-2da9c3e39d5e, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK,GUARDIAN_OF_FAITH_RADIANT_SOUL);GROUND:IF(not Tagged('ALIGN_GOOD',context.Source) and not Tagged('ALIGN_EVIL',context.Source) and not HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(d243badc-a763-4d9e-8037-2da9c3e39d5e, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(Tagged('ALIGN_EVIL',context.Source) and HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(fb497660-2eb3-4757-bf6d-b8815b577e7e, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK,GUARDIAN_OF_FAITH_RADIANT_SOUL);GROUND:IF(Tagged('ALIGN_EVIL',context.Source) and not HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(fb497660-2eb3-4757-bf6d-b8815b577e7e, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK)"
+
 new entry "Target_GraspingVine"
 type "SpellData"
 data "SpellType" "Target"
