@@ -2290,10 +2290,58 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SteedActionPoint,1,0);UnlockSpellVariant(SteedAction(),ModifyUseCosts(Replace,ActionPoint,0,-1,ActionPoint),ModifyUseCosts(Add,SteedActionPoint,1,0),ModifyIconGlow());UnlockSpell(Rush_Attack_Steed);" />
         <field name="Passives" type="StringTableFieldDefinition" value="FindSteedProne_Passive;" />
         <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
-        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="e14337a2-55b0-495a-8294-02f7de8d0209" />
         <field name="ManagedStatusEffectType" type="EnumerationTableFieldDefinition" value="Positive" enumeration_type_name="ManagedStatusEffectType" version="1" />
         <field name="ManagedStatusEffectGroup" type="GuidObjectTableFieldDefinition" value="d787f666-8ee6-4185-9365-6aac9ebe76ae" />
         <field name="StackPriority" type="IntegerTableFieldDefinition" value="2" />
+        <field name="DynamicAnimationTag" type="GuidObjectTableFieldDefinition" value="56bcafdd-2c17-403e-ae49-41a5629c9a09" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f60808cb-da62-4f05-be6d-138e6d01048b" />
+        <field name="Name" type="NameTableFieldDefinition" value="FIND_STEED_STOP" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FIND_STEED_GAIT" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="c3f76843-f571-4b46-8bea-f27d23ceb50d" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(FIND_STEED_MOVE)" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnMove" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b8e2aef4-3074-4210-a47d-11fd4fb14706" />
+        <field name="Name" type="NameTableFieldDefinition" value="FIND_STEED_MOVE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FIND_STEED_GAIT" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="d1d9bf45-e7f9-4a54-a2b9-ede74b1a966f" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(FIND_STEED_STOP)" />
+        <field name="DynamicAnimationTag" type="GuidObjectTableFieldDefinition" value="fd34ef56-32c9-442a-b121-837922c5aac3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d1a180c5-df78-48ba-af7b-8358e975d279" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_STEED_STOP" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FIND_STEED_GAIT" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="fd5456f8-a035-403c-b8d5-12c71d7fc1b7" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(PHANTOM_STEED_MOVE)" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnMove" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="044c10c7-c3be-4a31-8cf9-bd8df244eece" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_STEED_MOVE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FIND_STEED_GAIT" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="430ba441-74f2-46d9-89ac-31203ff9b9de" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(PHANTOM_STEED_STOP)" />
+        <field name="DynamicAnimationTag" type="GuidObjectTableFieldDefinition" value="fd34ef56-32c9-442a-b121-837922c5aac3" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
