@@ -135,6 +135,7 @@ Support is entirely voluntary and grants no special access, priority requests, o
 [*][b]Ukrainian Translation:[/b] [url=https://discord.gg/VxSvMqQ6sS]TableTop BRAMA community[/url]
 [*][b]Item Models:[/b] [url=https://mod.io/g/baldursgate3/u/skirbie]skirbie[/url] ([url=https://mod.io/g/baldursgate3/m/viper-carbine-steampunk-rifle-gun]Viper Carbine Steampunk Rifle Gun[/url], [url=https://mod.io/g/baldursgate3/m/hand-cannon-gunslinger-weapon]Hand Cannon Gunslinger Weapon[/url])
 [*][b]Item Models:[/b] [url=https://sketchfab.com/dakotakimble]Dak Attack[/url] ([url=https://sketchfab.com/3d-models/blunderbuss-dabef1eda0e845efbbe3216cc07376f9]Blunderbuss[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url], converted for BG3)
+[*][b]Horse Model:[/b] [url=https://blendswap.com/profile/775718]fdoss001[/url] ([url=https://blendswap.com/blend/28627]Horse Rigged All Gaits[/url], [url=https://creativecommons.org/publicdomain/zero/1.0/]CC0 1.0[/url]), based on [url=https://blendswap.com/profile/18091]Tarnyloo[/url] ([url=https://blendswap.com/blend/17172]Horse[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url]), modified and converted for BG3
 [/list]
 
 [size=5][b]Legal[/b][/size]
