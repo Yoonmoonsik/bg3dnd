@@ -30,7 +30,6 @@
         <field name="AlternativeCastTextEvents" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="DualWieldingUseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="DualWieldingSpellAnimation" type="CastAnimationsTableFieldDefinition" clear_inherited_value="true" value=",,;,,;;,,;,,;,,;,,;,,;,," />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -39,7 +38,6 @@
         <field name="Name" type="NameTableFieldDefinition" value="UnarmedAttack_OpportunityAttack" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="79cbdbe7-ec99-45d9-a901-96a9ca633abc" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);IF(not HasPassive('ElementalAttunement_Acid',context.Source) and not HasPassive('ElementalAttunement_Cold',context.Source) and not HasPassive('ElementalAttunement_Fire',context.Source) and not HasPassive('ElementalAttunement_Lightning',context.Source) and not HasPassive('ElementalAttunement_Thunder',context.Source) and not HasPassive('KiEmpoweredStrikes',context.Source) and not HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(UnarmedDamage, Bludgeoning);IF(HasPassive('ElementalAttunement_Acid',context.Source)):DealDamage(UnarmedDamage, Acid);IF(HasPassive('ElementalAttunement_Cold',context.Source)):DealDamage(UnarmedDamage, Cold);IF(HasPassive('ElementalAttunement_Fire',context.Source)):DealDamage(UnarmedDamage, Fire);IF(HasPassive('ElementalAttunement_Lightning',context.Source)):DealDamage(UnarmedDamage, Lightning);IF(HasPassive('ElementalAttunement_Thunder',context.Source)):DealDamage(UnarmedDamage, Thunder);IF(HasPassive('KiEmpoweredStrikes',context.Source) or HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(UnarmedDamage, Force);IF(HasPassive('Sentinel_ZeroSpeed',context.Source)):ApplyStatus(SENTINEL,100,1);" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -48,7 +46,6 @@
         <field name="Name" type="NameTableFieldDefinition" value="Sentinel_AttackOfOpportunity" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="21958064-7fa9-4ce0-a4bb-705de972d2f9" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);ApplyStatus(SENTINEL,100,1)" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -19994,7 +19991,6 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="8e4a2dce-458a-4c98-a48e-ec90a5cae533" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(MainHand);CastOffhand[GROUND:DealDamage(OffhandMeleeWeapon, OffhandMeleeWeaponDamageType);GROUND:ExecuteWeaponFunctors(OffHand)];IF(not Player(context.Source)):ApplyStatus(SELF,AI_HELPER_EXTRAATTACK,100,1);RemoveStatus(SELF,COMMANDERS_STRIKE);RemoveStatus(COMMANDERS_STRIKE_TARGET);" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(MainMeleeWeapon+1d8, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand)" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -21198,7 +21194,6 @@
         <field name="DualWieldingSpellAnimation" type="CastAnimationsTableFieldDefinition" clear_inherited_value="true" value=",,;,,;;,,;,,;,,;,,;,,;,," />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="Attack(AttackType.MeleeWeaponAttack)" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsAttack;IsMelee;IsHarmful;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
       </fields>
     </stat_object>
@@ -21212,7 +21207,6 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7debfbaag06e1g405fg95e4g2bf25e263ec7" version="1" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="RestoreResource(SELF,SneakAttack_Charge,1,0);IF(not HasPassive('ElementalAttunement_Acid',context.Source) and not HasPassive('ElementalAttunement_Cold',context.Source) and not HasPassive('ElementalAttunement_Fire',context.Source) and not HasPassive('ElementalAttunement_Lightning',context.Source) and not HasPassive('ElementalAttunement_Thunder',context.Source) and not HasPassive('KiEmpoweredStrikes',context.Source) and not HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(UnarmedDamage, Bludgeoning);IF(HasPassive('ElementalAttunement_Acid',context.Source)):DealDamage(UnarmedDamage, Acid);IF(HasPassive('ElementalAttunement_Cold',context.Source)):DealDamage(UnarmedDamage, Cold);IF(HasPassive('ElementalAttunement_Fire',context.Source)):DealDamage(UnarmedDamage, Fire);IF(HasPassive('ElementalAttunement_Lightning',context.Source)):DealDamage(UnarmedDamage, Lightning);IF(HasPassive('ElementalAttunement_Thunder',context.Source)):DealDamage(UnarmedDamage, Thunder);IF(HasPassive('KiEmpoweredStrikes',context.Source) or HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(UnarmedDamage, Force);" />
-        <field name="SpellFail" type="StringTableFieldDefinition" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
