@@ -6494,7 +6494,7 @@ data "ExtraDescription" "hecbef4dfg8243g14d6g9693gac003507a80f;1"
 data "PriorityOrder" "11002"
 data "BoostContext" "OnCreate;OnShortRest;OnLongRest"
 data "BoostConditions" "ClassLevelHigherOrEqualThan(2,'Warlock',context.Source);"
-data "Boosts" "IF(HasPassive('PactOfTheTome',context.Source) and IsSpell() and IsCharismaModifierPositive()):DamageBonus(CharismaModifier);IF(not HasPassive('PactOfTheTome',context.Source) and (IsWarlockCantrip() or (HasPassive('Celestial_3_CelestialSpells',context.Source) and (SpellId('Target_SacredFlame') or SpellId('Target_SacredFlame_BonusAction')))) and IsCharismaModifierPositive()):DamageBonus(CharismaModifier);"
+data "Boosts" "IF(HasPassive('PactOfTheTome',context.Source) and IsCantrip() and IsCharismaModifierPositive()):DamageBonus(CharismaModifier);IF(not HasPassive('PactOfTheTome',context.Source) and (IsWarlockCantrip() or (HasPassive('Celestial_3_CelestialSpells',context.Source) and (SpellId('Target_SacredFlame') or SpellId('Target_SacredFlame_BonusAction')))) and IsCharismaModifierPositive()):DamageBonus(CharismaModifier);"
 
 new entry "DevilsSightPlayer"
 type "PassiveData"
