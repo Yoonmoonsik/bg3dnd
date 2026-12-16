@@ -1,0 +1,168 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+// Steed rider (FIND_STEED: horse, PHANTOM_STEED: phantom horse): standing horse (<base>_STOP) or
+// galloping horse (<base>_MOVE). DB_bg3dnd_FindSteed_Kind(_Char, base, stop, move) holds the pair.
+// Start: <base>_STOP has RemoveEvents OnMove, so the engine removes it as soon as the rider
+//        moves; its removal applies <base>_MOVE at once.
+// Stop:  there is no stop event, so every 30 ms the rider's position is compared with the last
+//        sample. One sample over 0.015 m (0.5 m/s) -> <base>_MOVE; three in a row at or under it
+//        (about 90 ms) -> <base>_STOP. A single slow sample right after starting used to put
+//        <base>_STOP back, OnMove removed it again and the galloping horse started twice (two
+//        horses for about 0.17 s in the 2026-12-15 recording). DB_bg3dnd_FindSteed_Still counts them.
+IF
+StatusApplied((CHARACTER)_Char, "FIND_STEED", _, _)
+THEN
+PROC_bg3dnd_FindSteed_Start(_Char, "FIND_STEED", "FIND_STEED_STOP", "FIND_STEED_MOVE");
+
+IF
+StatusApplied((CHARACTER)_Char, "PHANTOM_STEED", _, _)
+THEN
+PROC_bg3dnd_FindSteed_Start(_Char, "PHANTOM_STEED", "PHANTOM_STEED_STOP", "PHANTOM_STEED_MOVE");
+
+PROC
+PROC_bg3dnd_FindSteed_Start((CHARACTER)_Char, (STRING)_Base, (STRING)_Stop, (STRING)_Move)
+AND
+GetPosition(_Char, _X, _Y, _Z)
+THEN
+PROC_bg3dnd_FindSteed_ClearPos(_Char);
+PROC_bg3dnd_FindSteed_ClearStill(_Char);
+PROC_bg3dnd_FindSteed_ClearKind(_Char);
+DB_bg3dnd_FindSteed_Kind(_Char, _Base, _Stop, _Move);
+DB_bg3dnd_FindSteed_Pos(_Char, _X, _Y, _Z);
+ApplyStatus(_Char, _Stop, -1.0, 1, _Char);
+RealtimeObjectTimerLaunch(_Char, "bg3dnd_FindSteed_Check", 30);
+
+IF
+StatusRemoved((CHARACTER)_Char, _Base, _, _)
+AND
+DB_bg3dnd_FindSteed_Kind(_Char, _Base, _Stop, _Move)
+AND
+HasActiveStatus(_Char, _Base, 0)
+THEN
+RealtimeObjectTimerCancel(_Char, "bg3dnd_FindSteed_Check");
+PROC_bg3dnd_FindSteed_ClearPos(_Char);
+PROC_bg3dnd_FindSteed_ClearStill(_Char);
+PROC_bg3dnd_FindSteed_ClearKind(_Char);
+RemoveStatus(_Char, _Move, NULL_00000000-0000-0000-0000-000000000000);
+RemoveStatus(_Char, _Stop, NULL_00000000-0000-0000-0000-000000000000);
+
+// Movement started (OnMove removed <base>_STOP): gallop at once.
+IF
+StatusRemoved((CHARACTER)_Char, _Stop, _, _)
+AND
+DB_bg3dnd_FindSteed_Kind(_Char, _Base, _Stop, _Move)
+AND
+HasActiveStatus(_Char, _Base, 1)
+AND
+HasActiveStatus(_Char, _Move, 0)
+THEN
+PROC_bg3dnd_FindSteed_ClearStill(_Char);
+ApplyStatus(_Char, _Move, -1.0, 1, _Char);
+
+IF
+ObjectTimerFinished((CHARACTER)_Char, "bg3dnd_FindSteed_Check")
+AND
+DB_bg3dnd_FindSteed_Kind(_Char, _Base, _Stop, _Move)
+AND
+HasActiveStatus(_Char, _Base, 1)
+AND
+DB_bg3dnd_FindSteed_Pos(_Char, _OldX, _OldY, _OldZ)
+AND
+GetDistanceToPosition(_Char, _OldX, _OldY, _OldZ, _Dist)
+AND
+GetPosition(_Char, _X, _Y, _Z)
+THEN
+NOT DB_bg3dnd_FindSteed_Pos(_Char, _OldX, _OldY, _OldZ);
+DB_bg3dnd_FindSteed_Pos(_Char, _X, _Y, _Z);
+PROC_bg3dnd_FindSteed_SetGait(_Char, _Dist, _Stop, _Move);
+RealtimeObjectTimerLaunch(_Char, "bg3dnd_FindSteed_Check", 30);
+
+// Timers are restarted after loading a save.
+IF
+SavegameLoaded()
+AND
+DB_bg3dnd_FindSteed_Pos(_Char, _, _, _)
+THEN
+RealtimeObjectTimerLaunch(_Char, "bg3dnd_FindSteed_Check", 30);
+
+PROC
+PROC_bg3dnd_FindSteed_ClearPos((CHARACTER)_Char)
+AND
+DB_bg3dnd_FindSteed_Pos(_Char, _X, _Y, _Z)
+THEN
+NOT DB_bg3dnd_FindSteed_Pos(_Char, _X, _Y, _Z);
+
+PROC
+PROC_bg3dnd_FindSteed_ClearStill((CHARACTER)_Char)
+AND
+DB_bg3dnd_FindSteed_Still(_Char, _Count)
+THEN
+NOT DB_bg3dnd_FindSteed_Still(_Char, _Count);
+
+PROC
+PROC_bg3dnd_FindSteed_ClearKind((CHARACTER)_Char)
+AND
+DB_bg3dnd_FindSteed_Kind(_Char, _Base, _Stop, _Move)
+THEN
+NOT DB_bg3dnd_FindSteed_Kind(_Char, _Base, _Stop, _Move);
+
+// moving: reset the still count, gallop
+PROC
+PROC_bg3dnd_FindSteed_SetGait((CHARACTER)_Char, (REAL)_Dist, (STRING)_Stop, (STRING)_Move)
+AND
+_Dist > 0.015
+AND
+DB_bg3dnd_FindSteed_Still(_Char, _Count)
+THEN
+NOT DB_bg3dnd_FindSteed_Still(_Char, _Count);
+
+PROC
+PROC_bg3dnd_FindSteed_SetGait((CHARACTER)_Char, (REAL)_Dist, (STRING)_Stop, (STRING)_Move)
+AND
+_Dist > 0.015
+AND
+HasActiveStatus(_Char, _Move, 0)
+THEN
+ApplyStatus(_Char, _Move, -1.0, 1, _Char);
+
+// still: count the sample (the first one starts the count at 1)
+PROC
+PROC_bg3dnd_FindSteed_SetGait((CHARACTER)_Char, (REAL)_Dist, (STRING)_Stop, (STRING)_Move)
+AND
+_Dist <= 0.015
+AND
+NOT DB_bg3dnd_FindSteed_Still(_Char, _)
+THEN
+DB_bg3dnd_FindSteed_Still(_Char, 0);
+
+PROC
+PROC_bg3dnd_FindSteed_SetGait((CHARACTER)_Char, (REAL)_Dist, (STRING)_Stop, (STRING)_Move)
+AND
+_Dist <= 0.015
+AND
+DB_bg3dnd_FindSteed_Still(_Char, _Count)
+AND
+IntegerSum(_Count, 1, _Sum)
+THEN
+NOT DB_bg3dnd_FindSteed_Still(_Char, _Count);
+DB_bg3dnd_FindSteed_Still(_Char, _Sum);
+
+// third still sample in a row: stand
+PROC
+PROC_bg3dnd_FindSteed_SetGait((CHARACTER)_Char, (REAL)_Dist, (STRING)_Stop, (STRING)_Move)
+AND
+_Dist <= 0.015
+AND
+DB_bg3dnd_FindSteed_Still(_Char, _Count)
+AND
+_Count >= 3
+AND
+HasActiveStatus(_Char, _Stop, 0)
+THEN
+ApplyStatus(_Char, _Stop, -1.0, 1, _Char);
+EXITSECTION
+
+ENDEXITSECTION

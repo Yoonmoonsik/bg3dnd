@@ -312,6 +312,13 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="206fdfe9-5fcc-4509-95d1-96b0ff030529" />
+        <field name="Name" type="NameTableFieldDefinition" value="ACTION_SPENT" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1310f2fa-15cb-402c-b521-13b9ee677de8" />
         <field name="Name" type="NameTableFieldDefinition" value="WET" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="986b9c68-6251-4e2e-8d8f-80ea2a08f20f" />
@@ -2283,10 +2290,58 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SteedActionPoint,1,0);UnlockSpellVariant(SteedAction(),ModifyUseCosts(Replace,ActionPoint,0,-1,ActionPoint),ModifyUseCosts(Add,SteedActionPoint,1,0),ModifyIconGlow());UnlockSpell(Rush_Attack_Steed);" />
         <field name="Passives" type="StringTableFieldDefinition" value="FindSteedProne_Passive;" />
         <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
-        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="e14337a2-55b0-495a-8294-02f7de8d0209" />
         <field name="ManagedStatusEffectType" type="EnumerationTableFieldDefinition" value="Positive" enumeration_type_name="ManagedStatusEffectType" version="1" />
         <field name="ManagedStatusEffectGroup" type="GuidObjectTableFieldDefinition" value="d787f666-8ee6-4185-9365-6aac9ebe76ae" />
         <field name="StackPriority" type="IntegerTableFieldDefinition" value="2" />
+        <field name="DynamicAnimationTag" type="GuidObjectTableFieldDefinition" value="56bcafdd-2c17-403e-ae49-41a5629c9a09" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f60808cb-da62-4f05-be6d-138e6d01048b" />
+        <field name="Name" type="NameTableFieldDefinition" value="FIND_STEED_STOP" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FIND_STEED_GAIT" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="c3f76843-f571-4b46-8bea-f27d23ceb50d" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(FIND_STEED_MOVE)" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnMove" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b8e2aef4-3074-4210-a47d-11fd4fb14706" />
+        <field name="Name" type="NameTableFieldDefinition" value="FIND_STEED_MOVE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FIND_STEED_GAIT" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="d1d9bf45-e7f9-4a54-a2b9-ede74b1a966f" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(FIND_STEED_STOP)" />
+        <field name="DynamicAnimationTag" type="GuidObjectTableFieldDefinition" value="fd34ef56-32c9-442a-b121-837922c5aac3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d1a180c5-df78-48ba-af7b-8358e975d279" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_STEED_STOP" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FIND_STEED_GAIT" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="fd5456f8-a035-403c-b8d5-12c71d7fc1b7" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(PHANTOM_STEED_MOVE)" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnMove" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="044c10c7-c3be-4a31-8cf9-bd8df244eece" />
+        <field name="Name" type="NameTableFieldDefinition" value="PHANTOM_STEED_MOVE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FIND_STEED_GAIT" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="430ba441-74f2-46d9-89ac-31203ff9b9de" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(PHANTOM_STEED_STOP)" />
+        <field name="DynamicAnimationTag" type="GuidObjectTableFieldDefinition" value="fd34ef56-32c9-442a-b121-837922c5aac3" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3306,6 +3361,39 @@
         <field name="Name" type="NameTableFieldDefinition" value="WALLOFFIRE_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="8a3d8e1a-ae53-4d22-b41d-30f163144407" />
         <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(not Dead()):ApplyStatus(WALLOFFIRE_AURA_6,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0fc8afea-edcd-4bd3-812d-43731291da27" />
+        <field name="Name" type="NameTableFieldDefinition" value="WALLOFFIRE_AURA" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b93285e4-1d1b-4760-a63d-985c67a7a81c" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED')):DealDamage(5d8,Fire,Magical);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED')):ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED')):DealDamage(5d8/2,Fire,Magical);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED',context.Target)):ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED', 0.1)):DealDamage(5d8,Fire,Magical);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED', 0.1)) and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED', 0.1)) and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED', 0.1)) and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier),Fire,Magical,,0,,true,true);ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED', 0.1)):DealDamage(5d8/2,Fire,Magical);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED', 0.1)) and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED', 0.1)) and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED', 0.1)) and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier)/2,Fire,Magical,,0,,true,true);ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cb9ea0bf-72b8-4b5e-8e6d-7afc2d3e6481" />
+        <field name="Name" type="NameTableFieldDefinition" value="WALLOFFIRE_AURA_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="eef2d951-9e7f-4383-b31f-228722f63961" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5')):DealDamage(6d8,Fire,Magical);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5')):ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED_5,100,1)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5')):DealDamage(6d8/2,Fire,Magical);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5')):ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED_5,100,1)" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_5', 0.1)):DealDamage(6d8,Fire,Magical);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_5', 0.1)) and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_5', 0.1)) and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_5', 0.1)) and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier),Fire,Magical,,0,,true,true);ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED_5,100,1)" />
+        <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_5', 0.1)):DealDamage(6d8/2,Fire,Magical);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_5', 0.1)) and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_5', 0.1)) and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_5') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_5', 0.1)) and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier)/2,Fire,Magical,,0,,true,true);ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED_5,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a0f442dd-8993-4cb5-868e-0334390f39d5" />
+        <field name="Name" type="NameTableFieldDefinition" value="WALLOFFIRE_AURA_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5170322f-b5cb-4272-bddd-586b7c4a6e14" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6')):DealDamage(7d8,Fire,Magical);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier),Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6')):ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED_6,100,1)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6')):DealDamage(7d8/2,Fire,Magical);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier)/2,Fire,Magical,,0,,true,true);IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6')):ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED_6,100,1)" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_6', 0.1)):DealDamage(7d8,Fire,Magical);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_6', 0.1)) and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_6', 0.1)) and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier),Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_6', 0.1)) and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier),Fire,Magical,,0,,true,true);ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED_6,100,1)" />
+        <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_6', 0.1)):DealDamage(7d8/2,Fire,Magical);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_6', 0.1)) and HasPassive('Celestial_6_RadiantSoul',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_6', 0.1)) and HasStatus('ELEMENTALAFFINITY_FIRE_EXTRA_DAMAGE_TECHNICAL',GetSummoner(context.Source))):DealDamage(max(0,Owner.CharismaModifier)/2,Fire,Magical,,0,,true,true);IF((not HasStatus('WALLOFFIRE_DAMAGE_RECEIVED_6') or StatusDurationLessThan(context.Source, 'WALLOFFIRE_DAMAGE_RECEIVED_6', 0.1)) and (HasPassive('EmpoweredEvocationPlayer',GetSummoner(context.Source)) or HasPassive('EmpoweredEvocation',GetSummoner(context.Source)))):DealDamage(max(0,Owner.IntelligenceModifier)/2,Fire,Magical,,0,,true,true);ApplyStatus(WALLOFFIRE_DAMAGE_RECEIVED_6,100,1)" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -4725,6 +4813,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="SUMMON_ATTACK_DAMAGE_BONUS" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d5a3fbb3-d0a3-4485-8497-af6dca97ee08" />
         <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(Attack,Owner.SpellCastingAbilityModifier);DamageBonus(Owner.SpellCastingAbilityModifier);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8a1a4e85-d432-423f-bca1-458ddb88aa8a" />
+        <field name="Name" type="NameTableFieldDefinition" value="GUARDIAN_OF_FAITH_RADIANT_SOUL" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0c3b5562gfcc3gad99gd963g1df27e943cd2" version="2" />
+        <field name="StackId" type="StringTableFieldDefinition" value="GUARDIAN_OF_FAITH_RADIANT_SOUL" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="DamageBonus(max(0, Owner.CharismaModifier));" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
