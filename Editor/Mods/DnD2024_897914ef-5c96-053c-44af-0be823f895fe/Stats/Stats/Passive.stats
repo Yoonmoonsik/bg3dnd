@@ -10953,10 +10953,12 @@
         <field name="Name" type="NameTableFieldDefinition" value="WhiteHat_3_SteelyEyed" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2139a63fg2249g7d98g6477g5d54183f38fa" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6630050ag4420g70e6g6f4fg79b677ca4518" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_Heroism" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="13103" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="StatusImmunity(FRIGHTENED);StatusImmunity(SG_Frightened);StatusImmunity(SG_Fleeing);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,STEELY_EYED_AURA,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

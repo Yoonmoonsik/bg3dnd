@@ -15888,6 +15888,33 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0d6c243f-3960-4ecf-a5d4-4030b1f914d5" />
+        <field name="Name" type="NameTableFieldDefinition" value="STEELY_EYED_AURA" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2139a63fg2249g7d98g6477g5d54183f38fa" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6630050ag4420g70e6g6f4fg79b677ca4518" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_Heroism" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STEELY_EYED_AURA" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(Ally() and not Tagged('INANIMATE') and not HasStatus('SG_Incapacitated',context.Source)):ApplyStatus(STEELY_EYED_AURA_BUFF)" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cc3b5d27-bb1e-4d7d-bbc2-7d03fa60978f" />
+        <field name="Name" type="NameTableFieldDefinition" value="STEELY_EYED_AURA_BUFF" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2139a63fg2249g7d98g6477g5d54183f38fa" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6b14d05eg74c5g4a2cg99f3gdffd4ffabac7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_Heroism" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STEELY_EYED_AURA_BUFF" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Tag(FRIGHTENED_ADV);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d2c9167c-240c-48ae-a25f-67901533a587" />
         <field name="Name" type="NameTableFieldDefinition" value="BITE_THE_BULLET" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb1ace68ega6a4gd1e5g3bb4g470b754bbd3b" version="1" />
