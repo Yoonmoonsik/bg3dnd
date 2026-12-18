@@ -43,7 +43,8 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Barbarian" />
         <field name="Level" type="ByteTableFieldDefinition" value="2" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DangerSense;Barbarian_2_RecklessAttack" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="DangerSense;Barbarian_2_RecklessAttack;Barbarian_2_PrimalKnowledge" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(5caadda3-816f-4843-a486-8681164a9283,1)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0);" />
       </fields>
     </stat_object>
@@ -57,8 +58,6 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice12,1,0);ActionResource(Rage,1,0)" />
         <field name="SubClasses" type="GuidObjectListTableFieldDefinition" value="32eee7d8-1b2f-4de5-b9ee-78fbd286c6ef;1434b384-f51c-4f78-ad7f-db0f13f5a3ee;07234f31-c239-4a57-aeb4-868f3e1a318e;676f7e88-e51e-48b0-8bac-ec69cd1a031c;8287c130-a3aa-4c88-bceb-be9d8fe1be84;2e585948-d775-451d-b58b-15b75321d11e;d6bf00fc-3518-4d63-ba8b-03532c1abc4d;d6db66be-cc60-4ebd-bf63-2a856bbfedaf;0e37e9bc-3909-49f4-8035-6d9736ad6867" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Barbarian_3_PrimalKnowledge" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(4f027368-7aa6-4a3a-a1ce-d5195ba2ba27,1,Barbarian_3_PrimalKnowledge)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -429,7 +428,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Fractured_3_FaceOfRage;Fractured_3_FaceOfRage_Toggle_Push;Fractured_3_FaceOfRage_Toggle_Prone;Fractured_3_MaskOfCivility;MeleeUnarmedAttackBonus;Fractured_3_FaceOfRage_Toggle_Force" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(28657ca3-eab0-44d5-b1ac-1fae260dd486,1,Fractured_3_MaskOfCivility)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(1dff082e-7194-4995-98be-f1d9d09d7349,1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4356,7 +4355,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Samurai_3_FightingSpirit" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(FightingSpirit,3,0)" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(ea1680f2-2030-40cb-9d3c-ce0d7a82ed76,1,Samurai_3_BonusProficiency)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(cf63d8d1-9e32-4425-827f-6b88c2ac8480,1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4961,7 +4960,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Pride_3_BruisedEgo;Pride_3_AssertiveAttacker" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(8729409e-c60b-4f81-a0a0-a359819e5258,1,Pride_3_TallTales)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(94883b5e-2db1-47e3-9569-843120e0636e,1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9387,7 +9386,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="EnchantmentSchool" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(ba723f53-ea12-40aa-ba54-f11698e9a18a,1,Enchanter_3_EnchantingConversationalist);SelectSpells(7894c2fe-5123-4b7e-bd05-cc74a0604d93,2,0,Wizard_3_Savant);AddSpells(43fb9c43-ddfa-46ff-a64f-73406dddf4eb,,,,AlwaysPrepared)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(d032510b-2e5b-487d-bbfd-a6f2c1154fd7,1);SelectSpells(7894c2fe-5123-4b7e-bd05-cc74a0604d93,2,0,Wizard_3_Savant);AddSpells(43fb9c43-ddfa-46ff-a64f-73406dddf4eb,,,,AlwaysPrepared)" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Enchanter_3_EnchantingConversationalist;Enchanter_3_HypnoticPresence" />
       </fields>
     </stat_object>
@@ -12019,7 +12018,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="FeyAncestry" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Eladrin,2,0)" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(d05b839a-a7c2-4bfd-8dc3-fe85fbc25704);SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(d05b839a-a7c2-4bfd-8dc3-fe85fbc25704);SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12065,7 +12064,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="FeyAncestry;ResistancePassive_Necrotic" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(ShadarKai,2,0)" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(c4b857e4-a5d8-4d08-bfd1-b4068d7d0fd4);SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(c4b857e4-a5d8-4d08-bfd1-b4068d7d0fd4);SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12108,7 +12107,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="HighElf" />
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,1,0,HighElfCantrip)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,1,0,HighElfCantrip)" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="FeyAncestry" />
       </fields>
     </stat_object>
@@ -12144,7 +12143,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Movement,1.5,0)" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="FeyAncestry" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12178,7 +12177,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="FeyAncestry;RaceSpell_RayOfFrost" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12244,7 +12243,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="FeyAncestry" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(d707ec70-da8a-457b-9b69-7cf5205eef0e,,,,AlwaysPrepared);SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(d707ec70-da8a-457b-9b69-7cf5205eef0e,,,,AlwaysPrepared);SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12278,7 +12277,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="FeyAncestry" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(d707ec70-da8a-457b-9b69-7cf5205eef0e,,,,AlwaysPrepared);SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(d707ec70-da8a-457b-9b69-7cf5205eef0e,,,,AlwaysPrepared);SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12687,7 +12686,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="2" />
         <field name="PassivesAdded" type="StringTableFieldDefinition" value="Resourceful" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(e9c5cb8f-1dc5-4118-be31-ff2ce2569917,1,HumanSkillful);SelectPassives(51988e80-d7cc-4351-aa7d-83b8ba3f989a,1,HumanVersatile);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(f974ebd6-3725-4b90-bb5c-2b647d41615d,1);SelectPassives(51988e80-d7cc-4351-aa7d-83b8ba3f989a,1,HumanVersatile);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

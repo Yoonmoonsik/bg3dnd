@@ -33,8 +33,9 @@
                     <attribute id="Boosts" type="LSString" value="ActionResource(HitPointDice12,1,0);"/>
                     <attribute id="Level" type="uint8" value="2"/>
                     <attribute id="Name" type="LSString" value="Barbarian"/>
-                    <attribute id="PassivesAdded" type="LSString" value="DangerSense;Barbarian_2_RecklessAttack"/>
+                    <attribute id="PassivesAdded" type="LSString" value="DangerSense;Barbarian_2_RecklessAttack;Barbarian_2_PrimalKnowledge"/>
                     <attribute id="ProgressionType" type="uint8" value="0"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(5caadda3-816f-4843-a486-8681164a9283,1)"/>
                     <attribute id="TableUUID" type="guid" value="60bbcc97-5381-4898-bc15-908c072895de"/>
                     <attribute id="UUID" type="guid" value="89986e8a-09b1-4163-b1d0-ddb2332bf3c5"/>
                 </node>
@@ -42,9 +43,7 @@
                     <attribute id="Boosts" type="LSString" value="ActionResource(HitPointDice12,1,0);ActionResource(Rage,1,0)"/>
                     <attribute id="Level" type="uint8" value="3"/>
                     <attribute id="Name" type="LSString" value="Barbarian"/>
-                    <attribute id="PassivesAdded" type="LSString" value="Barbarian_3_PrimalKnowledge"/>
                     <attribute id="ProgressionType" type="uint8" value="0"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(4f027368-7aa6-4a3a-a1ce-d5195ba2ba27,1,Barbarian_3_PrimalKnowledge)"/>
                     <attribute id="TableUUID" type="guid" value="60bbcc97-5381-4898-bc15-908c072895de"/>
                     <attribute id="UUID" type="guid" value="0d4a6b4b-8162-414b-81ef-1838e36e778a"/>
                     <children>
@@ -349,7 +348,7 @@
                     <attribute id="Name" type="LSString" value="Fractured"/>
                     <attribute id="PassivesAdded" type="LSString" value="Fractured_3_FaceOfRage;Fractured_3_FaceOfRage_Toggle_Push;Fractured_3_FaceOfRage_Toggle_Prone;Fractured_3_MaskOfCivility;MeleeUnarmedAttackBonus;Fractured_3_FaceOfRage_Toggle_Force"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(28657ca3-eab0-44d5-b1ac-1fae260dd486,1,Fractured_3_MaskOfCivility)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(1dff082e-7194-4995-98be-f1d9d09d7349,1)"/>
                     <attribute id="TableUUID" type="guid" value="c6417c1d-3d25-48f4-86ab-0a1d4d69be6f"/>
                     <attribute id="UUID" type="guid" value="014bcb4a-7e45-4ce9-93e8-b00b35a4a9dc"/>
                 </node>
@@ -3810,7 +3809,7 @@
                     <attribute id="Name" type="LSString" value="Pride"/>
                     <attribute id="PassivesAdded" type="LSString" value="Pride_3_BruisedEgo;Pride_3_AssertiveAttacker"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(8729409e-c60b-4f81-a0a0-a359819e5258,1,Pride_3_TallTales)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(94883b5e-2db1-47e3-9569-843120e0636e,1)"/>
                     <attribute id="TableUUID" type="guid" value="4911b216-1c38-4537-bf32-13c41c14406b"/>
                     <attribute id="UUID" type="guid" value="e0409c6c-0ff3-4386-b1f0-715ccdf44ee4"/>
                 </node>
@@ -7268,7 +7267,7 @@
                     <attribute id="Name" type="LSString" value="EnchantmentSchool"/>
                     <attribute id="PassivesAdded" type="LSString" value="Enchanter_3_EnchantingConversationalist;Enchanter_3_HypnoticPresence"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(ba723f53-ea12-40aa-ba54-f11698e9a18a,1,Enchanter_3_EnchantingConversationalist);SelectSpells(7894c2fe-5123-4b7e-bd05-cc74a0604d93,2,0,Wizard_3_Savant);AddSpells(43fb9c43-ddfa-46ff-a64f-73406dddf4eb,,,,AlwaysPrepared)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(d032510b-2e5b-487d-bbfd-a6f2c1154fd7,1);SelectSpells(7894c2fe-5123-4b7e-bd05-cc74a0604d93,2,0,Wizard_3_Savant);AddSpells(43fb9c43-ddfa-46ff-a64f-73406dddf4eb,,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="1c1d48af-42b7-4fac-a3ce-ca3525f1ccbe"/>
                     <attribute id="UUID" type="guid" value="c3751d51-3158-4503-8c59-ebd0b0103936"/>
                 </node>
@@ -9274,7 +9273,7 @@
                     <attribute id="Name" type="LSString" value="Eladrin"/>
                     <attribute id="PassivesAdded" type="LSString" value="FeyAncestry"/>
                     <attribute id="ProgressionType" type="uint8" value="2"/>
-                    <attribute id="Selectors" type="LSString" value="AddSpells(d05b839a-a7c2-4bfd-8dc3-fe85fbc25704);SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(d05b839a-a7c2-4bfd-8dc3-fe85fbc25704);SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);"/>
                     <attribute id="TableUUID" type="guid" value="ec2603e5-cf91-47da-b02b-0df881a55c23"/>
                     <attribute id="UUID" type="guid" value="716792dd-2fd4-4918-afc9-fb60dd38e12a"/>
                 </node>
@@ -9308,7 +9307,7 @@
                     <attribute id="Name" type="LSString" value="ShadarKai"/>
                     <attribute id="PassivesAdded" type="LSString" value="FeyAncestry;ResistancePassive_Necrotic"/>
                     <attribute id="ProgressionType" type="uint8" value="2"/>
-                    <attribute id="Selectors" type="LSString" value="AddSpells(c4b857e4-a5d8-4d08-bfd1-b4068d7d0fd4);SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(c4b857e4-a5d8-4d08-bfd1-b4068d7d0fd4);SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);"/>
                     <attribute id="TableUUID" type="guid" value="04dc5432-4d5a-45f1-acb4-a5bec09be5dc"/>
                     <attribute id="UUID" type="guid" value="ac58f71d-74a0-4b58-bb2a-70f240a3562f"/>
                 </node>
@@ -9340,7 +9339,7 @@
                     <attribute id="Name" type="LSString" value="HighElf"/>
                     <attribute id="PassivesAdded" type="LSString" value="FeyAncestry"/>
                     <attribute id="ProgressionType" type="uint8" value="2"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,1,0,HighElfCantrip)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,1,0,HighElfCantrip)"/>
                     <attribute id="TableUUID" type="guid" value="5fd1dfd5-b5bd-4152-a04a-87fb3faba1e9"/>
                     <attribute id="UUID" type="guid" value="db13a1fb-7d64-4309-a1c8-e2a5c752ded5"/>
                 </node>
@@ -9366,7 +9365,7 @@
                     <attribute id="Name" type="LSString" value="WoodElf"/>
                     <attribute id="PassivesAdded" type="LSString" value="FeyAncestry"/>
                     <attribute id="ProgressionType" type="uint8" value="2"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);"/>
                     <attribute id="TableUUID" type="guid" value="c0210455-03b5-437c-9d80-3cc4e3c61a9f"/>
                     <attribute id="UUID" type="guid" value="b262db2c-7a80-4c76-a1e8-0efdb9c1db13"/>
                 </node>
@@ -9391,7 +9390,7 @@
                     <attribute id="Name" type="LSString" value="IceElf"/>
                     <attribute id="PassivesAdded" type="LSString" value="FeyAncestry;RaceSpell_RayOfFrost"/>
                     <attribute id="ProgressionType" type="uint8" value="2"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);"/>
                     <attribute id="TableUUID" type="guid" value="50faf06c-c294-450a-abe8-26bba3482118"/>
                     <attribute id="UUID" type="guid" value="1af31dd3-12db-41f9-8e6e-85980e69603c"/>
                 </node>
@@ -9439,7 +9438,7 @@
                     <attribute id="Name" type="LSString" value="LolthDrow"/>
                     <attribute id="PassivesAdded" type="LSString" value="FeyAncestry"/>
                     <attribute id="ProgressionType" type="uint8" value="2"/>
-                    <attribute id="Selectors" type="LSString" value="AddSpells(d707ec70-da8a-457b-9b69-7cf5205eef0e,,,,AlwaysPrepared);SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(d707ec70-da8a-457b-9b69-7cf5205eef0e,,,,AlwaysPrepared);SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);"/>
                     <attribute id="TableUUID" type="guid" value="cda01bce-b09b-459a-bdb0-b162de09e54d"/>
                     <attribute id="UUID" type="guid" value="c91bb3ce-73d0-4330-80e1-562880a53472"/>
                 </node>
@@ -9464,7 +9463,7 @@
                     <attribute id="Name" type="LSString" value="SeldarineDrow"/>
                     <attribute id="PassivesAdded" type="LSString" value="FeyAncestry"/>
                     <attribute id="ProgressionType" type="uint8" value="2"/>
-                    <attribute id="Selectors" type="LSString" value="AddSpells(d707ec70-da8a-457b-9b69-7cf5205eef0e,,,,AlwaysPrepared);SelectPassives(8738b757-88a6-424b-bec4-7807c7af8f70,1,ElfKeenSenses);"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(d707ec70-da8a-457b-9b69-7cf5205eef0e,,,,AlwaysPrepared);SelectSkills(e9eda08d-248d-457e-b2e3-8d1d6a08ee65,1);"/>
                     <attribute id="TableUUID" type="guid" value="1037326e-43ed-4840-9f37-10f1efb3779a"/>
                     <attribute id="UUID" type="guid" value="3feba964-0ae4-4ae5-b2a1-e515f0973efe"/>
                 </node>
@@ -9765,7 +9764,7 @@
                     <attribute id="Name" type="LSString" value="HumanHuman"/>
                     <attribute id="PassivesAdded" type="LSString" value="Resourceful"/>
                     <attribute id="ProgressionType" type="uint8" value="2"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(e9c5cb8f-1dc5-4118-be31-ff2ce2569917,1,HumanSkillful);SelectPassives(51988e80-d7cc-4351-aa7d-83b8ba3f989a,1,HumanVersatile);"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(f974ebd6-3725-4b90-bb5c-2b647d41615d,1);SelectPassives(51988e80-d7cc-4351-aa7d-83b8ba3f989a,1,HumanVersatile);"/>
                     <attribute id="TableUUID" type="guid" value="50919334-a609-478b-8998-655984ce7b2f"/>
                     <attribute id="UUID" type="guid" value="f585b0c0-c6fa-4f1b-8b09-6fbe2f86ee48"/>
                 </node>
@@ -10108,7 +10107,7 @@
                     <attribute id="Name" type="LSString" value="Samurai"/>
                     <attribute id="PassivesAdded" type="LSString" value="Samurai_3_FightingSpirit"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="Selectors" type="LSString" value="SelectPassives(ea1680f2-2030-40cb-9d3c-ce0d7a82ed76,1,Samurai_3_BonusProficiency)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectSkills(cf63d8d1-9e32-4425-827f-6b88c2ac8480,1)"/>
                     <attribute id="TableUUID" type="guid" value="ba0802bc-4196-4ff6-99f5-c46147a9a712"/>
                     <attribute id="UUID" type="guid" value="d3fc8711-b2fc-4a75-9487-0cf6cbcb2d90"/>
                 </node>
