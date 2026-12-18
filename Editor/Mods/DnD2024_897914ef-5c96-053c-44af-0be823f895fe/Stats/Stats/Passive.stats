@@ -10809,7 +10809,7 @@
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="HasDamageEffectFlag(DamageFlags.Critical) and not HasDamageEffectFlag(DamageFlags.Miss) and IsRangedWeaponAttack() and TargetSizeEqualOrSmaller(Size.Large) and Character();" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(GUT_SHOT,100,2);IF(HasPassive('SpellSlinger_10_CounterMage',context.Source)):ApplyStatus(ANTIMAGIC_SHOT,100,2);IF(HasPassive('WhiteHat_6_ReachForTheSkies',context.Source)):ApplyStatus(FRIGHTENED,100,10)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(GUT_SHOT,100,2);IF(HasPassive('SpellSlinger_10_CounterMage',context.Source)):ApplyStatus(ANTIMAGIC_SHOT,100,2);IF(HasPassive('WhiteHat_6_ReachForTheSkies',context.Source)):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom, ManeuverSaveDC()))" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

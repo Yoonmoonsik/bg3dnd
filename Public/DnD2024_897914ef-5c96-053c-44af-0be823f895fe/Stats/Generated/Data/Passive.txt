@@ -7896,7 +7896,7 @@ data "PriorityOrder" "13005"
 data "Properties" "Highlighted;ForceShowInCC"
 data "StatsFunctorContext" "OnDamage"
 data "Conditions" "HasDamageEffectFlag(DamageFlags.Critical) and not HasDamageEffectFlag(DamageFlags.Miss) and IsRangedWeaponAttack() and TargetSizeEqualOrSmaller(Size.Large) and Character();"
-data "StatsFunctors" "ApplyStatus(GUT_SHOT,100,2);IF(HasPassive('SpellSlinger_10_CounterMage',context.Source)):ApplyStatus(ANTIMAGIC_SHOT,100,2);IF(HasPassive('WhiteHat_6_ReachForTheSkies',context.Source)):ApplyStatus(FRIGHTENED,100,10)"
+data "StatsFunctors" "ApplyStatus(GUT_SHOT,100,2);IF(HasPassive('SpellSlinger_10_CounterMage',context.Source)):ApplyStatus(ANTIMAGIC_SHOT,100,2);IF(HasPassive('WhiteHat_6_ReachForTheSkies',context.Source)):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom, ManeuverSaveDC()))"
 
 new entry "Gunslinger_7_Evasion"
 type "PassiveData"
