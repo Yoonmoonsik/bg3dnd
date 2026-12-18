@@ -3630,7 +3630,7 @@
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and HasInterruptedAttack() and Enemy(context.Source,context.Observer) and ((not ClassLevelHigherOrEqualThan(10,'Gunslinger') and IsFlatValueInterruptInteresting(8, context.Source)) or (ClassLevelHigherOrEqualThan(10,'Gunslinger') and IsFlatValueInterruptInteresting(10, context.Source))) and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_OBSERVER,0-LevelMapValue(Risk));" />
-        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;Risk:1;SkinOfYourTeeth:1;" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;Risk:1;" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
         <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
@@ -3669,9 +3669,10 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SkinOfYourTeeth_Free" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="86c43066-5d11-44a5-a734-f8b5f25aa0a1" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb415e825g6438g17d3g2957g78ef9a062b18" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha7192367g7269g461cga315g51d14589c0df" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and HasInterruptedAttack() and Enemy(context.Source,context.Observer) and ((not ClassLevelHigherOrEqualThan(10,'Gunslinger') and IsFlatValueInterruptInteresting(6, context.Source)) or (ClassLevelHigherOrEqualThan(10,'Gunslinger') and IsFlatValueInterruptInteresting(6, context.Source))) and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_OBSERVER,0-1d6);" />
-        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SkinOfYourTeeth:1;" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
