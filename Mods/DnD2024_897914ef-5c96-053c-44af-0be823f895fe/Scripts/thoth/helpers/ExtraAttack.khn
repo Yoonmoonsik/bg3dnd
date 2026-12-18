@@ -15,7 +15,11 @@ function NaturalWeapon()
 end
 
 function FingerGuns()
-    return SpellId('Projectile_FingerGuns') | SpellId('Projectile_FingerGuns_2') | SpellId('Projectile_FingerGuns_3')
+    return SpellId('Projectile_FingerGuns') | SpellId('Projectile_FingerGuns_2') | SpellId('Projectile_FingerGuns_3') | FingerGunsArcaneShot()
+end
+
+function FingerGunsArcaneShot()
+    return SpellId('Projectile_FingerGuns_ArcaneShot') | SpellId('Projectile_FingerGuns_ArcaneShot_2') | SpellId('Projectile_FingerGuns_ArcaneShot_3')
 end
 
 function ExtraAttackSpellCheck()
