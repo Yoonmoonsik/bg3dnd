@@ -10980,8 +10980,8 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="13110" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttack" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="IsRangedWeaponAttack() and not IsMiss();" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not SavingThrow(Ability.Strength, ManeuverSaveDC())):ApplyStatus(RESTRAINED,100,2)" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsRangedWeaponAttack() and not IsMiss() and TargetSizeEqualOrSmaller(Size.Large) and Character() and not HasStatus('LONG_ARM_OF_THE_LAW_IMMUNE',context.Target);" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(LONG_ARM_OF_THE_LAW,100,1)" />
       </fields>
     </stat_object>
     <stat_object color="#FFDC143C" is_substat="false">

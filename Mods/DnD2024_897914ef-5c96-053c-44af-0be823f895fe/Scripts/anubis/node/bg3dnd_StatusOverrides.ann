@@ -32,6 +32,56 @@ game.actions.statusOverrides.DND55e_StandUpFromProne = Action
     Priority = 600000
 }
 
+-- Priorities 495,000+: Long Arm of the Law
+-- AI-controlled creatures hobbled by Long Arm of the Law take a Disengage action they have,
+-- after standing up and before fleeing from fear, so they can move this turn;
+-- a Bonus Action Disengage comes first to keep the action
+function DND55e_CastableDisengage(character)
+    local spells = {
+        "Shout_Disengage_CunningAction",
+        "Shout_Disengage_BonusAction",
+        "Shout_Disengage_Goblin",
+        "Shout_LOW_Dolor_Disengage",
+        "Shout_Disengage_BonusAction_Temp",
+        "Shout_Disengage_BonusAction_Monk",
+        "Shout_Disengage_StepOfTheWind",
+        "Shout_Disengage_Haste",
+        "Shout_Disengage",
+    }
+    for _, spell in ipairs(spells) do
+        if CanCast(character, spell, nil) then
+            return spell
+        end
+    end
+    return nil
+end
+
+game.actions.statusOverrides.DND55e_DisengageWhileHobbled = Action
+{
+    function()
+        local spell = DND55e_CastableDisengage(me.Character)
+        try
+            UseSpell(spell, me)
+        catch e if ls.CheckType(e, error.UseSpellFailed) then
+            -- Drop the hobble without the cast so this override does not retry it forever
+            RemoveStatus(me, "LONG_ARM_OF_THE_LAW")
+        end
+    end
+    ,
+    Valid = function()
+        return
+            me.IsInCombat and
+            me.CanActInCombatTeamTurn and
+            me.IsCharacter and
+            not me.IsIncapacitated and
+            (not me.Character.IsPartyMember or me.Character.HasLostControl) and
+            HasActiveStatus(me, "LONG_ARM_OF_THE_LAW") and
+            DND55e_CastableDisengage(me.Character) ~= nil
+    end
+    ,
+    Priority = 495000
+}
+
 -- Priorities 490,000+: Fear
 -- AI-controlled creatures under FEARED take the Dash action before the vanilla ScaredFlee override moves them away
 game.actions.statusOverrides.DND55e_DashWhileFeared = Action

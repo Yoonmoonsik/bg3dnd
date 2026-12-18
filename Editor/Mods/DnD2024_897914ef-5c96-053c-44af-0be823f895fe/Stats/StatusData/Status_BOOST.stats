@@ -15865,6 +15865,29 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="607e46e1-7231-494a-b7f1-4870f8ae745d" />
+        <field name="Name" type="NameTableFieldDefinition" value="LONG_ARM_OF_THE_LAW" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7390394ag82b5g779agf749ga74a63ce3d77" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h09bf08b9g59d6g4e49gb3f9gc43b2e8b6bd2" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_EnsnaringStrikeRanged" />
+        <field name="StackId" type="StringTableFieldDefinition" value="LONG_ARM_OF_THE_LAW" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResourceBlock(Movement)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="HasStatus('DISENGAGE')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusApplied" enumeration_type_name="StatusEvent" version="1" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(LONG_ARM_OF_THE_LAW_IMMUNE,100,-1)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="TickingWithSource" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a5492334-4a7e-411c-bc5d-60b889c82011" />
+        <field name="Name" type="NameTableFieldDefinition" value="LONG_ARM_OF_THE_LAW_IMMUNE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="LONG_ARM_OF_THE_LAW_IMMUNE" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d2c9167c-240c-48ae-a25f-67901533a587" />
         <field name="Name" type="NameTableFieldDefinition" value="BITE_THE_BULLET" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb1ace68ega6a4gd1e5g3bb4g470b754bbd3b" version="1" />
