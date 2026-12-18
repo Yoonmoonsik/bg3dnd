@@ -3630,7 +3630,7 @@
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and HasInterruptedAttack() and Enemy(context.Source,context.Observer) and ((not ClassLevelHigherOrEqualThan(10,'Gunslinger') and IsFlatValueInterruptInteresting(8, context.Source)) or (ClassLevelHigherOrEqualThan(10,'Gunslinger') and IsFlatValueInterruptInteresting(10, context.Source))) and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_OBSERVER,0-LevelMapValue(Risk));" />
-        <field name="Cost" type="StringTableFieldDefinition" value="Risk:1;SkinOfYourTeeth:1;" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;Risk:1;SkinOfYourTeeth:1;" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
         <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
         <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
@@ -3671,7 +3671,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb415e825g6438g17d3g2957g78ef9a062b18" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and HasInterruptedAttack() and Enemy(context.Source,context.Observer) and ((not ClassLevelHigherOrEqualThan(10,'Gunslinger') and IsFlatValueInterruptInteresting(6, context.Source)) or (ClassLevelHigherOrEqualThan(10,'Gunslinger') and IsFlatValueInterruptInteresting(6, context.Source))) and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_OBSERVER,0-1d6);" />
-        <field name="Cost" type="StringTableFieldDefinition" value="SkinOfYourTeeth:1;" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SkinOfYourTeeth:1;" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3686,7 +3686,7 @@
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
         <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and not Self() and not IsKillingBlow() and IsHit() and FingerGuns() and Character() and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(Risk),Force,Magical,,0,,true,true);" />
-        <field name="Cost" type="StringTableFieldDefinition" value="Risk:1;" />
+        <field name="Cost" type="StringTableFieldDefinition" value="BonusActionPoint:1;Risk:1;" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
