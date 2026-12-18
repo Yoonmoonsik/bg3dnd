@@ -23,7 +23,7 @@ function FingerGunsArcaneShot()
 end
 
 function ExtraAttackSpellCheck()
-    return ~TrueStrike() & ~SpellId('Target_VengefulBlade') & ~SpellId('Target_BoomingBlade_ClassSpell') & ~SpellId('Target_GreenFlameBlade') & HasStringInSpellRoll('WeaponAttack') | HasStringInSpellRoll('UnarmedAttack') | HasStringInSpellRoll('ThrowAttack') | SpellId('Target_CommandersStrike') | SpellId('Target_Shove') | SpellId('Target_Trip') | BreathWeaponCheck() | SpectralSlashCheck() | SpellId('Target_BootOfTheGiants') | SpellId('Teleportation_PactOfTheChain') | SpellId('Target_CreepingFog') |SpellId('Shout_SearingIgnition') | NaturalWeapon() | FingerGuns()
+    return ~TrueStrike() & ~SpellId('Target_VengefulBlade') & ~SpellId('Target_BoomingBlade_ClassSpell') & ~SpellId('Target_GreenFlameBlade') & HasStringInSpellRoll('WeaponAttack') | HasStringInSpellRoll('UnarmedAttack') | HasStringInSpellRoll('ThrowAttack') | SpellId('Target_CommandersStrike') | SpellId('Target_Shove') | SpellId('Target_Trip') | BreathWeaponCheck() | SpectralSlashCheck() | SpellId('Target_BootOfTheGiants') | SpellId('Teleportation_PactOfTheChain') | SpellId('Target_CreepingFog') | SpellId('Shout_SearingIgnition') | NaturalWeapon() | FingerGuns() | SpellId('Shout_DislodgeProjectile')
 end
 
 function ExtraAttackCheck()

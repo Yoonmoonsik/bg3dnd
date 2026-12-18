@@ -65,3 +65,33 @@ game.actions.statusOverrides.DND55e_DashWhileFeared = Action
     ,
     Priority = 490000
 }
+
+-- Priorities 390,000+: Gut Shot
+-- AI-controlled creatures dislodge a Gut Shot projectile with their action;
+-- the action counts as one Extra Attack attack (ExtraAttackSpellCheck),
+-- after standing up, fleeing from fear and the other vanilla status overrides
+game.actions.statusOverrides.DND55e_DislodgeProjectile = Action
+{
+    function()
+        try
+            -- Gut Shot unlocks the action, so the creature always has it here
+            UseSpell("Shout_DislodgeProjectile", me)
+        catch e if ls.CheckType(e, error.UseSpellFailed) then
+            -- Remove the projectile without the cast so this override does not retry it forever
+            RemoveStatus(me, "GUT_SHOT")
+            RemoveStatus(me, "ANTIMAGIC_SHOT")
+        end
+    end
+    ,
+    Valid = function()
+        return
+            me.IsInCombat and
+            me.CanActInCombatTeamTurn and
+            me.IsCharacter and
+            not me.IsIncapacitated and
+            (not me.Character.IsPartyMember or me.Character.HasLostControl) and
+            HasActiveStatus(me, "GUT_SHOT")
+    end
+    ,
+    Priority = 390000
+}
