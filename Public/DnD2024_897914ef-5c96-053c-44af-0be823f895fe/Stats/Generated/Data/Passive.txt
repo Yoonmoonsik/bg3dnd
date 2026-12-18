@@ -437,7 +437,7 @@ data "Description" "h86b389a9gfe27g7353g9f20g12d9431a57fa;1"
 data "Icon" "Projectile_MainHandAttack_Firearm"
 data "PriorityOrder" "11"
 data "Properties" "Highlighted"
-data "StatsFunctorContext" "OnCreate;OnEquip;OnLongRest;OnShortRest"
+data "StatsFunctorContext" "OnCreate;OnEquip;OnProficiencyChange"
 data "StatsFunctors" "IF(not HasStatus('FIREARM_NO_BONUS', GetItemInEquipmentSlot(EquipmentSlot.RangedMainHand))):ApplyEquipmentStatus(RangedMainHand, FIREARM_ADD_BONUS, 100, -1);IF(not HasStatus('FIREARM_NO_BONUS', GetItemInEquipmentSlot(EquipmentSlot.RangedOffHand))):ApplyEquipmentStatus(RangedOffHand, FIREARM_ADD_BONUS, 100, -1);"
 
 new entry "Firearm_MainHand"
