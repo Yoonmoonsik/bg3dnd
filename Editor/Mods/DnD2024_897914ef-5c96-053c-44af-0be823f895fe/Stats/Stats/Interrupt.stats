@@ -1779,7 +1779,7 @@
         <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnDeath" enumeration_type_name="InterruptContext" version="1" />
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self(context.Target,context.Observer) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target)" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self(context.Target,context.Observer) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target) and Combat(context.Observer) and not AnyEntityIsItem()" />
         <field name="Properties" type="StringTableFieldDefinition" value="RestoreResource(SELF,BardicInspiration,1,0);ApplyStatus(OBSERVER_OBSERVER,FOOLS_GALLOWS_HUMOR_UNLOCK,100,1)" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;FoolsGallowsHumor:1" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
