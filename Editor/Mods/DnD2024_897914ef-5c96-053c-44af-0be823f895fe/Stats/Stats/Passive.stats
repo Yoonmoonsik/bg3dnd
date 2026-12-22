@@ -5422,7 +5422,8 @@
         <field name="Icon" type="StringTableFieldDefinition" value="PsiWarrior_3_PsionicPower" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="5403" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_ProtectiveField);UnlockInterrupt(Interrupt_PsionicStrike);UnlockInterrupt(Interrupt_PsionicStrike_Critical);UnlockSpell(Teleportation_TelekineticMovement);UnlockSpell(Teleportation_TelekineticMovement_ShortRest);" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnShortRest;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_ProtectiveField);UnlockInterrupt(Interrupt_PsionicStrike);UnlockInterrupt(Interrupt_PsionicStrike_Critical);UnlockSpell(Teleportation_TelekineticMovement);ActionResource(TelekineticMovement,1,0);IF(HasActionResource('TelekineticMovement',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Teleportation_TelekineticMovement'),ModifyIconGlow(),ModifyUseCosts(Replace,PsiWarrior,0,-1,PsiWarrior),ModifyUseCosts(Add,TelekineticMovement,1,0));" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnShortRest" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(PsiWarrior,1,0)" />
       </fields>
@@ -5437,7 +5438,8 @@
         <field name="Icon" type="StringTableFieldDefinition" value="PsiWarrior_7_PsiPoweredLeap" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="5407" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Projectile_PsiPoweredLeap);UnlockSpell(Projectile_PsiPoweredLeap_ShortRest);" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnShortRest;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Projectile_PsiPoweredLeap);ActionResource(PsiPoweredLeap,1,0);IF(HasActionResource('PsiPoweredLeap',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_PsiPoweredLeap'),ModifyIconGlow(),ModifyUseCosts(Replace,PsiWarrior,0,-1,PsiWarrior),ModifyUseCosts(Add,PsiPoweredLeap,1,0));" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

@@ -4128,15 +4128,9 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha42816f3g2b46g7a69gebb9g476dfa5e4f31" version="2" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;PsiWarrior:1;Movement:3;" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="dc772bdb-ac2d-4609-a951-21202428b21d" />
-        <field name="Name" type="NameTableFieldDefinition" value="PsiPoweredLeap_ShortRest" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="1a4a0a22-3186-440f-aaf1-ce2537279d75" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;Movement:3;" />
+        <field name="SpellActionType" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellActionType" version="1" />
+        <field name="SpellJumpType" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellJumpType" version="1" />
+        <field name="SpellCategory" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellCategoryFlags" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

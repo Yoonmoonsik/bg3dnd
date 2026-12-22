@@ -74,13 +74,6 @@ data "DescriptionParams" "Distance(9)"
 data "UseCosts" "ActionPoint:1;PsiWarrior:1;"
 data "SpellFlags" "HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold"
 
-new entry "Teleportation_TelekineticMovement_ShortRest"
-type "SpellData"
-data "SpellType" "Teleportation"
-using "Teleportation_TelekineticMovement"
-data "Cooldown" "OncePerShortRest"
-data "UseCosts" "ActionPoint:1;"
-
 new entry "Teleportation_TauntingStep"
 type "SpellData"
 data "SpellType" "Teleportation"
