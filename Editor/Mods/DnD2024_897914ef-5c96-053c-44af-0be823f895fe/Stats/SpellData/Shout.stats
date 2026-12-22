@@ -9,7 +9,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6dcb6809g7168g4354g88a0g1ef30ed6de8a" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h725e9f8cg6262g4384g8f9fg596f94e2ceee" version="4" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_Dodge" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DODGE,100,1);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice12',1,0,false,false,context.Source)):RegainHitPoints(1d12+ConstitutionModifier);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice12',1,0,false,false,context.Source)):UseActionResource(HitPointDice12,1,0);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source)):RegainHitPoints(1d10+ConstitutionModifier);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source)):UseActionResource(HitPointDice10,1,0);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice08',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source)):RegainHitPoints(1d8+ConstitutionModifier);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice08',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source)):UseActionResource(HitPointDice08,1,0);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice06',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice08',1,0,false,false,context.Source)):RegainHitPoints(1d6+ConstitutionModifier);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice06',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice08',1,0,false,false,context.Source)):UseActionResource(HitPointDice06,1,0);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DODGE,100,1);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+ConstitutionModifier);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice12',1,0,false,false,context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+ConstitutionModifier)*2);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice12',1,0,false,false,context.Source)):UseActionResource(HitPointDice12,1,0);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+ConstitutionModifier);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+ConstitutionModifier)*2);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source)):UseActionResource(HitPointDice10,1,0);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice08',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+ConstitutionModifier);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice08',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+ConstitutionModifier)*2);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice08',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source)):UseActionResource(HitPointDice08,1,0);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice06',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice08',1,0,false,false,context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+ConstitutionModifier);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice06',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice08',1,0,false,false,context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+ConstitutionModifier)*2);IF(HasPassive('DwarvenFortitude') and HasActionResource('HitPointDice06',1,0,false,false,context.Source) and not HasActionResource('HitPointDice12',1,0,false,false,context.Source) and not HasActionResource('HitPointDice10',1,0,false,false,context.Source) and not HasActionResource('HitPointDice08',1,0,false,false,context.Source)):UseActionResource(HitPointDice06,1,0);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DODGE,100,1)" />
         <field name="AIFlags" type="EnumerationListTableFieldDefinition" value="CanNotUse" enumeration_type_name="AIFlags" version="1" />
       </fields>
@@ -78,7 +78,7 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="94925ee4-4e61-4e91-a41e-1a87bf773590" />
         <field name="Name" type="NameTableFieldDefinition" value="HitPointDice" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d6+ConstitutionModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+ConstitutionModifier)*2);" />
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Autocast" type="EnumerationTableFieldDefinition" value="Yes" enumeration_type_name="YesNo" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="HitPointDice06" />
@@ -114,7 +114,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="3fe71283-395c-43ec-8a79-c30203842a74" />
         <field name="Name" type="NameTableFieldDefinition" value="HitPointDice08" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ffcfa1a9-59cb-4fe0-9fce-0cc9d43b3fe5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d8+ConstitutionModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+ConstitutionModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="HitPointDice08" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d8+ConstitutionModifier);" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;HitPointDice08:1;" />
@@ -126,7 +126,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="e1c38d3f-c657-491a-bcff-752cd7b36e06" />
         <field name="Name" type="NameTableFieldDefinition" value="HitPointDice10" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ffcfa1a9-59cb-4fe0-9fce-0cc9d43b3fe5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d10+ConstitutionModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+ConstitutionModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="HitPointDice10" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d10+ConstitutionModifier);" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;HitPointDice10:1;" />
@@ -138,7 +138,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="a0e72e6f-cb96-4cd5-8511-e0c943860dc5" />
         <field name="Name" type="NameTableFieldDefinition" value="HitPointDice12" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ffcfa1a9-59cb-4fe0-9fce-0cc9d43b3fe5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d12+ConstitutionModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+ConstitutionModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="HitPointDice12" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d12+ConstitutionModifier);" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;HitPointDice12:1;" />
@@ -219,7 +219,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="2f6c035e-3859-4088-ac0f-002ed19d9755" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpeedyRecovery" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d8+ConstitutionModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+ConstitutionModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="SpeedyRecovery08" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdc2803e7g3ab7gce12ge2e6g43b054b38cf0" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d8+ConstitutionModifier);" />
@@ -234,7 +234,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="2f6c035e-3859-4088-ac0f-002ed19d9755" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpeedyRecovery" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d10+ConstitutionModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+ConstitutionModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="SpeedyRecovery10" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdde6e8d1g2ffbg6a90g60c2g5429dfd26e6d" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d10+ConstitutionModifier);" />
@@ -249,7 +249,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="2f6c035e-3859-4088-ac0f-002ed19d9755" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpeedyRecovery" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d12+ConstitutionModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+ConstitutionModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="SpeedyRecovery12" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8abbf551g5ac0g6ad5g3629g6c8cc9989df7" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d12+ConstitutionModifier);" />
@@ -626,7 +626,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor" />
         <field name="Level" type="IntegerTableFieldDefinition" value="2" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+SpellCastingAbilityModifier)*2);" />
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ArcaneVigor" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1e350658g92b2g40abg4e13g0a0194995e34" version="1" />
@@ -719,7 +719,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor6_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="979682ed-346c-45d1-b869-cea70e9052b5" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(3d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((3d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(3d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice06:3;" />
@@ -733,7 +733,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor6_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b393f0d1-f8f5-4cd2-b21a-298057cba459" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(4d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice06:4;" />
@@ -746,7 +746,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor6_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b393f0d1-f8f5-4cd2-b21a-298057cba459" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(5d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((5d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(5d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice06:5;" />
@@ -759,7 +759,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor6_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b393f0d1-f8f5-4cd2-b21a-298057cba459" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(6d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((6d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="6;RegainHitPoints(6d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(6d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice06:6;" />
@@ -771,7 +771,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="da61c004-e2f3-4c85-a431-d4bfeac860b1" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor8" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="979682ed-346c-45d1-b869-cea70e9052b5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+SpellCastingAbilityModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="HitPointDice08" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hebba7f87g6370g87ceg8319g29430a465253" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier)" />
@@ -785,7 +785,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor8_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="da61c004-e2f3-4c85-a431-d4bfeac860b1" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(3d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((3d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(3d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice08:3;" />
@@ -799,7 +799,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor8_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="24039c4c-5a19-4a1e-83cd-4d49c00c5523" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(4d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice08:4;" />
@@ -812,7 +812,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor8_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="24039c4c-5a19-4a1e-83cd-4d49c00c5523" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(5d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((5d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(5d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice08:5;" />
@@ -825,7 +825,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor8_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="24039c4c-5a19-4a1e-83cd-4d49c00c5523" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(6d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((6d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="6;RegainHitPoints(6d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice08:6;" />
@@ -837,7 +837,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="a0364a06-5daf-4777-aae2-4f97efb807a5" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor10" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="da61c004-e2f3-4c85-a431-d4bfeac860b1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+SpellCastingAbilityModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="HitPointDice10" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h61c3e42cg02b0g7f38gda65gdc3642939a49" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d10+SpellCastingAbilityModifier)" />
@@ -851,7 +851,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor10_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="a0364a06-5daf-4777-aae2-4f97efb807a5" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(3d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((3d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(3d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice10:3;" />
@@ -865,7 +865,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor10_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="21c7c5b6-35ef-41e8-b183-fcc4b7974067" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(4d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice10:4;" />
@@ -878,7 +878,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor10_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="21c7c5b6-35ef-41e8-b183-fcc4b7974067" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(5d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((5d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(5d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice10:5;" />
@@ -891,7 +891,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor10_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="21c7c5b6-35ef-41e8-b183-fcc4b7974067" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(6d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((6d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="6;RegainHitPoints(6d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(6d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice10:6;" />
@@ -903,7 +903,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="7d65fb76-0a74-41e3-866e-4923c563e8da" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor12" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="a0364a06-5daf-4777-aae2-4f97efb807a5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+SpellCastingAbilityModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="HitPointDice12" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2c125804g85eegc3ecgdd44g25edc8c0bb5c" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d12+SpellCastingAbilityModifier)" />
@@ -917,7 +917,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor12_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7d65fb76-0a74-41e3-866e-4923c563e8da" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(3d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((3d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(3d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice12:3;" />
@@ -931,7 +931,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor12_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="152bda45-328c-4c3f-90c4-89aaa558774b" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(4d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice12:4;" />
@@ -944,7 +944,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor12_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="152bda45-328c-4c3f-90c4-89aaa558774b" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(5d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((5d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(5d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice12:5;" />
@@ -957,7 +957,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigor12_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="152bda45-328c-4c3f-90c4-89aaa558774b" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(6d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((6d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="6;RegainHitPoints(6d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(6d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice12:6;" />
@@ -969,7 +969,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="5e4cdc24-ea57-4d8c-88ba-8e6e9027edf4" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="979682ed-346c-45d1-b869-cea70e9052b5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="1;RegainHitPoints(1d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;HitPointDice06:1;" />
@@ -981,7 +981,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor6_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5e4cdc24-ea57-4d8c-88ba-8e6e9027edf4" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(2d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice06:2;" />
@@ -995,7 +995,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor6_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5e4cdc24-ea57-4d8c-88ba-8e6e9027edf4" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(3d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((3d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(3d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice06:3;" />
@@ -1009,7 +1009,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor6_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5e4cdc24-ea57-4d8c-88ba-8e6e9027edf4" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(4d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice06:4;" />
@@ -1023,7 +1023,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor6_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5e4cdc24-ea57-4d8c-88ba-8e6e9027edf4" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(5d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((5d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(5d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice06:5;" />
@@ -1036,7 +1036,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="82fe09c1-a639-4514-8fb9-2a536887fd0e" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor8" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="da61c004-e2f3-4c85-a431-d4bfeac860b1" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="1;RegainHitPoints(1d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;HitPointDice08:1;" />
@@ -1048,7 +1048,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor8_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="82fe09c1-a639-4514-8fb9-2a536887fd0e" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(2d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice08:2;" />
@@ -1062,7 +1062,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor8_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="82fe09c1-a639-4514-8fb9-2a536887fd0e" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(3d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((3d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(3d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice08:3;" />
@@ -1076,7 +1076,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor8_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="82fe09c1-a639-4514-8fb9-2a536887fd0e" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(4d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice08:4;" />
@@ -1090,7 +1090,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor8_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="82fe09c1-a639-4514-8fb9-2a536887fd0e" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(5d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((5d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(5d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice08:5;" />
@@ -1103,7 +1103,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="951e4a55-feb6-4118-a396-722847af5bdd" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor10" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="a0364a06-5daf-4777-aae2-4f97efb807a5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="1;RegainHitPoints(1d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;HitPointDice10:1;" />
@@ -1115,7 +1115,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor10_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="951e4a55-feb6-4118-a396-722847af5bdd" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(2d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice10:2;" />
@@ -1129,7 +1129,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor10_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="951e4a55-feb6-4118-a396-722847af5bdd" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(3d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((3d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(3d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice10:3;" />
@@ -1143,7 +1143,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor10_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="951e4a55-feb6-4118-a396-722847af5bdd" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(4d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice10:4;" />
@@ -1157,7 +1157,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor10_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="951e4a55-feb6-4118-a396-722847af5bdd" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(5d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((5d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(5d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice10:5;" />
@@ -1170,7 +1170,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="5b68b759-5d5a-4668-b23e-186b48957a7c" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor12" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7d65fb76-0a74-41e3-866e-4923c563e8da" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(1d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="1;RegainHitPoints(1d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;HitPointDice12:1;" />
@@ -1182,7 +1182,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor12_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5b68b759-5d5a-4668-b23e-186b48957a7c" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(2d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice12:2;" />
@@ -1196,7 +1196,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor12_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5b68b759-5d5a-4668-b23e-186b48957a7c" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(3d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((3d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(3d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(3d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice12:3;" />
@@ -1210,7 +1210,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor12_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5b68b759-5d5a-4668-b23e-186b48957a7c" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(4d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice12:4;" />
@@ -1224,7 +1224,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneVigorMinor12_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5b68b759-5d5a-4668-b23e-186b48957a7c" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneVigor_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(5d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((5d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(5d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(5d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice12:5;" />
@@ -6325,7 +6325,7 @@
         <field name="Level" type="IntegerTableFieldDefinition" value="1" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Transmutation" enumeration_type_name="SpellSchool" version="1" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_BloodRush6;Shout_BloodRush8;Shout_BloodRush10;Shout_BloodRush12;Shout_BloodRush0;" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+SpellCastingAbilityModifier)*2);" />
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_BloodRush" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h451367ceg43e4g488eg9d16g1ff87dbc32b5" version="1" />
@@ -6428,7 +6428,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush6_2" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="28c2034e-7c1a-44fa-b179-77903a30a4d9" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_2" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(4d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;HitPointDice06:2;" />
@@ -6442,7 +6442,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush6_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7f5b5ee8-9f08-483e-9a42-171760674ca1" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(6d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((6d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(6d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(6d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice06:3;" />
@@ -6455,7 +6455,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush6_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7f5b5ee8-9f08-483e-9a42-171760674ca1" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(8d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(8d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((8d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(8d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice06:4;" />
@@ -6468,7 +6468,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush6_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7f5b5ee8-9f08-483e-9a42-171760674ca1" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(10d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(10d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((10d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(10d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(10d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice06:5;" />
@@ -6481,7 +6481,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush6_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7f5b5ee8-9f08-483e-9a42-171760674ca1" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(12d6+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(12d6+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((12d6+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="6;RegainHitPoints(12d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(12d6+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice06:6;" />
@@ -6510,7 +6510,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="c5d3da8f-49e4-4070-9818-92eb79fc5fa8" />
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush8" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="28c2034e-7c1a-44fa-b179-77903a30a4d9" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+SpellCastingAbilityModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_BloodRush" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf8464b18g3d1ag4f9bg8666ga788bc19ba54" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier)" />
@@ -6524,7 +6524,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush8_2" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c5d3da8f-49e4-4070-9818-92eb79fc5fa8" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_2" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(4d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;HitPointDice08:2;" />
@@ -6538,7 +6538,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush8_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5f17c8c3-5919-4f72-8ffc-2a9d3ec63bef" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(6d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((6d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(6d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice08:3;" />
@@ -6551,7 +6551,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush8_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5f17c8c3-5919-4f72-8ffc-2a9d3ec63bef" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(8d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(8d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((8d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(8d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice08:4;" />
@@ -6564,7 +6564,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush8_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5f17c8c3-5919-4f72-8ffc-2a9d3ec63bef" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(10d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(10d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((10d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(10d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(10d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice08:5;" />
@@ -6577,7 +6577,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush8_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5f17c8c3-5919-4f72-8ffc-2a9d3ec63bef" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(12d8+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(12d8+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((12d8+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="6;RegainHitPoints(12d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(12d8+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice08:6;" />
@@ -6589,7 +6589,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="fc9b3bdb-b36c-4fb5-a6cb-37f26d89ef6a" />
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush10" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c5d3da8f-49e4-4070-9818-92eb79fc5fa8" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+SpellCastingAbilityModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_BloodRush" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h53990d25gc7f0g4f88gb950g110385ea847d" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d10+SpellCastingAbilityModifier)" />
@@ -6603,7 +6603,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush10_2" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="fc9b3bdb-b36c-4fb5-a6cb-37f26d89ef6a" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_2" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(4d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;HitPointDice10:2;" />
@@ -6617,7 +6617,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush10_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="283e1f02-d1b4-4a76-81b8-2a684afd1bf6" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(6d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((6d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(6d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(6d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice10:3;" />
@@ -6630,7 +6630,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush10_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="283e1f02-d1b4-4a76-81b8-2a684afd1bf6" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(8d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(8d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((8d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(8d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice10:4;" />
@@ -6643,7 +6643,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush10_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="283e1f02-d1b4-4a76-81b8-2a684afd1bf6" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(10d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(10d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((10d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(10d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(10d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice10:5;" />
@@ -6656,7 +6656,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush10_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="283e1f02-d1b4-4a76-81b8-2a684afd1bf6" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(12d10+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(12d10+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((12d10+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="6;RegainHitPoints(12d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(12d10+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice10:6;" />
@@ -6668,7 +6668,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="de118edd-05f1-435d-8f26-2091310734c9" />
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush12" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="fc9b3bdb-b36c-4fb5-a6cb-37f26d89ef6a" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+SpellCastingAbilityModifier)*2);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_BloodRush" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8bd93e0age230g4cf5gbdb9g4a153f81ee4d" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d12+SpellCastingAbilityModifier)" />
@@ -6682,7 +6682,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush12_2" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="de118edd-05f1-435d-8f26-2091310734c9" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_2" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(4d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((4d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(4d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(4d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:2;HitPointDice12:2;" />
@@ -6696,7 +6696,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush12_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ab17746f-8f9d-45a1-ba1e-afe4f634b390" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(6d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((6d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3;RegainHitPoints(6d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(6d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice12:3;" />
@@ -6709,7 +6709,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush12_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ab17746f-8f9d-45a1-ba1e-afe4f634b390" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_4" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(8d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(8d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((8d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="4;RegainHitPoints(8d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(8d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4;HitPointDice12:4;" />
@@ -6722,7 +6722,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush12_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ab17746f-8f9d-45a1-ba1e-afe4f634b390" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_5" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(10d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(10d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((10d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="5;RegainHitPoints(10d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(10d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice12:5;" />
@@ -6735,7 +6735,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="BloodRush12_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ab17746f-8f9d-45a1-ba1e-afe4f634b390" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_BloodRush_6" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(12d12+SpellCastingAbilityModifier);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(12d12+SpellCastingAbilityModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((12d12+SpellCastingAbilityModifier)*2);" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="6;RegainHitPoints(12d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(12d12+SpellCastingAbilityModifier)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice12:6;" />
@@ -13713,7 +13713,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ae197b5-fa6c-44d1-83d7-7c7457316329" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_LifeManipulation" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source)):RegainHitPoints(1d6+1);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source)):RegainHitPoints(1d6+2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source)):RegainHitPoints(1d6+3);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source)):RegainHitPoints(1d6+4);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source)):RegainHitPoints(1d6+5);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source)):RegainHitPoints(1d6+6);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+1);IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+1)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+2)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+3);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+3)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+4);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+4)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+5);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+5)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+6);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+6)*2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hecaa3219gb282g40a5g83aeg62ba385a0156" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(1d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d6)" />
@@ -13728,7 +13728,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ae197b5-fa6c-44d1-83d7-7c7457316329" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_LifeManipulation" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source)):RegainHitPoints(2d6+1);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source)):RegainHitPoints(2d6+2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source)):RegainHitPoints(2d6+3);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source)):RegainHitPoints(2d6+4);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source)):RegainHitPoints(2d6+5);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source)):RegainHitPoints(2d6+6);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+1);IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+1)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+2)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+3);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+3)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+4);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+4)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+5);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+5)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d6+6);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d6+6)*2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb9d0aa6eg4144g4186g83f6g20ff6eec9197" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(2d6)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d6)" />
@@ -13743,7 +13743,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ae197b5-fa6c-44d1-83d7-7c7457316329" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_LifeManipulation" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source)):RegainHitPoints(1d8+1);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source)):RegainHitPoints(1d8+2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source)):RegainHitPoints(1d8+3);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source)):RegainHitPoints(1d8+4);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source)):RegainHitPoints(1d8+5);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source)):RegainHitPoints(1d8+6);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+1);IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+1)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+2)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+3);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+3)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+4);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+4)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+5);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+5)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+6);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+6)*2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h29a22493g556fg433aga0e5g336aa255500d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(1d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d8)" />
@@ -13758,7 +13758,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ae197b5-fa6c-44d1-83d7-7c7457316329" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_LifeManipulation" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source)):RegainHitPoints(2d8+1);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source)):RegainHitPoints(2d8+2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source)):RegainHitPoints(2d8+3);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source)):RegainHitPoints(2d8+4);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source)):RegainHitPoints(2d8+5);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source)):RegainHitPoints(2d8+6);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+1);IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+1)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+2)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+3);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+3)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+4);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+4)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+5);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+5)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d8+6);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d8+6)*2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hefe46e49g05dcg4c8aga646g07d49ba76b35" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(2d8)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d8)" />
@@ -13773,7 +13773,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ae197b5-fa6c-44d1-83d7-7c7457316329" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_LifeManipulation" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source)):RegainHitPoints(1d10+1);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source)):RegainHitPoints(1d10+2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source)):RegainHitPoints(1d10+3);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source)):RegainHitPoints(1d10+4);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source)):RegainHitPoints(1d10+5);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source)):RegainHitPoints(1d10+6);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+1);IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+1)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+2)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+3);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+3)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+4);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+4)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+5);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+5)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+6);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+6)*2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h689fd587gb176g424bg8741g35bf4b2622bb" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(1d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d10)" />
@@ -13788,7 +13788,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ae197b5-fa6c-44d1-83d7-7c7457316329" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_LifeManipulation" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source)):RegainHitPoints(2d10+1);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source)):RegainHitPoints(2d10+2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source)):RegainHitPoints(2d10+3);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source)):RegainHitPoints(2d10+4);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source)):RegainHitPoints(2d10+5);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source)):RegainHitPoints(2d10+6);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+1);IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+1)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+2)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+3);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+3)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+4);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+4)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+5);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+5)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d10+6);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d10+6)*2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h83af4074g4600g4c0bgba21g8f6e4b55f39d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(2d10)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d10)" />
@@ -13803,7 +13803,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ae197b5-fa6c-44d1-83d7-7c7457316329" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_LifeManipulation" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source)):RegainHitPoints(1d12+1);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source)):RegainHitPoints(1d12+2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source)):RegainHitPoints(1d12+3);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source)):RegainHitPoints(1d12+4);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source)):RegainHitPoints(1d12+5);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source)):RegainHitPoints(1d12+6);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+1);IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+1)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+2)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+3);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+3)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+4);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+4)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+5);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+5)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+6);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+6)*2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hadd6e53fg0f00g4f9fg8ae6gf8529f8b0173" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(1d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(1d12)" />
@@ -13818,7 +13818,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ae197b5-fa6c-44d1-83d7-7c7457316329" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_LifeManipulation" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source)):RegainHitPoints(2d12+1);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source)):RegainHitPoints(2d12+2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source)):RegainHitPoints(2d12+3);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source)):RegainHitPoints(2d12+4);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source)):RegainHitPoints(2d12+5);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source)):RegainHitPoints(2d12+6);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+1);IF(HasStatus('NECROMANCYADEPT_LIFE_1',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+1)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+2);IF(HasStatus('NECROMANCYADEPT_LIFE_2',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+2)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+3);IF(HasStatus('NECROMANCYADEPT_LIFE_3',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+3)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+4);IF(HasStatus('NECROMANCYADEPT_LIFE_4',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+4)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+5);IF(HasStatus('NECROMANCYADEPT_LIFE_5',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+5)*2);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(2d12+6);IF(HasStatus('NECROMANCYADEPT_LIFE_6',context.Source) and HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((2d12+6)*2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_1);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_2);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_3);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_4);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_5);RemoveStatus(SELF,NECROMANCYADEPT_LIFE_6);" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h94ab1219g5856g458fg8558g2d687fad1394" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(2d12)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d12)" />

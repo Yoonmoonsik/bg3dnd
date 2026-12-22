@@ -361,7 +361,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="aa75b8c4-902c-44c8-b1df-c2034ab35c81" />
         <field name="Name" type="NameTableFieldDefinition" value="HIT_POINT_DIE_USE_06" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d6+ConstitutionModifier);" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d6+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d6+ConstitutionModifier)*2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -369,7 +369,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="3dc9c1ed-7b5f-438f-a195-a9abe0523228" />
         <field name="Name" type="NameTableFieldDefinition" value="HIT_POINT_DIE_USE_08" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="aa75b8c4-902c-44c8-b1df-c2034ab35c81" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d8+ConstitutionModifier);" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d8+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d8+ConstitutionModifier)*2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -377,7 +377,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="45ce0346-5498-4aef-ab84-1d7b4e2dbcf5" />
         <field name="Name" type="NameTableFieldDefinition" value="HIT_POINT_DIE_USE_10" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="aa75b8c4-902c-44c8-b1df-c2034ab35c81" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d10+ConstitutionModifier);" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d10+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d10+ConstitutionModifier)*2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -385,7 +385,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="9cf4796d-4ed9-46e2-96d3-3a5592ca1888" />
         <field name="Name" type="NameTableFieldDefinition" value="HIT_POINT_DIE_USE_12" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="aa75b8c4-902c-44c8-b1df-c2034ab35c81" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d12+ConstitutionModifier);" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints(1d12+ConstitutionModifier);IF(HasPassive('MAG_PHB_PeriaptofWoundClosure_Amulet_Maximize_Passive',context.Source)):RegainHitPoints((1d12+ConstitutionModifier)*2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
