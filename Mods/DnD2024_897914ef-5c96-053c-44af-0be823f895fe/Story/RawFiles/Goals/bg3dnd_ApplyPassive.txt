@@ -71,6 +71,42 @@ THEN
 AddPassive(_Player, "OneSpellWithASpellSlotPerTurn");
 
 
+// MulticlassSpellSlotFix: added again after each level-up and respec so that its boost conditions are checked again
+IF
+DB_Players(_Player)
+AND
+DB_DND55e_Initialized(1)
+AND
+HasPassive(_Player, "MulticlassSpellSlotFix", 0)
+THEN
+AddPassive(_Player, "MulticlassSpellSlotFix");
+
+IF
+LeveledUp(_Player)
+AND
+DB_Players(_Player)
+THEN
+RemovePassive(_Player, "MulticlassSpellSlotFix");
+ObjectTimerLaunch(_Player, "MulticlassSpellSlotFix", 200, 0);
+
+IF
+RespecCompleted(_Player)
+AND
+DB_Players(_Player)
+THEN
+RemovePassive(_Player, "MulticlassSpellSlotFix");
+ObjectTimerLaunch(_Player, "MulticlassSpellSlotFix", 200, 0);
+
+IF
+ObjectTimerFinished(_Player, "MulticlassSpellSlotFix")
+AND
+DB_Players((CHARACTER)_Player)
+AND
+HasPassive(_Player, "MulticlassSpellSlotFix", 0)
+THEN
+AddPassive(_Player, "MulticlassSpellSlotFix");
+
+
 // SpellScrollUsage
 IF
 DB_Players(_Player)

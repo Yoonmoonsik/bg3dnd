@@ -3937,7 +3937,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(42c2f7ed-8d06-4347-a912-01172a0e318b,,,,AlwaysPrepared);SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,2,0,,,,AlwaysPrepared);SelectSpells(11f331b0-e8b7-473b-9d1f-19e8e4178d7d,3,0,EldritchKnightAbjEvo)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,2,1);Tag(WIZARD_PROXY)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedSpellSlotLevel1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedSpellSlotLevel1;EldritchKnight_3_ThirdCaster" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4845,6 +4845,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,2,1);Tag(SORCERER_PROXY)" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(485a68b4-c678-4888-be63-4a702efbe391,2,0,SorcererCantrip,,,AlwaysPrepared);SelectSpells(92c4751f-6255-4f67-822c-a75d53830b27,3,0)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="MysticArts_3_ThirdCaster" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5063,9 +5064,9 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Paladin" />
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(627af380-2bbb-4a9f-9571-5ec781a6daf4,2);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1);SelectPassives(b9543135-eceb-4ca9-b9fc-43befc11de3b,2,WeaponMasteryList)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(627af380-2bbb-4a9f-9571-5ec781a6daf4,2);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1);SelectPassives(b9543135-eceb-4ca9-b9fc-43befc11de3b,2,WeaponMasteryList);AddSpells(c6288ac5-c68b-40ed-bbdd-2ff388575831)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(HeavyArmor);Proficiency(Shields);Proficiency(SimpleWeapons);Proficiency(MartialWeapons);ActionResource(LayOnHandsCharge,3,0);ActionResource(HolyAvenger,1,0)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Paladin_1_LayOnHands" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Paladin_1_LayOnHands;UnlockedSpellSlotLevel1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5076,10 +5077,10 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Paladin" />
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(b9543135-eceb-4ca9-b9fc-43befc11de3b,2,WeaponMasteryList)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(b9543135-eceb-4ca9-b9fc-43befc11de3b,2,WeaponMasteryList);AddSpells(c6288ac5-c68b-40ed-bbdd-2ff388575831)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(Shields);Proficiency(SimpleWeapons);Proficiency(MartialWeapons);ActionResource(LayOnHandsCharge,3,0);ActionResource(HolyAvenger,1,0)" />
         <field name="IsMulticlass" type="BoolTableFieldDefinition" value="True" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Paladin_1_LayOnHands" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Paladin_1_LayOnHands;UnlockedSpellSlotLevel1;HalfCaster_1_Multiclass" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5090,9 +5091,9 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Paladin" />
         <field name="Level" type="ByteTableFieldDefinition" value="2" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(c6288ac5-c68b-40ed-bbdd-2ff388575831);SelectPassives(f8ebba38-932a-4c64-ae55-3df23e2f60fa,1,FightingStyle)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(f8ebba38-932a-4c64-ae55-3df23e2f60fa,1,FightingStyle)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);ActionResource(SpellSlot,2,1)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Smite_Divine;UnlockedSpellSlotLevel1;Paladin_2_PaladinsSmite" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Smite_Divine;Paladin_2_PaladinsSmite" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5985,9 +5986,9 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Ranger" />
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(9e31661e-4c14-499d-98ca-9e00b20faf07,3);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1);AddSpells(36f318d0-a713-4ee1-b3ef-a88bbf816f75,,,,AlwaysPrepared);SelectPassives(b9543135-eceb-4ca9-b9fc-43befc11de3b,2,WeaponMasteryList)" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(9e31661e-4c14-499d-98ca-9e00b20faf07,3);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1);AddSpells(36f318d0-a713-4ee1-b3ef-a88bbf816f75,,,,AlwaysPrepared);SelectPassives(b9543135-eceb-4ca9-b9fc-43befc11de3b,2,WeaponMasteryList);AddSpells(458be063-60d4-4548-ae7d-50117fa0226f)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);ProficiencyBonus(SavingThrow,Strength);ProficiencyBonus(SavingThrow,Dexterity);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(Shields);Proficiency(SimpleWeapons);Proficiency(MartialWeapons);ActionResource(FavoredEnemy,2,0);ActionResource(MoonSickle,1,0)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Ranger_1_FavoredEnemy" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Ranger_1_FavoredEnemy;UnlockedSpellSlotLevel1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5998,10 +5999,10 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Ranger" />
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(9e31661e-4c14-499d-98ca-9e00b20faf07,1);SelectPassives(b9543135-eceb-4ca9-b9fc-43befc11de3b,2,WeaponMasteryList);AddSpells(36f318d0-a713-4ee1-b3ef-a88bbf816f75,,,,AlwaysPrepared);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSkills(9e31661e-4c14-499d-98ca-9e00b20faf07,1);SelectPassives(b9543135-eceb-4ca9-b9fc-43befc11de3b,2,WeaponMasteryList);AddSpells(36f318d0-a713-4ee1-b3ef-a88bbf816f75,,,,AlwaysPrepared);AddSpells(458be063-60d4-4548-ae7d-50117fa0226f)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(Shields);Proficiency(SimpleWeapons);Proficiency(MartialWeapons);ActionResource(FavoredEnemy,2,0);ActionResource(MoonSickle,1,0)" />
         <field name="IsMulticlass" type="BoolTableFieldDefinition" value="True" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Ranger_1_FavoredEnemy" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Ranger_1_FavoredEnemy;UnlockedSpellSlotLevel1;HalfCaster_1_Multiclass" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6013,8 +6014,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="2" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);ActionResource(SpellSlot,2,1)" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(458be063-60d4-4548-ae7d-50117fa0226f);SelectPassives(a0bdb113-1cce-45ac-94fb-72d4c3f207e9,1,FightingStyle);SelectSkillsExpertise(f974ebd6-3725-4b90-bb5c-2b647d41615d,1)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedSpellSlotLevel1" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(a0bdb113-1cce-45ac-94fb-72d4c3f207e9,1,FightingStyle);SelectSkillsExpertise(f974ebd6-3725-4b90-bb5c-2b647d41615d,1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6712,7 +6712,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,2,1);Tag(WIZARD_PROXY)" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,2,0,,,,AlwaysPrepared);SelectSpells(11f331b0-e8b7-473b-9d1f-19e8e4178d7d,3,0,ArcaneTricksterIlluEnch);AddSpells(e1407db3-e476-4d8f-a687-d3c795ad8c04,,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="MageHandLegerdemain;UnlockedSpellSlotLevel1" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="MageHandLegerdemain;UnlockedSpellSlotLevel1;ArcaneTrickster_3_ThirdCaster" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10093,8 +10093,8 @@
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ProficiencyBonus(SavingThrow,Constitution);ProficiencyBonus(SavingThrow,Intelligence);Proficiency(SimpleWeapons);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(Shields);" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(d5f17616-b3cf-47ff-b898-3e37c3961034,2,0,,,,AlwaysPrepared);SelectSkills(365fb93e-1e01-431e-b98b-30e8a326f42a,2);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1);" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Artificer_1_TinkersMagic" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(d5f17616-b3cf-47ff-b898-3e37c3961034,2,0,,,,AlwaysPrepared);SelectSkills(365fb93e-1e01-431e-b98b-30e8a326f42a,2);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1);AddSpells(1eab4b63-ddd0-48ec-81a4-38f42966937f)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Artificer_1_TinkersMagic;UnlockedSpellSlotLevel1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10106,9 +10106,9 @@
         <field name="Level" type="ByteTableFieldDefinition" value="1" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(Shields);" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(d5f17616-b3cf-47ff-b898-3e37c3961034,2,0,,,,AlwaysPrepared);SelectSkills(365fb93e-1e01-431e-b98b-30e8a326f42a,1);" />
+        <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(d5f17616-b3cf-47ff-b898-3e37c3961034,2,0,,,,AlwaysPrepared);SelectSkills(365fb93e-1e01-431e-b98b-30e8a326f42a,1);AddSpells(1eab4b63-ddd0-48ec-81a4-38f42966937f)" />
         <field name="IsMulticlass" type="BoolTableFieldDefinition" value="True" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Artificer_1_TinkersMagic" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Artificer_1_TinkersMagic;UnlockedSpellSlotLevel1;HalfCaster_1_Multiclass" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10120,8 +10120,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="2" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice08,1,0);ActionResource(SpellSlot,2,1);ActionResource(ReplicateMagicItem,2,0);" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Artificer_2_ReplicateMagicItem;UnlockedSpellSlotLevel1" />
-        <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(1eab4b63-ddd0-48ec-81a4-38f42966937f)" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Artificer_2_ReplicateMagicItem" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10809,7 +10808,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,2,0,,,,AlwaysPrepared);SelectSpells(11f331b0-e8b7-473b-9d1f-19e8e4178d7d,3,0,EldritchKnightAbjEvo);AddSpells(a2d17196-c865-4c32-b09a-a9d11ae1c493,,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="SpellSlinger_3_BangYoureDead" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="SpellSlinger_3_BangYoureDead;Spellslinger_3_ThirdCaster" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,2,1);Tag(WIZARD_PROXY)" />
       </fields>
     </stat_object>
@@ -11214,7 +11213,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ArchitectOfRuin" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="ArchitectOfRuin;ArchitectOfRuin_3;ArchitectOfRuin_3_Spellblade;" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="ArchitectOfRuin;ArchitectOfRuin_3;ArchitectOfRuin_3_Spellblade;ArchitectOfRuin_3_ThirdCaster" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,2,1);Tag(WIZARD_PROXY)" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,2,0,,,,AlwaysPrepared);SelectSpells(11f331b0-e8b7-473b-9d1f-19e8e4178d7d,3,0,EldritchKnightAbjEvo);SelectSkills(9752c342-09d0-4804-b909-7c92f1c5a17f,1);" />
       </fields>
@@ -11778,7 +11777,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="OccultistGuild" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="OccultistGuild_3_AcolyteOfTheOccult;OccultistGuild_3_ArcaneInterference" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="OccultistGuild_3_AcolyteOfTheOccult;OccultistGuild_3_ArcaneInterference;OccultistGuild_3_ThirdCaster" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,2,1);Tag(WIZARD_PROXY)" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,2,0,,,,AlwaysPrepared);SelectSpells(11f331b0-e8b7-473b-9d1f-19e8e4178d7d,3,0,EldritchKnightAbjEvo);" />
       </fields>
@@ -12897,7 +12896,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,2,1);Tag(WIZARD_PROXY);ActionResource(HitPointDice08,2,0)" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(3cae2e56-9871-4cef-bba6-96845ea765fa,3,0,,,,AlwaysPrepared);SelectSpells(22a5a7dd-b869-4b58-812c-74344a0df44e,3,0,SanguineThiefSpells)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedSpellSlotLevel1;SanguineThief_3_StolenPower;SanguineThief_3_StealBlood" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="UnlockedSpellSlotLevel1;SanguineThief_3_StolenPower;SanguineThief_3_StealBlood;SanguineThief_3_ThirdCaster" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

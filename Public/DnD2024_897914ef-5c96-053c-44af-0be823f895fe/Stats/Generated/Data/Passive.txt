@@ -140,6 +140,43 @@ data "StatsFunctorContext" "OnCast;OnAttack;OnCastResolved"
 data "Conditions" "IsSpell() and (HasUseCosts('SpellSlot',true) or HasUseCosts('WarlockSpellSlot',true) or HasUseCosts('ShadowSpellSlot',true)) and not CreateSorceryPoints() and not ArcaneWard() and not RangersCompanion() and not ConvertingSpellSlotsToFocusPoints() and not FontOfInspiration() and not Tagged('IN_CAMP');"
 data "StatsFunctors" "ApplyStatus(SELF,ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN,100,1)"
 
+new entry "MulticlassSpellSlotFix"
+type "PassiveData"
+data "Properties" "IsHidden"
+data "Boosts" "IF(HalfCasterSlotFix(1)):ActionResource(SpellSlot,2,1);IF(HalfCasterSlotFix(2)):ActionResource(SpellSlot,1,1);IF(HalfCasterSlotFix(3)):ActionResource(SpellSlot,1,1);IF(HalfCasterSlotFix(3)):ActionResource(SpellSlot,2,2);IF(HalfCasterSlotFix(4)):ActionResource(SpellSlot,1,2);IF(HalfCasterSlotFix(5)):ActionResource(SpellSlot,2,3);IF(HalfCasterSlotFix(6)):ActionResource(SpellSlot,1,3);IF(HalfCasterSlotFix(7)):ActionResource(SpellSlot,1,4);IF(HalfCasterSlotFix(8)):ActionResource(SpellSlot,1,4);IF(HalfCasterSlotFix(9)):ActionResource(SpellSlot,1,4);IF(HalfCasterSlotFix(9)):ActionResource(SpellSlot,1,5);IF(HalfCasterSlotFix(10)):ActionResource(SpellSlot,1,5);IF(HalfCasterSlotFix(11)):ActionResource(SpellSlot,1,6);"
+
+new entry "HalfCaster_1_Multiclass"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "EldritchKnight_3_ThirdCaster"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "MysticArts_3_ThirdCaster"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "ArcaneTrickster_3_ThirdCaster"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "SanguineThief_3_ThirdCaster"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "Spellslinger_3_ThirdCaster"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "ArchitectOfRuin_3_ThirdCaster"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "OccultistGuild_3_ThirdCaster"
+type "PassiveData"
+data "Properties" "IsHidden"
+
 new entry "SpellScrollUsage"
 type "PassiveData"
 data "DisplayName" "h86dd84e2ge406g25feg8fbag707fbd12baf0;1"
