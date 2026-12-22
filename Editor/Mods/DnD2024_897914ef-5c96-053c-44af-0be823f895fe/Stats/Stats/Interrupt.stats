@@ -4711,6 +4711,51 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="74b6822c-b3ce-4018-b5d1-82ebb2a69737" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Bloodlust_1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6794f475ga87eg400dgae32ga42e7c46bcdd" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h82af9a1dgcaa1g48bag8c76gf59bb4a1a442" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Mag_Bloodfeeding" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self() and not Item() and not AnyEntityIsItem() and Self(context.Source,context.Observer) and IsAttack() and HasDamageEffectFlag(DamageFlags.Hit) and HasHPPercentageEqualOrLessThan(50, context.Target) and not Tagged('UNDEAD',context.Target) and not Tagged('CONSTRUCT',context.Target)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,HIT_POINT_DIE_USE_06,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice06:1;Bloodlust:1;BloodlustTurn:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="Bloodlust" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9f0617cf-47f8-481d-bd92-90f9e59796d4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Bloodlust_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="74b6822c-b3ce-4018-b5d1-82ebb2a69737" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,HIT_POINT_DIE_USE_08,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice08:1;Bloodlust:1;BloodlustTurn:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e4e0b6ec-10a5-45a5-9388-e30c37cd46d2" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Bloodlust_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="74b6822c-b3ce-4018-b5d1-82ebb2a69737" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,HIT_POINT_DIE_USE_10,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice10:1;Bloodlust:1;BloodlustTurn:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ca2c8a9c-709b-4aed-8f7e-20aae9003238" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Bloodlust_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="74b6822c-b3ce-4018-b5d1-82ebb2a69737" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,HIT_POINT_DIE_USE_12,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice12:1;Bloodlust:1;BloodlustTurn:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3b7cc1d6-b496-41dc-8f32-10018d4f907c" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TirelessReveler" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9908dbc7g3436g4616g9013g1957ecc9dbd3" version="1" />
