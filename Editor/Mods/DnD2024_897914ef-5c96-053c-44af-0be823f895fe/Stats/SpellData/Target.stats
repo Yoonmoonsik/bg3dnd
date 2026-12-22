@@ -18788,37 +18788,11 @@
         <field name="UUID" type="IdTableFieldDefinition" value="7e331a7e-df83-4d52-b319-7872d18e4666" />
         <field name="Name" type="NameTableFieldDefinition" value="DispellingRecovery_ArcanaDomain" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="dab4b3b4-5bce-44ea-a25b-ae4d2aa39c77" />
-        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_DispellingRecovery_ArcanaDomain_Free;Target_DispellingRecovery_ArcanaDomain_ChannelDivinity" />
-        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="HasStatus('DISPELLING_RECOVERY')" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h86bbb65bg9147g4df5g8cf8gb3d7ae25f6e7" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h251a48bag63feg4e23g8f33g3d6a8f00b44d" version="1" />
-        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="707bb9ce-069e-44d0-8870-c3810acdd308" />
-        <field name="Name" type="NameTableFieldDefinition" value="DispellingRecovery_ArcanaDomain_Free" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="dab4b3b4-5bce-44ea-a25b-ae4d2aa39c77" />
-        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_DispellingRecovery_ArcanaDomain" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DISPEL_MAGIC_YMS_3,100,0);RemoveStatus(SELF,DISPELLING_RECOVERY)" />
-        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
-        <field name="RequirementConditions" type="StringTableFieldDefinition" value="HasStatus('DISPELLING_RECOVERY')" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7f30375eg7e3fg4d55g8a46gf07ca0f90edc" version="1" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="785aacec-e093-4529-a134-8c30e5bb4d30" />
-        <field name="Name" type="NameTableFieldDefinition" value="DispellingRecovery_ArcanaDomain_ChannelDivinity" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="dab4b3b4-5bce-44ea-a25b-ae4d2aa39c77" />
-        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_DispellingRecovery_ArcanaDomain" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DISPEL_MAGIC_YMS_3,100,0);RemoveStatus(SELF,DISPELLING_RECOVERY)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ChannelDivinity:1" />
         <field name="RequirementConditions" type="StringTableFieldDefinition" value="HasStatus('DISPELLING_RECOVERY')" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h595850f1g41c6g48a1g864dg7fa2638a96ae" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h86bbb65bg9147g4df5g8cf8gb3d7ae25f6e7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h251a48bag63feg4e23g8f33g3d6a8f00b44d" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

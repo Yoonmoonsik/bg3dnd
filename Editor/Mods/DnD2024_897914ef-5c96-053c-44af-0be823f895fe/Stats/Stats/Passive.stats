@@ -4369,7 +4369,8 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_DispelMagic" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3506" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_DispellingRecovery_ArcanaDomain);" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnShortRest;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_DispellingRecovery_ArcanaDomain);ActionResource(DispellingRecovery,1,0);IF(HasActionResource('DispellingRecovery',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_DispellingRecovery_ArcanaDomain'),ModifyUseCosts(Replace,ChannelDivinity,0,-1,ChannelDivinity),ModifyUseCosts(Add,DispellingRecovery,1,0));" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsSpell() and (HasUseCosts('SpellSlot',true) or HasUseCosts('WarlockSpellSlot',true) or HasUseCosts('ShadowSpellSlot',true)) and not CreateSorceryPoints() and not ArcaneWard() and not RangersCompanion() and not ConvertingSpellSlotsToFocusPoints() and not FontOfInspiration() and not Tagged('IN_CAMP');" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,DISPELLING_RECOVERY,100,1)" />
