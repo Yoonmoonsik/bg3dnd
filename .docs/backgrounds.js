@@ -66,10 +66,12 @@ function renderTable() {
       <td>${esc(b.skills.map(s => L(s.name)).join(", "))}</td>
       <td>${b.feats.map(featLink).join(", ")}</td>
     </tr>`;
-    const detail = `<tr class="detail"><td colspan="3">
+    const icon = b.icon ? `<img class="bg-icon" src="${esc(b.icon)}" alt="" width="96" height="96" loading="lazy">` : "";
+    const detail = `<tr class="detail"><td colspan="3"><div class="bg-detail">
+      ${icon}<div>
       ${L(b.desc) ? `<p>${esc(L(b.desc))}</p>` : ""}
       ${b.new ? `<p class="mini">${esc(t("inspiration"))}</p>` : ""}
-    </td></tr>`;
+      </div></div></td></tr>`;
     return open ? row + detail : row;
   }).join("");
 }
