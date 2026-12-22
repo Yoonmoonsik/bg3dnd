@@ -23,7 +23,7 @@ const T = {
     choices: "Choices", feats: "Feats", none: "—", caster_level: n => `caster level ${n}`,
     has_skill: "You already have this skill.", has_passive: "You already have this.", has_spell: "You already know this spell.", not_prof: "You can only take expertise in a skill you are proficient in.",
     level1_bonus: "Level 1 bonus", spell_lv: n => `Level ${n} Spells`, actions: "Actions", hp_bonus: n => `max HP boosts +${n}`, slot_lv: (l, n) => `Level ${l}: ${n}`, save_prof: "Saving Throw Proficiencies",
-    slot_note: "Multiclass spellcasting: slots from the multiclass caster level (each class's level × 1 / 0.5 / 0.34, rounded down). Warlock spell slots are counted separately.",
+    slot_note: "Multiclass spellcasting: slots from the multiclass caster level (full casters add their level, half casters half rounded up, third casters a third rounded down). Warlock spell slots are counted separately.",
     md_title: "Build", md_species: "Species", md_background: "Background", md_classes: "Classes", md_levels: "Levels",
   },
   ko: {
@@ -48,7 +48,7 @@ const T = {
     choices: "선택", feats: "재주", none: "—", caster_level: n => `시전자 레벨 ${n}`,
     has_skill: "이미 가지고 있는 기술입니다.", has_passive: "이미 가지고 있습니다.", has_spell: "이미 알고 있는 주문입니다.", not_prof: "숙련되지 않은 기술은 선택할 수 없습니다.",
     level1_bonus: "1레벨 보너스", spell_lv: n => `${n}레벨 주문`, actions: "행동", hp_bonus: n => `최대 생명력 증가 +${n}`, slot_lv: (l, n) => `${l}레벨 ${n}개`, save_prof: "내성 굴림 숙련",
-    slot_note: "멀티클래스로 주문을 시전하면 멀티클래스 시전자 레벨(직업 레벨 × 1 / 0.5 / 0.34 합계, 내림)로 슬롯을 계산합니다. 워락 주문 슬롯은 따로 셉니다.",
+    slot_note: "멀티클래스로 주문을 시전하면 멀티클래스 시전자 레벨(완전 시전자는 레벨 전부, 절반 시전자는 절반 올림, 1/3 시전자는 1/3 내림의 합계)로 슬롯을 계산합니다. 워락 주문 슬롯은 따로 셉니다.",
     md_title: "빌드", md_species: "종족", md_background: "배경", md_classes: "직업", md_levels: "레벨",
   },
 };
@@ -229,7 +229,12 @@ function derive() {
   // A spellcasting class taken as a multiclass gets no SpellSlot in its multiclass level-1 node: its
   // slots come from the caster level too. Warlock (no MulticlassSpellcasterModifier) stays apart.
   if (ids.length >= 2 || (ids.length === 1 && ids[0] !== tl[0]?.c.id)) {
-    const cl = Math.floor(ids.reduce((s, id) => s + levels[id] * casters[id] + 1e-9, 0));
+    // The engine rounds the summed levels down; the mod tops the slots up to the rules' caster level
+    // (half casters round up, third casters down) when a half caster is present.
+    const engine = Math.floor(ids.reduce((s, id) => s + levels[id] * casters[id] + 1e-9, 0));
+    const rules = ids.reduce((s, id) => s + (casters[id] === 1 ? levels[id]
+      : casters[id] === 0.5 ? Math.ceil(levels[id] / 2) : Math.floor(levels[id] / 3)), 0);
+    const cl = ids.some(id => casters[id] === 0.5) ? Math.max(engine, rules) : engine;
     r.casterLevel = cl;
     const wiz = cls("Wizard");
     wiz.levels.filter(n => n.level <= cl).forEach(n => n.resources.forEach(x => {
