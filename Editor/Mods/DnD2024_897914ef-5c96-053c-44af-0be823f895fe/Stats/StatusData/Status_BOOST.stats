@@ -19999,6 +19999,34 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="66f53542-da21-4ba5-8f74-6a14c98d51f5" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_OF_DEVOUT_AMULET_TECHNICAL" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9d53dd3f-8138-41b9-9e98-a802f07ce384" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_OF_DEVOUT_AMULET_TECHNICAL" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasActionResource('ChannelDivinity', 1, 0) or not HasActionResource('ChannelOath', 1, 0)):ApplyStatus(MAG_OF_DEVOUT_AMULET_TRACKER, 100, -1);IF(not HasStatus('MAG_OF_DEVOUT_AMULET_TRACKER') and not HasActionResource('ChannelDivinity', 100, 0, true)):UseActionResource(ChannelDivinity, 1);IF(not HasStatus('MAG_OF_DEVOUT_AMULET_TRACKER') and not HasActionResource('ChannelOath', 100, 0, true)):UseActionResource(ChannelOath, 1);RemoveStatus(MAG_OF_DEVOUT_AMULET_CHANNEL_DIVINITY)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b99da77e-309f-45f6-ad5e-1e264fd0c680" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_OF_DEVOUT_AMULET_CHANNEL_DIVINITY" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d131faf3-cd99-4120-81ee-d6d91fde67c1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_OF_DEVOUT_AMULET_CHANNEL_DIVINITY" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(ChannelDivinity, 1, 0);ActionResource(ChannelOath, 1, 0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bd0947aa-8a15-4247-bff0-9172814f376b" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_DEVOUT_DEPLETED_TECHNICAL" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1dab48cc-0a2e-45eb-b8a1-cfe98f9b7966" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h38487217g37f5g4d94ga40egc311d54c4a4b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7004d424g0954g4e03gb33ag8849536bf050" version="1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_DEVOUT_DEPLETED_TECHNICAL" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="762af7a2-6950-4b71-b2c6-dc8aa4173d04" />
         <field name="Name" type="NameTableFieldDefinition" value="VOLTEDGE" />
         <field name="SoundLoop" type="StringTableFieldDefinition" value="Spell_WeaponLoop_Barbarian_ElementalCleaver_Lightning" />

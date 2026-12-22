@@ -11540,6 +11540,12 @@ data "StatsFunctorContext" "OnHeal"
 data "Conditions" "HealDoneGreaterThan(0) and IsSpell() and not IsCantrip() and not SpellId('Target_AuraOfVitality_Activate');"
 data "StatsFunctors" "RegainHitPoints(1d4);ApplyStatus(PASSIVE_DISCIPLE_OF_LIFE,100,0)"
 
+new entry "MAG_OfTheDevout_Amulet_Passive"
+type "PassiveData"
+using "MAG_OfTheDevout_Amulet_Passive"
+data "Description" "h16696825gc0a9g4bd3g86b5gdabb46d8073a;1"
+data "Conditions" "HasUseCosts('ChannelDivinity') or HasUseCosts('ChannelOath');"
+
 new entry "MAG_ElementalGish_ArcaneAcuity_Helmet_Passive"
 type "PassiveData"
 using "MAG_ElementalGish_ArcaneAcuity_Helmet_Passive"
