@@ -16837,3 +16837,27 @@ data "StatusGroups" "SG_RemoveOnRespec"
 data "ManagedStatusEffectType" "Positive"
 data "ManagedStatusEffectGroup" "6435c10a-c67d-4f79-8813-b84b0762f92b"
 
+new entry "REDUCE_DUERGAR"
+type "StatusData"
+data "StatusType" "BOOST"
+using "REDUCE_DUERGAR"
+data "Boosts" "Disadvantage(Ability, Strength); Disadvantage(SavingThrow, Strength); AC(5);ObjectSize(-1);WeightCategory(-1);ScaleMultiplier(0.67);CharacterWeaponDamage(-1d4);CarryCapacityMultiplier(0.75)"
+
+new entry "RAGE_BOAR"
+type "StatusData"
+data "StatusType" "BOOST"
+using "RAGE_BOAR"
+data "Boosts" "Tag(VFX_RAGE);UnlockSpell(Target_FrenziedStrike_Boar);ObjectSize(+1);WeightCategory(+1);ScaleMultiplier(1.33);DamageBonus(2);DamageBonus(1d4);CarryCapacityMultiplier(1.25)"
+
+new entry "POTION_OF_THE_GIANT"
+type "StatusData"
+data "StatusType" "BOOST"
+using "POTION_OF_THE_GIANT"
+data "Boosts" "Advantage(Ability, Strength); Advantage(SavingThrow, Strength);CharacterWeaponDamage(1d4);ObjectSize(+1);ScaleMultiplier(1.33);CharacterUnarmedDamage(1d4);Resistance(Slashing, Resistant);Resistance(Piercing, Resistant);Resistance(Bludgeoning, Resistant);CarryCapacityMultiplier(1.25)"
+
+new entry "MAG_GIANT_SLAYER_LEGENDARY_ENLRAGE"
+type "StatusData"
+data "StatusType" "BOOST"
+using "MAG_GIANT_SLAYER_LEGENDARY_ENLRAGE"
+data "Boosts" "Advantage(Ability, Strength); Advantage(SavingThrow, Strength);CharacterWeaponDamage(1d6);ObjectSize(+1);WeightCategory(+1);ScaleMultiplier(1.33);CharacterUnarmedDamage(1d6);CarryCapacityMultiplier(1.25)"
+
