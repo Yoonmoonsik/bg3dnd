@@ -11232,6 +11232,8 @@ data "Icon" "Spell_Evocation_DivineFavor"
 data "PriorityOrder" "600"
 data "Properties" "Highlighted"
 data "Boosts" "ActionResource(ChannelDivinity,1,0);UnlockSpell(Shout_TurnUndead);"
+data "StatsFunctorContext" "OnShortRest"
+data "StatsFunctors" "IF(not HasPassive('Cleric_2_ChannelDivinity',context.Source)):RestoreResource(ChannelDivinity,1,0)"
 
 new entry "DeathDefier"
 type "PassiveData"

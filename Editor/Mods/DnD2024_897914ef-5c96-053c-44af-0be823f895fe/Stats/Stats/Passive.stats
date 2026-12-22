@@ -15436,6 +15436,8 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(ChannelDivinity,1,0);UnlockSpell(Shout_TurnUndead);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnShortRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasPassive('Cleric_2_ChannelDivinity',context.Source)):RestoreResource(ChannelDivinity,1,0)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_DivineFavor" />
       </fields>
     </stat_object>
