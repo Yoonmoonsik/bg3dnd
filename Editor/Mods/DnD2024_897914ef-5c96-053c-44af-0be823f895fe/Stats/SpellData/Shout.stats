@@ -14504,6 +14504,58 @@
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cc04b8e8-42d9-48e7-8a2d-22af570eb0b2" />
+        <field name="Name" type="NameTableFieldDefinition" value="__ASTARIONS BOOK OF HUNGERS__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="54b6221a-0fb6-48a6-bc96-bc1b501ad563" />
+        <field name="Name" type="NameTableFieldDefinition" value="Decanting" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6588104f-fddd-4d9c-a5ed-b80d1497183f" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not CharacterLevelGreaterThan(4)):SummonInInventory(d47006e9-8a51-453d-b200-9e0d42e9bbab,-1,1);IF(CharacterLevelGreaterThan(4) and not CharacterLevelGreaterThan(8)):SummonInInventory(e3b95c96-dc26-40fe-bfc0-baa05e1abd20,-1,1);IF(CharacterLevelGreaterThan(8)):SummonInInventory(df4f3495-abaf-4732-b82f-55bcccd561db,-1,1);" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Item_CONS_Potion_Healing_A" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3232bbe1g5484g44beg8ad7g3cf4dd3f9d05" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4417bcc3gdf99g456egba15g2388a16cfe5b" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c4ba1d01-413a-48cc-bd97-7b5eec020da8" />
+        <field name="Name" type="NameTableFieldDefinition" value="TimelyRetreat" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_Dash_TimelyRetreat;Shout_Disengage_TimelyRetreat" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Dash_Bonus" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6e48c93ag8a90g4c81g919bg21574a5566e3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h478fec49g8836g4ca7g8531g5e37c44d2a14" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;TimelyRetreat:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="95f6d56e-5bd5-40eb-a741-c53f838cc2c8" />
+        <field name="Name" type="NameTableFieldDefinition" value="Dash_TimelyRetreat" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="021086ec-d402-44b3-803f-3e629ecd0a16" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_TimelyRetreat" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;TimelyRetreat:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d1e56792-122c-47d3-ae6f-9aaf54e3234a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Disengage_TimelyRetreat" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="701b4f79-15bf-4da8-a70b-bfe613bee61f" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_TimelyRetreat" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;TimelyRetreat:1" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="71520b71-6c42-438d-a9af-a4ac62d20de1" />
         <field name="Name" type="NameTableFieldDefinition" value="__MAGIC ITEM__" />
       </fields>
