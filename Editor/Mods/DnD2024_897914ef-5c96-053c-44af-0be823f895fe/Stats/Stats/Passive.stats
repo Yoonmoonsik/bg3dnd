@@ -4369,11 +4369,19 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_DispelMagic" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="3506" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnShortRest;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_DispellingRecovery_ArcanaDomain);ActionResource(DispellingRecovery,1,0);IF(HasActionResource('DispellingRecovery',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_DispellingRecovery_ArcanaDomain'),ModifyUseCosts(Replace,ChannelDivinity,0,-1,ChannelDivinity),ModifyUseCosts(Add,DispellingRecovery,1,0));" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_DispellingRecovery_ArcanaDomain);" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsSpell() and (HasUseCosts('SpellSlot',true) or HasUseCosts('WarlockSpellSlot',true) or HasUseCosts('ShadowSpellSlot',true)) and not CreateSorceryPoints() and not ArcaneWard() and not RangersCompanion() and not ConvertingSpellSlotsToFocusPoints() and not FontOfInspiration() and not Tagged('IN_CAMP');" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,DISPELLING_RECOVERY,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e3b87310-8fc2-47e6-ad2c-1b17e25a480f" />
+        <field name="Name" type="NameTableFieldDefinition" value="ArcanaDomain_6_DispellingRecovery_Free" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnShortRest;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(DispellingRecovery,1,0);IF(HasActionResource('DispellingRecovery',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_DispellingRecovery_ArcanaDomain'),ModifyUseCosts(Replace,ChannelDivinity,0,-1,ChannelDivinity),ModifyUseCosts(Add,DispellingRecovery,1,0));" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6571,8 +6579,16 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DivineSmite" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7002" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Smite_Divine,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Critical_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Paladin);UnlockInterrupt(Interrupt_Smite_Divine_PaladinsSmite);UnlockInterrupt(Interrupt_Smite_Divine_Critical_PaladinsSmite);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f9375a0e-7505-46ae-82eb-c0397be94cca" />
+        <field name="Name" type="NameTableFieldDefinition" value="Paladin_2_PaladinsSmite_Free" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Smite_Divine,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_Smite_Divine_Critical_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);ActionResource(PaladinsSmite,1,0);UnlockSpell(Target_Smite_Divine_Paladin);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Smite_Divine_Paladin'),ModifyIconGlow());UnlockInterrupt(Interrupt_Smite_Divine_PaladinsSmite);UnlockInterrupt(Interrupt_Smite_Divine_Critical_PaladinsSmite);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(PaladinsSmite,1,0);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Smite_Divine_Paladin'),ModifyIconGlow());" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6668,8 +6684,16 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_InspiringLeader" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7203" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_InspiringGlory);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dcf26a3a-b18f-4a3c-a8ed-a8dc28e196b9" />
+        <field name="Name" type="NameTableFieldDefinition" value="Glory_3_InspiringGlory_Glow" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_InspiringGlory);IF(HasStatus('DIVINE_SMITE_CAST',context.Source)):UnlockSpellVariant(SpellId('Target_InspiringGlory'),ModifyIconGlow());" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasStatus('DIVINE_SMITE_CAST',context.Source)):UnlockSpellVariant(SpellId('Target_InspiringGlory'),ModifyIconGlow());" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -7199,8 +7223,16 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_RuneStrike,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_RuneStrike_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_RuneStrike_Critical_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockInterrupt(Interrupt_RuneStrike);UnlockInterrupt(Interrupt_RuneStrike_Critical);UnlockSpell(Target_RuneStrike_Paladin);UnlockInterrupt(Interrupt_RuneStrike_RunicSmite);UnlockInterrupt(Interrupt_RuneStrike_Critical_RunicSmite);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3797dcda-0db3-40db-a711-b228a2db65a2" />
+        <field name="Name" type="NameTableFieldDefinition" value="OathOfTheEbonBlade_3_RunicSmite_Free" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_RuneStrike,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_RuneStrike_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_RuneStrike_Critical_Unlock,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockInterrupt(Interrupt_RuneStrike);UnlockInterrupt(Interrupt_RuneStrike_Critical);ActionResource(PaladinsSmite,1,0);UnlockSpell(Target_RuneStrike_Paladin);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_RuneStrike_Paladin'),ModifyIconGlow());UnlockInterrupt(Interrupt_RuneStrike_RunicSmite);UnlockInterrupt(Interrupt_RuneStrike_Critical_RunicSmite);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(PaladinsSmite,1,0);IF(HasActionResource('PaladinsSmite',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_RuneStrike_Paladin'),ModifyIconGlow());" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -7415,8 +7447,16 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_DreadfulAspect" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="7503" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_DreadfulAspect_PC);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="00189702-b9d0-47dc-8478-0d49cf4e6cc6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Oathbreaker_3_DreadfulAspect_Glow" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_DreadfulAspect_PC);IF(HasStatus('DIVINE_SMITE_CAST',context.Source)):UnlockSpellVariant(SpellId('Shout_DreadfulAspect_PC'),ModifyIconGlow());" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasStatus('DIVINE_SMITE_CAST',context.Source)):UnlockSpellVariant(SpellId('Shout_DreadfulAspect_PC'),ModifyIconGlow());" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8669,8 +8709,16 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9603" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SneakAttack_HexSlinger);UnlockSpell(Projectile_SneakAttack_HexSlinger);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger_Critical);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="85c4b5e0-85e3-4726-9447-bedc4742feac" />
+        <field name="Name" type="NameTableFieldDefinition" value="Sinner_3_HexSlinger_Resource" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnShortRest" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',13,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',15,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',17,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',19,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',21,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',23,context.Source)):ActionResource(HexSlinger,1,0);UnlockSpell(Target_SneakAttack_HexSlinger);UnlockSpell(Projectile_SneakAttack_HexSlinger);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger);UnlockInterrupt(Interrupt_SneakAttack_HexSlinger_Critical);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',13,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',15,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',17,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',19,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',21,context.Source)):ActionResource(HexSlinger,1,0);IF(AbilityGreaterThan('Charisma',23,context.Source)):ActionResource(HexSlinger,1,0);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10717,8 +10765,16 @@
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Shapechanger" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="12210" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Polymorph,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);ActionResource(ShapeShifter,1,0);IF(HasActionResource('ShapeShifter',1,0,false,false,context.Source)):UnlockSpellVariant(ShapeShifter(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,ShapeShifter,1,0));" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Polymorph,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="841f87ca-1ec5-4dd3-9b0d-296b01e480eb" />
+        <field name="Name" type="NameTableFieldDefinition" value="Transmuter_10_ShapeShifter_Free" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(ShapeShifter,1,0);IF(HasActionResource('ShapeShifter',1,0,false,false,context.Source)):UnlockSpellVariant(ShapeShifter(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,ShapeShifter,1,0));" />
       </fields>
     </stat_object>
     <stat_object color="#FF0000FF" is_substat="false">

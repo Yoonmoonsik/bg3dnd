@@ -2807,7 +2807,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="ArcanaDomain" />
         <field name="Level" type="ByteTableFieldDefinition" value="6" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="ArcanaDomain_6_DispellingRecovery" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="ArcanaDomain_6_DispellingRecovery;ArcanaDomain_6_DispellingRecovery_Free" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5093,7 +5093,7 @@
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="0" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(f8ebba38-932a-4c64-ae55-3df23e2f60fa,1,FightingStyle)" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(HitPointDice10,1,0);ActionResource(SpellSlot,2,1)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Smite_Divine;Paladin_2_PaladinsSmite" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Smite_Divine;Paladin_2_PaladinsSmite;Paladin_2_PaladinsSmite_Free" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5458,7 +5458,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(a59baeac-1be2-40ac-b93c-20eb498b0e0b,OathSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oathbreaker_3_OathbreakerSpells;Oathbreaker_3_ConjureUndead;Oathbreaker_3_DreadfulAspect;Oathbreaker_3_Tenets" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oathbreaker_3_OathbreakerSpells;Oathbreaker_3_ConjureUndead;Oathbreaker_3_DreadfulAspect;Oathbreaker_3_DreadfulAspect_Glow;Oathbreaker_3_Tenets" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5513,7 +5513,7 @@
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(a59baeac-1be2-40ac-b93c-20eb498b0e0b,OathSpells,,,AlwaysPrepared)" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oathbreaker_3_OathbreakerSpells;Oathbreaker_3_ConjureUndead;Oathbreaker_3_DreadfulAspect;Oathbreaker_3_Tenets" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oathbreaker_3_OathbreakerSpells;Oathbreaker_3_ConjureUndead;Oathbreaker_3_DreadfulAspect;Oathbreaker_3_DreadfulAspect_Glow;Oathbreaker_3_Tenets" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5557,7 +5557,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Glory" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oath_Glory_Tenents;Glory_3_InspiringGlory;Glory_3_OathOfGlorySpells;Glory_3_PeerlessAthlete" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Oath_Glory_Tenents;Glory_3_InspiringGlory;Glory_3_InspiringGlory_Glow;Glory_3_OathOfGlorySpells;Glory_3_PeerlessAthlete" />
         <field name="Selectors" type="StringTableFieldDefinition" value="AddSpells(fc3fe3e7-844a-470b-bc4b-9658acebb2ef,OathSpells,,,AlwaysPrepared)" />
       </fields>
     </stat_object>
@@ -5872,8 +5872,8 @@
         <field name="FSName" type="StringTableFieldDefinition" value="OathOfTheEbonBlade" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="OathOfTheEbonBlade_3_OathOfTheEbonBladeSpells;OathOfTheEbonBlade_3_DeathCoil;OathOfTheEbonBlade_3_RunicSmite;OathOfTheEbonBlade_3_RunicPower" />
-        <field name="PassivesRemoved" type="StringTableFieldDefinition" value="Paladin_1_LayOnHands;Paladin_2_PaladinsSmite;Smite_Divine" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="OathOfTheEbonBlade_3_OathOfTheEbonBladeSpells;OathOfTheEbonBlade_3_DeathCoil;OathOfTheEbonBlade_3_RunicSmite;OathOfTheEbonBlade_3_RunicSmite_Free;OathOfTheEbonBlade_3_RunicPower" />
+        <field name="PassivesRemoved" type="StringTableFieldDefinition" value="Paladin_1_LayOnHands;Paladin_2_PaladinsSmite;Paladin_2_PaladinsSmite_Free;Smite_Divine" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectPassives(2a66735b-1e20-4d10-8625-f9c36c7d92e6,1,OathOfTheEbonBlade_3_Runeforging);AddSpells(b6599a9d-8fd4-44fb-94de-181923111696,OathSpells,,,AlwaysPrepared)" />
       </fields>
     </stat_object>
@@ -7076,7 +7076,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="Sinner" />
         <field name="Level" type="ByteTableFieldDefinition" value="3" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger;Sinner_3_GetJinxed" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Sinner_3_HexSlinger;Sinner_3_HexSlinger_Resource;Sinner_3_GetJinxed" />
         <field name="Selectors" type="StringTableFieldDefinition" value="SelectSpells(6d1116b8-6589-46dd-8139-0b3045f63292,1,0,SinnerParlorTrick,,,AlwaysPrepared)" />
       </fields>
     </stat_object>
@@ -9946,7 +9946,7 @@
         <field name="FSName" type="StringTableFieldDefinition" value="TransmutationSchool" />
         <field name="Level" type="ByteTableFieldDefinition" value="10" />
         <field name="ProgressionType" type="ByteTableFieldDefinition" value="1" />
-        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Transmuter_10_PotentStone;Transmuter_10_ShapeShifter" />
+        <field name="PassivesAdded" type="StringTableFieldDefinition" value="Transmuter_10_PotentStone;Transmuter_10_ShapeShifter;Transmuter_10_ShapeShifter_Free" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

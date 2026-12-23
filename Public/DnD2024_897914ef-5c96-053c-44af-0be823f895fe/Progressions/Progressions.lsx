@@ -2169,7 +2169,7 @@
                 <node id="Progression">
                     <attribute id="Level" type="uint8" value="6"/>
                     <attribute id="Name" type="LSString" value="ArcanaDomain"/>
-                    <attribute id="PassivesAdded" type="LSString" value="ArcanaDomain_6_DispellingRecovery"/>
+                    <attribute id="PassivesAdded" type="LSString" value="ArcanaDomain_6_DispellingRecovery;ArcanaDomain_6_DispellingRecovery_Free"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="TableUUID" type="guid" value="db686235-9aa5-4ab0-b471-5e33b3b94609"/>
                     <attribute id="UUID" type="guid" value="34162e9f-4b4d-46ad-9e5f-42d50a906915"/>
@@ -3904,7 +3904,7 @@
                     <attribute id="Boosts" type="LSString" value="ActionResource(HitPointDice10,1,0);ActionResource(SpellSlot,2,1)"/>
                     <attribute id="Level" type="uint8" value="2"/>
                     <attribute id="Name" type="LSString" value="Paladin"/>
-                    <attribute id="PassivesAdded" type="LSString" value="Smite_Divine;Paladin_2_PaladinsSmite"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Smite_Divine;Paladin_2_PaladinsSmite;Paladin_2_PaladinsSmite_Free"/>
                     <attribute id="ProgressionType" type="uint8" value="0"/>
                     <attribute id="Selectors" type="LSString" value="SelectPassives(f8ebba38-932a-4c64-ae55-3df23e2f60fa,1,FightingStyle)"/>
                     <attribute id="TableUUID" type="guid" value="ba2afe85-acba-4ea1-a238-2b4543f47821"/>
@@ -4217,7 +4217,7 @@
                 <node id="Progression">
                     <attribute id="Level" type="uint8" value="3"/>
                     <attribute id="Name" type="LSString" value="Oathbreaker"/>
-                    <attribute id="PassivesAdded" type="LSString" value="Oathbreaker_3_OathbreakerSpells;Oathbreaker_3_ConjureUndead;Oathbreaker_3_DreadfulAspect;Oathbreaker_3_Tenets"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Oathbreaker_3_OathbreakerSpells;Oathbreaker_3_ConjureUndead;Oathbreaker_3_DreadfulAspect;Oathbreaker_3_DreadfulAspect_Glow;Oathbreaker_3_Tenets"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="Selectors" type="LSString" value="AddSpells(a59baeac-1be2-40ac-b93c-20eb498b0e0b,OathSpells,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="f0d6f933-4532-463f-b378-a1e8b0164325"/>
@@ -4257,7 +4257,7 @@
                 <node id="Progression">
                     <attribute id="Level" type="uint8" value="3"/>
                     <attribute id="Name" type="LSString" value="OathbreakerCopy"/>
-                    <attribute id="PassivesAdded" type="LSString" value="Oathbreaker_3_OathbreakerSpells;Oathbreaker_3_ConjureUndead;Oathbreaker_3_DreadfulAspect;Oathbreaker_3_Tenets"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Oathbreaker_3_OathbreakerSpells;Oathbreaker_3_ConjureUndead;Oathbreaker_3_DreadfulAspect;Oathbreaker_3_DreadfulAspect_Glow;Oathbreaker_3_Tenets"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="Selectors" type="LSString" value="AddSpells(a59baeac-1be2-40ac-b93c-20eb498b0e0b,OathSpells,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="112380bd-fa2e-44a7-ac27-a21c10986423"/>
@@ -4290,7 +4290,7 @@
                 <node id="Progression">
                     <attribute id="Level" type="uint8" value="3"/>
                     <attribute id="Name" type="LSString" value="Glory"/>
-                    <attribute id="PassivesAdded" type="LSString" value="Oath_Glory_Tenents;Glory_3_InspiringGlory;Glory_3_OathOfGlorySpells;Glory_3_PeerlessAthlete"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Oath_Glory_Tenents;Glory_3_InspiringGlory;Glory_3_InspiringGlory_Glow;Glory_3_OathOfGlorySpells;Glory_3_PeerlessAthlete"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="Selectors" type="LSString" value="AddSpells(fc3fe3e7-844a-470b-bc4b-9658acebb2ef,OathSpells,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="0b77ab31-6a51-4531-b924-95193d4b51c7"/>
@@ -4521,8 +4521,8 @@
                 <node id="Progression">
                     <attribute id="Level" type="uint8" value="3"/>
                     <attribute id="Name" type="LSString" value="OathOfTheEbonBlade"/>
-                    <attribute id="PassivesAdded" type="LSString" value="OathOfTheEbonBlade_3_OathOfTheEbonBladeSpells;OathOfTheEbonBlade_3_DeathCoil;OathOfTheEbonBlade_3_RunicSmite;OathOfTheEbonBlade_3_RunicPower"/>
-                    <attribute id="PassivesRemoved" type="LSString" value="Paladin_1_LayOnHands;Paladin_2_PaladinsSmite;Smite_Divine"/>
+                    <attribute id="PassivesAdded" type="LSString" value="OathOfTheEbonBlade_3_OathOfTheEbonBladeSpells;OathOfTheEbonBlade_3_DeathCoil;OathOfTheEbonBlade_3_RunicSmite;OathOfTheEbonBlade_3_RunicSmite_Free;OathOfTheEbonBlade_3_RunicPower"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="Paladin_1_LayOnHands;Paladin_2_PaladinsSmite;Paladin_2_PaladinsSmite_Free;Smite_Divine"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="Selectors" type="LSString" value="SelectPassives(2a66735b-1e20-4d10-8625-f9c36c7d92e6,1,OathOfTheEbonBlade_3_Runeforging);AddSpells(b6599a9d-8fd4-44fb-94de-181923111696,OathSpells,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="54a2a6cf-ac0f-4c86-ba1b-dd7c49bc7e9f"/>
@@ -5477,7 +5477,7 @@
                 <node id="Progression">
                     <attribute id="Level" type="uint8" value="3"/>
                     <attribute id="Name" type="LSString" value="Sinner"/>
-                    <attribute id="PassivesAdded" type="LSString" value="Sinner_3_HexSlinger;Sinner_3_GetJinxed"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Sinner_3_HexSlinger;Sinner_3_HexSlinger_Resource;Sinner_3_GetJinxed"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="Selectors" type="LSString" value="SelectSpells(6d1116b8-6589-46dd-8139-0b3045f63292,1,0,SinnerParlorTrick,,,AlwaysPrepared)"/>
                     <attribute id="TableUUID" type="guid" value="d102fd65-31b7-49ed-aa36-505195b151dd"/>
@@ -7669,7 +7669,7 @@
                 <node id="Progression">
                     <attribute id="Level" type="uint8" value="10"/>
                     <attribute id="Name" type="LSString" value="TransmutationSchool"/>
-                    <attribute id="PassivesAdded" type="LSString" value="Transmuter_10_PotentStone;Transmuter_10_ShapeShifter"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Transmuter_10_PotentStone;Transmuter_10_ShapeShifter;Transmuter_10_ShapeShifter_Free"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="TableUUID" type="guid" value="0bf3a1fe-f4e0-4bd3-aa97-ceec14afa407"/>
                     <attribute id="UUID" type="guid" value="92ae1f67-47f5-4a2b-9462-98deb19da1c2"/>
