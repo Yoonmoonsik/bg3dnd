@@ -8101,7 +8101,7 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9303" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC;IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
         <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnActionResourcesChanged;OnCast;OnCastResolved;OnCombatStarted;OnCreate;OnTurn;OnCombatEnded;OnRound;OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant((IsScrollSpell() or FastHandsItemSpellCheck()) and HasUseCosts('ActionPoint'),ModifyUseCosts(Replace,BonusActionPoint,1,0,ActionPoint),ModifyIconGlow());" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(((IsScrollSpell() and not FastHandsWeaponScrollCheck()) or FastHandsItemSpellCheck()) and HasUseCosts('ActionPoint'),ModifyUseCosts(Replace,BonusActionPoint,1,0,ActionPoint),ModifyIconGlow());" />
         <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DUMMY_STATUS,100,0)" />
         <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DUMMY_STATUS,100,0)" />
       </fields>

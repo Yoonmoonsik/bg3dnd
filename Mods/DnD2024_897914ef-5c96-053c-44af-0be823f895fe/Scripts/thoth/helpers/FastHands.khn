@@ -174,3 +174,20 @@ function FastHandsItemSpellCheck()
      | SpellId('Zone_UND_KC_RingOfAbsolute_Thunderwave')
      | SpellId('Zone_WYR_Automaton_SunbeamShot_Gortash')
 end
+
+-- Scrolls whose spell includes a weapon attack
+function FastHandsWeaponScrollCheck()
+    return SpellId('Projectile_BallisticSmite_spellscroll')
+     | SpellId('Projectile_EnsnaringStrike_spellscroll')
+     | SpellId('Projectile_HailOfThorns_spellscroll')
+     | SpellId('Target_BlindingSmite_spellscroll')
+     | SpellId('Target_BoomingBlade_ClassSpell_spellscroll')
+     | SpellId('Target_BrandingSmite_spellscroll')
+     | SpellId('Target_GreenFlameBlade_spellscroll')
+     | SpellId('Target_SearingSmite_spellscroll')
+     | SpellId('Target_Smite_Wrathful_spellscroll')
+     | SpellId('Target_StaggeringSmite_spellscroll')
+     | SpellId('Target_ThunderousSmite_spellscroll')
+     | SpellId('Target_TrueStrike_spellscroll')
+     | SpellId('Target_VengefulBlade_spellscroll')
+end

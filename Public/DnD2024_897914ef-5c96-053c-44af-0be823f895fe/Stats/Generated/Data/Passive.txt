@@ -5834,7 +5834,7 @@ data "Description" "h127592e2g23a4gc43cg2c3fgbbf222b3b2d1;1"
 data "PriorityOrder" "9303"
 data "Properties" "Highlighted;ForceShowInCC;IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar"
 data "BoostContext" "OnActionResourcesChanged;OnCast;OnCastResolved;OnCombatStarted;OnCreate;OnTurn;OnCombatEnded;OnRound;OnStatusApplied;OnStatusRemoved"
-data "Boosts" "IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant((IsScrollSpell() or FastHandsItemSpellCheck()) and HasUseCosts('ActionPoint'),ModifyUseCosts(Replace,BonusActionPoint,1,0,ActionPoint),ModifyIconGlow());"
+data "Boosts" "IF(HasActionResource('BonusActionPoint',1,0,false,false,context.Source)):UnlockSpellVariant(((IsScrollSpell() and not FastHandsWeaponScrollCheck()) or FastHandsItemSpellCheck()) and HasUseCosts('ActionPoint'),ModifyUseCosts(Replace,BonusActionPoint,1,0,ActionPoint),ModifyIconGlow());"
 data "ToggleOnFunctors" "ApplyStatus(DUMMY_STATUS,100,0)"
 data "ToggleOffFunctors" "ApplyStatus(DUMMY_STATUS,100,0)"
 
