@@ -1,0 +1,24 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+//Fast Hands: pick pockets as a bonus action (same as Mage Hand Legerdemain)
+IF
+UsingSpellOnTarget((CHARACTER)_Player,(CHARACTER)_Target,"Target_FastHands_Pickpocket",_,_,_)
+AND
+NOT QRY_BlockPickpocket(_Player, _Target)
+THEN
+StartPickpocket(_Player,_Target,1);
+
+//Fast Hands: a successful trap disarm check disarms the trap
+IF
+StatusApplied(_Item,"DND55E_FASTHANDS_DISARM",_,_)
+THEN
+SetTrapArmed((ITEM)_Item, 0);
+ConstellationTriggerInputSocket(_Item, "Disarm", _Item, _Item);
+Die(_Item, DEATHTYPE.Physical, _Item, 0, 0, 0.0);
+
+EXITSECTION
+
+ENDEXITSECTION

@@ -21923,10 +21923,26 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb2afb52egf3f9g4746ga757g0ee6378c99b3" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf1072944g3718g45edgace3ga7e816803e30" version="1" />
         <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character();" />
-        <field name="CycleConditions" type="StringTableFieldDefinition" value="Character();" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Self();" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Character() and not Self();" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Invisible;Stealth;CannotTargetItems;CannotTargetTerrain;IsMelee" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ac3ebed-df7d-4914-a99e-657ca4837aad" />
+        <field name="Name" type="NameTableFieldDefinition" value="FastHands_Pickpocket" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8f4eaad2-b5e8-4498-9147-f3febbd04f5b" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb6011f83gd20dg4be5g86e8g77461cf5621c" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="5e57443f-284e-47b2-915e-5b6417db269c,,;,,;e404fe07-9d44-433d-be31-b05d7e5d907f,c7f76fb4-9775-4c4c-8179-3f08a2e18c78,e24fddf7-6ad6-4bd1-831e-4bcc76d6906b;,,;5bcdefbb-2194-46c2-ac77-0b2d8472a5f7,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="DualWieldingSpellAnimation" type="CastAnimationsTableFieldDefinition" value="5e57443f-284e-47b2-915e-5b6417db269c,,;,,;e404fe07-9d44-433d-be31-b05d7e5d907f,c7f76fb4-9775-4c4c-8179-3f08a2e18c78,e24fddf7-6ad6-4bd1-831e-4bcc76d6906b;d172e037-7041-4352-9a20-5f4b185f9ef1,,;5bcdefbb-2194-46c2-ac77-0b2d8472a5f7,,;,,;,,;,,;,," />
+        <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Peaceful" enumeration_type_name="SpellAnimationIntentType" version="1" />
+        <field name="SpellAnimationType" type="EnumerationTableFieldDefinition" value="Assisting" enumeration_type_name="SpellAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="810a605a-8a5f-4f67-8407-505267f0b1f2" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -26698,6 +26714,54 @@
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(SorrowKnight),Psychic)" />
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Wisdom" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(FRIGHTENED,100,2)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8a56cf30-2881-40a8-a717-addaf7eb3b18" />
+        <field name="Name" type="NameTableFieldDefinition" value="FastHands_Lockpick" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="1.5" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Item() and Locked() and not Tagged('KNOCKBLOCK') and not HasStatus('ARCANE_LOCK')" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Item()" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="SkillCheck(Skill.SleightOfHand, 10)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="Unlock()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Item_TOOL_GEN_ThievesTools_A_Closed_A" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h93e94cccgffb8g446agad17g530cf5fa52aa" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h248e435dgc196g4acfgab5bg177f34e1bc78" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="5e57443f-284e-47b2-915e-5b6417db269c,,;,,;3ae777b7-44ef-4e09-b527-39ecbaf85735,3ae777b7-44ef-4e09-b527-39ecbaf85735,3ae777b7-44ef-4e09-b527-39ecbaf85735;,,;5bcdefbb-2194-46c2-ac77-0b2d8472a5f7,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsMelee" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DualWieldingSpellAnimation" type="CastAnimationsTableFieldDefinition" value="5e57443f-284e-47b2-915e-5b6417db269c,,;,,;3ae777b7-44ef-4e09-b527-39ecbaf85735,3ae777b7-44ef-4e09-b527-39ecbaf85735,3ae777b7-44ef-4e09-b527-39ecbaf85735;,,;5bcdefbb-2194-46c2-ac77-0b2d8472a5f7,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Peaceful" enumeration_type_name="SpellAnimationIntentType" version="1" />
+        <field name="SpellAnimationType" type="EnumerationTableFieldDefinition" value="Assisting" enumeration_type_name="SpellAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="810a605a-8a5f-4f67-8407-505267f0b1f2" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="287b12ad-5f6c-4505-a967-4da6a0757ff0" />
+        <field name="Name" type="NameTableFieldDefinition" value="FastHands_DisarmTrap" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="1.5" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Item()" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Item()" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="SkillCheck(Skill.SleightOfHand, 10)" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(DND55E_FASTHANDS_DISARM,100,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Item_TOOL_GEN_Disam_Toolkit_A" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd1793bd3gcd1fg4744g851dg2e9567a7038f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h878b36c4g2232g4b20gbb92g6a00085f5de1" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="5e57443f-284e-47b2-915e-5b6417db269c,,;,,;fd7a8b67-e699-4e5f-a57f-369146edb9b7,fd7a8b67-e699-4e5f-a57f-369146edb9b7,fd7a8b67-e699-4e5f-a57f-369146edb9b7;,,;5bcdefbb-2194-46c2-ac77-0b2d8472a5f7,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsMelee" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DualWieldingSpellAnimation" type="CastAnimationsTableFieldDefinition" value="5e57443f-284e-47b2-915e-5b6417db269c,,;,,;fd7a8b67-e699-4e5f-a57f-369146edb9b7,fd7a8b67-e699-4e5f-a57f-369146edb9b7,fd7a8b67-e699-4e5f-a57f-369146edb9b7;,,;5bcdefbb-2194-46c2-ac77-0b2d8472a5f7,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Peaceful" enumeration_type_name="SpellAnimationIntentType" version="1" />
+        <field name="SpellAnimationType" type="EnumerationTableFieldDefinition" value="Assisting" enumeration_type_name="SpellAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="810a605a-8a5f-4f67-8407-505267f0b1f2" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
       </fields>
     </stat_object>
   </stat_objects>
