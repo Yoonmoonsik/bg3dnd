@@ -13,6 +13,11 @@ function DexterityGreaterThanStrength(entity)
     return ConditionResult(GetModifier(entity.Dexterity) > GetModifier(entity.Strength))
 end
 
+function DexterityExceedsStrength(points, entity)
+    entity = entity or context.Source
+    return ConditionResult(entity.Dexterity - entity.Strength >= points)
+end
+
 function IsThrownWeaponAttack()
     local res = SpellTypeIs(SpellType.Throw) & HasWeaponProperty(WeaponProperties.Thrown, context.HitDescription.ThrownObject) & HasWeaponProperty(WeaponProperties.Light, context.HitDescription.ThrownObject)
     return ConditionResult(res.Result)
