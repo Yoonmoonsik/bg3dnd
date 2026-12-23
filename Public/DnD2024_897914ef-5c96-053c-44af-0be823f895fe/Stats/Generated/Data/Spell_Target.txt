@@ -3690,6 +3690,11 @@ data "SpellFail" "IF(not IsCritical() and HasPassive('PotentCantripPlayer',conte
 data "TooltipDamageList" "DealDamage(LevelMapValue(D6Cantrip),Psychic)"
 data "SpellFlags" "IsSpell;HasVerbalComponent;IsHarmful;AddFallDamageOnLand"
 
+new entry "Target_ViciousMockery_HagsRing"
+type "SpellData"
+data "SpellType" "Target"
+using "Target_ViciousMockery"
+
 new entry "Target_DirtyTrick_Vicious"
 type "SpellData"
 data "SpellType" "Target"
