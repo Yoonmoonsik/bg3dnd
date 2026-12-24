@@ -344,6 +344,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2d02ec84g3e0bgc04dg1756g3cb36683f435" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BLADE_WARD,100,10);" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell;IsConcentration;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -364,6 +365,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_AbsorbElements_Spell" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h1043a4e7gef3fg44fcg8edfg3daa5b57f269" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -429,6 +431,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="fcc25764-a200-4008-bf2b-4d616e932807" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:1;" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not HasPassive('GreatOldOne_3_PsychicSpells',context.Source) and not HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):ApplyStatus(ARMOR_OF_AGATHYS, 100, -1);IF(HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):ApplyStatus(ARMOR_OF_AGATHYS_PSYCHIC, 100, -1);IF(HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):ApplyStatus(ARMOR_OF_AGATHYS_NECROTIC, 100, -1);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -483,6 +486,8 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="f49075a2-e35c-4849-850b-b5084c0ec0a4" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARMOR_OF_AGATHYS_3, 100, -1);" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb1b1b385gc85bg4da7g8eeag3db634ed7113" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -508,7 +513,8 @@
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Ally() and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and not HasStatus('PRAYER_OF_HEALING')" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd81cb174g194bg49f7gabecg6b8f9c8ad394" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -518,7 +524,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="ae77d92b-072a-4ad2-a9b0-e7c00f5029ff" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(3d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hceda0e03g19a7g4ad5gaa33g55e01e9095f5" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -528,7 +534,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="78f73cf9-7a86-4f12-8197-4cde5e75e16e" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(4d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hceda0e03g19a7g4ad5gaa33g55e01e9095f5" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -538,7 +544,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="434dcd1e-bc22-4700-93f7-885da99dbbbe" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(5d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hceda0e03g19a7g4ad5gaa33g55e01e9095f5" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -548,7 +554,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="72512661-621e-41a3-9218-f88f4a6ff719" />
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(6d8+SpellCastingAbilityModifier);ApplyStatus(PRAYER_OF_HEALING,100,-1);" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb81653bdgbf89g4d3eg8b44g1d6392df53a6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hceda0e03g19a7g4ad5gaa33g55e01e9095f5" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -575,6 +581,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="af787096-8656-4495-a6ce-cbd376578069" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="b7fb4cd6-971f-44c0-9447-378092d36b63" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec800e78gbd66g4370gb37dg2bc48db6bd46" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -648,6 +655,7 @@
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="fb2cd1f1-3fb7-4efc-87cc-61f08868f567" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_ArcaneVigor6;Shout_ArcaneVigor8;Shout_ArcaneVigor10;Shout_ArcaneVigor12;Shout_ArcaneVigorMinor6;Shout_ArcaneVigorMinor8;Shout_ArcaneVigorMinor10;Shout_ArcaneVigorMinor12;" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;RegainHitPoints(2d6)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1247,6 +1255,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h06e857edg3356g18f5gad4dge59b7d353e05" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha752c62cg8192gf687g995fg58c4adc7169b" version="1" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1290,6 +1299,7 @@
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Abjuration" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d4+SpellCastingAbilityModifier)" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(2d4)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1347,6 +1357,7 @@
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="df9ffd5a-deb8-4a27-8e37-e7f688579fd4" />
         <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="3c7b783e-d2ee-4125-9f94-0d48d44fe3e8" />
         <field name="VocalComponentSound" type="StringTableFieldDefinition" value="Vocal_Component_Prayer" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h375b7f06g8f1bg41dag8dfageda12c4a8fe6" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1401,7 +1412,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="95e9acca-6db9-421f-ba84-5ea00d8e1363" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2766932bg7d78g9b91g15edg4db194bbb6e0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1411,7 +1422,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="4722fd5e-adf3-4cb4-8540-8b638b83f682" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2766932bg7d78g9b91g15edg4db194bbb6e0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1441,6 +1452,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="c218f05b-1e12-4298-beff-e4d33a5fa5a5" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="8265c6d6-662a-40fe-888b-024af0e2b1b9" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1480,6 +1492,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="c218f05b-1e12-4298-beff-e4d33a5fa5a5" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="8265c6d6-662a-40fe-888b-024af0e2b1b9" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec800e78gbd66g4370gb37dg2bc48db6bd46" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1521,6 +1534,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="747ac7e5-c52e-4e5a-be78-1f9de85b55ea" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="8265c6d6-662a-40fe-888b-024af0e2b1b9" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h375b7f06g8f1bg41dag8dfageda12c4a8fe6" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1569,6 +1583,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_Backlash" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec800e78gbd66g4370gb37dg2bc48db6bd46" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1612,7 +1627,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h52b5b3ecgc218g46ffg95bagbe3ef3d81398" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6);DealDamage(1d8,Fire)" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasSomaticComponent;HasVerbalComponent;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
       </fields>
     </stat_object>
@@ -1645,6 +1660,7 @@
         <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="b51922cf-e412-4462-8274-144781bac7f3" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not IsCritical() and HasPassive('PotentCantripPlayer',context.Source) and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source) and not HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(LevelMapValue(D6Cantrip)/2,Force,Magical);IF(not IsCritical() and HasPassive('PotentCantripPlayer',context.Source) and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(LevelMapValue(D6Cantrip)/2,Psychic,Magical);IF(not IsCritical() and HasPassive('PotentCantripPlayer',context.Source) and HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(LevelMapValue(D6Cantrip)/2,Necrotic,Magical);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h6a4b853cg4fc2g4339g9032gbeaa07fd8084" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1654,6 +1670,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="e5c04225-1f14-4bdd-bbd1-b11db127687b" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(2d6, Necrotic,Magical);IF(HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(2d6,Psychic,Magical);ApplyStatus(ARMS_OF_HADAR,100,1)" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage((2d6)/2, Necrotic,Magical);IF(HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage((2d6)/2,Psychic,Magical)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1732,6 +1749,7 @@
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="7121a488-7c9a-4ba1-a585-f79aaa77e97c" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="e61d2266-f041-4bd5-a488-7b66e76d781c" />
         <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="0afcbe13-7593-4bb7-8dfd-b7147a3f416c" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h43f530d3g9c83g49a1gbc4fgfea3571d5901" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1812,6 +1830,7 @@
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="ebd046f7-066f-4acf-b671-dd451201c58b" />
         <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="37218caf-c844-479e-830e-d4c3fc2b9591" />
         <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasStatus('PHANTOM_STEED') and not HasStatus('FIND_STEED');" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1862,6 +1881,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="330bc22e-f826-4eeb-b720-414367818e67" />
         <field name="Name" type="NameTableFieldDefinition" value="SpiritGuardians" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="e43b8628-4f46-446d-aada-5a4391435bbe" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1902,6 +1922,10 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="deb790a4-cff5-484d-b84d-408d7ea39b99" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_NECROTIC_AURA,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_NECROTIC_AURA,100,100);" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb9724b43g2e6dg41fag9d6cgdcf16257365f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d8,Necrotic)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1912,6 +1936,8 @@
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpiritGuardians_4" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_NECROTIC_AURA_4,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_NECROTIC_AURA_4,100,100);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d8,Necrotic)" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1922,6 +1948,8 @@
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpiritGuardians_5" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_NECROTIC_AURA_5,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_NECROTIC_AURA_5,100,100);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Necrotic)" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1932,6 +1960,8 @@
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpiritGuardians_6" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_NECROTIC_AURA_6,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_NECROTIC_AURA_6,100,100);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d8,Necrotic)" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1941,6 +1971,10 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="ac4a91a1-d655-412c-bbaa-8288cb780a39" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_RADIANT_AURA,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_RADIANT_AURA,100,100);" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf5fefd67g8937g4b40gbfeag84e9d4f84e2d" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d8,Radiant)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1951,6 +1985,8 @@
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpiritGuardians_4" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_RADIANT_AURA_4,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_RADIANT_AURA_4,100,100);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d8,Radiant)" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1961,6 +1997,8 @@
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpiritGuardians_5" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_RADIANT_AURA_5,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_RADIANT_AURA_5,100,100);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Radiant)" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1971,6 +2009,8 @@
         <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpiritGuardians_6" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_RADIANT_AURA_6,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SPIRIT_GUARDIANS_RADIANT_AURA_6,100,100);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d8,Radiant)" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -1986,6 +2026,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="03c7b83b-3f67-43c9-b6e8-cb9d37c9a14a" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2072,6 +2113,7 @@
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="f9785481-e126-4499-b00e-f36fa02cd196" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Force_MagicMissile_L1to3" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="655f8b6b-f392-4c5d-8d74-d2a9df5f8f9d" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h62b7f0cag0397g453fg9e34ge4cb3c952647" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2105,6 +2147,7 @@
         <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="21fb07ad-aa5e-4952-abe1-9a379bd4eead" />
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Thunder" enumeration_type_name="Damage Type" version="1" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not IsCritical() and HasPassive('PotentCantripPlayer',context.Source) and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source) and not HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(LevelMapValue(D6Cantrip)/2,Thunder,Magical);IF(not IsCritical() and HasPassive('PotentCantripPlayer',context.Source) and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(LevelMapValue(D6Cantrip)/2,Psychic,Magical);IF(not IsCritical() and HasPassive('PotentCantripPlayer',context.Source) and HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(LevelMapValue(D6Cantrip)/2,Necrotic,Magical);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2137,6 +2180,7 @@
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasHighGroundRangeExtension;IsHarmful;HasSomaticComponent;HasVerbalComponent;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not IsCritical() and HasPassive('PotentCantripPlayer',context.Source)):DealDamage(LevelMapValue(D6Cantrip)/2,Radiant,Magical);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2190,6 +2234,7 @@
         <field name="SpellFail" type="StringTableFieldDefinition" value="ApplyStatus(SAVED_AGAINST_HOSTILE_SPELL, 100, 0)" />
         <field name="TargetSound" type="StringTableFieldDefinition" value="CrSpell_Impact_Myrmidon_Earth_MudSlap" />
         <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Aggressive" enumeration_type_name="SpellAnimationIntentType" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h1043a4e7gef3fg44fcg8edfg3daa5b57f269" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2292,6 +2337,7 @@
         <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Loop_Damage_GlyphofWardingCold_L5" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_GlyphofWardingCold_L5" />
         <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_GlyphofWardingCold_L5" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h375b7f06g8f1bg41dag8dfageda12c4a8fe6" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2399,6 +2445,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="58e2a610-eed0-40f9-ae24-75fbf9377241" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="3a86e372-52f6-4f01-a9bb-97d9eba9e222" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h375b7f06g8f1bg41dag8dfageda12c4a8fe6" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2448,6 +2495,8 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="e25f75dd-ff6f-4233-98a4-398f539c1066" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:SummonInInventory(dfb5a6ef-baee-4c0e-9b9d-7f5bd9458131,100,1,true,true,true,,,'FlameBlade',FLAME_BLADE_2);AI_ONLY:IF(not HasStatus('FLAME_BLADE',GetActiveWeapon())):ApplyStatus(AI_HELPER_FLAMEBLADE,100,5);" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3a715ac4g6dfcg47a4g9ffagfa3ed675975a" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2526,6 +2575,7 @@
         <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="21fb07ad-aa5e-4952-abe1-9a379bd4eead" />
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Thunder" enumeration_type_name="Damage Type" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CACOPHONIC_SHIELD_AURA,100,100);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec800e78gbd66g4370gb37dg2bc48db6bd46" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2601,6 +2651,7 @@
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="842f3fd6-e2a8-4cf9-86c3-03217df99c07" />
         <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="7d30207d-4c3f-4f01-8e50-aaff803e1992" />
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Cold" enumeration_type_name="Damage Type" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h375b7f06g8f1bg41dag8dfageda12c4a8fe6" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2666,6 +2717,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_GuidedPrayer" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h375b7f06g8f1bg41dag8dfageda12c4a8fe6" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2717,10 +2769,8 @@
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_FountOfMoonlight" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc9501eaeg3c65g8261gbbbegc5a79478ce47" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf0a594f4gbcafg3438g8e4cg19d60ca756cd" version="1" />
-        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6,Radiant)" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hacf02a17ga039ge18dg059eg7918843cf857" version="1" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" value="Distance(18)" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4a45e95cgf8b9g4ebag877bg55fb3c7b51ee" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6,Radiant);Distance(18)" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(FOUNT_OF_MOONLIGHT,100,100);" />
         <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
         <field name="CastSound" type="StringTableFieldDefinition" value="CrSpell_Cast_Nightsong_LunarBlessing" />
@@ -2733,6 +2783,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="3044bca0-7b0e-4d65-9b15-f586f5d58388" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="2b656a6d-9180-484f-8a75-c37afb857d97" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2804,6 +2855,7 @@
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="33d4ba61-8c76-4138-ac49-c33d279fb9c9" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="11b177e1-ccd8-495d-ad9a-5547a138f540" />
         <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="78ab57f2-edce-4697-8be4-7bf7c2e76f92" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h375b7f06g8f1bg41dag8dfageda12c4a8fe6" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2905,6 +2957,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Stealth;Invisible;IsSpell;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="323c90e0-e77b-4f43-9159-4026e5cbf94a" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="655d9d60-070c-4f7d-ba2f-926c8c9d0778" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h30e48d64g8639g4fa5g975cgecb5d2782ace" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2959,6 +3012,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="DisguiseSelf" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5d63ff14-bedb-41a4-bc02-b0f56e91051b" />
         <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5037,8 +5091,8 @@
         <field name="UUID" type="IdTableFieldDefinition" value="293ca711-d8b3-48b5-b61a-2af499127340" />
         <field name="Name" type="NameTableFieldDefinition" value="MirrorImage" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="50e9a6d6-857a-4f18-a1bb-7f29e83e1cbf" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8f83803dg8bccg464fg847dgd190158e06c9" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h30f32badgc2c9g4a42ga033gf98d67e96ecd" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5f65841fgc1d4g4bf2g8addg3e1cc1008969" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5048,6 +5102,9 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="73051268-f0b9-4cb4-bac0-f7aed9958e24" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:SummonInInventory(66d6cbd5-c231-4fc4-a3b7-80f781b579f7,10,1,true,true,true,,,'ShadowBlade',SHADOW_BLADE,SHADOWBLADE_TECHNICAL_0);ApplyStatus(SELF, MAG_SHADOW_BLADE_OWNER, 100, 10);" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2875fd4cg2686g40d0g801fg0e5a08a86313" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value=" DealDamage(2d8,Psychic)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h02023880g41d0g4e17g9e40ga9e27352cfeb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5057,6 +5114,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="2c11455c-3a63-4f07-a63a-32e29f9c70cb" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:SummonInInventory(66d6cbd5-c231-4fc4-a3b7-80f781b579f7,10,1,true,true,true,,,'ShadowBlade',SHADOW_BLADE,SHADOWBLADE_TECHNICAL_1);ApplyStatus(SELF, MAG_SHADOW_BLADE_OWNER, 100, 10);" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value=" DealDamage(3d8,Psychic)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5066,6 +5124,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="493cd99e-67ec-440b-86e1-29fd6d30eb9f" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:SummonInInventory(66d6cbd5-c231-4fc4-a3b7-80f781b579f7,10,1,true,true,true,,,'ShadowBlade',SHADOW_BLADE,SHADOWBLADE_TECHNICAL_1);ApplyStatus(SELF, MAG_SHADOW_BLADE_OWNER, 100, 10);" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value=" DealDamage(3d8,Psychic)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5075,6 +5134,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="cf1023be-5ee7-41ec-ad09-c952ff2f5943" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:SummonInInventory(66d6cbd5-c231-4fc4-a3b7-80f781b579f7,10,1,true,true,true,,,'ShadowBlade',SHADOW_BLADE,SHADOWBLADE_TECHNICAL_2);ApplyStatus(SELF, MAG_SHADOW_BLADE_OWNER, 100, 10);" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value=" DealDamage(4d8,Psychic)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5084,6 +5144,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="9f8786d1-5ab4-472d-97f3-de7218ffe9b5" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:SummonInInventory(66d6cbd5-c231-4fc4-a3b7-80f781b579f7,10,1,true,true,true,,,'ShadowBlade',SHADOW_BLADE,SHADOWBLADE_TECHNICAL_2);ApplyStatus(SELF, MAG_SHADOW_BLADE_OWNER, 100, 10);" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value=" DealDamage(4d8,Psychic)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5116,6 +5177,7 @@
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="518bc78f-c169-43ba-b951-977d75429199" />
         <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="eed7578c-35c5-4531-9315-a83239028487" />
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h30e48d64g8639g4fa5g975cgecb5d2782ace" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5169,6 +5231,7 @@
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="8e9914c9-7008-4252-ab31-a9776c444194" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="fc23a5a6-f05b-40c3-8e0f-99377cfb04cc" />
         <field name="Sheathing" type="EnumerationTableFieldDefinition" value="WeaponSet" enumeration_type_name="SpellSheathing" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h92f13797g894bg4dcbg8beag00570986b6a5" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5245,6 +5308,7 @@
         <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="a2c83f37-e6e5-4c05-b2ef-a714c10d6cd3" />
         <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="GainTemporaryHitPoints(5)" />
         <field name="TooltipPermanentWarnings" type="StringTableFieldDefinition" value="8892b93b-721f-4b99-b9b4-05ac25aadb33" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5321,6 +5385,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2b5512c3g5315g4b75gb5c4gcaf1fed13056" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(FALSE_LIFE_FIENDISH_VIGOR,100,-1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(FALSE_LIFE_FIENDISH_VIGOR,100,-1)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5394,6 +5459,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="ec80b3cd-29fd-40d2-a41a-b703db1b6f8e" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="1a4b0423-005b-4577-b376-815a08809675" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h02023880g41d0g4e17g9e40ga9e27352cfeb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5443,6 +5509,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2534712b-d31e-45a4-b8e3-6385caa9ddc1" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="56ea5092-8ecd-4b86-8686-c1c35d016928" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h3497291agec5fg49fcg97c4g7d4c64d45b96" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5678,6 +5745,7 @@
         <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="1162f3ba-ed65-4cd0-9e1f-5882414c0097" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="fb2cd1f1-3fb7-4efc-87cc-61f08868f567" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h375b7f06g8f1bg41dag8dfageda12c4a8fe6" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5761,6 +5829,7 @@
         <field name="RequirementConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="StatusEvent" version="1" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsMelee;IsSpell;HasSomaticComponent;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5784,6 +5853,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IgnoreVisionBlock;IsSpell;IsLinkedSpellContainer;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="33302a46-4a12-41dd-8845-6b7314d50022" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="1a4b0423-005b-4577-b376-815a08809675" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5848,6 +5918,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DIVINE_FAVOR, 100, 10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DIVINE_FAVOR, 100, 10);" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5912,6 +5983,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="6b0dbf62-943b-4f1f-bb45-13a463376f15" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="18" />
         <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5977,6 +6049,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_AccelerateDecelerate" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h62b7f0cag0397g453fg9e34ge4cb3c952647" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6054,6 +6127,7 @@
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="9e7ec23c-4b13-4a88-b3d6-1df1782e4359" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="c33c578f-fc5c-4a9d-a961-78b7bfff73d7" />
         <field name="HitEffect" type="GuidObjectTableFieldDefinition" value="ebcd0860-3695-4762-b9f5-4e441c4bf888" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6135,6 +6209,7 @@
         <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
         <field name="SpellActionType" type="EnumerationTableFieldDefinition" value="Dash" enumeration_type_name="SpellActionType" version="1" />
         <field name="SpellCategory" type="EnumerationListTableFieldDefinition" value="SC_Dash" enumeration_type_name="SpellCategoryFlags" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h3df67055g7ff4g4ddcgb926g1b842f8ac6ed" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6208,6 +6283,7 @@
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="c33c578f-fc5c-4a9d-a961-78b7bfff73d7" />
         <field name="HitEffect" type="GuidObjectTableFieldDefinition" value="ebcd0860-3695-4762-b9f5-4e441c4bf888" />
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Piercing" enumeration_type_name="Damage Type" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6345,6 +6421,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="1162f3ba-ed65-4cd0-9e1f-5882414c0097" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="fb2cd1f1-3fb7-4efc-87cc-61f08868f567" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6769,6 +6846,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="3998daf3-8dd5-4b10-b33a-5ab51bb97860" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="514ecdc7-87b3-43f8-bd8a-69fb3b46f8da" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -7146,6 +7224,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="b090825a-0728-4566-a02b-056a188cc347" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="38776222-db33-4b53-9e23-ca3b47ab58cb" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -7490,6 +7569,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="b090825a-0728-4566-a02b-056a188cc347" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="38776222-db33-4b53-9e23-ca3b47ab58cb" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -7842,8 +7922,7 @@
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_TheftOfVitae" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h146caa62g1cfcg4249g9e55ge88c7adc37f7" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he8976fa4g0cd7g405aga191ge39adfa10f4e" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb2c037c3g7e2eg4543g95fdg4b9b76dcce08" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h389df166g060ag40d4g8fedg6d665227e5eb" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2;Distance(9);DealDamage(2d6,Necrotic)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6,Necrotic)" />
         <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="06713acb-6fac-4dd2-b3e8-6bac001c7a8d" />
@@ -7854,6 +7933,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_TheftOfVitae6" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8155,6 +8235,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="ec80b3cd-29fd-40d2-a41a-b703db1b6f8e" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="1a4b0423-005b-4577-b376-815a08809675" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8559,6 +8640,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="b090825a-0728-4566-a02b-056a188cc347" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="38776222-db33-4b53-9e23-ca3b47ab58cb" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8865,6 +8947,7 @@
         <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="ec80b3cd-29fd-40d2-a41a-b703db1b6f8e" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="1a4b0423-005b-4577-b376-815a08809675" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9068,6 +9151,8 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:IF(not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE,100,100);AI_IGNORE:IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_2,100,100);ApplyStatus(RAGE_MUTE,100,100);IF(HasPassive('ShadowGnawer_3_ShadowSmoke')):ApplyStatus(SHADOW_SMOKE_AURA,100,100);AI_ONLY:IF(HasActionResource('ActionPoint', 1, 0, false)):ApplyStatus(AI_HELPER_RAGE,100,1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE,100,100)" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h89017462g57acg4de3g9af4g654aefe066cb" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9077,7 +9162,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="132e3878-391b-4e1e-967e-ec2fefcfb4b6" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:IF(not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_FRENZY,100,100);AI_IGNORE:IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_FRENZY_2,100,100);AI_ONLY:IF(HasActionResource('ActionPoint', 1, 0, false)):ApplyStatus(AI_HELPER_RAGE,100,1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE_FRENZY,100,100)" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0758d09cgc5abg4ea7g8e0bg3ecc90844352" version="21" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h89017462g57acg4de3g9af4g654aefe066cb" version="1" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
@@ -9089,6 +9174,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:IF(not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_GIANT,100,100);AI_IGNORE:IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_GIANT_2,100,100);ApplyStatus(RAGE_MUTE,100,100);AI_ONLY:IF(HasActionResource('ActionPoint', 1, 0, false)):ApplyStatus(AI_HELPER_RAGE,100,1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE_GIANT,100,100)" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h771f7234g9799g491dg9ac0ge179d1d67186" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9099,6 +9185,8 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:IF(not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_BEAR,100,100);AI_IGNORE:IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_BEAR_2,100,100);AI_ONLY:IF(HasActionResource('ActionPoint', 1, 0, false)):ApplyStatus(AI_HELPER_RAGE,100,1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE_TOTEM_BEAR,100,100)" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4717aa66gc6f4g4ba5g902cg5e6a3692ae25" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9109,6 +9197,8 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:IF(not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_EAGLE,100,100);AI_IGNORE:IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_EAGLE_2,100,100);AI_ONLY:IF(HasActionResource('ActionPoint', 1, 0, false)):ApplyStatus(AI_HELPER_RAGE,100,1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE_TOTEM_EAGLE,100,100)" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h10b57b8fged3bg443bgb09agd0ad4dff04eb" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9119,6 +9209,10 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:IF(not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_ELK,100,100);AI_IGNORE:IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_ELK_2,100,100);AI_ONLY:IF(HasActionResource('ActionPoint', 1, 0, false)):ApplyStatus(AI_HELPER_RAGE,100,1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE_TOTEM_ELK,100,100)" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf1aeef25gfed7g4c8dg8ed3g183dd51fb507" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="LevelMapValue(RageDamage);Distance(4.5)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9129,6 +9223,10 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:IF(not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_TIGER,100,100);AI_IGNORE:IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_TIGER_2,100,100);AI_ONLY:IF(HasActionResource('ActionPoint', 1, 0, false)):ApplyStatus(AI_HELPER_RAGE,100,1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE_TOTEM_TIGER,100,100)" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7305d64fg39ebg449dgbebagc0d87a503f23" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="LevelMapValue(RageDamage);Distance(4.5)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9139,7 +9237,10 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:IF(not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_WOLF,100,100);AI_IGNORE:IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_TOTEM_WOLF_2,100,100);AI_ONLY:IF(HasActionResource('ActionPoint', 1, 0, false)):ApplyStatus(AI_HELPER_RAGE,100,1);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE_TOTEM_WOLF,100,100)" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h3f4c0be2gf28cg9925g8be8g0c8a747faf6e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5464fa19g603eg4124gadbfg38308eb84eba" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="LevelMapValue(RageDamage);Distance(2)" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9150,6 +9251,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:TriggerRandomCast(1,0,WildMagicBarbarian);IF(ClassLevelHigherOrEqualThan(1,'Barbarian') and not ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE,100,100);IF(ClassLevelHigherOrEqualThan(9,'Barbarian')):ApplyStatus(RAGE_2,100,100);AI_ONLY:ApplyStatus(AI_HELPER_RAGE,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RAGE,100,100)" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h86bd0160g77d7g401dga11fg5a2c14bd75b2" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9167,6 +9269,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
         <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasStatus('RAGE_STOP_REMOVE')" />
         <field name="Requirements" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0758d09cgc5abg4ea7g8e0bg3ecc90844352" version="21" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9176,6 +9279,8 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="d6b1d199-ca6f-404d-bee2-8997ad206fea" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb2ed7053gb338g499fg8e2agef73534e32aa" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9269,6 +9374,8 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="c8745194-8a3c-4003-af36-cb8d88871955" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyEquipmentStatus(MainHand, WILD_MAGIC_BARBARIAN_WEAPON_INFUSION,100,100);ApplyStatus(SELF,RAGE_MUTE,100,100);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(WILD_MAGIC_BARBARIAN_WEAPON_INFUSION,100,100)" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44803a7bgf1fbg4529g9214g1008ea267099" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9749,8 +9856,9 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d10+ClassLevel(Cleric),Radiant,Magical);" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((2d10+ClassLevel(Cleric))/2,Radiant,Magical);" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d10+ClassLevel(Cleric),Radiant)" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6fbb1933ge0e0gc26ag9144gcde944d43651" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5ac2e240g026fg4230g91cdg30b841a01b5c" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d10+ClassLevel(Cleric),Radiant);Distance(9)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -9880,7 +9988,6 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_EndGameAlly_ZhentarimUnits" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h917c7e4ag19b5g9911g778dgac0c75a9bba9" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf814f210g333ag4aeag5f87g929a9260c5cb" version="2" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h95ac559eg6dcdg0056g3f01g9fd5c3cd7651" version="1" />
         <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Buff_WildShape_L1to3" />
         <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Loop_Buff_WildShape_L1to3" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Buff_WildShapeBadger_L1to3" />
@@ -10046,7 +10153,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WildShape_Combat_Badger" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="56b23506-6fee-4073-84d9-4ef9fb76db19" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h672e82feg2734g7895ga227gd76ffbfded41" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec2215cegc8c3g171bg67cdg7de02f56bba6" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(WILDSHAPE_BADGER_PLAYER,100,-1);" />
       </fields>
     </stat_object>
@@ -10056,7 +10163,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WildShape_Combat_Bear_Polar" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="cc486b34-b493-49a6-bf6f-32f7168e3d70" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3d2a0062g8a04g4942g776fg8389d4b68f1b" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec2215cegc8c3g171bg67cdg7de02f56bba6" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(WILDSHAPE_BEAR_POLAR_PLAYER,100,-1);" />
       </fields>
     </stat_object>
@@ -10066,7 +10173,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WildShape_Combat_Cat" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="fe6fdabe-ddf3-4a4c-b6ea-73fa0ffdb8f3" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he8e15200g5d16g3cfag9fd3g57eec75fb43b" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec2215cegc8c3g171bg67cdg7de02f56bba6" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(WILDSHAPE_CAT_PLAYER,100,-1)" />
       </fields>
     </stat_object>
@@ -10076,7 +10183,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WildShape_Combat_DeepRothe" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="6c2b5d8e-2f9b-49e4-b519-90f88d25bb16" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6827c922gd910gca98gee99gdbd9b0f178b1" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec2215cegc8c3g171bg67cdg7de02f56bba6" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(WILDSHAPE_DEEP_ROTHE_PLAYER,100,-1);" />
       </fields>
     </stat_object>
@@ -10113,7 +10220,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WildShape_Combat_Raven" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="3e8260e1-51f5-4799-ae8c-48794dcf44f7" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6c004994g2426gc2fbg7e1eg48891af8e993" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec2215cegc8c3g171bg67cdg7de02f56bba6" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(WILDSHAPE_RAVEN_PLAYER,100,-1)" />
       </fields>
     </stat_object>
@@ -10132,7 +10239,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WildShape_Combat_Spider" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c4876bd4-02bd-4089-bd36-0d0770b581eb" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9f0fbf45g41d6gb607g5104g558e4732b4de" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec2215cegc8c3g171bg67cdg7de02f56bba6" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(WILDSHAPE_SPIDER_GIANT_PLAYER,100,-1);" />
       </fields>
     </stat_object>
@@ -10142,7 +10249,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WildShape_Combat_Wolf_Dire" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ae216258-c9c3-4134-8f16-2c6b5fde900b" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc4d3f811g2a89g0e6dg5219gcf3bfa3167c3" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hec2215cegc8c3g171bg67cdg7de02f56bba6" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(WILDSHAPE_WOLF_DIRE_PLAYER,100,-1);" />
       </fields>
     </stat_object>
@@ -10377,7 +10484,6 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_EndGameAlly_ZhentarimUnits" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8ea85d5eg5bc3gd5aagf3e6g7179f506b3ef" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hea98e86cg6f0eg6fa9gd366g94bd7a432ec2" version="2" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hcb4664e4g5158g21d8ga6dcgb912ed163b0d" version="1" />
         <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Buff_WildShape_L1to3" />
         <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Loop_Buff_WildShape_L1to3" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Buff_WildShapeBadger_L1to3" />
@@ -10632,6 +10738,7 @@
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(COMMANDING_PRESENCE,100,10)" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(COMMANDING_PRESENCE,100,10)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10647,6 +10754,7 @@
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(TACTICAL_ASSESSMENT,100,10)" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(TACTICAL_ASSESSMENT,100,10)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11404,8 +11512,7 @@
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_DippedPoison_Melee" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd96c9a15gcab7gfe30g113bg3a931597f197" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc75d67a3g0d25g5303gc7a2ga9450b0024d2" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h653acf2cg148dg50a8g434ag58a00ffde028" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5d4e6108g6d36g449ega3c9gc63225737aab" version="1" />
         <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
         <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Dipped_Poison" />
@@ -11434,8 +11541,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not ClassLevelHigherOrEqualThan(5,'Rogue') and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,POISON_SIMPLE_DIPPED,100,10);IF(not ClassLevelHigherOrEqualThan(5,'Rogue') and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,POISON_SIMPLE_DIPPED,100,10);IF(ClassLevelHigherOrEqualThan(5,'Rogue') and not ClassLevelHigherOrEqualThan(9,'Rogue') and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,POISON_DROW_DIPPED,100,10);IF(ClassLevelHigherOrEqualThan(5,'Rogue') and not ClassLevelHigherOrEqualThan(9,'Rogue') and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,POISON_DROW_DIPPED,100,10);IF(ClassLevelHigherOrEqualThan(9,'Rogue') and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,POISON_CRAWLER_MUCUS_DIPPED,100,10);IF(ClassLevelHigherOrEqualThan(9,'Rogue') and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,POISON_CRAWLER_MUCUS_DIPPED,100,10);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Item_CONS_Poison_Drow" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd7ad3e9g7a42gc5e6gc2fdga2aedc0b75ce" version="2" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8c7b0986g2c44g4065gc905g112f0d2b3ba7" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h653acf2cg148dg50a8g434ag58a00ffde028" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9d68e107g222cg4053ga941g104790153dbf" version="1" />
         <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
         <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Dipped_Poison" />
@@ -11464,8 +11570,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not ClassLevelHigherOrEqualThan(5,'Rogue') and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,TOXIN_SERPENTVENOM_DIPPED,100,10);IF(not ClassLevelHigherOrEqualThan(5,'Rogue') and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,TOXIN_SERPENTVENOM_DIPPED,100,10);IF(ClassLevelHigherOrEqualThan(5,'Rogue') and not ClassLevelHigherOrEqualThan(9,'Rogue') and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,TOXIN_WYVERN_DIPPED,100,10);IF(ClassLevelHigherOrEqualThan(5,'Rogue') and not ClassLevelHigherOrEqualThan(9,'Rogue') and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,TOXIN_WYVERN_DIPPED,100,10);IF(ClassLevelHigherOrEqualThan(9,'Rogue') and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,TOXIN_PURPLEWORM_DIPPED,100,10);IF(ClassLevelHigherOrEqualThan(9,'Rogue') and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,TOXIN_PURPLEWORM_DIPPED,100,10);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Item_GRN_Poison_vial_D_Sheathe" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5a82f53dg51e2g741cg6a2dg0b0bcdccd4fd" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbe9f2752g8f47geea4gedcfg417ece6cb1bd" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hb178fcfbg2a6bg595fg1a08g177cffbae328" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h01521e1cgdf5cg4b6eg908bgf35a84d6182e" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12214,6 +12319,8 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2eeadc40g0ba4g1146g9408g3a7f972a8ba4" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
         <field name="Sheathing" type="EnumerationTableFieldDefinition" value="WeaponSet" enumeration_type_name="SpellSheathing" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -13002,6 +13109,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(GIANT_STATURE, 100, 10);" />
         <field name="SpellContainerID" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -13019,6 +13127,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
         <field name="RequirementConditions" type="StringTableFieldDefinition" value="Blooded(context.Source);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -13843,8 +13952,7 @@
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_DippedPoison_Melee" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd96c9a15gcab7gfe30g113bg3a931597f197" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc75d67a3g0d25g5303gc7a2ga9450b0024d2" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h0c2f65eegc089g9bd2g0b8cg8544a81b14cb" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="habd82330g5c45g46dbgbf47g64c8fa3289e6" version="1" />
         <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
         <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Dipped_Poison" />
@@ -13873,8 +13981,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not CharacterLevelGreaterThan(4) and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,POISON_SIMPLE_DIPPED,100,10);IF(not CharacterLevelGreaterThan(4) and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,POISON_SIMPLE_DIPPED,100,10);IF(CharacterLevelGreaterThan(4) and not CharacterLevelGreaterThan(8) and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,POISON_DROW_DIPPED,100,10);IF(CharacterLevelGreaterThan(4) and not CharacterLevelGreaterThan(8) and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,POISON_DROW_DIPPED,100,10);IF(CharacterLevelGreaterThan(8) and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,POISON_CRAWLER_MUCUS_DIPPED,100,10);IF(CharacterLevelGreaterThan(8) and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,POISON_CRAWLER_MUCUS_DIPPED,100,10);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Item_CONS_Poison_Drow" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd7ad3e9g7a42gc5e6gc2fdga2aedc0b75ce" version="2" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8c7b0986g2c44g4065gc905g112f0d2b3ba7" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h0c2f65eegc089g9bd2g0b8cg8544a81b14cb" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hce02a0a6g64e7g46afg97abgf4521e52ade2" version="1" />
         <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
         <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Dipped_Poison" />
@@ -13903,8 +14010,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not CharacterLevelGreaterThan(4) and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,TOXIN_SERPENTVENOM_DIPPED,100,10);IF(not CharacterLevelGreaterThan(4) and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,TOXIN_SERPENTVENOM_DIPPED,100,10);IF(CharacterLevelGreaterThan(4) and not CharacterLevelGreaterThan(8) and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,TOXIN_WYVERN_DIPPED,100,10);IF(CharacterLevelGreaterThan(4) and not CharacterLevelGreaterThan(8) and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,TOXIN_WYVERN_DIPPED,100,10);IF(CharacterLevelGreaterThan(8) and WieldingWeapon('Dippable') and not WieldingWeapon('Torch')):ApplyEquipmentStatus(MainHand,TOXIN_PURPLEWORM_DIPPED,100,10);IF(CharacterLevelGreaterThan(8) and WieldingWeapon('Dippable',true) and not WieldingWeapon('Torch',true)):ApplyEquipmentStatus(OffHand,TOXIN_PURPLEWORM_DIPPED,100,10);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Item_GRN_Poison_vial_D_Sheathe" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5a82f53dg51e2g741cg6a2dg0b0bcdccd4fd" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbe9f2752g8f47geea4gedcfg417ece6cb1bd" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h87d82c29gd117g1a29ge05cg9e2b93fce725" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc2046a6bge4d3g41eaga8eag23de108679de" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -13959,7 +14065,6 @@
         <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="8f9043e2-4608-43c5-b78f-c4a1b91ea340" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d822f332-8213-49a1-bc48-4668a89199ad" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h112c7e0eg78abgd915gaaeag4b58bbd6c408" version="2" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -13976,7 +14081,6 @@
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7161b496g15eeg82f5gd23agbcddcc7ddb56" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h928f5df7ga251g34dbg0162g20a1a67d1a84" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h31271d37gef33g6d93g7cfag28a0f45dd8d8" version="1" />
         <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
         <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="5e57443f-284e-47b2-915e-5b6417db269c,,;925779e7-8bf6-4d56-8c4d-42c3bc01c60c,,;50398f4e-dd82-4d6a-ad43-aedd578543d9,,;1c343e00-7e6c-4f53-b588-074a3cdb9c7d,,;5bcdefbb-2194-46c2-ac77-0b2d8472a5f7,,;,,;5fdb66be-7506-411a-a7ea-c4783288aac8,,;,,;,," />
@@ -13996,7 +14100,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(STRIKE_OF_THE_GIANTS_CLOUD,100,-1);" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Thunder" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha3ae348eg0eb0g144cg4147g0d99a9d60eaa" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h897e40eeg7135g851fg8143gc3ccb162516c" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h448e76e5g19b3g4705g82cdgbb07d4508247" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d4,Thunder)" />
       </fields>
     </stat_object>
@@ -14010,7 +14114,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(STRIKE_OF_THE_GIANTS_FIRE,100,-1);" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Fire" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd57fc661gd11agdaeag80d1ge7f1fc524ee5" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he2204be6g0a15geff5g35a0g192affa407ee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h514e5fb1g51c2g4a2cg889ag5da259256670" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d10,Fire)" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
       </fields>
@@ -14023,7 +14127,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(STRIKE_OF_THE_GIANTS_FROST,100,-1);" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Cold" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he9c0fbd7g6680g65c1g973fg1031294fcd3f" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0e59eedfg13a0g2433g31c1g969915edce8d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h01d6e94dg0df2g466eg983fg8485d6d73616" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Cold)" />
       </fields>
     </stat_object>
@@ -14035,7 +14139,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(STRIKE_OF_THE_GIANTS_HILL,100,-1);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_TripAttack_Melee" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h60ea299agcbc0g21cegd4dcga4a4509e0828" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h05ec7064ga697gdc69g5003g66e24f5cb04b" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h016bb97dg3066g4fc4g8ebfgf5eebad54c08" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Force)" />
       </fields>
     </stat_object>
@@ -14047,7 +14151,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(STRIKE_OF_THE_GIANTS_STONE,100,-1);" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_PushingAttack_Melee" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc955fd61gc8e2gec82g251fg48d84fadc931" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc3df7c24g824ag06f4ge664geda5e80d2018" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h359f305dg5ff3g4be2g8a96g4336d8a8a046" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Force);Distance(3)" />
       </fields>
     </stat_object>
@@ -14059,7 +14163,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(STRIKE_OF_THE_GIANTS_STORM,100,-1);" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Lightning" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7455f49fg84f2g871bg57f4ga9d24bf08115" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf81d0d50g810egc762gf156g017583f5ab0c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h64996911g11c1g4688g800cg083436f74fe1" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Lightning)" />
       </fields>
     </stat_object>
@@ -14077,7 +14181,6 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3af3bee1ga521g78aeg9884g7062f7adbcdc" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hed9510fdg4a6dge76dgaa9bg643066cb6cf5" version="2" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8+ProficiencyBonus,Fire);Distance(4.5)" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h29832775g4de3gb8f5ge5d0g6d6aabe5c831" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d8+ProficiencyBonus,Fire);" />
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BLINDED,100,1);" />
@@ -14104,7 +14207,6 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfacb6d8fgcc5bgc1e7g41fbgc29515fea1f9" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2b241e12gfd0agfaa6g72ddgad9ce029a10e" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h8cd7361bgb04dga8dcg8c91g920954573746" version="1" />
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Strength" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(MAELSTROM_AURA_SELF,100,1);" />
         <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Thunder_Gen_L1to3" />
@@ -14434,6 +14536,10 @@
         <field name="Name" type="NameTableFieldDefinition" value="Sacrifice_Slayer" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9ce805a4-a6bd-4579-9f6d-42ea3cf62893" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution,ManeuverSaveDC());" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h59dcc8deg86cdg42bag98a0gb372388155ed" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -14463,6 +14569,8 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="f6b57c12-fac3-4bc7-917c-b6a2da294900" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_Enlarge_Duergar_Enlarge;Shout_Enlarge_Duergar_Reduce;" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell;IsConcentration;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1fe7d3e1gd021g46dcgad1eg5bfaed49e972" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -14486,7 +14594,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h332598b3g05f7g4bf9gaa5eg4d01a43d04be" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9a8eb147g036bg4ab8gad67g3e0e78ecfeab" version="5" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="1d4" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(REDUCE,100,10)" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Reduce" />
         <field name="VocalComponentSound" type="StringTableFieldDefinition" value="Vocal_Component_GrowSmaller" />
@@ -14499,6 +14607,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Invisibility_Duergar" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="1412f418-ec62-4357-ad3a-10b1713f7ccf" />
         <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -14613,6 +14722,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="Blur_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c646d3b6-8cd6-4599-a19c-9ecbda99a3cc" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9d78dbbcg6827g48f2g90f2g2e6fc5655c35" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -14677,6 +14788,10 @@
         <field name="Name" type="NameTableFieldDefinition" value="Blink_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5030667e-3cb4-4d5f-9bba-29c095b30dff" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9a0141b4ge214g465bg868egc58755ae75d7" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -14927,6 +15042,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="WindWalk_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="538f59fe-e42e-4589-b546-992b58895191" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf9154c86g1821g4e65g88b9g161805db56bc" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -15054,6 +15171,726 @@
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="49dd385f-fd25-4372-8628-30b775af7c79" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="2550e2bb-c9f9-4440-9cd4-146a03f2e9bc" />
         <field name="Sheathing" type="EnumerationTableFieldDefinition" value="DontChange" enumeration_type_name="SpellSheathing" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5f4f4fb5-255d-4f32-905f-7ac80e66bd3d" />
+        <field name="Name" type="NameTableFieldDefinition" value="GOB_DetonateSelf" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2199498d-050a-4c24-9aae-20c139005e38" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h47fc90a6g4537g44b5g8469gb202b10f44f1" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bb342b0e-94ec-443a-93e2-76676227f5ed" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_WeaponAction_FlashingBlade" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dc621000-e2e4-4f4d-99c0-3cc213cd99de" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3feef66bgea25g4ddega0ddg49e2c58a94bb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8f189887-c349-4ae5-a0b8-9fc49639afcf" />
+        <field name="Name" type="NameTableFieldDefinition" value="Hexblade_Bind" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b2bbf83d-85e9-4169-86d0-a5306d195eca" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h714d1d48ga611g4645g8c83ge5c8adc03abc" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="74798ae4-29b1-415d-929f-c8d6fc1e9d6c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Aid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f9c4a0e-33cc-4460-8ef7-246bf199b951" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5589d469-9dd9-4bd9-9761-b3b3302f614b" />
+        <field name="Name" type="NameTableFieldDefinition" value="BeaconOfHope" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="23f34940-9d93-474d-843c-d0ec23e6c90a" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0bd01060-587f-42b7-8b41-45b0b184c1c5" />
+        <field name="Name" type="NameTableFieldDefinition" value="Blink" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5030667e-3cb4-4d5f-9bba-29c095b30dff" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb1154ebag5c30g4ab3g82b2g842520b86942" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c4040955-3804-4319-bdc5-60fb3dc43dbb" />
+        <field name="Name" type="NameTableFieldDefinition" value="Blur" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c646d3b6-8cd6-4599-a19c-9ecbda99a3cc" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3f406e46gabf7g4f74g963cg68ecf05728aa" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0e5022fc-9969-4280-aaf2-4c7e8fde5d98" />
+        <field name="Name" type="NameTableFieldDefinition" value="CrusadersMantle" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="46c95ab1-def6-46bc-851b-2c8cba412629" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d87ddb62-e634-4efd-bc5f-1c30ceefe83b" />
+        <field name="Name" type="NameTableFieldDefinition" value="DestructiveWave" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="31b7823b-bc55-46be-a307-53b61283f1fb" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8711541d-3d92-4487-85cd-abe0cc0ff290" />
+        <field name="Name" type="NameTableFieldDefinition" value="ExpeditiousRetreat" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2bd48275-934e-43e9-9a6e-a468dc14004e" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6428971b-7162-4f2b-9465-30b49b0dee5b" />
+        <field name="Name" type="NameTableFieldDefinition" value="FireShield" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="55c83622-255c-4601-9cee-4b5e27b2e270" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a2bcb274-9950-4fcd-92ce-3e0f19d8bde1" />
+        <field name="Name" type="NameTableFieldDefinition" value="HellishRebuke" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1013078a-1d01-4a4a-ac75-a58581e8d543" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1815913a-d493-4e7f-8409-8d64567bf300" />
+        <field name="Name" type="NameTableFieldDefinition" value="HeroesFeast" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="056a39f1-55ef-474c-b52e-d7764355b7e2" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bdfc22db-4d1d-4bc3-93c0-df1627d55b5e" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Thunder_ThunderClap" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fa501121-fa4f-4712-9f48-945e0a3af6e4" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="456e0b61-caa4-4e8d-ba40-a6083cd3b19c" />
+        <field name="Name" type="NameTableFieldDefinition" value="PassWithoutTrace" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3c4ae57f-f611-4c9c-bd41-686dd8a55284" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8b1e1d72-36e4-4bb2-b90f-0694ebe8dd96" />
+        <field name="Name" type="NameTableFieldDefinition" value="SeeInvisibility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c1085c2c-93f6-41de-b189-deaf8da4aee4" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3ba4cf20-5c01-44c4-8bed-ddbdcba62886" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shield_Wizard" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="92ca505f-4c09-47e7-b83c-37cefaa9a3ca" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="aed36ec0-267a-4bd6-bb9f-af4d92dd0f71" />
+        <field name="Name" type="NameTableFieldDefinition" value="ShillelaghTestAnimation_Melee" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a2250e4a-d2a1-495b-aa19-2bf1214a112c" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8e931e3a-4046-411a-8e9e-c96154842a10" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c423ed02-0453-48cb-9871-08ec4167237b" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1c7b9349-4672-42c2-a222-012222cfa53e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Thaumaturgy" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e557c52b-a468-4a6e-87c3-cc981f5605e6" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2cf8710c-cf91-493e-8895-a656b51b4398" />
+        <field name="Name" type="NameTableFieldDefinition" value="WindWalk" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="538f59fe-e42e-4589-b546-992b58895191" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3fd33268g0052g4f66g9e34gf5a6f3d88dbc" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a422326c-4a1c-4fb1-885d-fdd5327a3627" />
+        <field name="Name" type="NameTableFieldDefinition" value="CHA_ShellKid_Stone_Spell" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f5d9324a-a056-4bf2-aec7-b2d4a82e3a30" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ca8467d9-a357-4b16-9e44-323d95e2760b" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisguiseSelf_Cancel" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1784cf72-13f5-4810-8a55-7cf3929b9c78" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6fdebca6-15a9-408f-80aa-dd6de70ab3eb" />
+        <field name="Name" type="NameTableFieldDefinition" value="DisguiseSelf_MaskOfManyFaces" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5635a99c-6f03-4566-b2d3-b9c4ca171537" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fc0d5419-d681-4b3b-b2f2-2d7cfdaafa60" />
+        <field name="Name" type="NameTableFieldDefinition" value="FlameBlade_MephistophelesTiefling" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d4dba33d-c0a2-48ec-a005-b8f717aede97" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed6145da-6a67-46d0-8f10-9a56b6178781" />
+        <field name="Name" type="NameTableFieldDefinition" value="HAV_FlamingSpy_SummonHands" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c77b3f25-626d-42b0-bd50-0b618dc54f1c" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="30e6655f-bb94-4714-99af-4e836f21260e" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3edd3da1-13c8-4de8-8a8d-3bd35562e786" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d4c69875-876e-41b1-aff1-0108669a84e7" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Critical_ArcanicCritical" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1232e4c6-9b6b-4b5e-a919-6e50b4c04545" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="64e49036-9ea6-43af-becd-d73663680145" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_DevoteesMace_Healing_Aura" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0160c514-c199-47c2-a44c-ff1ac1d313d7" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f976bb06-995b-45e3-90e6-e07a434db18f" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Harpers_SingingSword_Container" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6b0cc40b-35cb-41f8-936d-5bb596dcd2b6" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3c805cbb-f72f-401f-a840-f4076c586043" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Harpers_SingingSword_Shriek" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="522bc7b6-e7b9-4dd5-a2f4-c08461e8be4c" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b40f0b99-eded-4216-8025-1161cf73ba77" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Harpers_SingingSword_Sing" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f7e22e4-cd22-4028-85d4-8bf74c58205d" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="32da29f3-4319-4d7b-a55b-e20ec5f95b8d" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Restore_BardicInspiration" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cbcaa290-a139-4fb2-a718-7bb13e0c170c" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4625d60f-119d-4ffc-b56d-3cb68f4c1471" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Restore_ChannelDivinity" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9b6a4197-10c9-405d-9397-f0ad386ee507" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="26b5152f-da1c-4abf-b229-ff2b0cd53816" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Self_ElementalWeapon" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ceac5a96-4cd5-40eb-941c-30c56767b6ed" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="202de218-b8e0-4ebc-bfac-3a1885d516c2" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Shapeshift" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2a216936-0ed7-42eb-92bf-30644f76446c" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f0423d4f-fff3-41ee-b668-73befdb6cd08" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Shout_Fly" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="34081631-e10a-4ed0-986e-776526101a9f" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="66905790-0fe9-48d5-9be6-470442853c0d" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Windrider_GaseousForm" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="201c7f12-bdeb-4ffb-b91c-bcda2904acde" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="63c1dfce-ae0d-4f2a-a422-564305a24e74" />
+        <field name="Name" type="NameTableFieldDefinition" value="MirrorImage_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1be5eafd-9ffe-4165-bad5-1801be503818" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1e93f528g4292g4b86g938eg1d51a730fe91" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ca0794f4-5893-4953-8cb6-f9bc396b4b8c" />
+        <field name="Name" type="NameTableFieldDefinition" value="PassWithoutTrace_Monk" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dd5567a0-2a39-4b68-b7b1-287b5d3bb3b7" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ce98c38f-660f-4dbc-8892-4c39c66d984d" />
+        <field name="Name" type="NameTableFieldDefinition" value="ReadThoughts" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c00ac126-d7ad-421b-b79a-23f49efefcf6" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="eed645e5-42bd-4a70-bb85-fb326b36174a" />
+        <field name="Name" type="NameTableFieldDefinition" value="SeeInvisibility_Seek" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="47d091a0-0f19-4376-8409-e741beb74663" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9d0f4cff-9279-4049-86f7-bf5880a6872c" />
+        <field name="Name" type="NameTableFieldDefinition" value="SeeInvisibility_ThirdEye" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a00498e2-b68d-4aa9-9493-874a27afdbb2" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="681edc39-aff1-4f03-bcf9-48f8fc4c4625" />
+        <field name="Name" type="NameTableFieldDefinition" value="Seeming_Recast" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5c738474-13c8-46a9-b598-57c033500bf8" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="92ce3cb8-34be-4a33-ac73-e0493ad05de3" />
+        <field name="Name" type="NameTableFieldDefinition" value="ShadowBlade" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cdcd7c7c-0798-4a07-8727-6cb675566815" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3419a593geeb0g4251g8195gdeb424899c24" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h02023880g41d0g4e17g9e40ga9e27352cfeb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="36e742bd-fde5-4b05-a8b1-a5889c99fd4e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shillelagh_Dryad" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0708e11e-9ce4-459e-a458-4411314ea461" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dd16f0ce-78f6-4f8d-bc34-ca074417635f" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_BeastSpeech" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6103cedc-0585-403e-82fa-b762623bdac8" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="48eda9db-94d2-4dd1-8907-de9e155b684b" />
+        <field name="Name" type="NameTableFieldDefinition" value="SteelWatcher_Biped_SeeInvisibility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ac455790-a70f-46dc-9aaf-9754982bfb9e" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="06c42f1d-f2f9-4ff5-9b42-b167c5941bfd" />
+        <field name="Name" type="NameTableFieldDefinition" value="WYR_ChainsOfTyranny_Gortash" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c89d7a04-92cb-49c5-aebf-94c570bf6bf3" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="393a2948-b809-42fd-94c4-048ce9d18c69" />
+        <field name="Name" type="NameTableFieldDefinition" value="WYR_OrinsImpersonation_TempleTeleport" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9ac909fb-661a-4281-8514-fe390b750ec1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4361209b-1604-487b-a1d1-34858b9ada66" />
+        <field name="Name" type="NameTableFieldDefinition" value="WYR_PotentDrink_Blink" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4170d030-2c7f-4444-a828-08d02b28110a" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="hc7b2a960g9b64g46f8gbdafg53a067429054" version="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="93358a39-787c-4ea5-a292-cc26c9604954" />
+        <field name="Name" type="NameTableFieldDefinition" value="WYR_PotentDrink_Mindread" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="baa05d76-7021-4e76-aff5-4917038217dc" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a93f0be1-15bb-48d4-8409-f681f44c87b0" />
+        <field name="Name" type="NameTableFieldDefinition" value="WYR_PotentDrink_SwA" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="49cfaccd-356a-4cc4-921c-ec06fd294a76" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8d80a803-b749-47c0-8b5c-a17b7206a403" />
+        <field name="Name" type="NameTableFieldDefinition" value="HellishRebuke_AsmodeusTiefling" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="86f41155-9455-4a4e-8191-c0f77583b6c6" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6dd01892-2f3c-40f5-87ed-9ab934531f61" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Dragonborn_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="56731e10-c1d7-4b85-927b-984ab55ca95e" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3dc50558-dd0b-463c-a83f-dc523f4583f3" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Dragonborn_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0303eed3-db32-4a8e-81cd-dc88c9d295aa" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="55456126-f8f2-4de3-8728-c3c27ef69240" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Drow_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="30d349e9-adaa-4dff-9f1b-9a07d42ca103" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9c6f7427-966d-43cb-8915-c803fead1e0c" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Drow_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d5a25340-8074-4441-8ef0-e4eb457b7da6" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6fc33c82-f376-412b-a48d-d3698d4b2798" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Drow_Strong_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4c2f126d-ebd7-4b6c-825c-479907f96e45" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e9634408-9b61-4582-8e42-24fcc78f3749" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Drow_Strong_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="840dbcb8-8439-4272-bf63-11188f98dbab" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0e8e4171-bc8c-4304-baa1-de0b39dbd409" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Dwarf_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9435e39e-3334-4ab9-b81b-ec5a1001e44e" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ab5768b3-36e9-4842-9480-b8cc7a300b56" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Dwarf_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3ecc45b0-c677-4fed-962f-8c6820d25f9b" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bee49b6f-9a03-41fc-a078-d98bd731f19d" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Elf_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c5c9dcec-aa0c-4be1-99c0-3f9e63a65f0b" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c627582e-7067-46cc-a6cf-92ceb84c359c" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Elf_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a9dcad0d-9cd2-476a-9138-d41963853131" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="76950886-10e0-4283-a543-4052511332d2" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Elf_Strong_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="59610baa-f4c2-4ce5-b5ab-0d96b6ab27c8" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4b2fd214-f567-43a5-a787-369b3052669a" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Elf_Strong_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7c82918e-c8fb-416a-9b1e-da1d1e2f9876" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5400cbf2-31cd-4fdf-95fb-01c0f7d56a87" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Githyanki_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c2d4f818-e495-434d-9935-8bbcb181cdcb" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="91ad778d-4970-47bd-a4eb-f5fc6ff61080" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Githyanki_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4ea0cd29-e344-4273-9607-7a68ab07331a" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="387069b5-c1b6-409a-8129-825106e42038" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Gnome_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d9d1ea0b-e744-4b21-9e2d-0bc239e81f41" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="64d96d01-4fb4-41bd-8fd9-31544bae68f2" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Gnome_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1ed30ee4-d5f6-4bc2-a6c6-ac7427254cb3" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5102671d-7dbb-493c-93c9-32d147889354" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_HalfElf_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="caa26aea-579c-49a0-8adc-c7f21409bc62" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d937364e-638c-44ef-ba27-0c8a694644ab" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_HalfElf_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b5d77c64-d825-4f35-b9aa-449d8521bd93" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5c6a94a5-a248-4bc0-a6a9-7d94a610b855" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_HalfElf_Strong_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2305f065-db59-4860-9edb-bb3ea128c7bd" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d4475597-d217-4a81-8c91-5495b030ba0a" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_HalfElf_Strong_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b4331f98-2bd3-4069-8700-6e03a259989a" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="54b375f3-426b-42cb-aff6-1c025d0f30cb" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_HalfOrc_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="30d38e55-25ed-49e8-a7d4-2a84a91acb48" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="34bb140e-69f6-4370-95c1-acbd68c01894" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_HalfOrc_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c2fdd51a-539c-4512-ab39-e9dd7c357bc6" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="840a524b-71b3-45a2-a5c0-a9c97f57e9ba" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Halfling_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4c8e6ac1-f0b0-4aab-b42b-24d02ff88bfb" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="03ba39a8-3a79-4a41-83b6-ed39dcd9dcd4" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Halfling_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8b80aa5f-ef16-460a-874a-1221830aaef4" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a2b884ee-445e-45f4-9aa4-1049e23818f5" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Human_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="47c49fd6-0d70-4ee2-8f29-17b21ed14b8b" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3fb792eb-9b4d-484f-835c-11f2b2771c66" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Human_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9f0c8b10-3e03-4f5f-b9e3-64656efaef3f" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5fde6534-91ce-4f88-a0d9-15919e98174b" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Human_Strong_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="db8130b4-b86e-435e-a537-7aaf451bf02f" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="904e7996-1c7d-42f4-b70d-89694df1f3ed" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Human_Strong_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="43ec32ca-7c52-4df8-a3bc-4ce8ff5dcd0c" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f6839e01-1a9c-43b0-997e-f6dd61745f1e" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Tiefling_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e20529b4-6632-4fd4-bade-ec3435879bc0" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c8e79da8-3ea2-43d6-afbb-f51e23c630b7" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Tiefling_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b97354c4-f1e8-4bf9-a79a-ce3a8250d470" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="00b948e4-d167-439e-ae1e-d29f16ec0013" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Tiefling_Strong_Female" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9c7c0e26-df49-48ad-ae39-2ea3231da30d" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="421b794e-ab30-44df-a25a-e7b3c598f815" />
+        <field name="Name" type="NameTableFieldDefinition" value="InfiltrationExpertise_Tiefling_Strong_Male" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3bea6549-783f-49c5-9bad-777c508dab7f" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c1c13a6d-6e47-469f-ae70-a500140ed4ed" />
+        <field name="Name" type="NameTableFieldDefinition" value="LOW_GreaseWizard_RaiseFire" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1f067689-dc72-47c0-ba67-bf3b49f47445" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d0fb15a2-4d56-4715-a5de-0bbe2c9d12f6" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Aid_Self" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3f7e1e83-62a4-4f22-a575-5d76d2797897" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dd4d98e9-57e2-4095-93cb-197d17152839" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Infernal_Fly" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="15c65c01-8064-4fd6-9812-ef94e26716ce" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
   </stat_objects>

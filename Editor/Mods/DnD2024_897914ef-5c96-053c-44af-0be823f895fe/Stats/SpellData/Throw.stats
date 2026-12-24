@@ -7,6 +7,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="Throw" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5cce39b4-8be9-46d3-86b3-ed1fa836d336" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="TARGET:IF(IsLightThrownObject(context.HitDescription.ThrownObject, false)):DealDamage(1,Bludgeoning);TARGET:IF(IsMediumThrownObject(context.HitDescription.ThrownObject, false)):DealDamage(1d4,Bludgeoning);TARGET:IF(IsHeavyThrownObject(context.HitDescription.ThrownObject, false)):DealDamage(2d4,Bludgeoning);TARGET:IF(HasWeaponProperty(WeaponProperties.Thrown,context.HitDescription.ThrownObject)):DealDamage(ThrownWeapon, ThrownWeaponDamageType);TARGET:IF(HasWeightGreaterThan(context.Target.Weight/2, context.HitDescription.ThrownObject)):Force(2);TARGET:IF(HasWeightGreaterThan(context.Target.Weight, context.HitDescription.ThrownObject)):ApplyStatus(PRONE,100,2);TARGET:IF(Tagged('BOO',context.HitDescription.ThrownObject)):ApplyStatus(BLINDED,100,1,,,,not SavingThrow(Ability.Dexterity, 15));TARGET:IF(Tagged('DWARF', context.Source) and HasStatus('MAG_DWARVEN_THROWER_TECHNICAL', context.HitDescription.ThrownObject) and not SizeEqualOrGreater(Size.Large)):DealDamage(1d8, Bludgeoning,Magical,,0,,true);TARGET:IF(Tagged('DWARF', context.Source) and HasStatus('MAG_DWARVEN_THROWER_TECHNICAL', context.HitDescription.ThrownObject) and SizeEqualOrGreater(Size.Large)):DealDamage(2d8, Bludgeoning,Magical,,0,,true);IF(HasWeaponProperty(WeaponProperties.Thrown,context.HitDescription.ThrownObject) and HasStatus('HUNTERS_MARK',context.Target,context.Source)):DealDamage(1d6, Force,Magical,,0,,true);TARGET:IF(HasStatus('ELEMENTAL_CLEAVER_ACID', context.HitDescription.ThrownObject)):DealDamage(1d6,Acid,Nonmagical,,0,,true);TARGET:IF(HasStatus('ELEMENTAL_CLEAVER_COLD', context.HitDescription.ThrownObject)):DealDamage(1d6,Cold,Nonmagical,,0,,true);TARGET:IF(HasStatus('ELEMENTAL_CLEAVER_FIRE', context.HitDescription.ThrownObject)):DealDamage(1d6,Fire,Nonmagical,,0,,true);TARGET:IF(HasStatus('ELEMENTAL_CLEAVER_LIGHTNING', context.HitDescription.ThrownObject)):DealDamage(1d6,Lightning,Nonmagical,,0,,true);TARGET:IF(HasStatus('ELEMENTAL_CLEAVER_THUNDER', context.HitDescription.ThrownObject)):DealDamage(1d6,Thunder,Nonmagical,,0,,true);IF(HasPassive('HasWeaponMastery_Vex',context.Source) and Tagged('WPN_HANDAXE', context.HitDescription.ThrownObject)):ApplyStatus(WEAPONMASTERY_VEX, 100, 2);TARGET:IF(HasPassive('HasWeaponMastery_Slow',context.Source) and Tagged('WPN_JAVELIN', context.HitDescription.ThrownObject)):ApplyStatus(WEAPONMASTERY_SLOW, 100, 1);TARGET:IF(HasPassive('HasWeaponMastery_Sap',context.Source) and Tagged('WPN_SPEAR', context.HitDescription.ThrownObject)):ApplyStatus(WEAPONMASTERY_SAP, 100, 1);TARGET:IF(HasPassive('HasWeaponMastery_Topple',context.Source) and Tagged('WPN_TRIDENT', context.HitDescription.ThrownObject)):ApplyStatus(PRONE, 100, 2,,,,not SavingThrow(Ability.Constitution, ManeuverSaveDC()));TARGET:IF(HasPassive('HasWeaponMastery_Push',context.Source) and (Tagged('WPN_PIKE', context.HitDescription.ThrownObject) or Tagged('WPN_WARHAMMER', context.HitDescription.ThrownObject)) and TargetSizeEqualOrSmaller(Size.Large)):Force(3);TARGET:IF(HasStatus('PSYCHIC_BLADE', context.HitDescription.ThrownObject) or HasStatus('PSYCHIC_BLADE_OFFHAND', context.HitDescription.ThrownObject)):ApplyStatus(WEAPONMASTERY_VEX,100,2);" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb4342578g0c4ag4747gbdfag8c38f19eed58" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -74,6 +76,99 @@
         <field name="Name" type="NameTableFieldDefinition" value="Telekinesis_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7151b415-3c1c-402b-b83c-1f660e42b1fe" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he2e15d4egdd8cg46e4g80f1g245cc9cde19e" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="65f0d910-1a64-41e1-b555-cf6dcd5e9192" />
+        <field name="Name" type="NameTableFieldDefinition" value="Throw_Nurse" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c08fb51d-6c64-4666-8693-3ffccfa70eb1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h622777c9gcd0bg4dc2g859eg73506e6b3416" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ae054d2e-fcac-41ab-9238-64ed02dd582e" />
+        <field name="Name" type="NameTableFieldDefinition" value="LOW_NineFingers_SneakyDagger" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a5821a2e-a026-4780-b5a0-b907d5cad1d1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9372bde7g3c79g4fdfg89b1g81484714e5b3" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cb4149a3-eeae-452b-b4ee-fa123111f0e7" />
+        <field name="Name" type="NameTableFieldDefinition" value="LOW_NineFingers_SneakyDagger_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="90d27eff-4cc4-4fc6-bf00-7920df320267" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6c814a18g4f58g4a14g9e88g9147568342d0" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="190c38a0-a44d-4c81-82a6-7a4010840641" />
+        <field name="Name" type="NameTableFieldDefinition" value="LOW_NineFingers_SneakyDagger_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d13718ae-0414-41b1-ab7e-2f743a1b1f84" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4ff28750g74a1g466ag89ccg7bc18fd706dc" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="54381dd8-d27a-4db4-8e17-8a3d4ed462be" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_TheThorns_Throw" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="47d2dc44-a1e5-4dc0-acc1-301bfff37763" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he376e717g9bdfg408dgbde6gf4b6f438c80c" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ae462079-a5da-43f4-9bb5-1ed3915f6438" />
+        <field name="Name" type="NameTableFieldDefinition" value="WYR_Throw_Gortash" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ed151bc4-3371-4063-9ed8-170d0f03c129" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc96c7413gde2bg4efdg82ccg19d1f20e4bcc" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4efd969d-4fb0-4938-8bb4-0dc8f20d9da2" />
+        <field name="Name" type="NameTableFieldDefinition" value="Telekinesis" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7151b415-3c1c-402b-b83c-1f660e42b1fe" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb4d5102ag4e10g4e20g9092g4853a45f1d65" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="282ceedb-0067-4fd9-966b-74cc5409c86e" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Throw_Telekinesis" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="94a6546a-31e8-4138-856e-5deb283f1d1a" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hce20410ag36c7g47adga2e1g58cb6ecfbce0" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0a2a6c6d-bbf6-4c74-ad26-031434af0b63" />
+        <field name="Name" type="NameTableFieldDefinition" value="Telekinesis_Recast" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7c7ce4a2-5621-4621-a61d-28cdf6b81027" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3679d0ecga8e1g4ab9g8c05g29166e9c80ec" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e182c198-5dda-41c1-b8bb-671cad38d63a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Telekinesis_WildMagic" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="918afbb1-51fc-4588-88b6-f0f1e8421af1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2d03887fgf9dbg4d39g8227g23c406479a2d" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="87951a2c-1be8-4801-b8c1-a5713c3c6648" />
+        <field name="Name" type="NameTableFieldDefinition" value="WYR_Circus_AxeThrow" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d97eb4f7-fc36-4d7e-92a9-1bff379b492f" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h3d3255ceg2ebeg453eg8ec7g16b4bb4f21ee" version="3" />
       </fields>
     </stat_object>
   </stat_objects>

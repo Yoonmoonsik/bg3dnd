@@ -9,6 +9,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:TeleportSource();GROUND:RemoveStatus(SELF,SHADOW_CURSED_VINES);" />
         <field name="OriginSpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(SHADOW_CURSED_VINES);" />
         <field name="OriginTargetConditions" type="StringTableFieldDefinition" value="Ally() and (Tagged('WEIGHT_MEDIUM') or Tagged('WEIGHT_SMALL') or Tagged('WEIGHT_TINY'));" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -94,6 +95,7 @@
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="74c0adbe-5a19-430b-942a-f378180112b1" />
         <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="50bedaff-dd03-43bf-a7aa-4b9bef9eeb4e" />
         <field name="DisappearEffect" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -180,6 +182,7 @@
         <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Sheathed" enumeration_type_name="SpellSheathing" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="7121a488-7c9a-4ba1-a585-f79aaa77e97c" />
         <field name="DisappearEffect" type="GuidObjectTableFieldDefinition" value="71859b27-bdda-44c3-8c65-7f142a1a2f60" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h02023880g41d0g4e17g9e40ga9e27352cfeb" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -231,6 +234,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;HiddenPaths:1;" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;CannotTargetItems" enumeration_type_name="SpellFlagList" version="1" />
         <field name="OriginTargetConditions" type="StringTableFieldDefinition" value="not Self() and Ally();" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -297,6 +301,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(REANIMATE_D6,100,-1)" />
         <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice06:3;" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -366,6 +371,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(REANIMATE_D8,100,-1)" />
         <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice08:3;" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -417,6 +423,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(REANIMATE_D10,100,-1)" />
         <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice10:3;" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -468,6 +475,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(REANIMATE_D12,100,-1)" />
         <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3;HitPointDice12:3;" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -514,6 +522,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="28628c41-0a43-48fb-aeba-63ed68888971" />
         <field name="Name" type="NameTableFieldDefinition" value="TrueResurrection_Scroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c8feabb7-eb07-4457-a439-1a83d5bf9071" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -538,6 +547,22 @@
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneGate_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="3e9f7ebc-2eab-4461-acbf-0e38b813a88a" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0bd1f676-d5f9-4c00-b32f-da856b817113" />
+        <field name="Name" type="NameTableFieldDefinition" value="ArcaneGate" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3e9f7ebc-2eab-4461-acbf-0e38b813a88a" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a9b59bf6-f90c-4788-abfb-a8fc29d2c109" />
+        <field name="Name" type="NameTableFieldDefinition" value="Revivify" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ea988d3a-a45d-4912-9022-79e4809acbe9" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
   </stat_objects>

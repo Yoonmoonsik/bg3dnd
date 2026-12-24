@@ -15,6 +15,8 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not HasPassive('ElementalAttunement_Acid',context.Source) and not HasPassive('ElementalAttunement_Cold',context.Source) and not HasPassive('ElementalAttunement_Fire',context.Source) and not HasPassive('ElementalAttunement_Lightning',context.Source) and not HasPassive('ElementalAttunement_Thunder',context.Source) and not HasPassive('KiEmpoweredStrikes',context.Source) and not HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(1d4+StrengthModifier, Bludgeoning);IF(HasPassive('ElementalAttunement_Acid',context.Source)):DealDamage(1d4+StrengthModifier, Acid);IF(HasPassive('ElementalAttunement_Cold',context.Source)):DealDamage(1d4+StrengthModifier, Cold);IF(HasPassive('ElementalAttunement_Fire',context.Source)):DealDamage(1d4+StrengthModifier, Fire);IF(HasPassive('ElementalAttunement_Lightning',context.Source)):DealDamage(1d4+StrengthModifier, Lightning);IF(HasPassive('ElementalAttunement_Thunder',context.Source)):DealDamage(1d4+StrengthModifier, Thunder);IF(HasPassive('KiEmpoweredStrikes',context.Source) or HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(1d4+StrengthModifier, Force);TARGET:IF(not SavingThrow(Ability.Strength,10+GetModifier(context.Source.Strength))):ApplyStatus(PRONE,100,2);" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(UnarmedDamage,Bludgeoning)" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;AddFallDamageOnLand;CanAreaDamageEvade;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8893f4cdg0527g43c8gaf82gd563ad0675be" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -202,6 +204,8 @@
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType)" />
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="MeleeWeaponAttack" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_Charger_Push" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0f110a79g1e93g406eg9b30g2541b08a456c" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
