@@ -1,0 +1,10 @@
+USING melee_smart
+
+// Watchers want to spread out to not trigger AOEs from other watchers
+MULTIPLIER_ENDPOS_ALLIES_NEARBY					-0.50
+
+MULTIPLIER_FALLBACK_ENEMIES_NEARBY				-0.50
+FALLBACK_ENEMIES_NEARBY_MAX_DISTANCE			3.00
+
+// Their jump costs 9m of Movement, so a shorter jump would lose distance
+SPELL_JUMP_MINIMUM_DISTANCE						9.00
