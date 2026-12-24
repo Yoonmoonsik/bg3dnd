@@ -8174,6 +8174,87 @@
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="742cccd7-5f3f-46eb-87dc-24b2720997c7" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand); DealDamage(2d6,Radiant,Magical,,0,,true,true); ApplyStatus(BRANDING_SMITE, 100, 10)" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="34a364c8-45e1-479c-8278-07425f32fbd2" />
+        <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_Container" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9051aa83-22ce-4140-80e4-1b4156a0ddb0" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(2d6,Radiant,Magical,,0,,true,true);ApplyStatus(BRANDING_SMITE,100,10);" />
+        <field name="WeaponType" type="EnumerationListTableFieldDefinition" value="Melee" enumeration_type_name="WeaponFlags" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;IsMelee;IsConcentration;IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Transmutation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9928540dg7b35g4f3dg8189g91458895cd9d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1d3161bbga497g41fega9cfg5e5193185a18" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6,Radiant);Distance(1.5)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);DealDamage(2d6,Radiant)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="07642683-5dac-4403-a327-5ddbed5f019a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_Container_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="34a364c8-45e1-479c-8278-07425f32fbd2" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(3d6,Radiant,Magical,,0,,true,true);ApplyStatus(BRANDING_SMITE,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d6,Radiant);Distance(1.5)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);DealDamage(3d6,Radiant)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Smite_Branding_Container" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="089d46a4-21e9-4ca3-b666-1f9575bdf43a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_Container_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="34a364c8-45e1-479c-8278-07425f32fbd2" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(4d6,Radiant,Magical,,0,,true,true);ApplyStatus(BRANDING_SMITE,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d6,Radiant);Distance(1.5)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);DealDamage(4d6,Radiant)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Smite_Branding_Container" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4f0a6c7e-f44d-4702-9bef-ffe4c7881b5b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_Container_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="34a364c8-45e1-479c-8278-07425f32fbd2" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(5d6,Radiant,Magical,,0,,true,true);ApplyStatus(BRANDING_SMITE,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d6,Radiant);Distance(1.5)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);DealDamage(5d6,Radiant)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Smite_Branding_Container" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="afdf8ed5-2702-4280-baea-310c7558fe95" />
+        <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_Container_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="34a364c8-45e1-479c-8278-07425f32fbd2" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(6d6,Radiant,Magical,,0,,true,true);ApplyStatus(BRANDING_SMITE,100,10);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d6,Radiant);Distance(1.5)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);DealDamage(6d6,Radiant)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Smite_Branding_Container" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="92ee6a8c-e0cb-402d-b558-0698fa64957d" />
+        <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_ZarielTiefling_Container" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b582282a-c153-41f4-b723-ca5d7ec77cee" />
+        <field name="WeaponType" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="WeaponFlags" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;IsMelee;IsConcentration;IsHarmful;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Evocation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf44d4aedgce78g4700gb024gfc7d53df20c2" version="3" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8182,6 +8263,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="8d1cb17f-26cf-4b1d-b47d-9986370f0673" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand); DealDamage(3d6,Radiant,Magical,,0,,true,true); ApplyStatus(BRANDING_SMITE, 100, 10)" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8190,6 +8272,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="a084d8c2-d6a1-4da9-834e-d1318a08fdac" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType); ExecuteWeaponFunctors(MainHand); DealDamage(4d6,Radiant,Magical,,0,,true,true); ApplyStatus(BRANDING_SMITE, 100, 10)" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8198,6 +8281,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="8ef6f19d-9136-413f-8948-fedc48ec3bfc" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(5d6,Radiant,Magical,,0,,true,true);ApplyStatus(BRANDING_SMITE,100,10)" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8206,6 +8290,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Branding_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="219229ca-2fbf-47d6-93ff-0ea31c2a44b8" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon,MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(6d6,Radiant,Magical,,0,,true,true);ApplyStatus(BRANDING_SMITE,100,10)" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -26408,7 +26493,7 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="14098e83-099e-457e-a774-2930f31b44e4" />
         <field name="Name" type="NameTableFieldDefinition" value="BrandingSmite_spellscroll" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="742cccd7-5f3f-46eb-87dc-24b2720997c7" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="34a364c8-45e1-479c-8278-07425f32fbd2" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
