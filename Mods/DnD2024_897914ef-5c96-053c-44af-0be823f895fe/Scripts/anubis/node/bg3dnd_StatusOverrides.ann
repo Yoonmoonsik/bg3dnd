@@ -36,30 +36,29 @@ game.actions.statusOverrides.DND55e_StandUpFromProne = Action
 -- AI-controlled creatures hobbled by Long Arm of the Law take a Disengage action they have,
 -- after standing up and before fleeing from fear, so they can move this turn;
 -- a Bonus Action Disengage comes first to keep the action
-function DND55e_CastableDisengage(character)
-    local spells = {
-        "Shout_Disengage_CunningAction",
-        "Shout_Disengage_BonusAction",
-        "Shout_Disengage_Goblin",
-        "Shout_LOW_Dolor_Disengage",
-        "Shout_Disengage_BonusAction_Temp",
-        "Shout_Disengage_BonusAction_Monk",
-        "Shout_Disengage_StepOfTheWind",
-        "Shout_Disengage_Haste",
-        "Shout_Disengage",
-    }
-    for _, spell in ipairs(spells) do
-        if CanCast(character, spell, nil) then
-            return spell
-        end
-    end
-    return nil
-end
-
+-- Stateless actions can't have upvalues (see the top of vanilla node/BaseCrimeActions.ann),
+-- so the spells are listed both in the action and in Valid
 game.actions.statusOverrides.DND55e_DisengageWhileHobbled = Action
 {
     function()
-        local spell = DND55e_CastableDisengage(me.Character)
+        local spell = "Shout_Disengage"
+        local cheaperSpells = {
+            "Shout_Disengage_CunningAction",
+            "Shout_Disengage_BonusAction",
+            "Shout_Disengage_Goblin",
+            "Shout_LOW_Dolor_Disengage",
+            "Shout_Disengage_BonusAction_Temp",
+            "Shout_Disengage_BonusAction_Monk",
+            "Shout_Disengage_StepOfTheWind",
+            "Shout_Disengage_Haste",
+        }
+        for _, cheaperSpell in ipairs(cheaperSpells) do
+            if CanCast(me.Character, cheaperSpell, nil) then
+                spell = cheaperSpell
+                break
+            end
+        end
+
         try
             UseSpell(spell, me)
         catch e if ls.CheckType(e, error.UseSpellFailed) then
@@ -76,7 +75,15 @@ game.actions.statusOverrides.DND55e_DisengageWhileHobbled = Action
             not me.IsIncapacitated and
             (not me.Character.IsPartyMember or me.Character.HasLostControl) and
             HasActiveStatus(me, "LONG_ARM_OF_THE_LAW") and
-            DND55e_CastableDisengage(me.Character) ~= nil
+            (CanCast(me.Character, "Shout_Disengage_CunningAction", nil) or
+             CanCast(me.Character, "Shout_Disengage_BonusAction", nil) or
+             CanCast(me.Character, "Shout_Disengage_Goblin", nil) or
+             CanCast(me.Character, "Shout_LOW_Dolor_Disengage", nil) or
+             CanCast(me.Character, "Shout_Disengage_BonusAction_Temp", nil) or
+             CanCast(me.Character, "Shout_Disengage_BonusAction_Monk", nil) or
+             CanCast(me.Character, "Shout_Disengage_StepOfTheWind", nil) or
+             CanCast(me.Character, "Shout_Disengage_Haste", nil) or
+             CanCast(me.Character, "Shout_Disengage", nil))
     end
     ,
     Priority = 495000
