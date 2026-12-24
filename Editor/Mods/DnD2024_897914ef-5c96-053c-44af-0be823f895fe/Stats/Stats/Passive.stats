@@ -8553,7 +8553,7 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_Paladin_SacredWeapon" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="9603" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="Proficiency(MartialWeapons);Proficiency(MediumArmor);UnlockSpell(Shout_SanctifiedChampion);IgnoreResistance(Radiant,Resistant);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Proficiency(MartialWeapons);Proficiency(MediumArmor);UnlockSpell(Shout_SanctifiedChampion);IF(SanctifiedChampion(context.Source) and IsWeaponAttack() and (Tagged('ABERRATION',context.Target) or Tagged('FIEND',context.Target) or Tagged('UNDEAD',context.Target))):IgnoreResistance(Slashing, Resistant);IF(SanctifiedChampion(context.Source) and IsWeaponAttack() and (Tagged('ABERRATION',context.Target) or Tagged('FIEND',context.Target) or Tagged('UNDEAD',context.Target))):IgnoreResistance(Piercing, Resistant);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

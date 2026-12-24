@@ -6157,7 +6157,7 @@ data "Description" "h1449cbcfg1e78g7153g5e0dg53362829c1a3;1"
 data "Icon" "Action_Paladin_SacredWeapon"
 data "PriorityOrder" "9603"
 data "Properties" "Highlighted;ForceShowInCC"
-data "Boosts" "Proficiency(MartialWeapons);Proficiency(MediumArmor);UnlockSpell(Shout_SanctifiedChampion);IgnoreResistance(Radiant,Resistant);"
+data "Boosts" "Proficiency(MartialWeapons);Proficiency(MediumArmor);UnlockSpell(Shout_SanctifiedChampion);IF(SanctifiedChampion(context.Source) and IsWeaponAttack() and (Tagged('ABERRATION',context.Target) or Tagged('FIEND',context.Target) or Tagged('UNDEAD',context.Target))):IgnoreResistance(Slashing, Resistant);IF(SanctifiedChampion(context.Source) and IsWeaponAttack() and (Tagged('ABERRATION',context.Target) or Tagged('FIEND',context.Target) or Tagged('UNDEAD',context.Target))):IgnoreResistance(Piercing, Resistant);"
 
 new entry "BladeOfRadiance_3_DivineBlessings"
 type "PassiveData"
