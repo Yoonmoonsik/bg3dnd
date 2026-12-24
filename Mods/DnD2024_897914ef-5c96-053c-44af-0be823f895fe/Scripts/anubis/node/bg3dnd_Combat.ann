@@ -1,0 +1,84 @@
+-- Combat actions that replace the vanilla ones of the same name (Shared node/DefaultCombat.ann)
+-- A stateless action cannot have upvalues (see the top of vanilla node/BaseCrimeActions.ann),
+-- so each action holds everything it needs
+
+-- The AI takes this action when it cannot reach its cast position this turn; vanilla only walks here
+-- Creatures that can fly now fly toward a target they see, since a flight goes up to 18m
+-- for half of that distance or less in Movement; otherwise they walk as in vanilla
+game.actions.combat.CAN_NOT_EXECUTE_THIS_TURN = Action
+{
+    function(state)
+        -- NOTE Exceptions are not caught, because we want to re-evaluate in that case
+        local cmd = FetchTopAiCommand()
+        assert(ls.CheckType(cmd, AiActionCanNotExecuteThisTurn))
+
+        local flown = false
+        if me.IsCharacter and cmd.CastPosition ~= nil and cmd.Target ~= nil and CanSee(me, cmd.Target) then
+            local flights = {
+                -- Bonus Action, 15m range
+                "Projectile_Jump_Mephit",
+                -- 3m or 4m of Movement
+                "Projectile_Jump_Harpy",
+                "Projectile_Jump_Spectator",
+                "Projectile_Levitate_Mindflayer",
+                "Projectile_Levitate_Mindflayer_Player",
+                -- half of the distance in Movement
+                "Projectile_Fly",
+                "Projectile_Fly_Spell",
+                "Projectile_Fly_Bat",
+                "Projectile_Fly_Deva",
+                "Projectile_Fly_Dog_Ghost",
+                "Projectile_Jump_Ghoul_Flying",
+                "Projectile_END_Jump_Ghoul_Flying",
+                "Projectile_Jump_AnimateDead_Ghoul_Flying",
+                "Projectile_Jump_GiantEagle",
+                "Projectile_Jump_Imp",
+                "Projectile_Jump_Cloaker",
+                "Projectile_Jump_Vampire_Bats",
+                "Projectile_TAD_Levitate",
+            }
+            local flight = nil
+            for _, spell in ipairs(flights) do
+                if flight == nil and CanCast(me.Character, spell, nil) then
+                    flight = spell
+                end
+            end
+
+            if flight ~= nil then
+                -- 1m less than the range, because the landing position can be moved to a free spot
+                local maxRange = 17.0
+                if flight == "Projectile_Jump_Mephit" then
+                    maxRange = 14.0
+                end
+
+                local path = cmd.CastPosition - me.Position
+                local distance = path.Length
+                local range = math.min(distance, maxRange)
+                -- Try shorter flights when this one fails, for example with less Movement left
+                while not flown and range >= 5.0 do
+                    try
+                        local landing = FindValidPosition(me.Position + path / distance * range, 2.0, me, true)
+                        if landing ~= nil then
+                            UseSpell(flight, landing, nil, nil, nil, false, false, false, cmd.MoveAvoidAoO)
+                            flown = true
+                        end
+                    catch e then
+                        DebugText(me, "[Combat Ai: Could not fly toward the cast position: [1]]", tostring(e))
+                    end
+                    range = range - 3.0
+                end
+            end
+        end
+
+        if not flown then
+            local fallbackMovementSpell = state.DefaultCombat.GetFallbackMovementSpell()
+            if fallbackMovementSpell ~= nil and fallbackMovementSpell ~= "" and CanCast(me.Character, fallbackMovementSpell,nil,false) then
+                UseSpell(fallbackMovementSpell, me, nil, nil, nil, false, false, false, cmd.MoveAvoidAoO)
+                SetUnicastEntityEvent(me,"GLO_AiExecuteRecalc")
+            end
+            DebugText(me,"[Combat Ai: Can't reach cast position this turn, will move as far as possible]")
+            AiMove(cmd.CastPosition, cmd.Target, cmd.EndPosition, true, cmd.MoveAvoidAoO)
+        end
+        AIFinishAction()
+    end
+}
