@@ -1090,7 +1090,7 @@
         <field name="EnableCondition" type="StringTableFieldDefinition" value="HasStatus('SG_Rage') and (not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER','WILDSHAPE_SEA','DRAGONSHAPE_10'}));" />
       </fields>
     </stat_object>
-    <stat_object color="#FFEE82EE" is_substat="false">
+    <stat_object color="#FFFF69B4" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="2648ade5-1522-44b3-ab80-f37f970d1561" />
         <field name="Name" type="NameTableFieldDefinition" value="__BARD__" />
@@ -1121,7 +1121,7 @@
         <field name="Properties" type="StringTableFieldDefinition" value="IF(IsMeleeAttack()):DealDamage(ResourceRoll(BardicInspiration,1), MainMeleeWeaponDamageType,,,0,,true,true);IF(IsRangedAttack()):DealDamage(ResourceRoll(BardicInspiration,1), MainRangedWeaponDamageType,,,0,,true,true);RemoveStatus(OBSERVER_OBSERVER,BARDIC_INSPIRATION_COMBAT);RemoveStatus(OBSERVER_OBSERVER,BARDIC_INSPIRATION_COMBAT_D8);RemoveStatus(OBSERVER_OBSERVER,BARDIC_INSPIRATION_COMBAT_D10);ApplyStatus(OBSERVER_OBSERVER,INTERRUPT_BARDIC_INSPIRATION_COMBAT_DAMAGE,100,0)" />
       </fields>
     </stat_object>
-    <stat_object color="#FFFFD700" is_substat="false">
+    <stat_object color="#FF708090" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="37bb8c04-d752-4ade-bda2-7a0df3415754" />
         <field name="Name" type="NameTableFieldDefinition" value="__CLERIC__" />
@@ -1342,7 +1342,7 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FFA0522D" is_substat="false">
+    <stat_object color="#FF8B4513" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="468d8269-7090-46eb-aaed-ab7aec258538" />
         <field name="Name" type="NameTableFieldDefinition" value="__FIGHTER__" />
@@ -1437,7 +1437,7 @@
         <field name="EnableContext" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="StatsFunctorContext" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FFA0522D" is_substat="false">
+    <stat_object color="#FF8B4513" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6a28750a-e930-4b79-8ca5-a5c3c31c9f77" />
         <field name="Name" type="NameTableFieldDefinition" value="__BATTLE_MASTER__" />
@@ -1468,7 +1468,7 @@
         <field name="Properties" type="StringTableFieldDefinition" value="UseSpell(OBSERVER_TARGET,Projectile_CommanderStrike_Attack_D8,true,true,true);" />
       </fields>
     </stat_object>
-    <stat_object color="#FFA0522D" is_substat="false">
+    <stat_object color="#FF8B4513" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="726dc1d4-c902-4a81-b389-03389ba8fbfe" />
         <field name="Name" type="NameTableFieldDefinition" value="__PSI_WARRIOR__" />
@@ -1516,7 +1516,7 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FFA0522D" is_substat="false">
+    <stat_object color="#FF8B4513" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="0064b730-ee17-47f1-acf1-53dbb1fa9bea" />
         <field name="Name" type="NameTableFieldDefinition" value="__CAVALIER__" />
@@ -1550,7 +1550,7 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FFA0522D" is_substat="false">
+    <stat_object color="#FF8B4513" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="7a5d6005-a46f-448e-958b-7a7ab0df64cc" />
         <field name="Name" type="NameTableFieldDefinition" value="__RUNE_KNIGHT__" />
@@ -2574,7 +2574,7 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FF006400" is_substat="false">
+    <stat_object color="#FF2E8B57" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="558dcc8c-07ec-4a4c-aa43-80ae550b62ff" />
         <field name="Name" type="NameTableFieldDefinition" value="__RANGER__" />
@@ -2617,7 +2617,7 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FF483D8B" is_substat="false">
+    <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a620bdcd-2868-4c06-aa3c-05b0f4c252ba" />
         <field name="Name" type="NameTableFieldDefinition" value="__ROGUE__" />
@@ -2858,7 +2858,7 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FF483D8B" is_substat="false">
+    <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="69b698fd-1c0b-46d5-b89d-65be982264ff" />
         <field name="Name" type="NameTableFieldDefinition" value="__SOULKNIFE_9400__" />
@@ -2899,7 +2899,7 @@
         <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedAttack() and Self(context.Observer,context.Source) and not AnyEntityIsItem() and IsFlatValueInterruptInteresting(10, context.Source);" />
       </fields>
     </stat_object>
-    <stat_object color="#FF483D8B" is_substat="false">
+    <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="79188894-8eec-4791-a4a8-8914da785356" />
         <field name="Name" type="NameTableFieldDefinition" value="__BLADE_OF_RADIANCE_9400__" />
@@ -2938,7 +2938,7 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FFDC143C" is_substat="false">
+    <stat_object color="#FFB22222" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="8c0af732-25a5-4b38-91d4-372943c127be" />
         <field name="Name" type="NameTableFieldDefinition" value="__SORCERER__" />
@@ -3022,7 +3022,7 @@
         <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedAttack() and Self(context.Observer,context.Source) and not AnyEntityIsItem() and IsFlatValueInterruptInteresting(8, context.Source);" />
       </fields>
     </stat_object>
-    <stat_object color="#FF8A2BE2" is_substat="false">
+    <stat_object color="#FF800080" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c815b78e-0ed5-4da1-afd0-c06c6359d0a9" />
         <field name="Name" type="NameTableFieldDefinition" value="__WARLOCK__" />
@@ -3349,7 +3349,7 @@
         <field name="Properties" type="StringTableFieldDefinition" value="SetDisadvantage();RemoveStatus(OBSERVER_OBSERVER,STYMYING_MARK);" />
       </fields>
     </stat_object>
-    <stat_object color="#FF0000FF" is_substat="false">
+    <stat_object color="#FF191970" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="abd271fb-37a4-4173-9cc5-d6aae0955f4c" />
         <field name="Name" type="NameTableFieldDefinition" value="__WIZARD__" />

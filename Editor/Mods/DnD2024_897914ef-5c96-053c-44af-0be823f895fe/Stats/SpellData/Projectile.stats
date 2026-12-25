@@ -3999,7 +3999,7 @@
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="RangedUnarmedAttack" />
       </fields>
     </stat_object>
-    <stat_object color="#FFEE82EE" is_substat="false">
+    <stat_object color="#FFFF69B4" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3023ff1b-8e7b-48d5-b0a1-cfa06dfb3fa6" />
         <field name="Name" type="NameTableFieldDefinition" value="__BARD__" />
@@ -4034,7 +4034,7 @@
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Necrotic" enumeration_type_name="Damage Type" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FF000000" is_substat="false">
+    <stat_object color="#FF708090" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="193e2960-5f17-43f6-93b6-e41ce359fe9a" />
         <field name="Name" type="NameTableFieldDefinition" value="__CLERIC__" />
@@ -4122,7 +4122,7 @@
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Radiant" enumeration_type_name="Damage Type" version="1" />
       </fields>
     </stat_object>
-    <stat_object color="#FF006400" is_substat="false">
+    <stat_object color="#FF556B2F" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c693b6ed-210c-4def-9395-149edd20e6b0" />
         <field name="Name" type="NameTableFieldDefinition" value="__DRUID__" />
@@ -4144,7 +4144,7 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not HasPassive('LunarRadiance',context.Source)):DealDamage(2d6+LevelMapValue(WildShapeDamageMedium)+UnarmedMeleeAbilityModifier,Bludgeoning,Magical);IF(HasPassive('LunarRadiance',context.Source)):DealDamage(2d6+LevelMapValue(WildShapeDamageMedium)+UnarmedMeleeAbilityModifier,Radiant,Magical);ApplyStatus(PRONE,100,2);" />
       </fields>
     </stat_object>
-    <stat_object color="#FFA0522D" is_substat="false">
+    <stat_object color="#FF8B4513" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="40eb5305-8693-4367-8838-6a45b4740bf2" />
         <field name="Name" type="NameTableFieldDefinition" value="__FIGHTER__" />
@@ -4724,7 +4724,7 @@
         <field name="DualWieldingUseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
-    <stat_object color="#FF006400" is_substat="false">
+    <stat_object color="#FF2E8B57" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f116821a-e9f8-46b4-8672-c64ba782852d" />
         <field name="Name" type="NameTableFieldDefinition" value="__RANGER__" />
@@ -4790,7 +4790,7 @@
         <field name="HitEffect" type="GuidObjectTableFieldDefinition" value="5187426d-4d37-4e6f-832b-460c049d0d6a" />
       </fields>
     </stat_object>
-    <stat_object color="#FF483D8B" is_substat="false">
+    <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="12d794c8-78c9-47d5-807d-87e0e9f4bfca" />
         <field name="Name" type="NameTableFieldDefinition" value="__ROGUE__" />
@@ -4980,7 +4980,7 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon+ LevelMapValue(SneakAttack), MainRangedWeaponDamageType);ExecuteWeaponFunctors(MainHand);IF((HasPassive('CunningStrike_Poison',context.Source) or HasPassive('ImprovedCunningStrike_Poison',context.Source))):ApplyStatus(CUNNINGSTRIKE_POISON,100,10,,,,not SavingThrow(Ability.Constitution,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Trip',context.Source) or HasPassive('ImprovedCunningStrike_Trip',context.Source)) and TargetSizeEqualOrSmaller(Size.Large)):ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,CalculateSpellDC(Ability.Dexterity, context.Source)));IF((HasPassive('CunningStrike_Withdraw',context.Source) or HasPassive('ImprovedCunningStrike_Withdraw',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_WITHDRAW,100,1);IF((HasPassive('CunningStrike_StealthAttack',context.Source) or HasPassive('ImprovedCunningStrike_StealthAttack',context.Source))):ApplyStatus(SELF,CUNNINGSTRIKE_STEALTHATTACK,100,1);IF((HasPassive('CunningStrike_Terrify',context.Source) or HasPassive('ImprovedCunningStrike_Terrify',context.Source))):ApplyStatus(FRIGHTENED,100,10,,,,not SavingThrow(Ability.Wisdom,CalculateSpellDC(Ability.Dexterity, context.Source)));ApplyStatus(HEX_SLINGER,100,1);RemoveStatus(SELF,HEROIC_INSPIRATION_TEMP);ApplyStatus(SELF,HEROIC_INSPIRATION_SPENT,100,1);" />
       </fields>
     </stat_object>
-    <stat_object color="#FF8A2BE2" is_substat="false">
+    <stat_object color="#FF800080" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="667e1d8c-7fcc-49dd-a589-348d89ebc320" />
         <field name="Name" type="NameTableFieldDefinition" value="__WARLOCK__" />
