@@ -15924,6 +15924,21 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c9ec67ad-a6c1-4d6f-9de8-3613677cfb77" />
+        <field name="Name" type="NameTableFieldDefinition" value="ArcaneUndertaker" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h421a14b7gcd9cg444dg9086g1881d39e1e87" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h94003374g041cg427ag8982gc43ed0f0282d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_SpareTheDying" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerLongRest" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SpareTheDying);RollBonus(SkillCheck,1d4,History);RollBonus(SkillCheck,1d4,Medicine);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHeal" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsDowned()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,HEROIC_INSPIRATION_TEMP,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="34d77e34-efba-472a-9635-bfb6bae371b5" />
         <field name="Name" type="NameTableFieldDefinition" value="TransmutedAnatomy" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd3dc002fg5c30g4b74gac3bg55f8377fd05d" version="1" />
