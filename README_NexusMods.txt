@@ -29,7 +29,7 @@ For gameplay examples, build ideas, and practical references, check the playthro
 
 See [url=https://yoonmoonsik.github.io/bg3dnd/backgrounds.html]Backgrounds[/url].
 
-45 backgrounds are available. Each grants 2 skill proficiencies and an Origin Feat at character creation: Acolyte, Carouser, Charlatan, Chondathan Freebooter, Criminal, Dead Magic Dweller, Dragon Cultist, Emerald Enclave Caretaker, Entertainer, Experiment, Farmer, Flaming Fist Mercenary, Flaming Fist Outcast, Folk Hero, Genie Touched, Giant Foundling, Guide, Guild Artisan, Harper, Haunted One, Hermit, Ice Fisher, Knight of the Gauntlet, Lords' Alliance Vassal, Merchant, Moonwell Pilgrim, Mulhorandi Tomb Raider, Mythalkeeper, Noble, Outlander, Purple Dragon Squire, Rashemi Wanderer, Rest Warden, Sage, Sailor, Scribe, Shadowmasters Exile, Soldier, Spellfire Initiate, Urchin, Vampire Devotee, Vampire Survivor, Wayfarer, Wicker Weaver, Zhentarim Mercenary.
+46 backgrounds are available. Each grants 2 skill proficiencies and an Origin Feat at character creation: Acolyte, Antiquarian, Carouser, Charlatan, Chondathan Freebooter, Criminal, Dead Magic Dweller, Dragon Cultist, Emerald Enclave Caretaker, Entertainer, Experiment, Farmer, Flaming Fist Mercenary, Flaming Fist Outcast, Folk Hero, Genie Touched, Giant Foundling, Guide, Guild Artisan, Harper, Haunted One, Hermit, Ice Fisher, Knight of the Gauntlet, Lords' Alliance Vassal, Merchant, Moonwell Pilgrim, Mulhorandi Tomb Raider, Mythalkeeper, Noble, Outlander, Purple Dragon Squire, Rashemi Wanderer, Rest Warden, Sage, Sailor, Scribe, Shadowmasters Exile, Soldier, Spellfire Initiate, Urchin, Vampire Devotee, Vampire Survivor, Wayfarer, Wicker Weaver, Zhentarim Mercenary.
 
 [size=5][b]Classes[/b][/size]
 
