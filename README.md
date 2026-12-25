@@ -39,7 +39,7 @@ For gameplay examples, build ideas, and practical references, check the playthro
 
 See [Backgrounds](https://yoonmoonsik.github.io/bg3dnd/backgrounds.html).
 
-41 backgrounds are available. Each grants 2 skill proficiencies and an Origin Feat at character creation: Acolyte, Charlatan, Chondathan Freebooter, Criminal, Dead Magic Dweller, Dragon Cultist, Emerald Enclave Caretaker, Entertainer, Experiment, Farmer, Flaming Fist Mercenary, Folk Hero, Genie Touched, Giant Foundling, Guide, Guild Artisan, Harper, Haunted One, Hermit, Ice Fisher, Knight of the Gauntlet, Lords' Alliance Vassal, Merchant, Moonwell Pilgrim, Mulhorandi Tomb Raider, Mythalkeeper, Noble, Outlander, Purple Dragon Squire, Rashemi Wanderer, Rest Warden, Sage, Sailor, Scribe, Shadowmasters Exile, Soldier, Spellfire Initiate, Urchin, Wayfarer, Wicker Weaver, Zhentarim Mercenary.
+45 backgrounds are available. Each grants 2 skill proficiencies and an Origin Feat at character creation: Acolyte, Carouser, Charlatan, Chondathan Freebooter, Criminal, Dead Magic Dweller, Dragon Cultist, Emerald Enclave Caretaker, Entertainer, Experiment, Farmer, Flaming Fist Mercenary, Flaming Fist Outcast, Folk Hero, Genie Touched, Giant Foundling, Guide, Guild Artisan, Harper, Haunted One, Hermit, Ice Fisher, Knight of the Gauntlet, Lords' Alliance Vassal, Merchant, Moonwell Pilgrim, Mulhorandi Tomb Raider, Mythalkeeper, Noble, Outlander, Purple Dragon Squire, Rashemi Wanderer, Rest Warden, Sage, Sailor, Scribe, Shadowmasters Exile, Soldier, Spellfire Initiate, Urchin, Vampire Devotee, Vampire Survivor, Wayfarer, Wicker Weaver, Zhentarim Mercenary.
 
 ## Classes
 
@@ -50,7 +50,7 @@ See the [Classes](https://yoonmoonsik.github.io/bg3dnd/classes.html) page for de
 | [Artificer](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Artificer) | Alchemist, Armorer, Artillerist, Battle Smith |
 | [Barbarian](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Barbarian) | Berserker, Fractured, Giant, Muscle Wizard, Shadow Gnawer, Wild Magic, Wildheart, World Tree, Zealot |
 | [Bard](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Bard) | Choreography, Dance, Fools, Glamour, Lore, Moon, Spirits, Swords, Valor |
-| [Cleric](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Cleric) | Apocalypse, Arcana, Astral, Death, Dragon, Forge, Grave, Nature, Shadow, Tempest, Knowledge, Life, Light, Mind, Trickery, Twilight, War |
+| [Cleric](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Cleric) | Apocalypse, Arcana, Astral, Death, Discipline, Dragon, Forge, Grave, Nature, Shadow, Tempest, Knowledge, Life, Light, Mind, Trickery, Twilight, War |
 | [Druid](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Druid) | Circle of Dragons, Dreams, Stars, Land, Moon, Sea, Spores, Unbroken |
 | [Fighter](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Fighter) | Arcane Archer, Banneret, Battle Master, Cavalier, Champion, Eldritch Knight, Psi Warrior, Rune Knight, Samurai, Sorrow Knight, Viking |
 | [Gunslinger](https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Gunslinger) | High Roller, Spellslinger, White Hat |
