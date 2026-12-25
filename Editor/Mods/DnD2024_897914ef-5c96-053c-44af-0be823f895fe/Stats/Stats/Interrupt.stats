@@ -4827,6 +4827,24 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2745bbe6-87a4-4b06-848e-3fe5590e08fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_ArcanePowerSurge" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcb51f4dcg1d47g4994g95bdg6e8400d54845" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h119e37a9gffe9g4d9eg9f07g0f76ab028ddf" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_WildMagicSurge" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self() and not Item() and IsSpell() and Self(context.Source,context.Observer) and HasFunctor(StatsFunctorType.DealDamage) and IsSpellOfSchool(SpellSchool.Evocation) and TotalDamageDoneGreaterThan(0) and not Dead(context.Target) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(SpellDamageTypeIs(DamageType.Acid)):DealDamage(ProficiencyBonus,Acid,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Bludgeoning)):DealDamage(ProficiencyBonus,Bludgeoning,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Cold)):DealDamage(ProficiencyBonus,Cold,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Fire)):DealDamage(ProficiencyBonus,Fire,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Force)):DealDamage(ProficiencyBonus,Force,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Lightning)):DealDamage(ProficiencyBonus,Lightning,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Necrotic)):DealDamage(ProficiencyBonus,Necrotic,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Piercing)):DealDamage(ProficiencyBonus,Piercing,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Poison)):DealDamage(ProficiencyBonus,Poison,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Psychic)):DealDamage(ProficiencyBonus,Psychic,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Radiant)):DealDamage(ProficiencyBonus,Radiant,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Slashing)):DealDamage(ProficiencyBonus,Slashing,Magical,,0,,true,true);IF(SpellDamageTypeIs(DamageType.Thunder)):DealDamage(ProficiencyBonus,Thunder,Magical,,0,,true,true);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ArcanePowerSurge:1;ArcanePowerSurgeTurn:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="ArcanePowerSurge" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="dca67f32-cbc9-405f-8b22-4ae8152af50d" />
