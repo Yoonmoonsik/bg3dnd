@@ -4786,6 +4786,30 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="38f535a3-221f-4f17-8963-8943c2ade6b3" />
+        <field name="Name" type="NameTableFieldDefinition" value="__ARCANA UNLEASHED__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ebdece2-5072-471d-8d4e-ecf7e134dc20" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_HelpfulPremonition" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0c7f0a59g36d3g4a98gba32g5bd5ca9ada5b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcafc0525g8f25g45e6ga55ag0efa844f0cb7" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_Guidance" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Dead(context.Observer) and HasInterruptedSavingThrow() and Ally(context.Observer,context.Target) and not AnyEntityIsItem() and not DistanceToEntityGreaterThan(9, context.ObserverPosition, context.Target) and IsFlatValueInterruptInteresting(4)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,1d4);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;HelpfulPremonition:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="HelpfulPremonition" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="dca67f32-cbc9-405f-8b22-4ae8152af50d" />
