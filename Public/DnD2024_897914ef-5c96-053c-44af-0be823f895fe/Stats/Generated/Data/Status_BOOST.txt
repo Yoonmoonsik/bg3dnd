@@ -514,7 +514,7 @@ data "StatusType" "BOOST"
 using "ALCH_TOXIN_PURPLEWORM_CONDITION"
 data "OnApplyFunctors" "IF(HasPassive('Poisoner',context.Source) or HasPassive('Assassin_3_AssassinsTool',context.Source)):DealDamage(1d10,Poison)"
 
-new entry "__WEAPON_MASTERY_"
+new entry "__WEAPON_MASTERY__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -1532,7 +1532,7 @@ using "BLINDED_DARKNESS"
 data "TickType" "StartTurn"
 data "StatusPropertyFlags" "InitiateCombat;Blind;TickingWithSource"
 
-new entry "__CONJURATION__SLEVEL 2__"
+new entry "__CONJURATION_SLEVEL_2__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -2154,7 +2154,7 @@ data "OnApplyFail" "IF(not HasStatus('CACOPHONIC_SHIELD_DAMAGE_RECEIVED')):DealD
 data "OnTickSuccess" "IF(not HasStatus('CACOPHONIC_SHIELD_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CACOPHONIC_SHIELD_DAMAGE_RECEIVED', 0.1)):DealDamage(6d6,Thunder,Magical);ApplyStatus(CACOPHONIC_SHIELD_DAMAGE_RECEIVED,100,1)"
 data "OnTickFail" "IF(not HasStatus('CACOPHONIC_SHIELD_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CACOPHONIC_SHIELD_DAMAGE_RECEIVED', 0.1)):DealDamage(6d6/2,Thunder,Magical);ApplyStatus(CACOPHONIC_SHIELD_DAMAGE_RECEIVED,100,1)"
 
-new entry "__CONJURATION__SLEVEL 4__"
+new entry "__CONJURATION_SLEVEL_4__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -2323,7 +2323,7 @@ data "StatusType" "BOOST"
 data "StackId" "SUMMON_ABERRANT_MINDFLAYER_WHISPERING_AURA_DAMAGE_RECEIVED"
 data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"
 
-new entry "__CONJURATION__SLEVEL 5__"
+new entry "__CONJURATION_SLEVEL_5__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -2869,7 +2869,7 @@ using "SHOCKING_GRASP"
 data "Description" "h9763c2e0gf2b3g998fgec40g805ece3274ef;1"
 data "Boosts" ""
 
-new entry "__EVOCATION SLEVEL 1__"
+new entry "__EVOCATION_SLEVEL_1__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -3627,7 +3627,7 @@ data "StackPriority" "6"
 data "TooltipDamage" "DealDamage(12d4,Acid)"
 data "TickFunctors" "DealDamage(12d4,Acid,Magical)"
 
-new entry "__EVOCATION SLEVEL 2__"
+new entry "__EVOCATION_SLEVEL_2__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -4127,7 +4127,7 @@ data "RemoveConditions" "IsAttack() or IsSpell() or IsUnarmedAttack();"
 data "RemoveEvents" "OnAttack"
 data "StatusGroups" "SG_RemoveOnRespec"
 
-new entry "__EVOCATION SLEVEL 6__"
+new entry "__EVOCATION_SLEVEL_6__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -7312,7 +7312,7 @@ data "Description" "hf5fe97f4ga042g7f76gf80dg7be4e8947cf1;1"
 data "TickType" "EndTurn"
 data "StatusPropertyFlags" "InitiateCombat;BringIntoCombat;TickingWithSource"
 
-new entry "__WORLD TREE__"
+new entry "__WORLD_TREE__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -9096,7 +9096,7 @@ using "REGENERATION_SABERTOOTH"
 data "DescriptionParams" "RegainHitPoints(1d8)"
 data "TickFunctors" "IF(Combat() and HasHPLessThan(60,context.Source)):RegainHitPoints(1d8)"
 
-new entry "__CIRCLE OF THE LAND 4300__"
+new entry "__CIRCLE_OF_THE_LAND_4300__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -10784,7 +10784,7 @@ data "StackId" "STEADY_AIM"
 data "StackPriority" "3"
 data "TickType" "EndTurn"
 
-new entry "__SOULKNIFE 9400__"
+new entry "__SOULKNIFE_9400__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -10806,7 +10806,7 @@ data "StatusType" "BOOST"
 using "PSYCHIC_BLADE"
 data "StackId" "PSYCHIC_BLADE_OFFHAND"
 
-new entry "__DEADTHREE 9500__"
+new entry "__DEADTHREE_9500__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -10836,7 +10836,7 @@ data "DisplayName" "h23fa8e89g70f4g44b2g3bceg2ab0350c9dde;1"
 data "Description" "h6e38ab81gffdegf60dgddc7gdd71c617d269;1"
 data "Icon" "GenericIcon_DamageType_Necrotic"
 
-new entry "__HIGHWAY RIDER__"
+new entry "__HIGHWAY_RIDER__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -10861,7 +10861,7 @@ data "Icon" "PassiveFeature_AspectOfTheBeast_Stallion"
 data "StackId" "HORSE_LORD"
 data "Boosts" "TemporaryHP(ClassLevel(Rogue)*2);"
 
-new entry "__BLADE OF RADIANCE__"
+new entry "__BLADE_OF_RADIANCE__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -10904,7 +10904,7 @@ data "Icon" "BladeOfRadiance_9_ChainsOfJudgement"
 data "StatusPropertyFlags" "InitiateCombat"
 data "OnApplyFunctors" "DealDamage(Cause.WisdomModifier,Radiant,Magical,,0,,true,true)"
 
-new entry "__SANGUINE THIEF__"
+new entry "__SANGUINE_THIEF__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -13657,7 +13657,7 @@ type "StatusData"
 data "StatusType" "BOOST"
 data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"
 
-new entry "__MONSTER HUNTER__"
+new entry "__MONSTER_HUNTER__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -13782,7 +13782,7 @@ data "RemoveEvents" "OnDamage"
 data "ManagedStatusEffectType" "Positive"
 data "ManagedStatusEffectGroup" "6435c10a-c67d-4f79-8813-b84b0762f92b"
 
-new entry "__FIGHTING STYLE FEAT__"
+new entry "__FIGHTING_STYLE_FEAT__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -13794,7 +13794,7 @@ data "TickType" "StartTurn"
 data "Boosts" "UnlockInterrupt(Interrupt_FightingStyle_Protection_2);"
 data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"
 
-new entry "__ORIGIN FEAT__"
+new entry "__ORIGIN_FEAT__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -13895,7 +13895,7 @@ data "Passives" "ResistancePassive_Radiant"
 data "StatusPropertyFlags" "IgnoreResting;FreezeDuration;ApplyToDead;DisableOverhead;DisableCombatlog;DisablePortraitIndicator"
 data "StatusGroups" "SG_RemoveOnRespec"
 
-new entry "__MAGIC INITIATE__"
+new entry "__MAGIC_INITIATE__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -15455,7 +15455,7 @@ using "MAGICINITIATE_WIZARD_SPELL_END"
 data "StackId" "LFO_MAGICINITIATE_WIZARD_SPELL_END"
 data "OnApplyFunctors" "RemoveStatus(LFO_MAGICINITIATE_WIZARD_SPELL_START)"
 
-new entry "__GENERAL FEAT__"
+new entry "__GENERAL_FEAT__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -15728,7 +15728,7 @@ using "WARCASTER_UNLOCK"
 data "StackId" "WARCASTER_VENGEFULBLADE"
 data "Boosts" "UnlockInterrupt(Interrupt_VengefulBlade);"
 
-new entry "__BIGBY PRESENTS GLORY OF THE GIANTS__"
+new entry "__BIGBY_PRESENTS_GLORY_OF_THE_GIANTS__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -15904,7 +15904,7 @@ data "StatusGroups" "SG_Condition"
 data "ManagedStatusEffectType" "Negative"
 data "ManagedStatusEffectGroup" "6435c10a-c67d-4f79-8813-b84b0762f92b"
 
-new entry "__XANATHARS GUIDE TO EVERYTHING__"
+new entry "__XANATHARS_GUIDE_TO_EVERYTHING__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -15921,7 +15921,7 @@ data "StackId" "FLAMES_OF_PHLEGETHOS"
 data "Passives" "FlamesOfPhlegethos_FireDamage"
 data "StatusEffect" "a25f92a9-7078-4a5f-8648-c0bb9f4fee39"
 
-new entry "__FORGOTTEN REALMS HEROES OF FAERUN__"
+new entry "__FORGOTTEN_REALMS_HEROES_OF_FAERUN__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -16024,7 +16024,7 @@ data "TooltipDamage" "DealDamage(2d4,Fire)"
 data "TickFunctors" "IF(not Tagged('TORCH')):DealDamage(2d4,Fire)"
 data "OnApplyFunctors" "IF(not Tagged('TORCH')):DealDamage(2d4,Fire)"
 
-new entry "__THE LORD OF THE RINGS ROLEPLAYING__"
+new entry "__THE_LORD_OF_THE_RINGS_ROLEPLAYING__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -16057,7 +16057,7 @@ data "StackId" "GLEAM_OF_WRATH"
 data "Boosts" "WeaponProperty(Magical);WeaponDamageTypeOverride(Radiant);GameplayLight(3,false,0.1,true);"
 data "StatusEffect" "f2204a1d-a79b-4efe-a3da-3ed69392b94a"
 
-new entry "__THE CROOKED MOON__"
+new entry "__THE_CROOKED_MOON__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -16079,7 +16079,7 @@ data "Icon" "Skill_Sorcerer_Passive_Metamagic_QuickenedSpell"
 data "Boosts" "StatusImmunity(ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN);"
 data "OnApplyFunctors" "RemoveStatus(ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN);"
 
-new entry "__NORTHLANDS WORLDBOOK__"
+new entry "__NORTHLANDS_WORLDBOOK__"
 type "StatusData"
 data "StatusType" "BOOST"
 
@@ -16108,7 +16108,7 @@ data "RemoveConditions" "SpellId('Target_HeroicRush_VictoriousInspiration')"
 data "RemoveEvents" "OnSpellCast"
 data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog"
 
-new entry "__MAGIC ITEM__"
+new entry "__MAGIC_ITEM__"
 type "StatusData"
 data "StatusType" "BOOST"
 

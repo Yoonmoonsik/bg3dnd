@@ -1029,7 +1029,7 @@ data "InterruptDefaultValue" "Enabled"
 data "EnableCondition" ""
 data "EnableContext" ""
 
-new entry "__BATTLE MASTER__"
+new entry "__BATTLE_MASTER__"
 type "InterruptData"
 
 new entry "Interrupt_CommandersStrike_Melee"
@@ -1051,7 +1051,7 @@ data "DisplayName" "h679b8ed8g5188g6efege018gb74b3c65aafc;1"
 data "Conditions" "HasStatus('COMMANDERS_STRIKE_TARGET_2',context.Target) and HasStatus('COMMANDERS_STRIKE_TARGET',context.Target) and DistanceToEntityGreaterThan(3, context.ObserverPosition, context.Target);"
 data "Properties" "UseSpell(OBSERVER_TARGET,Projectile_CommanderStrike_Attack_D8,true,true,true);"
 
-new entry "__PSI WARRIOR__"
+new entry "__PSI_WARRIOR__"
 type "InterruptData"
 
 new entry "Interrupt_FightingStyle_Interception"
@@ -1126,7 +1126,7 @@ data "Conditions" "Self(context.Source,context.Observer) and IsAbleToReact(conte
 data "Properties" "UseSpell(Target_Sentinel_AttackOfOpportunity,true,true,true);"
 data "InterruptDefaultValue" "Enabled"
 
-new entry "__RUNE KNIGHT__"
+new entry "__RUNE_KNIGHT__"
 type "InterruptData"
 
 new entry "Interrupt_CloudRune"
@@ -2110,7 +2110,7 @@ data "Properties" "SetRoll(20);RemoveStatus(OBSERVER_OBSERVER,HEX_SLINGER_DEAD_M
 data "Stack" "HexSlingerDeadMan"
 data "InterruptDefaultValue" "Enabled"
 
-new entry "__SOULKNIFE 9400__"
+new entry "__SOULKNIFE_9400__"
 type "InterruptData"
 
 new entry "Interrupt_HomingStrikes"
@@ -2139,7 +2139,7 @@ using "Interrupt_HomingStrikes_5"
 data "DescriptionParams" "1d10"
 data "Conditions" "not Dead(context.Observer) and HasInterruptedAttack() and Self(context.Observer,context.Source) and not AnyEntityIsItem() and IsFlatValueInterruptInteresting(10, context.Source);"
 
-new entry "__BLADE OF RADIANCE 9400__"
+new entry "__BLADE_OF_RADIANCE_9400__"
 type "InterruptData"
 
 new entry "Interrupt_ArmorOfTheFaithful"
@@ -2967,7 +2967,7 @@ data "Properties" "DealDamage(2d6,Force,Magical,,0,,true,true);RemoveStatus(ARCA
 data "Cost" "ArcaneJolt:1;ArcaneJoltTurn:1;"
 data "InterruptDefaultValue" "Ask;Enabled"
 
-new entry "__MONSTER HUNTER__"
+new entry "__MONSTER_HUNTER__"
 type "InterruptData"
 
 new entry "Interrupt_StudiedResponse_Melee"
@@ -3025,7 +3025,7 @@ data "DisplayName" "h3b16b3ffg2270g1432g326dg3d651266daf9;1"
 data "Conditions" "CanSee(context.Observer, context.Source) and IsAbleToReact(context.Observer) and not Self(context.Source, context.Observer) and Enemy(context.Source, context.Observer) and IsSpell() and not Uninterruptible() and not HasStringInSpellRoll('WeaponAttack') and not AnyEntityIsItem() and not SpellId('Shout_END_Gale_ActivateNethereseOrb') and CounterspellCheck(context.Observer, context.Source) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Source);"
 data "Properties" "IF(not HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack,true,true,true);IF(HasPassive('Firearm_MainHand',context.Source)):UseSpell(OBSERVER_SOURCE,Projectile_MainHandAttack_OpportunityAttack_Firearm,true,true,true);"
 
-new entry "__FIGHTING STYLE FEAT__"
+new entry "__FIGHTING_STYLE_FEAT__"
 type "InterruptData"
 
 new entry "Interrupt_FightingStyle_Protection"
@@ -3040,7 +3040,7 @@ using "Interrupt_FightingStyle_Protection"
 data "Cost" ""
 data "InterruptDefaultValue" "Enabled"
 
-new entry "__GENERAL FEAT__"
+new entry "__GENERAL_FEAT__"
 type "InterruptData"
 
 new entry "Interrupt_DefensiveDuelist"
@@ -3149,7 +3149,7 @@ data "DisplayName" "h664f7fdag1793g4256gd73cga50bae7c538a;1"
 data "Icon" "Spell_Evocation_VengefulBlade"
 data "Properties" "UseSpell(Target_VengefulBlade,true,true,true);"
 
-new entry "__BIGBY PRESENTS GLORY OF THE GIANTS__"
+new entry "__BIGBY_PRESENTS_GLORY_OF_THE_GIANTS__"
 type "InterruptData"
 
 new entry "Interrupt_StrikeOfTheGiants_Cloud"
@@ -3259,7 +3259,7 @@ data "Properties" "RemoveStatus(OBSERVER_OBSERVER,PRONE);RemoveStatus(OBSERVER_O
 data "Cost" "ReactionActionPoint:1;"
 data "InterruptDefaultValue" "Ask;Enabled"
 
-new entry "__XANATHARS GUIDE TO EVERYTHING__"
+new entry "__XANATHARS_GUIDE_TO_EVERYTHING__"
 type "InterruptData"
 
 new entry "Interrupt_ElvenAccuracy"
@@ -3288,7 +3288,7 @@ data "Cost" "ReactionActionPoint:1;FadeAway:1;"
 data "Cooldown" "OncePerShortRest"
 data "InterruptDefaultValue" "Ask;Enabled"
 
-new entry "__FORGOTTEN REALMS HEROES OF FAERUN__"
+new entry "__FORGOTTEN_REALMS_HEROES_OF_FAERUN__"
 type "InterruptData"
 
 new entry "Interrupt_SpellfireSpark"
@@ -3497,7 +3497,7 @@ data "DisplayName" "h2f66b26dg1725g05e8g8305g92b9060c4712;2"
 data "Icon" "GenericIcon_Intent_Debuff"
 data "Properties" "SetDisadvantage();RemoveStatus(OBSERVER_OBSERVER,DISADVANTAGE_ALL_SAVINGTHROW_START_TURN);"
 
-new entry "__ASTARIONS BOOK OF HUNGERS__"
+new entry "__ASTARIONS_BOOK_OF_HUNGERS__"
 type "InterruptData"
 
 new entry "Interrupt_Bloodlust_1"
@@ -3546,7 +3546,7 @@ data "Properties" "ApplyStatus(OBSERVER_OBSERVER,HEROIC_INSPIRATION_TEMP,100,-1)
 data "Cost" "TirelessReveler:1;"
 data "InterruptDefaultValue" "Ask;Enabled"
 
-new entry "__ARCANA UNLEASHED__"
+new entry "__ARCANA_UNLEASHED__"
 type "InterruptData"
 
 new entry "Interrupt_HelpfulPremonition"
@@ -3606,7 +3606,7 @@ data "Properties" "AdjustRoll(OBSERVER_TARGET,0-LevelMapValue(ProficiencyBonusD6
 data "Cost" "ReactionActionPoint:1;VitalityWard:1;"
 data "InterruptDefaultValue" "Ask;Enabled"
 
-new entry "__MAGIC ITEM__"
+new entry "__MAGIC_ITEM__"
 type "InterruptData"
 
 new entry "Interrupt_TheDueller_WitheringCut"

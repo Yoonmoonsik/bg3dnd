@@ -732,7 +732,7 @@ data "Icon" "Action_OpeningAttack"
 data "PriorityOrder" "10"
 data "Properties" "Highlighted"
 
-new entry "__BACKGROUND SKILL PROFICIENCY__"
+new entry "__BACKGROUND_SKILL_PROFICIENCY__"
 type "PassiveData"
 
 new entry "Acrobatics"
@@ -2713,7 +2713,7 @@ data "PriorityOrder" "3506"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "ProficiencyBonus(SavingThrow,Intelligence);IF(not HasProficiencyBonus(context.CheckedAbility,context.CheckedSkill,context.Source)):RollBonus(SkillCheck,WisdomModifier/2);IF(not HasProficiencyBonus(context.CheckedAbility,context.CheckedSkill,context.Source)):RollBonus(RawAbility,WisdomModifier/2);"
 
-new entry "__ASTRAL DOMAIN__"
+new entry "__ASTRAL_DOMAIN__"
 type "PassiveData"
 
 new entry "Astral_3_AstralDomainSpells"
@@ -2768,7 +2768,7 @@ data "PriorityOrder" "3506"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Target_MistyStep,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_SpatialExchange);"
 
-new entry "__APOCALYPSE DOMAIN__"
+new entry "__APOCALYPSE_DOMAIN__"
 type "PassiveData"
 
 new entry "Apocalypse_3_ApocalypseDomainSpells"
@@ -2816,7 +2816,7 @@ data "PriorityOrder" "3506"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Target_AllWillBeDust);"
 
-new entry "__GRAVE DOMAIN__"
+new entry "__GRAVE_DOMAIN__"
 type "PassiveData"
 
 new entry "GraveDomain_3_GraveDomainSpells"
@@ -2877,7 +2877,7 @@ data "Properties" "IsHidden"
 data "BoostContext" "OnEquip;OnProficiencyChange;OnShortRest;OnCreate"
 data "Boosts" "ActionResource(SentinelAtDeathsDoor,1,0);IF(AbilityGreaterThan('Wisdom',13,context.Source)):ActionResource(SentinelAtDeathsDoor,1,0);IF(AbilityGreaterThan('Wisdom',15,context.Source)):ActionResource(SentinelAtDeathsDoor,1,0);IF(AbilityGreaterThan('Wisdom',17,context.Source)):ActionResource(SentinelAtDeathsDoor,1,0);IF(AbilityGreaterThan('Wisdom',19,context.Source)):ActionResource(SentinelAtDeathsDoor,1,0);IF(AbilityGreaterThan('Wisdom',21,context.Source)):ActionResource(SentinelAtDeathsDoor,1,0);IF(AbilityGreaterThan('Wisdom',23,context.Source)):ActionResource(SentinelAtDeathsDoor,1,0);"
 
-new entry "__MIND DOMAIN__"
+new entry "__MIND_DOMAIN__"
 type "PassiveData"
 
 new entry "MindDomain_3_MindDomainSpells"
@@ -2919,7 +2919,7 @@ data "Properties" "Highlighted;ForceShowInCC"
 data "StatsFunctorContext" "OnCreate;OnRound;OnCombatStarted;OnTurn;OnHealed"
 data "StatsFunctors" "ApplyStatus(SELF,GESTALT_ANCHOR_AURA,100,-1)"
 
-new entry "__SHADOW DOMAIN__"
+new entry "__SHADOW_DOMAIN__"
 type "PassiveData"
 
 new entry "ShadowDomain_3_ShadowDomainSpells"
@@ -2973,7 +2973,7 @@ type "PassiveData"
 data "Properties" "IsHidden"
 data "Boosts" "ActionResource(FadeToBlack,1,0);IF(AbilityGreaterThan('Wisdom',13,context.Source)):ActionResource(FadeToBlack,1,0);IF(AbilityGreaterThan('Wisdom',15,context.Source)):ActionResource(FadeToBlack,1,0);IF(AbilityGreaterThan('Wisdom',17,context.Source)):ActionResource(FadeToBlack,1,0);IF(AbilityGreaterThan('Wisdom',19,context.Source)):ActionResource(FadeToBlack,1,0);IF(AbilityGreaterThan('Wisdom',21,context.Source)):ActionResource(FadeToBlack,1,0);IF(AbilityGreaterThan('Wisdom',23,context.Source)):ActionResource(FadeToBlack,1,0);"
 
-new entry "__FORGE DOMAIN__"
+new entry "__FORGE_DOMAIN__"
 type "PassiveData"
 
 new entry "ForgeDomain_3_ForgeDomainSpells"
@@ -3012,7 +3012,7 @@ data "PriorityOrder" "3506"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "Resistance(Fire,Resistant);IF(WearingArmor(context.Source)):AC(1);"
 
-new entry "__TWILIGHT DOMAIN__"
+new entry "__TWILIGHT_DOMAIN__"
 type "PassiveData"
 
 new entry "TwilightDomain_3_TwilightDomainSpells"
@@ -3066,7 +3066,7 @@ type "PassiveData"
 data "Properties" "IsHidden"
 data "Boosts" "ActionResource(StepsOfNight,1,0);IF(AbilityGreaterThan('Wisdom',13,context.Source)):ActionResource(StepsOfNight,1,0);IF(AbilityGreaterThan('Wisdom',15,context.Source)):ActionResource(StepsOfNight,1,0);IF(AbilityGreaterThan('Wisdom',17,context.Source)):ActionResource(StepsOfNight,1,0);IF(AbilityGreaterThan('Wisdom',19,context.Source)):ActionResource(StepsOfNight,1,0);IF(AbilityGreaterThan('Wisdom',21,context.Source)):ActionResource(StepsOfNight,1,0);IF(AbilityGreaterThan('Wisdom',23,context.Source)):ActionResource(StepsOfNight,1,0);"
 
-new entry "__DRAGON DOMAIN__"
+new entry "__DRAGON_DOMAIN__"
 type "PassiveData"
 
 new entry "DragonDomain_3_ChromaticAffinity"
@@ -3110,7 +3110,7 @@ data "PriorityOrder" "3506"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Target_DragonsBreath_Cleric);UnlockSpell(Target_ProtectionFromEnergy_Cleric);"
 
-new entry "__ARCANA DOMAIN__"
+new entry "__ARCANA_DOMAIN__"
 type "PassiveData"
 
 new entry "ArcanaDomain_3_ArcanaDomainSpells"
@@ -3380,7 +3380,7 @@ data "DescriptionParams" "DealDamage(1d8,Thunder)"
 data "Icon" "Action_DivineStrike_Thunder_Melee"
 data "StatsFunctors" "DealDamage(1d8,Thunder,,,0,,true,true)"
 
-new entry "__CIRCLE OF THE MOON 4200__"
+new entry "__CIRCLE_OF_THE_MOON_4200__"
 type "PassiveData"
 
 new entry "CircleOfTheMoon_3_CircleOfTheMoonSpells"
@@ -3437,7 +3437,7 @@ data "Properties" "Highlighted;ForceShowInCC"
 data "BoostContext" "OnCreate;OnLongRest;OnShortRest;OnCastResolved;OnActionResourcesChanged"
 data "Boosts" "ActionResource(MoonlightStep,1,0);IF(AbilityGreaterThan('Wisdom',13,context.Source)):ActionResource(MoonlightStep,1,0);IF(AbilityGreaterThan('Wisdom',15,context.Source)):ActionResource(MoonlightStep,1,0);IF(AbilityGreaterThan('Wisdom',17,context.Source)):ActionResource(MoonlightStep,1,0);IF(AbilityGreaterThan('Wisdom',19,context.Source)):ActionResource(MoonlightStep,1,0);IF(AbilityGreaterThan('Wisdom',21,context.Source)):ActionResource(MoonlightStep,1,0);IF(AbilityGreaterThan('Wisdom',23,context.Source)):ActionResource(MoonlightStep,1,0);IF(HasActionResource('MoonlightStep',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_MoonlightStep') or SpellId('Target_MoonlightStep_MoonDruid'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MoonlightStep,1,0));"
 
-new entry "__CIRCLE OF THE LAND 4300__"
+new entry "__CIRCLE_OF_THE_LAND_4300__"
 type "PassiveData"
 
 new entry "Land_3_CircleOfTheLandSpells"
@@ -3497,7 +3497,7 @@ data "Properties" "Highlighted;ForceShowInCC"
 data "BoostContext" "OnStatusApplied;OnStatusRemoved;OnCreate"
 data "Boosts" "StatusImmunity(SG_Disease);StatusImmunity(SG_Poisoned);StatusImmunity(SG_Charmed,ELEMENTAL,FEY);StatusImmunity(SG_Frightened,ELEMENTAL,FEY);IF(HasStatus('LAND_ARID',context.Source)):Resistance(Fire,Resistant);IF(HasStatus('LAND_POLAR',context.Source)):Resistance(Cold,Resistant);IF(HasStatus('LAND_TEMPERATE',context.Source)):Resistance(Lightning,Resistant);IF(HasStatus('LAND_TROPICAL',context.Source)):Resistance(Poison,Resistant);"
 
-new entry "__CIRCLE OF THE SEA 4400__"
+new entry "__CIRCLE_OF_THE_SEA_4400__"
 type "PassiveData"
 
 new entry "CircleOfTheSea_3_CircleOfTheSeaSpells"
@@ -3536,7 +3536,7 @@ data "Icon" "Sea_WrathOfTheSea"
 data "PriorityOrder" "4410"
 data "Properties" "Highlighted;ForceShowInCC"
 
-new entry "__CIRCLE OF DRAGONS 4500__"
+new entry "__CIRCLE_OF_DRAGONS_4500__"
 type "PassiveData"
 
 new entry "CircleOfTheSpores_3_CircleOfTheSporesSpells"
@@ -3587,7 +3587,7 @@ data "Icon" "Action_EndGameAlly_ZhentarimUnits"
 data "PriorityOrder" "4510"
 data "Properties" "Highlighted;ForceShowInCC"
 
-new entry "__CIRCLE OF THE UNBROKEN__"
+new entry "__CIRCLE_OF_THE_UNBROKEN__"
 type "PassiveData"
 
 new entry "Unbroken_3_ImprovedShillelagh"
@@ -3637,7 +3637,7 @@ data "StatsFunctorContext" "OnCast"
 data "Conditions" "(IsDruidCantrip() or TrueStrike()) and HasUseCosts('ActionPoint')"
 data "StatsFunctors" "ApplyStatus(WAR_MAGIC_BLOCK,100,1)"
 
-new entry "__CIRCLE OF DREAMS__"
+new entry "__CIRCLE_OF_DREAMS__"
 type "PassiveData"
 
 new entry "Dreams_3_Balm"
@@ -3891,7 +3891,7 @@ data "DescriptionParams" "Distance(1.5)"
 data "Icon" "PassiveAction_FightingStyle_Protection"
 data "Boosts" "UnlockInterrupt(Interrupt_WardingManeuver_BattleMaster)"
 
-new entry "__PSI WARRIOR 5400__"
+new entry "__PSI_WARRIOR_5400__"
 type "PassiveData"
 
 new entry "PsiWarrior_3_PsionicPower"
@@ -3955,7 +3955,7 @@ data "PriorityOrder" "5410"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "Resistance(Psychic, Resistant);StatusImmunity(SG_Charmed);StatusImmunity(SG_Frightened);"
 
-new entry "__BANNERET 5500__"
+new entry "__BANNERET_5500__"
 type "PassiveData"
 
 new entry "Banneret_3_KnightlyEnvoy"
@@ -4051,7 +4051,7 @@ data "PriorityOrder" "5510"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockInterrupt(Interrupt_HoldTheLine);"
 
-new entry "__RUNE KNIGHT__"
+new entry "__RUNE_KNIGHT__"
 type "PassiveData"
 
 new entry "RuneKnight_3_RuneCarver"
@@ -4190,7 +4190,7 @@ data "PriorityOrder" "5510"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "IF(SizeEqualOrGreater(Size.Large)):Advantage(AttackRoll);Resistance(Cold,Resistant);"
 
-new entry "__SORROW KNIGHT__"
+new entry "__SORROW_KNIGHT__"
 type "PassiveData"
 
 new entry "SorrowKnight_3_DespairingStrikes"
@@ -4505,7 +4505,7 @@ data "PriorityOrder" "6311"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpellVariant(SpellId('Shout_StepOfTheWind'),ModifyUseCosts(Replace,BonusActionPoint,0,-1,BonusActionPoint));"
 
-new entry "__MERCY 6400__"
+new entry "__MERCY_6400__"
 type "PassiveData"
 
 new entry "Mercy_3_HandOfHarm"
@@ -4616,7 +4616,7 @@ data "PriorityOrder" "6411"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Shout_SharpenTheBlade);"
 
-new entry "__SUN SOUL__"
+new entry "__SUN_SOUL__"
 type "PassiveData"
 
 new entry "SunSoul_3_RadiantSunBolt"
@@ -4648,7 +4648,7 @@ data "PriorityOrder" "6411"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Projectile_SearingSunburst);"
 
-new entry "__MYSTIC ARTS__"
+new entry "__MYSTIC_ARTS__"
 type "PassiveData"
 
 new entry "MysticArts_6_MysticFocus"
@@ -5441,7 +5441,7 @@ data "Properties" "Highlighted;ForceShowInCC"
 data "BoostContext" "OnEquip;OnProficiencyChange;OnShortRest;OnCreate"
 data "Boosts" "ActionResource(Tireless,1,0);IF(AbilityGreaterThan('Wisdom',13,context.Source)):ActionResource(Tireless,1,0);IF(AbilityGreaterThan('Wisdom',15,context.Source)):ActionResource(Tireless,1,0);IF(AbilityGreaterThan('Wisdom',17,context.Source)):ActionResource(Tireless,1,0);IF(AbilityGreaterThan('Wisdom',19,context.Source)):ActionResource(Tireless,1,0);IF(AbilityGreaterThan('Wisdom',21,context.Source)):ActionResource(Tireless,1,0);IF(AbilityGreaterThan('Wisdom',23,context.Source)):ActionResource(Tireless,1,0);"
 
-new entry "__BEAST MASTER__"
+new entry "__BEAST_MASTER__"
 type "PassiveData"
 
 new entry "CompanionsBond"
@@ -5473,7 +5473,7 @@ data "DescriptionParams" "DealDamage(1d6,Force)"
 data "Properties" "Highlighted;OncePerTurn"
 data "Boosts" "IF(HasStatus('HUNTERS_MARK',context.Target,GetSummoner(context.Source)) and HasDamageEffectFlag(DamageFlags.Hit)):DamageBonus(1d6,Force);"
 
-new entry "__GLOOM STALKER__"
+new entry "__GLOOM_STALKER__"
 type "PassiveData"
 
 new entry "GloomStalker_3_UmbralSight"
@@ -5568,7 +5568,7 @@ data "StatsFunctorContext" "OnAttack"
 data "Conditions" "HasStatus('HUNTERS_MARK',context.Target,context.Source) and IsWeaponAttack() and HasDamageEffectFlag(DamageFlags.Hit) and TotalAttackDamageDoneGreaterThan(0)"
 data "StatsFunctors" "IF(HasPassive('Hunter_11_SuperiorHuntersPrey',context.Source)):SpawnExtraProjectiles(Projectile_SuperiorHuntersPrey)"
 
-new entry "__FEY WANDERER 8400__"
+new entry "__FEY_WANDERER_8400__"
 type "PassiveData"
 
 new entry "FeyWanderer_3_DreadfulStrikes"
@@ -5619,7 +5619,7 @@ data "Properties" "Highlighted;ForceShowInCC;IsToggled;ToggledDefaultOn;ToggledD
 data "BoostContext" "OnCast;OnCombatStarted;OnCreate;OnTurn;OnCastResolved;OnActionResourcesChanged"
 data "Boosts" "IF(HasActionResource('MistyStep',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_MistyStep'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MistyStep,1,0));"
 
-new entry "__WINTER WALKER 8500__"
+new entry "__WINTER_WALKER_8500__"
 type "PassiveData"
 
 new entry "WinterWalker_3_FirigidExplorer"
@@ -5672,7 +5672,7 @@ data "PriorityOrder" "8511"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockInterrupt(Interrupt_ChillingRetribution);ActionResource(ChillingRetribution,1,0);IF(AbilityGreaterThan('Wisdom',13,context.Source)):ActionResource(ChillingRetribution,1,0);IF(AbilityGreaterThan('Wisdom',15,context.Source)):ActionResource(ChillingRetribution,1,0);IF(AbilityGreaterThan('Wisdom',17,context.Source)):ActionResource(ChillingRetribution,1,0);IF(AbilityGreaterThan('Wisdom',19,context.Source)):ActionResource(ChillingRetribution,1,0);IF(AbilityGreaterThan('Wisdom',21,context.Source)):ActionResource(ChillingRetribution,1,0);"
 
-new entry "__HOLLOW WARDEN__"
+new entry "__HOLLOW_WARDEN__"
 type "PassiveData"
 
 new entry "HollowWarden_3_HollowWardenSpells"
@@ -5927,7 +5927,7 @@ data "Icon" "ImprovedCunningStrike_StealthAttack"
 data "PriorityOrder" "9311"
 data "ToggleGroup" "Rogue_11_ImprovedCunningStrike"
 
-new entry "__SOULKNIFE 9400__"
+new entry "__SOULKNIFE_9400__"
 type "PassiveData"
 
 new entry "Soulknife_3_PsionicPower"
@@ -6002,7 +6002,7 @@ data "PriorityOrder" "9409"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Shout_PsychicVeil);"
 
-new entry "__DEAD THREE 9500__"
+new entry "__DEAD_THREE_9500__"
 type "PassiveData"
 
 new entry "DeadThree_3_Bloodthirst"
@@ -6055,7 +6055,7 @@ data "Icon" "ImprovedCunningStrike_Terrify"
 data "PriorityOrder" "9511"
 data "ToggleGroup" "Rogue_11_ImprovedCunningStrike"
 
-new entry "__HIGHWAY RIDER 9600__"
+new entry "__HIGHWAY_RIDER_9600__"
 type "PassiveData"
 
 new entry "HighwayRider_3_HairTrigger"
@@ -6098,7 +6098,7 @@ data "PriorityOrder" "9610"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Shout_HorseLord);"
 
-new entry "__SANGUINE THIEF__"
+new entry "__SANGUINE_THIEF__"
 type "PassiveData"
 
 new entry "SanguineThief_3_StolenPower"
@@ -6171,7 +6171,7 @@ data "PriorityOrder" "9709"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Target_SpeakWithDead,Singular,,UntilShortRest,Dexterity);"
 
-new entry "__BLADE OF RADIANCE__"
+new entry "__BLADE_OF_RADIANCE__"
 type "PassiveData"
 
 new entry "BladeOfRadiance_3_SanctifiedChampion"
@@ -6255,7 +6255,7 @@ data "PriorityOrder" "9606"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Zone_EruptingBlades);"
 
-new entry "__ARACHNOID STALKER__"
+new entry "__ARACHNOID_STALKER__"
 type "PassiveData"
 
 new entry "ArachnoidStalker_3_Webbing"
@@ -6347,7 +6347,7 @@ data "Boosts" "IF(not HasActionResource('InnateSorcery',1,0,false,false,context.
 new entry "StormsFury"
 type "PassiveData"
 
-new entry "__ABBERANT 10100__"
+new entry "__ABBERANT_10100__"
 type "PassiveData"
 
 new entry "Abberant_3_PsionicSpells"
@@ -6376,7 +6376,7 @@ data "PriorityOrder" "10106"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "Resistance(Psychic, Resistant);StatusImmunity(SG_Charmed);StatusImmunity(SG_Frightened);"
 
-new entry "__CLOCKWORK 10200__"
+new entry "__CLOCKWORK_10200__"
 type "PassiveData"
 
 new entry "Clockwork_3_ClockworkSpells"
@@ -6413,7 +6413,7 @@ data "PriorityOrder" "10206"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Target_BastionOfLaw);"
 
-new entry "__DRACONIC 10300__"
+new entry "__DRACONIC_10300__"
 type "PassiveData"
 
 new entry "DraconicBloodline_3_DraconicBloodlineSpells"
@@ -6442,7 +6442,7 @@ type "PassiveData"
 using "ElementalAffinity_Resistance_Check"
 data "DisplayName" "hd62b7853g8592g9285gb42bgac6b36b210fb;2"
 
-new entry "__WILD MAGIC 10400__"
+new entry "__WILD_MAGIC_10400__"
 type "PassiveData"
 
 new entry "WildMagic"
@@ -6478,7 +6478,7 @@ type "PassiveData"
 data "DisplayName" "h09804342gef67g4818gb855gf3b40b61b93f;1"
 data "PriorityOrder" "10411"
 
-new entry "__SPELLFIRE 10500__"
+new entry "__SPELLFIRE_10500__"
 type "PassiveData"
 
 new entry "SpellfireSorcery_3_SpellfireBurst"
@@ -6509,7 +6509,7 @@ data "Icon" "PassiveFeature_Counterspell"
 data "PriorityOrder" "10506"
 data "Properties" "Highlighted;ForceShowInCC"
 
-new entry "__FROST SORCERY__"
+new entry "__FROST_SORCERY__"
 type "PassiveData"
 
 new entry "FrostSorcery_3_CreateIce"
@@ -6559,7 +6559,7 @@ data "StatsFunctorContext" "OnDamage"
 data "Conditions" "IsSpell() and HasDamageDoneForType(DamageType.Cold);"
 data "StatsFunctors" "ApplyStatus(COLD_HEARTED, 100, 2)"
 
-new entry "__SHADOW SORCERY__"
+new entry "__SHADOW_SORCERY__"
 type "PassiveData"
 
 new entry "ShadowSorcery_3_ShadowSpells"
@@ -6585,7 +6585,7 @@ using "StrengthOfTheGrave"
 data "DisplayName" "h5526a041g5bc8g46c9g9b10g7fba9451bd7e;1"
 data "PriorityOrder" "10503"
 
-new entry "__HEROIC SORCERY__"
+new entry "__HEROIC_SORCERY__"
 type "PassiveData"
 
 new entry "HeroicSorcery_3_HeroicSpells"
@@ -6608,7 +6608,7 @@ data "StatsFunctorContext" "OnCast;OnAttack;OnCastResolved"
 data "Conditions" "SpellId('Shout_InnateSorcery');"
 data "StatsFunctors" "ApplyEquipmentStatus(MeleeMainHand,INNATE_BLADEWORK,100,10);ApplyEquipmentStatus(MeleeOffHand,INNATE_BLADEWORK,100,10);ApplyEquipmentStatus(RangedMainHand,INNATE_BLADEWORK,100,10);ApplyEquipmentStatus(RangedOffHand,INNATE_BLADEWORK,100,10);"
 
-new entry "__DIVINE SOUL__"
+new entry "__DIVINE_SOUL__"
 type "PassiveData"
 
 new entry "DivineSoul_3_DivineMagic"
@@ -7181,7 +7181,7 @@ data "StatsFunctorContext" "OnCast;OnStatusRemoved;OnStatusApplied"
 data "Conditions" "HasPassive('PactOfTheBlade_Hex',context.Source) and HasPassive('ThirstingBlade',context.Source) and ClassLevelHigherOrEqualThan(12,'Warlock',context.Source) and ((context.HasContextFlag(StatsFunctorContext.OnCast) and ExtraAttackSpellCheck() and HasUseCosts('ActionPoint', true) and not Tagged('EXTRA_ATTACK_BLOCKED',context.Source) and not HasStatus('SLAYER_PLAYER',context.Source) and not HasStatus('SLAYER_PLAYER_10',context.Source) and TurnBased(context.Source) and (HasPactWeapon(context.Source) or HasHexbladeWeapon(context.Source))) or (context.HasContextFlag(StatsFunctorContext.OnStatusRemoved) and StatusId('INITIAL_ATTACK_TECHNICAL') and TurnBased() and (HasPactWeapon(context.Target) or  HasHexbladeWeapon(context.Target))) or (context.HasContextFlag(StatsFunctorContext.OnStatusApplied) and StatusId('EXTRA_ATTACK_THIRSTING_BLADE_Q'))) and (HasPassive('PactOfTheBlade',context.Source) or HasPassive('PactOfTheBlade_Hex',context.Source));"
 data "StatsFunctors" "ApplyStatus(EXTRA_ATTACK_THIRSTING_BLADE_2, 100, 1)"
 
-new entry "__ARCHFEY 11100___"
+new entry "__ARCHFEY_11100__"
 type "PassiveData"
 
 new entry "Archfey_3_ArchfeySpells"
@@ -7228,7 +7228,7 @@ data "PriorityOrder" "11110"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "StatusImmunity(SG_Charmed);ActionResource(BeguilingDefenses,1,0);UnlockInterrupt(Interrupt_BeguilingDefenses_Free);UnlockInterrupt(Interrupt_BeguilingDefenses);"
 
-new entry "__CELESTIAL 11200__"
+new entry "__CELESTIAL_11200__"
 type "PassiveData"
 
 new entry "Celestial_3_CelestialSpells"
@@ -7268,7 +7268,7 @@ data "PriorityOrder" "11210"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockSpell(Shout_CelestialResilience);"
 
-new entry "__FIEND 11300__"
+new entry "__FIEND_11300__"
 type "PassiveData"
 
 new entry "Fiend_3_FiendSpells"
@@ -7322,7 +7322,7 @@ data "DisplayName" "h0527734cgb2d7g4989ga2dfg7797774aa33e;2"
 data "PriorityOrder" "11310"
 data "Properties" "Highlighted;ForceShowInCC"
 
-new entry "__GREAT OLD ONE 11400__"
+new entry "__GREAT_OLD_ONE_11400__"
 type "PassiveData"
 
 new entry "ClarifiedMortality"
@@ -7374,7 +7374,7 @@ data "PriorityOrder" "11410"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "Resistance(Psychic,Resistant);RedirectDamage(1,,Psychic,true);"
 
-new entry "__UNDEAD PATRON__"
+new entry "__UNDEAD_PATRON__"
 type "PassiveData"
 
 new entry "UndeadPatron_3_FormOfDread"
@@ -7609,7 +7609,7 @@ data "Properties" "IsToggled;ToggledDefaultAddToHotbar;MetaMagic;Highlighted"
 data "Boosts" "UnlockSpellVariant(SpellId('Target_DispelMagic_YMS') or SpellId('Target_DispelMagic_YMS_4') or SpellId('Target_DispelMagic_YMS_5') or SpellId('Target_DispelMagic_YMS_6'),ModifyUseCosts(Replace,BonusActionPoint,1,0,ActionPoint),ModifyIconGlow());"
 data "ToggleOffContext" "OnCastResolved"
 
-new entry "__WIZARD CONJURER__"
+new entry "__WIZARD_CONJURER__"
 type "PassiveData"
 
 new entry "Conjurer_3_BenignTransposition"
@@ -7649,7 +7649,7 @@ data "DisplayName" "hc026d5d2ga580g4189gbdbdgd10671ad2b07;2"
 data "PriorityOrder" "12110"
 data "Properties" "Highlighted;ForceShowInCC"
 
-new entry "__WIZARD__DIVINDER__"
+new entry "__WIZARD_DIVINER__"
 type "PassiveData"
 
 new entry "Portent"
@@ -7670,7 +7670,7 @@ data "StatsFunctorContext" "OnCast"
 data "Conditions" "IsSpellSchool(SpellSchool.Divination);"
 data "StatsFunctors" "IF(SpellPowerLevelEqualTo(6)):RestoreResource(SELF,SpellSlot,1,5);IF(SpellPowerLevelEqualTo(5)):RestoreResource(SELF,SpellSlot,1,4);IF(SpellPowerLevelEqualTo(4)):RestoreResource(SELF,SpellSlot,1,3);IF(SpellPowerLevelEqualTo(3)):RestoreResource(SELF,SpellSlot,1,2);IF(SpellPowerLevelEqualTo(2)):RestoreResource(SELF,SpellSlot,1,1);"
 
-new entry "__WIZARD ENCHANTER__"
+new entry "__WIZARD_ENCHANTER__"
 type "PassiveData"
 
 new entry "Enchanter_3_EnchantingConversationalist"
@@ -7726,7 +7726,7 @@ data "StatsFunctorContext" "OnCast"
 data "Conditions" "IsSpellOfSchool(SpellSchool.Enchantment) and not IsCantrip() and (HasUseCosts('SpellSlot') or HasUseCosts('WarlockSpellSlot') or HasUseCosts('ShadowSpellSlot'));"
 data "StatsFunctors" "RestoreResource(SELF,InstinctiveCharm,1,0);"
 
-new entry "__WIZARD__EVOKER__"
+new entry "__WIZARD_EVOKER__"
 type "PassiveData"
 
 new entry "PotentCantripPlayer"
@@ -7751,7 +7751,7 @@ data "DisplayName" "h9aee3403g58c0g4c53g8ca6g38914f4f8164;2"
 data "PriorityOrder" "12110"
 data "Properties" "Highlighted;ForceShowInCC"
 
-new entry "__WIZARD ILLUSIONIST__"
+new entry "__WIZARD_ILLUSIONIST__"
 type "PassiveData"
 
 new entry "ImprovedMinorIllusion"
@@ -7781,7 +7781,7 @@ data "PriorityOrder" "12210"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockInterrupt(Interrupt_IllusorySelf);UnlockInterrupt(Interrupt_IllusorySelf_2);UnlockInterrupt(Interrupt_IllusorySelf_3);UnlockInterrupt(Interrupt_IllusorySelf_4);UnlockInterrupt(Interrupt_IllusorySelf_5);UnlockInterrupt(Interrupt_IllusorySelf_6);ActionResource(Interrupt_IllusorySelf_Charge,1,0);"
 
-new entry "__WIZARD NECROMANCER__"
+new entry "__WIZARD_NECROMANCER__"
 type "PassiveData"
 
 new entry "Necromancer_3_NecromancySpellbook"
@@ -7827,7 +7827,7 @@ data "Icon" "PassiveFeature_GrimHarvest"
 data "PriorityOrder" "12210"
 data "Properties" "Highlighted;ForceShowInCC"
 
-new entry "__WIZARD TRANSMUTER__"
+new entry "__WIZARD_TRANSMUTER__"
 type "PassiveData"
 
 new entry "Transmuter_3_TransmutersStone"
@@ -7896,7 +7896,7 @@ data "Properties" "IsHidden"
 data "BoostContext" "OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged"
 data "Boosts" "ActionResource(ShapeShifter,1,0);IF(HasActionResource('ShapeShifter',1,0,false,false,context.Source)):UnlockSpellVariant(ShapeShifter(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,ShapeShifter,1,0));"
 
-new entry "__WIZARD BLANDSINGER__12303"
+new entry "__WIZARD_BLADESINGER_12303__"
 type "PassiveData"
 
 new entry "Bladesinger_3_Bladesong"
@@ -7958,7 +7958,7 @@ data "Properties" "IsHidden"
 data "StatsFunctorContext" "OnEquip;OnCreate"
 data "StatsFunctors" "ApplyEquipmentStatus(MeleeMainHand, BLADESONG_BLADEWORK,100,10);ApplyEquipmentStatus(MeleeOffHand, BLADESONG_BLADEWORK,100,10);"
 
-new entry "__WIZARD SANGROMANCER__"
+new entry "__WIZARD_SANGROMANCER__"
 type "PassiveData"
 
 new entry "Sangromancer_3_FullBlooded"
@@ -7992,7 +7992,7 @@ data "PriorityOrder" "12210"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockInterrupt(Interrupt_BloodForBlood_1);UnlockInterrupt(Interrupt_BloodForBlood_2);UnlockInterrupt(Interrupt_BloodForBlood_3);UnlockInterrupt(Interrupt_BloodForBlood_4);ActionResource(BloodForBloodTurn,1,0)"
 
-new entry "__GUNSLINGER 13000__"
+new entry "__GUNSLINGER_13000__"
 type "PassiveData"
 
 new entry "Gunslinger_1_QuickDraw"
@@ -8701,7 +8701,7 @@ data "Properties" "Highlighted;ForceShowInCC;IsToggled;ToggledDefaultAddToHotbar
 data "Boosts" "UnlockSpellVariant(HeightenedSpellCheck(),ModifyUseCosts(Add,Seal,2,0),ModifySavingThrowDisadvantage(),ModifyIconGlow());"
 data "ToggleOffContext" "OnCastResolved"
 
-new entry "__ARTIFICER 15000__"
+new entry "__ARTIFICER_15000__"
 type "PassiveData"
 
 new entry "Artificer_1_TinkersMagic"
@@ -8953,7 +8953,7 @@ data "PriorityOrder" "15109"
 data "Properties" "Highlighted;ForceShowInCC"
 data "Boosts" "UnlockInterrupt(Interrupt_ArcaneJolt);UnlockInterrupt(Interrupt_ArcaneJolt_SteelDefender);ActionResource(ArcaneJolt,1,0);ActionResource(ArcaneJoltTurn,1,0);IF(AbilityGreaterThan('Intelligence',13,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',15,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',17,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',19,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',21,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',23,context.Source)):ActionResource(ArcaneJolt,1,0);UnlockSpell(Target_ArcaneJolt);"
 
-new entry "__MONSTER HUNTER 16000__"
+new entry "__MONSTER_HUNTER_16000__"
 type "PassiveData"
 
 new entry "MonsterHunter_2_StudiedResponse"
@@ -9108,7 +9108,7 @@ data "Icon" "PassiveFeature_Generic_Magical"
 data "PriorityOrder" "16110"
 data "Properties" "Highlighted;ForceShowInCC"
 
-new entry "__FIGHTING STYLE FEAT__"
+new entry "__FIGHTING_STYLE_FEAT__"
 type "PassiveData"
 
 new entry "FightingStyle_Archery"
@@ -9188,7 +9188,7 @@ data "BoostContext" "OnEquip;OnCreate"
 data "BoostConditions" "MeleeUnarmed();"
 data "Boosts" "MonkWeaponDamageDiceOverride(LevelMapValue(UnarmedFighting));"
 
-new entry "__ORIGIN FEAT__"
+new entry "__ORIGIN_FEAT__"
 type "PassiveData"
 
 new entry "MagicInitiate_Cleric"
@@ -9221,7 +9221,7 @@ using "Lucky"
 data "DisplayName" "h1cb9ba99g7fe3g4c8cg91e4gf05330b1ae84;1"
 data "PriorityOrder" "600"
 
-new entry "__GENERAL FEAT__"
+new entry "__GENERAL_FEAT__"
 type "PassiveData"
 
 new entry "AbjurationAdept"
@@ -9764,7 +9764,7 @@ data "PriorityOrder" "700"
 data "Properties" "Highlighted"
 data "Boosts" "StatusImmunity(SG_Blinded);DarkvisionRangeMin(3);"
 
-new entry "__XANATHARS GUIDE TO EVERYTHING__"
+new entry "__XANATHARS_GUIDE_TO_EVERYTHING__"
 type "PassiveData"
 
 new entry "DragonFear"
@@ -9869,7 +9869,7 @@ data "PriorityOrder" "700"
 data "Properties" "Highlighted"
 data "Boosts" "Tag(RESTRAINED_ADV);ActionResource(Movement,1.5,0);"
 
-new entry "__TASHAS CAULDRON OF EVERYTHING__"
+new entry "__TASHAS_CAULDRON_OF_EVERYTHING__"
 type "PassiveData"
 
 new entry "MetamagicAdept"
@@ -9877,7 +9877,7 @@ type "PassiveData"
 data "Properties" "IsHidden"
 data "Boosts" "ActionResource(SorceryPoint,2,0);"
 
-new entry "__BIGBY PRESENTS GLORY OF THE GIANTS__"
+new entry "__BIGBY_PRESENTS_GLORY_OF_THE_GIANTS__"
 type "PassiveData"
 
 new entry "StrikeOfTheGiants"
@@ -10947,7 +10947,7 @@ data "Icon" "Spell_Evocation_WitchBolt"
 data "Boosts" "IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_WitchBolt'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));"
 data "StatsFunctors" "ApplyStatus(MAGICINITIATE_WITCHBOLT_UNLOCK,100,-1);"
 
-new entry "__FORGOTTEN REALMS HEROES OF FAERUN__"
+new entry "__FORGOTTEN_REALMS_HEROES_OF_FAERUN__"
 type "PassiveData"
 
 new entry "CultOfTheDragonInitiate"
@@ -11241,7 +11241,7 @@ data "PriorityOrder" "700"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockInterrupt(Interrupt_ZhentarimTactics);"
 
-new entry "__THE LORD OF THE RINGS ROLEPLAYING__"
+new entry "__THE_LORD_OF_THE_RINGS_ROLEPLAYING__"
 type "PassiveData"
 
 new entry "DeadlyArchery"
@@ -11296,7 +11296,7 @@ data "BoostContext" "OnEquip;OnCreate"
 data "BoostConditions" "not HasShieldEquipped(context.Source);"
 data "Boosts" "AC(1);"
 
-new entry "__THE CROOKED MOON__"
+new entry "__THE_CROOKED_MOON__"
 type "PassiveData"
 
 new entry "Altered"
@@ -11352,7 +11352,7 @@ data "PriorityOrder" "700"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockSpell(Shout_SwiftWitchcraft);"
 
-new entry "__GRIM HOLLOW PLAYERS GUIDE__"
+new entry "__GRIM_HOLLOW_PLAYERS_GUIDE__"
 type "PassiveData"
 
 new entry "Background_Prisoner"
@@ -11428,7 +11428,7 @@ data "PriorityOrder" "700"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockSpell(Shout_Dodge_BonusAction_NimblePhysique);IF(HasStatus('SG_Restrained',context.Source)):Advantage(AttackRoll);IF(HasStatus('SG_Restrained',context.Target)):Disadvantage(AttackTarget);"
 
-new entry "__NORTHLANDS WORLDBOOK__"
+new entry "__NORTHLANDS_WORLDBOOK__"
 type "PassiveData"
 
 new entry "HeroicRush"
@@ -11460,7 +11460,7 @@ data "PriorityOrder" "600"
 data "Properties" "Highlighted"
 data "Boosts" "IF(SpearExpertHoldingWeapon(context.Source)):AC(1);IF(SpearExpertAttackWeapon(context.Source)):CharacterWeaponDamage(ProficiencyBonus/2);"
 
-new entry "__ASTARIONS BOOK OF HUNGERS__"
+new entry "__ASTARIONS_BOOK_OF_HUNGERS__"
 type "PassiveData"
 
 new entry "Background_Carouser"
@@ -11508,7 +11508,7 @@ data "PriorityOrder" "600"
 data "Properties" "Highlighted"
 data "Boosts" "Tag(RESTRAINED_ADV);UnlockInterrupt(Interrupt_VitalityWard);ActionResource(VitalityWard,1,0)"
 
-new entry "__ARCANA UNLEASHED__"
+new entry "__ARCANA_UNLEASHED__"
 type "PassiveData"
 
 new entry "Background_SeerApprentice"
@@ -11670,7 +11670,7 @@ data "PriorityOrder" "600"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockSpell(Shout_Decanting);UnlockSpell(Shout_TimelyRetreat);ActionResource(TimelyRetreat,2,0);IF(CharacterLevelGreaterThan(4)):ActionResource(TimelyRetreat,1,0);IF(CharacterLevelGreaterThan(8)):ActionResource(TimelyRetreat,1,0)"
 
-new entry "__MAGIC ITEM__"
+new entry "__MAGIC_ITEM__"
 type "PassiveData"
 
 new entry "Blunderbuss_GiantSlayer_Passive"
@@ -12044,7 +12044,7 @@ data "PriorityOrder" "500"
 data "Properties" "Highlighted"
 data "Boosts" "Resistance(Thunder,Resistant);"
 
-new entry "__RACE GOLIATH__"
+new entry "__RACE_GOLIATH__"
 type "PassiveData"
 
 new entry "Goliath_1_PowerfulBuild"
@@ -12118,7 +12118,7 @@ data "PriorityOrder" "505"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockSpell(Shout_LargeForm);"
 
-new entry "__RACE AASIMAR__"
+new entry "__RACE_AASIMAR__"
 type "PassiveData"
 
 new entry "Aasimar_1_CelestialResistance"
@@ -12159,7 +12159,7 @@ data "PriorityOrder" "503"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockSpell(Shout_CelestialRevelation);"
 
-new entry "__RACE CHANGELING__"
+new entry "__RACE_CHANGELING__"
 type "PassiveData"
 
 new entry "Changeling_1_ChangelingInstincts"
@@ -12179,7 +12179,7 @@ data "PriorityOrder" "503"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockSpell(Target_ShapeShifter);UnlockSpell(Shout_ShapeShifterDismiss);"
 
-new entry "__RACE DHAMPIR__"
+new entry "__RACE_DHAMPIR__"
 type "PassiveData"
 
 new entry "Dhampir_1_TraceOfUndeath"
@@ -12200,7 +12200,7 @@ data "PriorityOrder" "500"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockSpell(Target_VampireBite_Astarion);"
 
-new entry "__RACE KALASHTAR__"
+new entry "__RACE_KALASHTAR__"
 type "PassiveData"
 
 new entry "Kalashtar_1_DualMind"
@@ -12230,7 +12230,7 @@ data "PriorityOrder" "500"
 data "Properties" "Highlighted"
 data "Boosts" "UnlockSpell(Shout_DreamKnowledge);"
 
-new entry "__RACE HIGH ELF__"
+new entry "__RACE_HIGH_ELF__"
 type "PassiveData"
 
 new entry "RaceSpell_MistyStep"
@@ -12255,7 +12255,7 @@ data "Boosts" "ActionResource(RaceSpellLevel2,1,0);IF(HasActionResource('RaceSpe
 data "StatsFunctorContext" "OnCreate"
 data "StatsFunctors" "ApplyStatus(MAGICINITIATE_MISTYSTEP_UNLOCK,100,-1);"
 
-new entry "__RACE WOOD ELF__"
+new entry "__RACE_WOOD_ELF__"
 type "PassiveData"
 
 new entry "RaceSpell_Longstrider"
@@ -12280,7 +12280,7 @@ data "Boosts" "ActionResource(RaceSpellLevel2,1,0);IF(HasActionResource('RaceSpe
 data "StatsFunctorContext" "OnCreate"
 data "StatsFunctors" "ApplyStatus(MAGICINITIATE_PASSWITHOUTTRACE_UNLOCK,100,-1);"
 
-new entry "__RACE ICE ELF__"
+new entry "__RACE_ICE_ELF__"
 type "PassiveData"
 
 new entry "RaceSpell_RayOfFrost"
@@ -12310,7 +12310,7 @@ data "Boosts" "ActionResource(RaceSpellLevel2,1,0);IF(HasActionResource('RaceSpe
 data "StatsFunctorContext" "OnCreate"
 data "StatsFunctors" "ApplyStatus(MAGICINITIATE_GUSTOFWIND_UNLOCK,100,-1);"
 
-new entry "__RACE DROW__"
+new entry "__RACE_DROW__"
 type "PassiveData"
 
 new entry "RaceSpell_Darkness"
@@ -12335,7 +12335,7 @@ data "Boosts" "ActionResource(RaceSpellLevel2,1,0);IF(HasActionResource('RaceSpe
 data "StatsFunctorContext" "OnCreate"
 data "StatsFunctors" "ApplyStatus(MAGICINITIATE_DARKNESS_UNLOCK,100,-1);"
 
-new entry "__RACE GITHYANKI__"
+new entry "__RACE_GITHYANKI__"
 type "PassiveData"
 
 new entry "RaceSpell_Jump"
@@ -12349,7 +12349,7 @@ data "Boosts" "ActionResource(RaceSpellLevel1,1,0);IF(HasActionResource('RaceSpe
 data "StatsFunctorContext" "OnCreate"
 data "StatsFunctors" "ApplyStatus(MAGICINITIATE_JUMP_UNLOCK,100,-1);"
 
-new entry "__RACE TIEF__"
+new entry "__RACE_TIEF__"
 type "PassiveData"
 
 new entry "RaceSpell_RayOfSickness"
