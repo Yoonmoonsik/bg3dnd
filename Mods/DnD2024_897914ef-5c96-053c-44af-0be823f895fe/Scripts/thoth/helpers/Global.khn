@@ -157,3 +157,10 @@ function CharismaIsBestMentalAbility(entity)
     local chaMod = GetModifier(entity.Charisma)
     return ConditionResult(chaMod > GetModifier(entity.Intelligence) and chaMod > GetModifier(entity.Wisdom))
 end
+
+function HasActiveAstralKnowledge(entity)
+    local entity = entity or context.Source
+    local result = HasStatus('ASTRAL_KNOWLEDGE_STRENGTH', entity) | HasStatus('ASTRAL_KNOWLEDGE_DEXTERITY', entity) | HasStatus('ASTRAL_KNOWLEDGE_INTELLIGENCE', entity) | HasStatus('ASTRAL_KNOWLEDGE_WISDOM', entity) | HasStatus('ASTRAL_KNOWLEDGE_CHARISMA', entity)
+    result = result | HasStatus('DREAM_KNOWLEDGE_STRENGTH', entity) | HasStatus('DREAM_KNOWLEDGE_DEXTERITY', entity) | HasStatus('DREAM_KNOWLEDGE_INTELLIGENCE', entity) | HasStatus('DREAM_KNOWLEDGE_WISDOM', entity) | HasStatus('DREAM_KNOWLEDGE_CHARISMA', entity)
+    return ConditionResult(result.Result, {ConditionError("UnavailableUntilRest")}, {ConditionError("UnavailableUntilRest")})
+end

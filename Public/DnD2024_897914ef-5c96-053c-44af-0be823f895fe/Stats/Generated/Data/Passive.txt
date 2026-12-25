@@ -12228,8 +12228,10 @@ data "Description" "h9105e090ga08cg9a3fgb40ag60da6cec8ae0;2"
 data "Icon" "Action_FeyPresence"
 data "PriorityOrder" "500"
 data "Properties" "Highlighted"
-data "BoostContext" "OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged"
-data "Boosts" "ActionResource(RaceSpellLevel1,1,0);IF(HasActionResource('RaceSpellLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_FaerieFire'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,RaceSpellLevel1,1,0));"
+data "Boosts" "UnlockSpell(Shout_DreamKnowledge);"
+
+new entry "__RACE HIGH ELF__"
+type "PassiveData"
 
 new entry "RaceSpell_MistyStep"
 type "PassiveData"
