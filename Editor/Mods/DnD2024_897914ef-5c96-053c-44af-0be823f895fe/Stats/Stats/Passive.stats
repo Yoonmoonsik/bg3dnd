@@ -16029,6 +16029,21 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Movement,1.5,0);UnlockInterrupt(Interrupt_ResilientAnatomy);ActionResource(ResilientAnatomy,2,0);IF(CharacterLevelGreaterThan(4)):ActionResource(ResilientAnatomy,1,0);IF(CharacterLevelGreaterThan(8)):ActionResource(ResilientAnatomy,1,0);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f9a0d0e0-e6fb-4a95-84c2-fbc06a19060b" />
+        <field name="Name" type="NameTableFieldDefinition" value="PortalJumper" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hae458d72g0246g4208g9dc9g6cccfc9e7a03" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf6af72cdg8b96g46cegb0a2g8b2f43fb58ee" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_MistyStep" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_PortalStep);ActionResource(PortalStep,2,0);IF(CharacterLevelGreaterThan(4)):ActionResource(PortalStep,1,0);IF(CharacterLevelGreaterThan(8)):ActionResource(PortalStep,1,0);ActionResource(PortalStepTurn,1,0);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(PORTAL_JUMPER_START,100,-1);" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3d439271-bb9f-4910-9651-8c198e30c3a9" />

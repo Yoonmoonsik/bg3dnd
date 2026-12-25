@@ -11621,6 +11621,18 @@ data "Conditions" "HealDoneGreaterThan(0) and IsSpell() and Ally() and not Self(
 data "Boosts" "UnlockSpell(Target_Resistance);UnlockSpell(Target_Resistance_ArcaneSafeguard);ActionResource(ArcaneSafeguard,2,0);IF(CharacterLevelGreaterThan(4)):ActionResource(ArcaneSafeguard,1,0);IF(CharacterLevelGreaterThan(8)):ActionResource(ArcaneSafeguard,1,0);"
 data "StatsFunctors" "ApplyStatus(SHELTERING_AID,100,-1)"
 
+new entry "PortalJumper"
+type "PassiveData"
+data "DisplayName" "hae458d72g0246g4208g9dc9g6cccfc9e7a03;1"
+data "Description" "hf6af72cdg8b96g46cegb0a2g8b2f43fb58ee;1"
+data "DescriptionParams" "Distance(4.5)"
+data "Icon" "Spell_Conjuration_MistyStep"
+data "PriorityOrder" "600"
+data "Properties" "Highlighted"
+data "StatsFunctorContext" "OnCreate"
+data "Boosts" "UnlockSpell(Target_PortalStep);ActionResource(PortalStep,2,0);IF(CharacterLevelGreaterThan(4)):ActionResource(PortalStep,1,0);IF(CharacterLevelGreaterThan(8)):ActionResource(PortalStep,1,0);ActionResource(PortalStepTurn,1,0);"
+data "StatsFunctors" "ApplyStatus(PORTAL_JUMPER_START,100,-1);"
+
 new entry "ArcaneUndertaker"
 type "PassiveData"
 data "DisplayName" "h421a14b7gcd9cg444dg9086g1881d39e1e87;1"

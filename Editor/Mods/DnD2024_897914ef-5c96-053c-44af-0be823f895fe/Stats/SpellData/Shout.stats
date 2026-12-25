@@ -13800,6 +13800,66 @@
         <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasProficiencyBonus(context.CheckedAbility,Skill.Survival,context.Source)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7a2c4d06-73ce-4668-b7e6-f6a72a929540" />
+        <field name="Name" type="NameTableFieldDefinition" value="PortalJumperResilience" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_PortalJumperResilience_Necrotic;Shout_PortalJumperResilience_Psychic;Shout_PortalJumperResilience_Radiant" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd2a6b2e6gf50cg44f1g9fe3g1143d8817e0b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he63eb01dgb214g4057ga3feg248f931430eb" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_ArcaneRecovery" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Action_Impact_ArcaneRecovery" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="03114753-8d91-4c52-8207-728a67cdd59b,,;,,;51c06d74-c048-452a-a248-41a751728e3e,,;e9731a5c-e4ba-4872-8950-36d625061ec3,,;8fcb1f19-a84b-486d-81fa-098aaf7cc9be,,;,,;c5bd6ce6-281c-4314-9f74-9f7bb2f4cf03,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="271665f4-5c3c-4bb4-933d-8a7daf8268b5" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="b88e4a1e-4eef-470c-8d12-6db53c48a1e8" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEnergy" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8a4f2934-8c6c-4251-807c-f38e88cd70bd" />
+        <field name="Name" type="NameTableFieldDefinition" value="PortalJumperResilience_Necrotic" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7a2c4d06-73ce-4668-b7e6-f6a72a929540" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_PortalJumperResilience" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PORTAL_JUMPER_NECROTIC,100,-1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Necrotic" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1acad36eg1d2ag46c5g9b98g906b8a17bb70_6" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="433bd668-c854-48a5-b90d-76da76935bff" />
+        <field name="Name" type="NameTableFieldDefinition" value="PortalJumperResilience_Psychic" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7a2c4d06-73ce-4668-b7e6-f6a72a929540" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_PortalJumperResilience" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PORTAL_JUMPER_PSYCHIC,100,-1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Psychic" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1acad36eg1d2ag46c5g9b98g906b8a17bb70_10" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0d5bfc30-1cbb-4a55-a83a-63d64ebccd79" />
+        <field name="Name" type="NameTableFieldDefinition" value="PortalJumperResilience_Radiant" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7a2c4d06-73ce-4668-b7e6-f6a72a929540" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_PortalJumperResilience" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(PORTAL_JUMPER_RADIANT,100,-1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Radiant" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1acad36eg1d2ag46c5g9b98g906b8a17bb70_12" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="Temporary" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f6b2042b-4167-4cd8-908b-1d2a9b1678e8" />
