@@ -1,6 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <stats stat_object_definition_id="3e76b74c-a5ae-4268-944a-aa9c31e2185e">
   <stat_objects>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="09269fe4-4c4b-4119-a49c-cf2602ec8cc9" />
+        <field name="Name" type="NameTableFieldDefinition" value="__RULES__" />
+      </fields>
+    </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="42b03a0a-7d88-4862-9f50-c7a8c7d76031" />
@@ -167,6 +173,12 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_UnarmedAttack" />
       </fields>
     </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1ca5475b-ffba-4788-8713-b0a794fdfff7" />
+        <field name="Name" type="NameTableFieldDefinition" value="__COMMON_PASSIVES__" />
+      </fields>
+    </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="68145b69-891b-4f5f-8858-7db1b53ec127" />
@@ -294,6 +306,12 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfd791ef7g7534g8fdcgba6ag9741c29e31d4" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="HitPointDice06" />
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(ExceptionClassLevelEqual(1)):ActionResource(HitPointDice08,1,0);IF(ExceptionClassLevelEqual(2)):ActionResource(HitPointDice08,2,0);IF(ExceptionClassLevelEqual(3)):ActionResource(HitPointDice08,3,0);IF(ExceptionClassLevelEqual(4)):ActionResource(HitPointDice08,4,0);IF(ExceptionClassLevelEqual(5)):ActionResource(HitPointDice08,5,0);IF(ExceptionClassLevelEqual(6)):ActionResource(HitPointDice08,6,0);IF(ExceptionClassLevelEqual(7)):ActionResource(HitPointDice08,7,0);IF(ExceptionClassLevelEqual(8)):ActionResource(HitPointDice08,8,0);IF(ExceptionClassLevelEqual(9)):ActionResource(HitPointDice08,9,0);IF(ExceptionClassLevelEqual(10)):ActionResource(HitPointDice08,10,0);IF(ExceptionClassLevelEqual(11)):ActionResource(HitPointDice08,11,0);IF(ExceptionClassLevelEqual(12)):ActionResource(HitPointDice08,12,0);IF(HasActionResource('HitPointDice12', 1,0, false, false, context.Source)):UnlockSpellVariant(SpellId('Shout_HitPointDice'),ModifyVisuals(HitPointDice12));IF(HasActionResource('HitPointDice10', 1,0, false, false, context.Source) and not HasActionResource('HitPointDice12', 1,0, false, false, context.Source)):UnlockSpellVariant(SpellId('Shout_HitPointDice'),ModifyVisuals(HitPointDice10));IF(HasActionResource('HitPointDice08', 1,0, false, false, context.Source) and not HasActionResource('HitPointDice12', 1,0, false, false, context.Source) and not HasActionResource('HitPointDice10', 1,0, false, false, context.Source)):UnlockSpellVariant(SpellId('Shout_HitPointDice'),ModifyVisuals(HitPointDice08));" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="944b2ff0-336d-4766-beba-8c188bc4d60a" />
+        <field name="Name" type="NameTableFieldDefinition" value="__BACKGROUND__" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -612,6 +630,12 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h502820d0g8b37g078bg65f7g4a80446379d8" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd188309dgb0b1g469eg9f89g5a8e7611ccbf" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ProficiencyBonus(Skill,Intimidation);ProficiencyBonus(Skill,Perception)" />
+      </fields>
+    </stat_object>
+    <stat_object color="#FF000000" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4cd928ee-3c1a-47f9-97e3-7463e1925ded" />
+        <field name="Name" type="NameTableFieldDefinition" value="__COMBAT_PASSIVES__" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
