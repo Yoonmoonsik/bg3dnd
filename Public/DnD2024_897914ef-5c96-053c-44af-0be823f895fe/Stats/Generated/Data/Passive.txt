@@ -11621,6 +11621,12 @@ data "Conditions" "HealDoneGreaterThan(0) and IsSpell() and Ally() and not Self(
 data "Boosts" "UnlockSpell(Target_Resistance);UnlockSpell(Target_Resistance_ArcaneSafeguard);ActionResource(ArcaneSafeguard,2,0);IF(CharacterLevelGreaterThan(4)):ActionResource(ArcaneSafeguard,1,0);IF(CharacterLevelGreaterThan(8)):ActionResource(ArcaneSafeguard,1,0);"
 data "StatsFunctors" "ApplyStatus(SHELTERING_AID,100,-1)"
 
+new entry "Background_HorizonWeaverInitiate"
+type "PassiveData"
+data "DisplayName" "h752f2876gf313g4b1dg8f55g1c67a271196b;1"
+data "Description" "h057bb147g430cg4584gb6f4gcbd674e359f8;1"
+data "Boosts" "ProficiencyBonus(Skill,Acrobatics);ProficiencyBonus(Skill,Survival)"
+
 new entry "PortalJumper"
 type "PassiveData"
 data "DisplayName" "hae458d72g0246g4208g9dc9g6cccfc9e7a03;1"
