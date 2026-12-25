@@ -133,9 +133,17 @@ Support is entirely voluntary and grants no special access, priority requests, o
 [*][b]Spanish / Latin Spanish Translation:[/b] [url=https://github.com/incolhermex-droid]incolhermex-droid[/url]
 [*][b]Turkish Translation:[/b] [url=https://github.com/batuhansekban]batuhansekban[/url]
 [*][b]Ukrainian Translation:[/b] [url=https://discord.gg/VxSvMqQ6sS]TableTop BRAMA community[/url]
-[*][b]Item Models:[/b] [url=https://mod.io/g/baldursgate3/u/skirbie]skirbie[/url] ([url=https://mod.io/g/baldursgate3/m/viper-carbine-steampunk-rifle-gun]Viper Carbine Steampunk Rifle Gun[/url], [url=https://mod.io/g/baldursgate3/m/hand-cannon-gunslinger-weapon]Hand Cannon Gunslinger Weapon[/url])
-[*][b]Item Models:[/b] [url=https://sketchfab.com/dakotakimble]Dak Attack[/url] ([url=https://sketchfab.com/3d-models/blunderbuss-dabef1eda0e845efbbe3216cc07376f9]Blunderbuss[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url], converted for BG3)
+[*][b]Item Models:[/b] [url=https://sketchfab.com/UofA-CDH]The Center for Digital Humanities UArizona[/url] ([url=https://sketchfab.com/3d-models/18th-century-musket-replica-fe953d818e8745daa6b6b8c6ac63e08c]18th Century Musket Replica[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url], modified and converted for BG3)
+[*][b]Item Models:[/b] [url=https://sketchfab.com/Cyril43]Cyril43[/url] ([url=https://sketchfab.com/3d-models/flintlock-pistol-d2b82ab60b6a4960bf859953bb933595]Flintlock pistol[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url], modified and converted for BG3)
+[*][b]Item Models:[/b] [url=https://sketchfab.com/Luka92]Luka92[/url] ([url=https://sketchfab.com/3d-models/low-poly-blunderbuss-34418471b8f541749a64bb12592226a8]Low-poly blunderbuss[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url], modified and converted for BG3)
 [*][b]Horse Model:[/b] [url=https://blendswap.com/profile/775718]fdoss001[/url] ([url=https://blendswap.com/blend/28627]Horse Rigged All Gaits[/url], [url=https://creativecommons.org/publicdomain/zero/1.0/]CC0 1.0[/url]), based on [url=https://blendswap.com/profile/18091]Tarnyloo[/url] ([url=https://blendswap.com/blend/17172]Horse[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url]), modified and converted for BG3
+[/list]
+
+[size=4][b]Models Used in Past Versions[/b][/size]
+[list]
+[*][b]Item Models:[/b] [url=https://sketchfab.com/OptiCube]Arthur Krut[/url] ([url=https://sketchfab.com/3d-models/viper-steam-carbine-ece6c588b9a34e1aa9af28b80b20d166]Viper Steam Carbine[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url], via [url=https://mod.io/g/baldursgate3/m/viper-carbine-steampunk-rifle-gun]Viper Carbine - Steampunk Rifle Gun[/url] by [url=https://mod.io/g/baldursgate3/u/skirbie]skirbie[/url])
+[*][b]Item Models:[/b] [url=https://sketchfab.com/mikelkel2]Mik Santos[/url] ([url=https://sketchfab.com/3d-models/revolver-6e62a5c020024d47aac3782910e40d13]Revolver[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url], via [url=https://mod.io/g/baldursgate3/m/hand-cannon-gunslinger-weapon]Hand Cannon - Gunslinger Pistol[/url] by [url=https://mod.io/g/baldursgate3/u/skirbie]skirbie[/url])
+[*][b]Item Models:[/b] [url=https://sketchfab.com/dakotakimble]Dak Attack[/url] ([url=https://sketchfab.com/3d-models/blunderbuss-dabef1eda0e845efbbe3216cc07376f9]Blunderbuss[/url], licensed under [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url], converted for BG3)
 [/list]
 
 [size=5][b]Legal[/b][/size]
