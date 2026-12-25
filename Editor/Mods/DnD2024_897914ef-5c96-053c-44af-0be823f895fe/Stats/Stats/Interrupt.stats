@@ -4810,6 +4810,23 @@
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="858c9773-8d5b-45e9-a1e8-a0b0f7954945" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_ResilientAnatomy" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4707ad22gb776g482eg89d2g2f4e37cbaf8c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hda37f08fg696bg411bgb2e9g352ffe89d2cc" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Magical" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedSavingThrow() and Self(context.Observer,context.Target) and not AnyEntityIsItem() and IsFlatValueInterruptInteresting(4) and HasSavingThrowWithAbility(Ability.Constitution)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_OBSERVER,1d4);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;ResilientAnatomy:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="ResilientAnatomy" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="dca67f32-cbc9-405f-8b22-4ae8152af50d" />
