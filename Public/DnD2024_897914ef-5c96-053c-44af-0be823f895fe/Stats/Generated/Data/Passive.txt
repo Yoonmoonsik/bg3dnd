@@ -218,6 +218,12 @@ data "Properties" "IsHidden"
 data "StatsFunctorContext" "OnLongRest"
 data "StatsFunctors" "IF(not HasPassive('YMS_NoReroll',context.Source) and RollDieAgainstDC(DiceType.d20,11)):ApplyStatus(INSPIRATION_FROM_BACKGROUND,100,10)"
 
+new entry "Background_Magewright"
+type "PassiveData"
+data "DisplayName" "h03d1b2c7g2f60g4350gba0eg0f1d2684e418;1"
+data "Description" "hf44972d0g743eg4eeagad9dg51a6c19009a2;1"
+data "Boosts" "ProficiencyBonus(Skill,Arcana);ProficiencyBonus(Skill,Insight)"
+
 new entry "Background_ChondathanFreebooter"
 type "PassiveData"
 data "DisplayName" "he12b9f94g6f02gff63gc972g8305903353f4;1"
