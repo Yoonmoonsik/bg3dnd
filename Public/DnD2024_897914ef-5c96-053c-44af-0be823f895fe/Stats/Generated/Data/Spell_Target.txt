@@ -20710,6 +20710,12 @@ data "PrepareEffect" "78b419eb-8ada-47f4-904a-5f335971a331"
 data "CastEffect" "5d7a0ad1-ac47-4f03-8c36-cce8184e1df0"
 data "TargetEffect" "5eccabb5-4b4f-4d3a-87ed-69a2c27b7f18"
 
+new entry "Target_Resistance_ArcaneSafeguard"
+type "SpellData"
+data "SpellType" "Target"
+using "Target_Resistance"
+data "UseCosts" "BonusActionPoint:1;ArcaneSafeguard:1"
+
 new entry "Target___GENERAL FEAT__"
 type "SpellData"
 data "SpellType" "Target"
