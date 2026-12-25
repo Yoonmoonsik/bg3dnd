@@ -555,7 +555,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="ENSNARED_VINES" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5270043e-c7e3-4a53-bdf9-84c80deb8f15" />
         <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="RestrainedAthleticsCheck()" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not InSurface('SurfaceVines')):RemoveStatus(ENSNARED_VINES)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not InSurface('SurfaceVines') and not InSurface('SurfaceBlood') and not InSurface('SurfaceBloodElectrified') and not InSurface('SurfaceBloodFrozen') and not InSurface('SurfaceBloodSilver')):RemoveStatus(ENSNARED_VINES)" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
         <field name="TooltipSave" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h372cfd49gd35fg439bgba78g704339ce057b" version="1" />
@@ -1952,7 +1952,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hacf33076g240bg4b07ga79ag09d4d27db2d7" version="1" />
         <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="RestrainedAthleticsCheck()" />
         <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnTurn" enumeration_type_name="StatusEvent" version="1" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not InSurface('SurfaceWeb')):RemoveStatus(WEB)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not InSurface('SurfaceWeb') and not InSurface('SurfaceBlood') and not InSurface('SurfaceBloodElectrified') and not InSurface('SurfaceBloodFrozen') and not InSurface('SurfaceBloodSilver')):RemoveStatus(WEB)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1960,7 +1960,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="4f6fc3f0-3c3f-4072-b5ef-ba76fd60e04c" />
         <field name="Name" type="NameTableFieldDefinition" value="DIFFICULT_TERRAIN_WEB" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="e470d660-5aff-4589-b05d-83561c2e44f0" />
-        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(WEB)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="IF(not InSurface('SurfaceBlood') and not InSurface('SurfaceBloodElectrified') and not InSurface('SurfaceBloodFrozen') and not InSurface('SurfaceBloodSilver')):RemoveStatus(WEB)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1968,7 +1968,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="494d328c-b9f1-4cb2-9fc1-73b2ba139592" />
         <field name="Name" type="NameTableFieldDefinition" value="DIFFICULT_TERRAIN_VINES" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9ff6b55c-78b0-483d-a32d-62a987dfe683" />
-        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(ENSNARED_VINES)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="IF(not InSurface('SurfaceBlood') and not InSurface('SurfaceBloodElectrified') and not InSurface('SurfaceBloodFrozen') and not InSurface('SurfaceBloodSilver')):RemoveStatus(ENSNARED_VINES)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
