@@ -6168,6 +6168,49 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6261d74a-f110-4d4c-89e0-aac1e2f57808" />
+        <field name="Name" type="NameTableFieldDefinition" value="CLAIRVOYANCE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h272279c0g0095g4a2cg8710g6e642f910665" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h99c23f21g5735g4a42ga11dgcc829d67993e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Clairvoyance" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CLAIRVOYANCE" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasStatus('CLAIRVOYANCE_MARK',context.Target)):Advantage(AttackRoll);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4a4781e0-2031-4ae4-b975-2b8c9ebe992b" />
+        <field name="Name" type="NameTableFieldDefinition" value="CLAIRVOYANCE_AURA" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CLAIRVOYANCE_AURA" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="6" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Character() and not Dead() and not Self()):ApplyStatus(CLAIRVOYANCE_MARK,100,-1)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="7b514e40-b152-4978-a20f-2dd86713630b" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="edd207d2-1c9b-44a0-af30-5224041ad69b" />
+        <field name="Name" type="NameTableFieldDefinition" value="CLAIRVOYANCE_SENSOR" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CLAIRVOYANCE_SENSOR" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="84be28b3-6fdf-4b62-86e2-1f3b333aab81" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4ff0d729-3953-43b1-b8ee-ffedab764091" />
+        <field name="Name" type="NameTableFieldDefinition" value="CLAIRVOYANCE_MARK" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h272279c0g0095g4a2cg8710g6e642f910665" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h89e78e13gf242g4c30gb9f9g9fa5cf4c0326" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Clairvoyance" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CLAIRVOYANCE_MARK" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c9d9e006-93a5-416d-8aa0-6b8aac373c39" />
         <field name="Name" type="NameTableFieldDefinition" value="BOLSTER_FROM_DEATH" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8d5c8ce1ge30bg4475ga9c0gd83a082a8d88" version="1" />
@@ -9959,6 +10002,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_DETECTEVILANDGOOD" />
         <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_DETECTEVILANDGOOD" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_DetectEvilAndGood,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9a0f75fc-9255-4932-985d-3c1c9342b3a0" />
+        <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_CLAIRVOYANCE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_CLAIRVOYANCE" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Clairvoyance,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
       </fields>

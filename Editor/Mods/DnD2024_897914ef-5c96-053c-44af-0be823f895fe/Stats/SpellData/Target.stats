@@ -4337,6 +4337,53 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="db5d860f-8407-4c59-a064-b1ad63baab95" />
+        <field name="Name" type="NameTableFieldDefinition" value="Clairvoyance" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="03842bdc-cc10-4633-a283-320e5cf80179" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,CLAIRVOYANCE,100,100);GROUND:Summon(814da54b-8661-466d-b439-60ec680ee209, 100,,,'ClairvoyanceStack',CLAIRVOYANCE_AURA,CLAIRVOYANCE_SENSOR);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Character()" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Clairvoyance" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h272279c0g0095g4a2cg8710g6e642f910665" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6d5dc779g5516g4e21g90fega2da68df7bd8" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CLAIRVOYANCE,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cdff2268-90b4-4641-8f06-0358175ff67b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Clairvoyance_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="db5d860f-8407-4c59-a064-b1ad63baab95" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Clairvoyance" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c50af4bf-405b-4125-b571-9a2c97a45cff" />
+        <field name="Name" type="NameTableFieldDefinition" value="Clairvoyance_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cdff2268-90b4-4641-8f06-0358175ff67b" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7e44c5a8-0dc9-4c9b-956d-322e0b71a495" />
+        <field name="Name" type="NameTableFieldDefinition" value="Clairvoyance_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c50af4bf-405b-4125-b571-9a2c97a45cff" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b302e534-7dad-459e-a72f-79b88e485e7c" />
@@ -26881,6 +26928,14 @@
         <field name="UUID" type="IdTableFieldDefinition" value="4aee851c-52b3-44b6-99f6-6f4d070e97c7" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneEye_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="03842bdc-cc10-4633-a283-320e5cf80179" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="923dc136-5bf2-4ad1-ad4d-a2c646873d14" />
+        <field name="Name" type="NameTableFieldDefinition" value="Clairvoyance_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="db5d860f-8407-4c59-a064-b1ad63baab95" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
       </fields>
     </stat_object>

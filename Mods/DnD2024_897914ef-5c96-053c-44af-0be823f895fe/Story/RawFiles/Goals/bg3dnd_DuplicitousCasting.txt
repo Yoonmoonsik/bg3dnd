@@ -365,6 +365,13 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_DETECTEVILANDGOOD", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Target_Clairvoyance", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_CLAIRVOYANCE", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Target_Sanctuary", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_SANCTUARY", 6.0);

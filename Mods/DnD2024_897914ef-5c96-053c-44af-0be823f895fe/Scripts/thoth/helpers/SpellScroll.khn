@@ -146,6 +146,7 @@ local SPELL_CLASS_MAP = {
     Target_SpiritualWeapon_spellscroll = '2 Cleric',
     Target_WardingBond_spellscroll = '2 Cleric Paladin',
 
+    Target_Clairvoyance_spellscroll = '3 Bard Cleric Sorcerer Wizard',
     Target_AnimateDead_spellscroll = '3 Cleric Warlock Wizard',
     Zone_AstralFlood_spellscroll = '3 Bard Cleric Sorcerer Warlock Wizard',
     Target_BestowCurse_spellscroll = '3 Bard Cleric Wizard',
@@ -366,6 +367,7 @@ local SUBCLASS_SCROLL_MAP = {
     Target_SpikeGrowth_spellscroll = { {'NatureDomain_3_NatureDomainSpells', 'Cleric', 3} },
     Target_SpiritualWeapon_spellscroll = { {'Crown_3_CrownSpells', 'Paladin', 5}, {'Conquest_3_OathSpells', 'Paladin', 5} },
     Target_WardingBond_spellscroll = { {'BattleSmith_3_Spells', 'Artificer', 5} },
+    Target_Clairvoyance_spellscroll = { {'GreatOldOne_3_PsychicSpells', 'Warlock', 5}, {'GreatOldOne_3_PsychicSpells_Subtle', 'Warlock', 5} },
     Target_AnimateDead_spellscroll = { {'CircleOfTheSpores_3_CircleOfTheSporesSpells', 'Druid', 5} },
     Target_BestowCurse_spellscroll = { {'Conquest_3_OathSpells', 'Paladin', 9}, {'Hexblade_3_HexbladeSpells', 'Warlock', 5} },
     Shout_Blink_spellscroll = { {'KnowledgeDomain_3_KnowledgeDomainSpells', 'Cleric', 5}, {'Astral_3_AstralDomainSpells', 'Cleric', 5}, {'ShadowDomain_3_ShadowDomainSpells', 'Cleric', 5}, {'Archfey_3_ArchfeySpells', 'Warlock', 5} },
@@ -632,6 +634,7 @@ function IsScrollSpell()
     | SpellId('Shout_MirrorImage_spellscroll')
     | SpellId('Target_ProtectionFromEvilAndGood_spellscroll')
     | SpellId('Shout_DetectEvilAndGood_spellscroll')
+    | SpellId('Target_Clairvoyance_spellscroll')
     | SpellId('Zone_Sunbeam_spellscroll')
     | SpellId('Target_GlyphOfWarding_spellscroll')
     | SpellId('Target_ArcaneLock_spellscroll')
