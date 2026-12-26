@@ -7804,6 +7804,12 @@ data "Description" "h86bd0160g77d7g401dga11fg5a2c14bd75b2;1"
 data "TooltipStatusApply" "ApplyStatus(RAGE,100,100)"
 data "Requirements" ""
 
+new entry "Shout_Rage_MuscleWizard"
+type "SpellData"
+data "SpellType" "Shout"
+using "Shout_Rage"
+data "UseCosts" "ReactionActionPoint:1;Rage:1;"
+
 new entry "Shout_ExtendRage"
 type "SpellData"
 data "SpellType" "Shout"
