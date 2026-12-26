@@ -41,6 +41,7 @@ local SPELL_CLASS_MAP = {
     Target_Moonfire_spellscroll = '1 Druid',
     Target_MageArmor_spellscroll = '1 Sorcerer Wizard',
     Projectile_MagicMissile_spellscroll = '1 Sorcerer Wizard',
+    Shout_DetectEvilAndGood_spellscroll = '1 Cleric Paladin',
     Target_ProtectionFromEvilAndGood_spellscroll = '1 Cleric Druid Paladin Warlock Wizard',
     Projectile_RayOfSickness_spellscroll = '1 Sorcerer Wizard',
     Target_Sleep_spellscroll = '1 Bard Sorcerer Wizard',
@@ -630,6 +631,7 @@ function IsScrollSpell()
     return SpellId('Shout_FindSteed_spellscroll')
     | SpellId('Shout_MirrorImage_spellscroll')
     | SpellId('Target_ProtectionFromEvilAndGood_spellscroll')
+    | SpellId('Shout_DetectEvilAndGood_spellscroll')
     | SpellId('Zone_Sunbeam_spellscroll')
     | SpellId('Target_GlyphOfWarding_spellscroll')
     | SpellId('Target_ArcaneLock_spellscroll')

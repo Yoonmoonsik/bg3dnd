@@ -6130,6 +6130,44 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f0900137-7907-4055-8d80-cff4ae36ae16" />
+        <field name="Name" type="NameTableFieldDefinition" value="DETECT_EVIL_AND_GOOD" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdc251176g698cg4f51g9226g28345c0f4393" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfaf2f700gb869g48b0g90c0g93a2e5eac03f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DetectEvilAndGood" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DETECT_EVIL_AND_GOOD" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(not Ally() and not Dead() and (Tagged('ABERRATION') or Tagged('CELESTIAL') or Tagged('ELEMENTAL') or Tagged('FEY') or Tagged('FIEND') or Tagged('UNDEAD')) and not HasStatus('DETECT_EVIL_AND_GOOD_IMMUNE')):ApplyStatus(DETECT_EVIL_AND_GOOD_TARGET,100,-1)" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="6abba0c1-9fe0-4425-a0cc-58156988e806" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d9318c01-d8c2-4182-a775-3eb61adcf89a" />
+        <field name="Name" type="NameTableFieldDefinition" value="DETECT_EVIL_AND_GOOD_TARGET" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdc251176g698cg4f51g9226g28345c0f4393" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbd4f3a81ge8bdg4feagbc95g7cc6e304eddc" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DetectEvilAndGood" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DETECT_EVIL_AND_GOOD_TARGET" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Advantage(AttackTarget)" />
+        <field name="Passives" type="StringTableFieldDefinition" value="DetectEvilAndGood_Target;" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="0d122bff-6d13-4373-a807-b8663d48559e" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="65488620-f5ab-4335-a5ac-bb3035508b15" />
+        <field name="Name" type="NameTableFieldDefinition" value="DETECT_EVIL_AND_GOOD_IMMUNE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h07223c3fg0ddbg4503g8b89g4727a5e3245e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0563069ag76f4g4ba9g9464gca50101960f9" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DetectEvilAndGood" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DETECT_EVIL_AND_GOOD_IMMUNE" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="c9d9e006-93a5-416d-8aa0-6b8aac373c39" />
         <field name="Name" type="NameTableFieldDefinition" value="BOLSTER_FROM_DEATH" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8d5c8ce1ge30bg4475ga9c0gd83a082a8d88" version="1" />
@@ -9911,6 +9949,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_BANE" />
         <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_BANE" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Bane,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2e6fc1ce-b958-405e-a574-aec7bee951bc" />
+        <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_DETECTEVILANDGOOD" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_DETECTEVILANDGOOD" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_DetectEvilAndGood,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
       </fields>
@@ -17868,6 +17916,17 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a67a5a04-fb1f-487c-b4b3-25224cace395" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_DETECTEVILANDGOOD" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_DETECTEVILANDGOOD" />
+        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8c0491aag524cg4ca8g8766g40da1914c288" version="1" />
+        <field name="Passives" type="StringTableFieldDefinition" value="MagicInitiate_Cleric_DetectEvilAndGood;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="03f2d880-d6a7-4680-b576-926a961e082d" />
         <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_BLOODBANERUNE" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
@@ -20446,6 +20505,15 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
         <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_BANE_UNLOCK" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_Bane,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5d1cfe3e-bcbf-4d86-941a-7117e04ce1d4" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_DETECTEVILANDGOOD_UNLOCK" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_DETECTEVILANDGOOD_UNLOCK" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_DetectEvilAndGood,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

@@ -1877,6 +1877,16 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e03b61ab-458b-4624-b7af-719fdc85d27d" />
+        <field name="Name" type="NameTableFieldDefinition" value="DetectEvilAndGood_Target" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAttacked" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasAttackRoll()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DETECT_EVIL_AND_GOOD_IMMUNE,100,-1);RemoveStatus(DETECT_EVIL_AND_GOOD_TARGET)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="74d869cb-c0ca-4f6b-b9a2-493ffa3dcc8c" />
         <field name="Name" type="NameTableFieldDefinition" value="MentalPrison_Backlash" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5112de1agc373g4d69ga568ge091ad3d1426" version="1" />
@@ -13953,6 +13963,18 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c7621b68-aea2-4acb-aa85-9a5ced7089e0" />
+        <field name="Name" type="NameTableFieldDefinition" value="FeyTouched_DetectEvilAndGood" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="63b6e68e-8581-44de-a431-06772b073925" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7d56e766g113cg4e0bg8287gc8e6b087ec82" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcb4cf5e4g1cc8g4aeegbdadgaf83e017affc" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('FeyTouchedLevel1',1,0,false,false,context.Source) and not (HasStatus('MAGICINITIATE_DETECTEVILANDGOOD',context.Source) and HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)) and not (HasPassive('MagicInitiate_Cleric_DetectEvilAndGood',context.Source) and HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Shout_DetectEvilAndGood'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,FeyTouchedLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DetectEvilAndGood" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DETECTEVILANDGOOD_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="df578c19-5284-4620-b399-7e5ea69f40a2" />
         <field name="Name" type="NameTableFieldDefinition" value="FeyTouched_Bless" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="63b6e68e-8581-44de-a431-06772b073925" />
@@ -14363,6 +14385,21 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_ProtectionFromEvilAndGood'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEvilAndGood" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_PROTECTIONFROMEVILANDGOOD_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b7c5ac52-6960-4db4-bb26-fe6b8c86f29f" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicInitiate_Cleric_DetectEvilAndGood" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8c0491aag524cg4ca8g8766g40da1914c288" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4b636d62g474cg4604ga98egff95e23fd181" version="1" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicInitiateLevel1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_DetectEvilAndGood'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicInitiateLevel1,1,0));" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DetectEvilAndGood" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DETECTEVILANDGOOD_UNLOCK,100,-1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
