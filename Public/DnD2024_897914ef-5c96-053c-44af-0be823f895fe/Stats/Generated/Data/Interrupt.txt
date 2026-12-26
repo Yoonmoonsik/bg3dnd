@@ -744,7 +744,7 @@ data "InterruptContextScope" "Self"
 data "Container" "YesNoDecision"
 data "Conditions" "IsAbleToReact(context.Observer) and not Self() and not Item() and (IsMeleeAttack() or IsThrowAttackRoll()) and Self(context.Source,context.Observer) and HasDamageEffectFlag(DamageFlags.Hit) and not IsSpellAttack() and not IsKillingBlow() and not AnyEntityIsItem();"
 data "Properties" "IF(TargetSizeEqualOrSmaller(Size.Large) and not HasStatus('SG_Rage',context.Source)):ApplyStatus(OBSERVER_TARGET,PUSH_5FEET,100,0);IF(TargetSizeEqualOrSmaller(Size.Large) and HasStatus('SG_Rage',context.Source)):ApplyStatus(OBSERVER_TARGET,PUSH_3M,100,0);"
-data "Cost" "MuscleWizardCantrip;"
+data "Cost" "MuscleWizardCantrip:1;"
 data "Stack" "MuscleWizardCantrip"
 data "InterruptDefaultValue" "Ask;Enabled"
 
