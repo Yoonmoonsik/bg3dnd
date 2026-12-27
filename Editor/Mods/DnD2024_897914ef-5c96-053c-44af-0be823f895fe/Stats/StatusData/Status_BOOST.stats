@@ -20674,6 +20674,131 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="734c0dca-85f0-4459-93a9-4e80a9023295" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLESHMAUL_DEBUFF" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h740e615cgb76cgcd7agf5d1g51901cc06a44" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="had25c99dg4abbgb3f3g0dc6g46ac2fb09438" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Debuff" />
+        <field name="StillAnimationType" type="EnumerationTableFieldDefinition" value="Weakened" enumeration_type_name="StatusAnimationType" version="1" />
+        <field name="StillAnimationPriority" type="EnumerationTableFieldDefinition" value="Weakened" enumeration_type_name="StillAnimPriority" version="1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FLESHMAUL_DEBUFF" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Disadvantage(SavingThrow, Strength);Disadvantage(SavingThrow, Constitution);UnlockInterrupt(Interrupt_SavingThrowPenalty_FleshMaul);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a1ccc259-78ce-4658-a75f-f22ecf48ca53" />
+        <field name="Name" type="NameTableFieldDefinition" value="VISCERA_LAUNCHER_COOLDOWN" />
+        <field name="StackId" type="StringTableFieldDefinition" value="VISCERA_LAUNCHER_COOLDOWN" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="99acc033-575a-455a-9389-f52cf444c29e" />
+        <field name="Name" type="NameTableFieldDefinition" value="ORGANICWEAPONS" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="70c39b02-c74e-4e0f-8b8e-64350af307a9" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="Icon" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="StackId" type="StringTableFieldDefinition" value="ORGANICWEAPONS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);IntrinsicSummonerProficiency();IntrinsicSourceProficiency();ItemReturnToOwner();Attribute(InventoryBound);WeaponAttackRollAbilityOverride(Intelligence);CannotBeDisarmed();" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="IgnoreResting;TickingWithSource;DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3a9de0af-4c5c-4b85-a7e0-3853f3d44abf" />
+        <field name="Name" type="NameTableFieldDefinition" value="EXTENDLIMBS" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h708b409eg9f5fgb69ag4c0dg8883c2d0aa45" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7dadd4f9g7302g55ccg94bagc70e1ba8c4ba" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_ExtendLimbs" />
+        <field name="StackId" type="StringTableFieldDefinition" value="EXTENDLIMBS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpellVariant(HasStringInSpellRoll('AttackType.MeleeWeaponAttack'),ModifyTargetRadius(Multiplicative, 2));UnlockSpellVariant(DistantTouchSpellCheck(),ModifyTargetRadius(Override,3),ModifySpellFlags(Melee,0));ActionResource(Movement,1.5,0);TemporaryHP(LevelMapValue(PsionDie)+max(1,IntelligenceModifier));" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6a5d2cc2-aad8-4a6c-b260-26dc4ebfb8c6" />
+        <field name="Name" type="NameTableFieldDefinition" value="ORGANIC_DEFENSE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="ORGANIC_DEFENSE" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="AC(2);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0401" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0405" version="1" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Metamorph_6_FleshWeaver_Healing" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b07303c8-6cc0-4ac1-91ae-5a5f41bc6669" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="71b0bdcc-f426-4cb6-a562-57a1f9ac630c" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_BUFF" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbb29fd25gf191g4d2eg1111gd23b28f5782f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3263e57egbe19ge78egf6f7g19db521cc853" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_FiendishResilience" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_BUFF" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Advantage(Concentration);IF(not HasAnyStatus({'STONYEPIDERMIS_ACID','STONYEPIDERMIS_BLUDGEONING','STONYEPIDERMIS_COLD','STONYEPIDERMIS_FIRE','STONYEPIDERMIS_LIGHTNING','STONYEPIDERMIS_PIERCING','STONYEPIDERMIS_POISON','STONYEPIDERMIS_SLASHING','STONYEPIDERMIS_THUNDER'})):UnlockSpell(Shout_StonyEpidermis_Resistance)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d55eb81b-f8cd-4e5b-847c-fb0e74fc2cd0" />
+        <field name="Name" type="NameTableFieldDefinition" value="SUPERIORSTRIDE" />
+        <field name="StackId" type="StringTableFieldDefinition" value="SUPERIORSTRIDE" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="37bf11df-daee-4b31-adab-b7963eaddbfb" />
+        <field name="Name" type="NameTableFieldDefinition" value="SUPERIORSTRIDE_BUFF" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h659745c4g0febg89d7g7ac5gadcd7da7bf0f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha36c0528g1dffg1277g77c9g044c13b60c1d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Mobile_DashAcrossDifficultTerrain" />
+        <field name="StackId" type="StringTableFieldDefinition" value="SUPERIORSTRIDE_BUFF" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(not WearingArmor(context.Source)):UnlockSpell(Shout_Dash_Metamorph);IF(not WearingArmor(context.Source)):UnlockSpell(Shout_Disengage_Metamorph);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="509b431c-8854-4892-8157-6c33f5151e86" />
+        <field name="Name" type="NameTableFieldDefinition" value="UNNATURALFLEXIBILITY" />
+        <field name="StackId" type="StringTableFieldDefinition" value="UNNATURALFLEXIBILITY" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="269c7d92-1703-4f1f-8fa4-58b525bc04be" />
+        <field name="Name" type="NameTableFieldDefinition" value="UNNATURALFLEXIBILITY_BUFF" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0663b453gfd78g5514gbb62g71cff20a13e7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="habf16127g1bc8g6135g208bg58ab26cafada" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Reduce" />
+        <field name="StackId" type="StringTableFieldDefinition" value="UNNATURALFLEXIBILITY_BUFF" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="AC(1);StatusImmunity(SG_Restrained);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a8819903-0996-45eb-b2e1-4e660c854951" />
         <field name="Name" type="NameTableFieldDefinition" value="BIOFEEDBACK_TEMP_HP_5" />
         <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
@@ -20964,6 +21089,151 @@
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(MainDamageTypeIs(DamageType.Psychic)):MinimumRollResult(Damage,10)" />
         <field name="Passives" type="StringTableFieldDefinition" value="SharpenedMind_StrikeEnd" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0131d310-21aa-47f1-a488-1a082e652faa" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLESH_WEAVER_READY" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FLESH_WEAVER_READY" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpellVariant(SpellId('Shout_ExtendLimbs'),ModifyUseCosts(Add,PsionDie,1,0),ModifyTooltipDescription())" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1c7e954b-395f-420c-b73b-5aa89bd52991" />
+        <field name="Name" type="NameTableFieldDefinition" value="EMPOWERED_HEALING" />
+        <field name="StackId" type="StringTableFieldDefinition" value="EMPOWERED_HEALING" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasStatus('ORGANIC_DEFENSE')):UnlockSpellVariant(IsHealingSpell() and (HasUseCosts('SpellSlot') or HasUseCosts('WarlockSpellSlot') or HasUseCosts('ShadowSpellSlot')),ModifyUseCosts(Add,PsionDie,1,0),ModifyIconGlow())" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FleshWeaver_EmpoweredHealing_Heal" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="277b5647-2788-43d2-aff9-b6923b2da792" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_ACID" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0510" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0511" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Acid" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Acid, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a98cea27-53e8-46fc-8eb5-6ecfe0e6aabe" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_BLUDGEONING" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0512" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0513" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Physical" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Bludgeoning, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b29ba70c-2b68-47d4-b7de-b662fb8bff03" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_COLD" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0514" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0515" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Cold" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Cold, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d2905b0c-62ab-45ea-b285-564f1253f57a" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_FIRE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0516" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0517" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Fire" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Fire, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2d68483c-0eb7-4e3f-aa9d-8c53ba0ac7a4" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_LIGHTNING" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0518" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0519" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Lightning" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Lightning, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7ceeb290-891c-475b-afa0-1e3f3d61d270" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_PIERCING" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0520" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0521" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Physical" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Piercing, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="63a53599-1b5c-4645-b589-1ed3c41819e3" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_POISON" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0522" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0523" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Poison" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Poison, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6ba7ec56-29b9-4fce-bfef-ad78aba87b83" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_SLASHING" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0524" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0525" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Physical" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Slashing, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bffd676a-1b46-4b23-8e91-81e50b441f7f" />
+        <field name="Name" type="NameTableFieldDefinition" value="STONYEPIDERMIS_THUNDER" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0526" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0527" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Thunder" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STONYEPIDERMIS_RESIST" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Thunder, Resistant)" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" value="not HasStatus('STONYEPIDERMIS_BUFF')" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">

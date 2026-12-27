@@ -4091,6 +4091,12 @@ data "Properties" "ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_10,100,1)
 data "Cost" "SharpenedMindTurn:1"
 data "InterruptDefaultValue" "Enabled"
 
+new entry "Interrupt_SavingThrowPenalty_FleshMaul"
+type "InterruptData"
+using "Interrupt_SavingThrowPenalty"
+data "Conditions" "HasInterruptedSavingThrow() and (HasSavingThrowWithAbility(Ability.Strength) or HasSavingThrowWithAbility(Ability.Constitution)) and not AnyEntityIsItem();"
+data "Properties" "RemoveStatus(OBSERVER_OBSERVER,FLESHMAUL_DEBUFF);"
+
 new entry "__NPC__"
 type "InterruptData"
 

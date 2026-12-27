@@ -17399,6 +17399,142 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="77e7248f-4053-432e-b14c-49f6130ff00e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_3_OrganicWeapons" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1e11d5ceg7952gd445ge29fg59dcd975993c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbe7045edg0137g59c9g7650g4bea1cfe13b2" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h6343c9c1g1f2cg30e8gcdc8g8bf3dbd6272e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_BoneBlade" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_OrganicWeapons);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a6f660a7-a6ac-4153-a813-6fc21a9726d5" />
+        <field name="Name" type="NameTableFieldDefinition" value="BoneBlade_Passive" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="bb238d88-cf5c-4de7-ad7d-b66d01d97c4a" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2a693821gb955g815egfc5cga77d5a1f525b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2e9c36cfgbe49g5e71geabcgc557ca308d46" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h34c807b7g585ag1b4ege571g60c203c2eaa2" version="1" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasAllyWithinRange('SG_Incapacitated',3) and IsMeleeWeaponAttack()):Advantage(AttackRoll)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5299c2ab-c89b-4420-b805-b367ccaaa40e" />
+        <field name="Name" type="NameTableFieldDefinition" value="FleshMaul_Passive" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h740e615cgb76cgcd7agf5d1g51901cc06a44" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6efa5c28g823cg8423g0de7gc1adc985dc67" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="had25c99dg4abbgb3f3g0dc6g46ac2fb09438" version="2" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="AttackedWithPassiveSourceWeapon()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(FLESHMAUL_DEBUFF,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ad30c906-12ef-4931-8ef4-bfcbb5e41ff9" />
+        <field name="Name" type="NameTableFieldDefinition" value="VisceraLauncher_Passive" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcd090349ged7dga78age0d3g1b550ddfac87" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfd7f8741g85a8gf8e2g88a5g766f77dc7f02" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);Distance(27)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h92cb038fgc4aagb3beg8eacg2d20bbf55456" version="1" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(not HasStatus('VISCERA_LAUNCHER_COOLDOWN',context.Source) and IsRangedWeaponAttack()):CharacterWeaponDamage(1d6,Acid);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="AttackedWithPassiveSourceWeapon()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,VISCERA_LAUNCHER_COOLDOWN,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2ecfae06-99f3-4508-abdd-3e68fe474011" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_3_ExtendLimbs" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h708b409eg9f5fgb69ag4c0dg8883c2d0aa45" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7dadd4f9g7302g55ccg94bagc70e1ba8c4ba" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_ExtendLimbs" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ExtendLimbs);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5d09b2bf-5b1e-4885-bbda-0b9ff338e95b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_6_FleshWeaver" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hecf0a738g0043g6881gec48g1af719ed4975" version="3" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heecfdef0gade8g697bg53b6ga4d469032d76" version="5" />
+        <field name="TooltipUseCosts" type="StringTableFieldDefinition" value="PsionDie:1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Healing" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="147ba0e2-a53f-4984-a626-e29272d72004" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_10_MutableForm" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h455d3be0g9875g5a8eg3861gb24dad8767bf" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hefd26e28g9678gaff1g8eabga9a4c3da0c52" version="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_ExtendLimbs" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a233652a-3e12-4682-8413-e340ff8f58a5" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_10_MutableForm_StonyEpidermis" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbb29fd25gf191g4d2eg1111gd23b28f5782f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3263e57egbe19ge78egf6f7g19db521cc853" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_FiendishResilience" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;Highlighted;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,STONYEPIDERMIS,100,-1)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,STONYEPIDERMIS)" />
+        <field name="ToggleGroup" type="StringTableFieldDefinition" value="MutableForm" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e2840aac-7fd6-482d-b831-ec360d3abbb2" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_10_MutableForm_SuperiorStride" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h659745c4g0febg89d7g7ac5gadcd7da7bf0f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha36c0528g1dffg1277g77c9g044c13b60c1d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Mobile_DashAcrossDifficultTerrain" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;Highlighted;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,SUPERIORSTRIDE,100,-1)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,SUPERIORSTRIDE)" />
+        <field name="ToggleGroup" type="StringTableFieldDefinition" value="MutableForm" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bd223497-c975-4955-9f8e-3ffdfc2edf6a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_10_MutableForm_UnnaturalFlexibility" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0663b453gfd78g5514gbb62g71cff20a13e7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="habf16127g1bc8g6135g208bg58ab26cafada" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Reduce" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;Highlighted;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,UNNATURALFLEXIBILITY,100,-1)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,UNNATURALFLEXIBILITY)" />
+        <field name="ToggleGroup" type="StringTableFieldDefinition" value="MutableForm" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed8c3519-d882-4423-b1d4-61315cd95314" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_3_MetamorphSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1c0001" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1c0002" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AlterSelf" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a4d26618-daf3-45c0-af4c-6c481db70865" />
         <field name="Name" type="NameTableFieldDefinition" value="Psion_1_TelepathicConnection" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3c9a51e2g7d40g4b8ag9f13g5a2e8c6b1d01" version="1" />
@@ -17423,6 +17559,42 @@
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCastResolved" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,SHARPENED_MIND_STRIKE_2);RemoveStatus(SELF,SHARPENED_MIND_STRIKE_3);RemoveStatus(SELF,SHARPENED_MIND_STRIKE_4);RemoveStatus(SELF,SHARPENED_MIND_STRIKE_5);RemoveStatus(SELF,SHARPENED_MIND_STRIKE_6);RemoveStatus(SELF,SHARPENED_MIND_STRIKE_7);RemoveStatus(SELF,SHARPENED_MIND_STRIKE_8);RemoveStatus(SELF,SHARPENED_MIND_STRIKE_9);RemoveStatus(SELF,SHARPENED_MIND_STRIKE_10)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="325f7b63-f759-42dc-ad5f-308ff66c76e8" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_6_FleshWeaver_Toggle" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0401" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0402" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Healing" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,FLESH_WEAVER_READY,100,-1)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,FLESH_WEAVER_READY)" />
+        <field name="TooltipUseCosts" type="StringTableFieldDefinition" value="PsionDie:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1e77173c-52e6-4a83-b74d-548ae45b0b50" />
+        <field name="Name" type="NameTableFieldDefinition" value="Metamorph_6_FleshWeaver_Healing" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0403" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0404" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Healing" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,EMPOWERED_HEALING,100,-1)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,EMPOWERED_HEALING)" />
+        <field name="TooltipUseCosts" type="StringTableFieldDefinition" value="PsionDie:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b8181a5f-8826-464f-a0e0-45254f0c2054" />
+        <field name="Name" type="NameTableFieldDefinition" value="FleshWeaver_EmpoweredHealing_Heal" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHeal" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HealDoneGreaterThan(0) and IsHealingSpell() and (HasUseCosts('SpellSlot',true) or HasUseCosts('WarlockSpellSlot',true) or HasUseCosts('ShadowSpellSlot',true)) and HasStatus('ORGANIC_DEFENSE',context.Source)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(LevelMapValue(PsionDie))" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
