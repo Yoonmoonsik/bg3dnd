@@ -17752,6 +17752,218 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="493ce55b-9464-4b43-9a66-54934262c6e1" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Atmokinesis" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha19aae59g7b6dg42f1g99c8gba9fa01efa5a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb8bcaaa4g5163g5162gbe11g9d07fd8887ff" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEnergy_Lightning" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);ActionResource(WildTalentSpell2,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_FogCloud'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));IF(CharacterLevelGreaterThan(2) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Zone_GustOfWind'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell2,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WILDTALENT_ATMOKINESIS',context.Source)):ApplyStatus(WILDTALENT_ATMOKINESIS,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1f9d32e1-a7b2-4435-b101-5929cac58ddb" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Atmokinesis_Effect" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsDamageTypeLightning() and IsSpell() and not Item() and not Self();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('MAG_CHARGED_LIGHTNING', context.Source)):ApplyStatus(SELF,MAG_CHARGED_LIGHTNING_LIGHTNING_DAMAGE_ONCE_TECHNICAL,100,0);IF(Character()):ApplyStatus(SELF,MAG_CHARGED_LIGHTNING_GENERATE_CHARGE_FX,100,0);IF(Character() and not IsDischargingLightning(context.Source)):ApplyStatus(SELF,MAG_CHARGED_LIGHTNING,100,2);ApplyStatus(SELF,MAG_CHARGED_LIGHTNING_DURATION_TECHNICAL,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="62ca3a12-5d38-455f-ae50-6092f5baa4fe" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Biokinesis" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h45c91aa5g4e8dg1ff8g71d2g7ba7dcebf796" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0617b5b5gfd72g54adga735g885ab567513a" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_DiscipleOfLife" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);ActionResource(WildTalentSpell2,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_HealingWord'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));IF(CharacterLevelGreaterThan(2) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastArcaneVigor(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell2,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WILDTALENT_BIOKINESIS',context.Source)):ApplyStatus(WILDTALENT_BIOKINESIS,100,-1);" />
+        <field name="TooltipUseCosts" type="StringTableFieldDefinition" value="WildTalentUse:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a1e1be2b-9101-4aeb-b4a2-72eae2826a07" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Biokinesis_Effect" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3c7842fcga067g4823g8bd0gd68337b59f67" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha757b420g70e7g43b5ga66cg5969567cfbe3" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_DiscipleOfLife" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnHeal" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HealDoneGreaterThan(0) and IsSpell() and HasActionResource('WildTalentUse',1,0,false,false,context.Source);" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RegainHitPoints(1d4);UseActionResource(SELF,WildTalentUse,1,0)" />
+        <field name="TooltipUseCosts" type="StringTableFieldDefinition" value="WildTalentUse:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a01656f2-b0f5-4d5e-9b1f-f670091131e5" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Clairsentience" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1875bcedg5ab1gfc8cg851bgd35837a28242" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6589f73dg2ae7g55eegac1eg54dc80272927" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEvilAndGood" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);ActionResource(WildTalentSpell2,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_DetectEvilAndGood'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));IF(CharacterLevelGreaterThan(2) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_SeeInvisibility'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell2,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(WILDTALENT_CLAIRSENTIENCE,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0a1b12c0-72c7-474c-b7a4-14b50970fcb7" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Cryokinesis" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1adeadddg4cf1g6bdegcd5dg34aa912921df" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb025a0ccg8211g5cabgb3f7g79ab917bef5d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEnergy_Cold" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);ActionResource(WildTalentSpell2,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_ArmorOfAgathys'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));IF(HasActionResource('WildTalentSpell2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_IceKnife'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell2,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WILDTALENT_CRYOKINESIS',context.Source)):ApplyStatus(WILDTALENT_CRYOKINESIS,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2332931e-ff04-4587-b896-f02a4b45cca9" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Cryokinesis_Effect" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsDamageTypeCold() and IsSpell() and not Item() and not Self();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAG_FROST,100,2);ApplyStatus(MAG_FROST_DURATION_TECHNICAL,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e591c85e-0269-4cd6-97e8-34156e4b1a89" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Empath" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbc89fd75gae49g4307g24e7g6b93aa7f0290" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h50d79be0ge66bg5908g8741g7b8bff06a91c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEnergy" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);ActionResource(WildTalentSpell2,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_CharmPerson'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));IF(CharacterLevelGreaterThan(2) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_CalmEmotions'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell2,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(WILDTALENT_EMPATH,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="80c97a8f-f7a1-495e-84ad-aeab8d361bb3" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_FleshMorpher" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2a6ce2d2gb747gd1a8g9663g99a757739d22" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h981185cbg70fbg5b9ag9a93g8c1cbc721902" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Barkskin" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);ActionResource(WildTalentSpell2,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Longstrider'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));IF(CharacterLevelGreaterThan(2) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_AlterSelf'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell2,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(WILDTALENT_FLESHMORPHER,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="40644b19-5570-4e2e-ad84-ca8754a011fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_MindWhisperer" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4a8e7abfgce4eg3fdfg2f64g05a562e17a73" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf93f5886g05b3g504ag8054g753ceb3f647d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_Duergar_MindSpike" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_DissonantWhispers'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WILDTALENT_MINDWHISPERER',context.Source)):ApplyStatus(WILDTALENT_MINDWHISPERER,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="61a6fc08-2cc0-42fa-b8ac-6f5521b4e4cd" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_MindWhisperer_Effect" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsDamageTypePsychic() and IsSpell() and not Item() and not Self();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAG_PSYCHIC_MENTAL_FATIGUE,100,2);ApplyStatus(MAG_PSYCHIC_MENTAL_FATIGUE_DURATION_TECHNICAL,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a4fff8f7-d19b-4088-8dfa-df16b5282ed0" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_PsiTrickster" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3950c457g847agcb1age394gba3a6fa421b3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4c15f534g10dcg54b1g875bg5979f16735d8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ThoughtShield_PsychicResistance" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastDisguiseSelf(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(WILDTALENT_PSITRICKSTER,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c13e11db-21d1-4371-967b-16cde2ae13e7" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Psykineticist" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5b9aef94gd65bgd0ecg4721g1c89e9c36339" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h43d85af4gc17fg5dbfgb2a7g853658825919" version="2" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEnergy_Thunder" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Zone_Thunderwave'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WILDTALENT_PSYKINETICIST',context.Source)):ApplyStatus(WILDTALENT_PSYKINETICIST,100,-1);" />
+        <field name="TooltipUseCosts" type="StringTableFieldDefinition" value="WildTalentUse:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1fd477ca-f631-4c77-9631-8d244b37185c" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Psykineticist_Effect" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9a6a2a88gd09ag4be4g9f06gc0e5ec117be9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc6c87b80gf3cbg4ca9g9494gc44b62a9ce8f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEnergy_Thunder" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="StatusId('DASH') and Self() and HasActionResource('WildTalentUse',1,0,false,false,context.Source);" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,WILDTALENT_PSIBOOST,100,1);UseActionResource(SELF,WildTalentUse,1,0)" />
+        <field name="TooltipUseCosts" type="StringTableFieldDefinition" value="WildTalentUse:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b048b501-662e-40a7-8e50-e2425fecd3a4" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Pyrokinesis" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h73fa1385g1ec5g5636gc3a7g586351cebb2b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf2119471ga46bg5cc1ga6c1g83aa65c6f012" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEnergy_Fire" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(WildTalentSpell1,1,0);ActionResource(WildTalentSpell2,1,0);IF(HasActionResource('WildTalentSpell1',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Zone_BurningHands'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell1,1,0));IF(CharacterLevelGreaterThan(2) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_ScorchingRay'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,WildTalentSpell2,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('WILDTALENT_PYROKINESIS',context.Source)):ApplyStatus(WILDTALENT_PYROKINESIS,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="03abe0b4-ddb4-44ad-80d3-bb9e8ed1d904" />
+        <field name="Name" type="NameTableFieldDefinition" value="WildTalent_Pyrokinesis_Effect" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsDamageTypeFire() and IsSpell() and not Item() and not Self();" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('MAG_FIRE_HEAT_ONCE_TECHNICAL', context.Source)):ApplyStatus(SELF,MAG_FIRE_HEAT_CHARGE_UP_TECHNICAL,100,0);ApplyStatus(SELF,MAG_FIRE_HEAT,100,2);ApplyStatus(SELF,MAG_FIRE_HEAT_ONCE_TECHNICAL,100,0);ApplyStatus(SELF,MAG_FIRE_HEAT_DURATION_TECHNICAL,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a4d26618-daf3-45c0-af4c-6c481db70865" />
         <field name="Name" type="NameTableFieldDefinition" value="Psion_1_TelepathicConnection" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3c9a51e2g7d40g4b8ag9f13g5a2e8c6b1d01" version="1" />
