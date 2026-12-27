@@ -25569,6 +25569,86 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="74a10705-d280-4de9-b20e-bed7439e73f4" />
+        <field name="Name" type="NameTableFieldDefinition" value="MistyStep_PsiWarper" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fdf25d3d-b45f-47b6-9760-d2f2f0651239" />
+        <field name="Level" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="CooldownType" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;PsionDie:1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_MistyStep_Psion" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3ce14e76-f135-441a-8637-7174e2498fb4" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shatter_WarpSpace" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="95319785-f4c0-4878-b858-751f60f9d22a" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2962e462g9caag4267gba18g60fdd6f2e355" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf27a113dg4ff2g494eg8125gea031eb2ad71" version="1" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="6" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(3d8,Thunder,Magical);Force(-6, TargetToEntity, Neutral, false, true)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2;PsionDie:1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Shatter_Psion" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1d8480da-6b04-415b-b8a6-75d48aae2d92" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shatter_WarpSpace_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3ce14e76-f135-441a-8637-7174e2498fb4" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d8,Thunder,Magical);Force(-6, TargetToEntity, Neutral, false, true)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((4d8)/2,Thunder,Magical)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d8,Thunder)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3;PsionDie:1" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Shatter_WarpSpace" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3628c5e6-c5d7-4535-90cf-bb92db564547" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shatter_WarpSpace_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3ce14e76-f135-441a-8637-7174e2498fb4" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d8,Thunder,Magical);Force(-6, TargetToEntity, Neutral, false, true)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((5d8)/2,Thunder,Magical)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d8,Thunder)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4;PsionDie:1" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Shatter_WarpSpace" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9a5ccc70-0d85-4360-8f58-ad75f13d4592" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shatter_WarpSpace_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3ce14e76-f135-441a-8637-7174e2498fb4" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d8,Thunder,Magical);Force(-6, TargetToEntity, Neutral, false, true)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((6d8)/2,Thunder,Magical)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d8,Thunder)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;PsionDie:1" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Shatter_WarpSpace" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="973577d8-475b-485b-920e-cec04955690e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shatter_WarpSpace_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3ce14e76-f135-441a-8637-7174e2498fb4" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(7d8,Thunder,Magical);Force(-6, TargetToEntity, Neutral, false, true)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((7d8)/2,Thunder,Magical)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(7d8,Thunder)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;PsionDie:1" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Shatter_WarpSpace" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="ff7c774f-6f52-4ab5-90a1-e5feb4c15375" />
