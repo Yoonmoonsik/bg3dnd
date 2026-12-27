@@ -25249,6 +25249,182 @@
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
+    <stat_object color="#FF800080" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="501f74be-fd91-438a-903d-eada7b6c2824" />
+        <field name="Name" type="NameTableFieldDefinition" value="__PSION__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5be2c67d-2633-42d6-a2c8-3192afbc6f33" />
+        <field name="Name" type="NameTableFieldDefinition" value="Telekinetic_Push" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dcdccaa0-6814-46f4-aa64-1f5dbdf61ad2" />
+        <field name="Level" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="(Dead() or Item() or Ally()) or not SavingThrow(Ability.Strength,SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="Force(3);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="ApplyStatus(SAVED_AGAINST_HOSTILE_SPELL,100,0)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self();" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Telekinetic_Push" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h66a94c4eg9b73g9736ga428g06907bfca5aa" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h70556959ge5d0g7b81g3e56g4e230ce4b563" version="3" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Strength" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipPermanentWarnings" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Control_Telekinesis_L5" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Control_Telekinesis_L5" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="0319ca29-4024-4649-9278-3c1f20c5f023,,;a71e11ca-95ab-463d-a4bf-fe8094126b61,,;352c3a89-f99c-4472-8424-58c0ffb15e55,,;a57fc614-ed20-4574-936b-bdcc6cebd36a,,;b24b3f23-6d3a-43ce-ae3a-abfb44d26082,,;200ab854-a989-4a6a-8ac9-4b20aecaccda,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellActionType" type="EnumerationTableFieldDefinition" value="Shove" enumeration_type_name="SpellActionType" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="PhysicalDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Action" enumeration_type_name="SpellAnimationIntentType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="1861cb83-aa7c-4b64-8dd3-37d2348f65c9" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="3fdf3e73-59a3-4518-9521-35f40374d048" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="5d8c64e3-f9ff-4ee0-b0b6-2a081c7244a8" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="872ad012-87cd-4d32-987b-2f6965358378" />
+        <field name="Name" type="NameTableFieldDefinition" value="Telekinetic_Pull" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b1fb85e1-0ae2-4b39-ac52-ebbedc926514" />
+        <field name="Level" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="(Dead() or Item() or Ally()) or not SavingThrow(Ability.Strength,SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="Force(-3);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self();" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Telekinetic_Pull" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbfc7ff67ga2efg5c6egfa72ga918b8095df1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h70556959ge5d0g7b81g3e56g4e230ce4b563" version="3" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Strength" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipPermanentWarnings" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Start" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Generic_GeneralAction_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Control_Telekinesis_L5" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Control_Telekinesis_L5" />
+        <field name="VocalComponentSound" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;ad12e2fa-1b15-4fcd-884f-38ba82d7e50e,,;5ee4c893-0149-4d08-a1f7-c4fe633530ba,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful;AddFallDamageOnLand" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellActionType" type="EnumerationTableFieldDefinition" value="Shove" enumeration_type_name="SpellActionType" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="PhysicalDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Action" enumeration_type_name="SpellAnimationIntentType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="1861cb83-aa7c-4b64-8dd3-37d2348f65c9" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="3fdf3e73-59a3-4518-9521-35f40374d048" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="5d8c64e3-f9ff-4ee0-b0b6-2a081c7244a8" />
+        <field name="BeamEffect" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="ApplyStatus(SAVED_AGAINST_HOSTILE_SPELL,100,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b9bdac1d-0054-4b91-a6ee-7dd0336faa95" />
+        <field name="Name" type="NameTableFieldDefinition" value="TelekineticPropel" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5be2c67d-2633-42d6-a2c8-3192afbc6f33" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_TelekineticPropel_Push;Target_TelekineticPropel_Pull;Target_TelekineticPropel_Push_Free;Target_TelekineticPropel_Pull_Free" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b00c1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b00c2" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Strength" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;IsHarmful;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5a71e361-509b-44cb-b8e7-65497dcdce6d" />
+        <field name="Name" type="NameTableFieldDefinition" value="TelekineticPropel_Push" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5be2c67d-2633-42d6-a2c8-3192afbc6f33" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_TelekineticPropel" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not ClassLevelHigherOrEqualThan(5,'Psion')):Force(4.5);IF(ClassLevelHigherOrEqualThan(5,'Psion') and not ClassLevelHigherOrEqualThan(11,'Psion')):Force(6);IF(ClassLevelHigherOrEqualThan(11,'Psion')):Force(7.5)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="PsionDie:1;" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self() and TargetSizeEqualOrSmaller(Size.Large);" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h66a94c4eg9b73g9736ga428g06907bfca5aa" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h70556959ge5d0g7b81g3e56g4e230ce4b563" version="4" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);Distance(6);Distance(7.5)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed014cce-eb29-416f-9228-cca91d1fac3d" />
+        <field name="Name" type="NameTableFieldDefinition" value="TelekineticPropel_Pull" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="872ad012-87cd-4d32-987b-2f6965358378" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_TelekineticPropel" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not ClassLevelHigherOrEqualThan(5,'Psion')):Force(-4.5);IF(ClassLevelHigherOrEqualThan(5,'Psion') and not ClassLevelHigherOrEqualThan(11,'Psion')):Force(-6);IF(ClassLevelHigherOrEqualThan(11,'Psion')):Force(-7.5)" />
+        <field name="HitCosts" type="StringTableFieldDefinition" value="PsionDie:1;" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self() and TargetSizeEqualOrSmaller(Size.Large);" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbfc7ff67ga2efg5c6egfa72ga918b8095df1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h70556959ge5d0g7b81g3e56g4e230ce4b563" version="4" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5);Distance(6);Distance(7.5)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="523793fa-63e0-4439-9fb0-745a8983eb0c" />
+        <field name="Name" type="NameTableFieldDefinition" value="TelekineticPropel_Push_Free" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5a71e361-509b-44cb-b8e7-65497dcdce6d" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="Force(1.5);" />
+        <field name="HitCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b0003" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b0005" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="581aedc4-275e-4a9a-b943-fcc2a7e9e64f" />
+        <field name="Name" type="NameTableFieldDefinition" value="TelekineticPropel_Pull_Free" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ed014cce-eb29-416f-9228-cca91d1fac3d" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="Force(-1.5);" />
+        <field name="HitCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b0004" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b0005" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="00072ab7-b61d-4702-9aeb-fa631c8cdbc9" />
+        <field name="Name" type="NameTableFieldDefinition" value="MageHand_Psion" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="08d9057f-82db-41e7-8241-ef8bf8a85a58" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:Summon(eddf2b83-21d3-4d6f-b958-c30f00dbbb92, 10,,,'MageHandStack',UNSUMMON_ABLE_MAGEHAND,INVISIBLE_MAGEHAND,SHADOWCURSE_SUMMON_CHECK);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a7c2044e-f657-41bb-955f-35d073cb3d7e" />
+        <field name="Name" type="NameTableFieldDefinition" value="BolsteringPrecognition" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d15b99c1-cacf-4c58-b6ad-bddc437a40d0" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b0001" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b0002" version="2" />
+        <field name="Level" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(BOLSTERING_PRECOGNITION,100,2);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="PsionDie:1;PsionicDisciplineTurn:1;" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BOLSTERING_PRECOGNITION,100,2);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="ce8f635a-2fee-4fd4-8de7-42dc5aa0a51b" />

@@ -5052,6 +5052,413 @@
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;MagicInitiateLevel1:1" />
       </fields>
     </stat_object>
+    <stat_object color="#FF800080" is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2787579a-06eb-40c6-87a8-e85e54422295" />
+        <field name="Name" type="NameTableFieldDefinition" value="__PSION__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="00eebad1-24d1-4c56-bf7d-a8431932bda6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_DestructiveThoughts" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0738d9cgb49eg70e8g4d2cg3ecf0ce6cb80" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0e6c4241g8a64g18bcg80f3g7e5ce6a47331" version="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_Duergar_MindSpike" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and not AnyEntityIsItem() and IsSpell() and (IsSpellOfSchool(SpellSchool.Conjuration) or IsSpellOfSchool(SpellSchool.Evocation)) and IntelligenceGreaterThan(11,context.Source) and IsPsionSpell();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+max(1,IntelligenceModifier),Psychic,Magical,,0,,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:1;PsionicDisciplineTurn:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="DestructiveThoughts" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+max(1,IntelligenceModifier), Psychic);" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9d36300c-cbd1-48be-870f-98d6d366563d" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_DestructiveThoughts_2" />
+        <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier),Psychic,Magical,,0,,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:2;PsionicDisciplineTurn:1;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier), Psychic);" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0738d9cgb49eg70e8g4d2cg3ecf0ce6cb80" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0e6c4241g8a64g18bcg80f3g7e5ce6a47331" version="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_Duergar_MindSpike" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and not AnyEntityIsItem() and IsSpell() and (IsSpellOfSchool(SpellSchool.Conjuration) or IsSpellOfSchool(SpellSchool.Evocation)) and IntelligenceGreaterThan(13,context.Source) and IsPsionSpell();" />
+        <field name="Stack" type="StringTableFieldDefinition" value="DestructiveThoughts" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0ce7d78a-33ae-4934-a371-8e2bee8be3ea" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_DestructiveThoughts_3" />
+        <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier),Psychic,Magical,,0,,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:3;PsionicDisciplineTurn:1;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier), Psychic);" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0738d9cgb49eg70e8g4d2cg3ecf0ce6cb80" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0e6c4241g8a64g18bcg80f3g7e5ce6a47331" version="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_Duergar_MindSpike" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and not AnyEntityIsItem() and IsSpell() and (IsSpellOfSchool(SpellSchool.Conjuration) or IsSpellOfSchool(SpellSchool.Evocation)) and IntelligenceGreaterThan(15,context.Source) and IsPsionSpell();" />
+        <field name="Stack" type="StringTableFieldDefinition" value="DestructiveThoughts" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fb52cc48-a2d8-472b-af0d-9aad7f1409c6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_DestructiveThoughts_4" />
+        <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier),Psychic,Magical,,0,,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:4;PsionicDisciplineTurn:1;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier), Psychic);" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0738d9cgb49eg70e8g4d2cg3ecf0ce6cb80" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0e6c4241g8a64g18bcg80f3g7e5ce6a47331" version="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_Duergar_MindSpike" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and not AnyEntityIsItem() and IsSpell() and (IsSpellOfSchool(SpellSchool.Conjuration) or IsSpellOfSchool(SpellSchool.Evocation)) and IntelligenceGreaterThan(17,context.Source) and IsPsionSpell();" />
+        <field name="Stack" type="StringTableFieldDefinition" value="DestructiveThoughts" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2637c57d-561d-4ac4-8607-be52c752af65" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_IdInsinuation" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="00eebad1-24d1-4c56-bf7d-a8431932bda6" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h59fbee4agef7bg31begf33cgdea737b9e33a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="haa41dab3g1c62g352bg3d30g110418db9b92" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_DarkDevotion" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and (IsFlatValueInterruptInteresting(3) or (ClassLevelHigherOrEqualThan(5,'Psion',context.Observer) and IsFlatValueInterruptInteresting(4)) or (ClassLevelHigherOrEqualThan(11,'Psion',context.Observer) and IsFlatValueInterruptInteresting(5))) and not AnyEntityIsItem() and IsSpell() and (IsSpellOfSchool(SpellSchool.Enchantment) or IsSpellOfSchool(SpellSchool.Illusion)) and IsPsionSpell();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_OBSERVER,0-LevelMapValue(PsionDie)/2)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:1;PsionicDisciplineTurn:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="IdInsinuation" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="714ba6cd-785a-428e-815a-3781657d833f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_InerrantAim" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="012a4b4b-4b39-4788-af07-49480cbc5782" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5d91b90gc77ag6b0fg3f3cgd840df021f1b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h09823d58g7bc0ga17bg4c6cgf7d5f34c1dba" version="2" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and HasInterruptedAttack() and not AnyEntityIsItem() and (IsFlatValueInterruptInteresting(6, context.Source) or (ClassLevelHigherOrEqualThan(5,'Psion',context.Observer) and IsFlatValueInterruptInteresting(8, context.Source)) or (ClassLevelHigherOrEqualThan(11,'Psion',context.Observer) and IsFlatValueInterruptInteresting(10, context.Source)));" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(LevelMapValue(PsionDie))" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:1;PsionicDisciplineTurn:1;" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasAnyStatus({'SG_Polymorph','SG_Blinded'}) or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5b98e350-c3e1-4e13-af0d-9047a9991845" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_PsionicBacklash" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="493ec5bb-f3c5-49a3-b25c-d6bda949c4f9" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3c0db81fg8190gc050g9220g664e84d9d6aa" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf9a2255bge1bega3a8g1d78gbc52600a0a52" version="2" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="Icon" type="StringTableFieldDefinition" value="TadpoleSuperPower_PsionicBacklash" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Self(context.Target,context.Observer) and IsAttack() and HasDamageEffectFlag(DamageFlags.Hit) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,-(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+IntelligenceModifier),All);ApplyStatus(OBSERVER_TARGET,INTERRUPT_FIGHTINGSTYLE_PROTECTION,100,0);" />
+        <field name="Roll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Wisdom, SourceSpellDC(10,context.Observer,Ability.Intelligence),false,false,context.Source)" />
+        <field name="Success" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_SOURCE,PSION_PSIONIC_BACKLASH,100,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;PsionDie:1;PsionicDisciplineTurn:1;" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasAnyStatus({'SG_Polymorph','SG_Blinded'}) or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Wisdom" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+IntelligenceModifier,Psychic)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f91e6d50-4a98-4682-b6c9-2db48bc46f22" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_PsionicSurge" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a10" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a20" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_WildMagicSurge" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and (SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull') or SpellId('Teleportation_TelekineticPropel_PsiWarper')) and IsFlatValueInterruptInteresting(4) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-1d4);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice06:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="PsionicSurge" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="99b44898-1b8d-4dda-a851-e8b778feb741" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_PsionicSurge_08" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a11" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a21" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_WildMagicSurge" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and (SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull') or SpellId('Teleportation_TelekineticPropel_PsiWarper')) and IsFlatValueInterruptInteresting(6) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-1d6);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice08:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="PsionicSurge" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="62e30a62-c9d1-4294-8c72-03b1cc257d33" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_PsionicSurge_10" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a12" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a22" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_WildMagicSurge" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and (SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull') or SpellId('Teleportation_TelekineticPropel_PsiWarper')) and IsFlatValueInterruptInteresting(8) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-1d8);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice10:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="PsionicSurge" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f996ddc8-5f07-4827-9ba1-e68595139278" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_PsionicSurge_12" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a13" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a23" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_WildMagicSurge" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not Dead(context.Observer) and HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and (SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull') or SpellId('Teleportation_TelekineticPropel_PsiWarper')) and IsFlatValueInterruptInteresting(10) and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,0-1d10);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="HitPointDice12:1;" />
+        <field name="Stack" type="StringTableFieldDefinition" value="PsionicSurge" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e027477e-da02-48db-82a3-3b056f511351" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_DestructiveThoughts_5" />
+        <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier),Psychic,Magical,,0,,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:5;PsionicDisciplineTurn:1;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier), Psychic);" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0738d9cgb49eg70e8g4d2cg3ecf0ce6cb80" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0e6c4241g8a64g18bcg80f3g7e5ce6a47331" version="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_Duergar_MindSpike" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and not AnyEntityIsItem() and IsSpell() and (IsSpellOfSchool(SpellSchool.Conjuration) or IsSpellOfSchool(SpellSchool.Evocation)) and IntelligenceGreaterThan(19,context.Source) and IsPsionSpell();" />
+        <field name="Stack" type="StringTableFieldDefinition" value="DestructiveThoughts" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="68490802-b795-4a4e-87ce-3949ad1232b7" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_DestructiveThoughts_6" />
+        <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier),Psychic,Magical,,0,,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:6;PsionicDisciplineTurn:1;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+LevelMapValue(PsionDie)+max(1,IntelligenceModifier), Psychic);" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0738d9cgb49eg70e8g4d2cg3ecf0ce6cb80" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0e6c4241g8a64g18bcg80f3g7e5ce6a47331" version="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_Duergar_MindSpike" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and not AnyEntityIsItem() and IsSpell() and (IsSpellOfSchool(SpellSchool.Conjuration) or IsSpellOfSchool(SpellSchool.Evocation)) and IntelligenceGreaterThan(21,context.Source) and IsPsionSpell();" />
+        <field name="Stack" type="StringTableFieldDefinition" value="DestructiveThoughts" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Polymorph') or HasAnyStatus({'SG_Disguise','WILDSHAPE_STARRY_ARCHER_PLAYER','WILDSHAPE_STARRY_CHALICE_PLAYER','WILDSHAPE_STARRY_DRAGON_PLAYER'});" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bcf91290-75e3-402c-b59c-1aec406166dc" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_BolsteringPrecognition_Used" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1b0001" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_Guidance" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and not AnyEntityIsItem();" />
+        <field name="Properties" type="StringTableFieldDefinition" value="RemoveStatus(OBSERVER_OBSERVER,BOLSTERING_PRECOGNITION);" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="633a74d2-e2ba-4e6d-af18-0435f044a456" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0202" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0302" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_2,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="578a64e9-5089-4d0c-bf4d-69031d166403" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_3" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0203" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0303" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_3,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a361f95b-4310-4d0b-bc3d-8539fc9f6c5a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_4" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0204" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0304" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_4,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2bcb9e6b-9803-4dc5-b239-05c0574625d7" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_5" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0205" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0305" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_5,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="09ed8a04-4360-4db2-828e-a43f9b19b1ef" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_6" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0206" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0306" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_6,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9cfd13db-4390-4a3b-9cdb-c23270676d8a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_7" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0207" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0307" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_7,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b2f5b314-c914-457e-a3ad-e30e68a89533" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_8" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0208" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0308" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_8,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="608696b0-0d4c-4b88-9860-62f242e70885" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_9" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0209" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0309" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_9,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e14240b0-fc5a-4404-a3be-b83d6d1894c0" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_SharpenedMind_10" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0210" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0310" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnSpellCast" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Self" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and SpellDamageTypeIs(DamageType.Psychic) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(OBSERVER_OBSERVER,SHARPENED_MIND_STRIKE_10,100,1)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="SharpenedMindTurn:1" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="005fcd50-25be-4879-bc2d-158cc8cc31b1" />

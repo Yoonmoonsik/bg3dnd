@@ -1,0 +1,46 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+IF
+StatusApplied(_Character, "SHARPENED_MIND_ROLL_D6", _, _)
+AND
+Random(6, _Random)
+AND
+IntegerSum(_Random, 1, _Value)
+AND
+IntegerToString(_Value, _NumberString)
+AND
+Concatenate("SHARPENED_MIND_", _NumberString, _Status)
+THEN
+ApplyStatus(_Character, _Status, 60.0);
+
+IF
+StatusApplied(_Character, "SHARPENED_MIND_ROLL_D8", _, _)
+AND
+Random(8, _Random)
+AND
+IntegerSum(_Random, 1, _Value)
+AND
+IntegerToString(_Value, _NumberString)
+AND
+Concatenate("SHARPENED_MIND_", _NumberString, _Status)
+THEN
+ApplyStatus(_Character, _Status, 60.0);
+
+IF
+StatusApplied(_Character, "SHARPENED_MIND_ROLL_D10", _, _)
+AND
+Random(10, _Random)
+AND
+IntegerSum(_Random, 1, _Value)
+AND
+IntegerToString(_Value, _NumberString)
+AND
+Concatenate("SHARPENED_MIND_", _NumberString, _Status)
+THEN
+ApplyStatus(_Character, _Status, 60.0);
+EXITSECTION
+
+ENDEXITSECTION
