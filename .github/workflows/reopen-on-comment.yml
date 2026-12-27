@@ -1,0 +1,50 @@
+name: Reopen on comment
+
+# A new comment on a closed issue or discussion reopens it.
+# Comments by the repository owner and by bots are ignored. Lock a thread to keep it closed.
+on:
+  issue_comment:
+    types: [created]
+  discussion_comment:
+    types: [created]
+
+permissions:
+  issues: write
+  discussions: write
+
+jobs:
+  issue:
+    if: >-
+      github.event_name == 'issue_comment' &&
+      !github.event.issue.pull_request &&
+      github.event.issue.state == 'closed' &&
+      github.event.comment.user.login != github.repository_owner &&
+      github.event.comment.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reopen the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: gh issue reopen "$NUMBER"
+
+  discussion:
+    if: >-
+      github.event_name == 'discussion_comment' &&
+      github.event.comment.user.login != github.repository_owner &&
+      github.event.comment.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reopen the discussion if it is closed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ github.event.discussion.node_id }}
+        run: |
+          closed=$(gh api graphql -f id="$ID" \
+            -f query='query($id: ID!) { node(id: $id) { ... on Discussion { closed } } }' \
+            --jq '.data.node.closed')
+          if [ "$closed" = "true" ]; then
+            gh api graphql -f id="$ID" \
+              -f query='mutation($id: ID!) { reopenDiscussion(input: {discussionId: $id}) { discussion { number } } }'
+          fi
