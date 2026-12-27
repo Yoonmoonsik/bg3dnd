@@ -6,6 +6,8 @@
 
 [size=5][b]Bug Reports and Questions[/b][/size]
 
+[b]Please do not use the report feature on Nexus Mods or mod.io. Use GitHub Issues and Discussions instead.[/b]
+
 [list]
 [*][b]Bug reports:[/b] open a report in [url=https://github.com/Yoonmoonsik/bg3dnd/issues]Issues[/url].
 [*][b]Questions, suggestions, requests, and general feedback:[/b] post in [url=https://github.com/Yoonmoonsik/bg3dnd/discussions]Discussions[/url].
