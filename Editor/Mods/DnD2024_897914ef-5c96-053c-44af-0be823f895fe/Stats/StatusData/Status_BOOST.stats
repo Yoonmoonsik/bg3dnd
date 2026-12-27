@@ -20799,6 +20799,97 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="82db8672-b041-4145-a732-c7ebe2ba21d0" />
+        <field name="Name" type="NameTableFieldDefinition" value="TELEKINETICTECHNIQUES_BOOST_BUFF" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a945ab8g1849g996ag0eeeg5eda8bd910a6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hdf9660f2g8113gca7dge00egf3e19276d95a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Longstrider" />
+        <field name="StackId" type="StringTableFieldDefinition" value="TELEKINETICTECHNIQUES_BOOST_BUFF" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(Movement,3,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cec168a6-28f9-42f7-a4fb-67d6b97d1777" />
+        <field name="Name" type="NameTableFieldDefinition" value="TELEKINETICTECHNIQUES_DISORIENT_DEBUFF" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he775f837gebb7g3fa4geca9g7ad5c18ec4eb" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb2142410gb75eg38d4g450bg4c5313047b29" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="statIcons_Hindered" />
+        <field name="StackId" type="StringTableFieldDefinition" value="TELEKINETICTECHNIQUES_DISORIENT_DEBUFF" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6ac82552-8936-4312-913c-1e08e2b42696" />
+        <field name="Name" type="NameTableFieldDefinition" value="DESTRUCTIVE_TRANCE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h218bcf43ge7f4g2b33gc9daga1de6a3bd974" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h49298224g969dg3949g539fgbf7a1a86b3b4" version="7" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Attack" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DESTRUCTIVE_TRANCE" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Projectile_Fly_DestructiveTrance);" />
+        <field name="Passives" type="StringTableFieldDefinition" value="DestructiveTrance_Damage" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7439737e-cbe6-4035-baa2-20f58a7bc5d7" />
+        <field name="Name" type="NameTableFieldDefinition" value="REBOUNDING_FIELD" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0fa48645-1c6c-4223-a69c-fc0af9309666" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7f113011g86c4gbd1dgff8bge696f641fda5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb402e96dgb765geab9g508cgb720c3032713" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Shield" />
+        <field name="StackId" type="StringTableFieldDefinition" value="REBOUNDING_FIELD" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="84eac9db-fc56-462a-9e85-666e88ba9677" />
+        <field name="Name" type="NameTableFieldDefinition" value="REBOUNDING_FIELD_DAMAGE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7439737e-cbe6-4035-baa2-20f58a7bc5d7" />
+        <field name="StackId" type="StringTableFieldDefinition" value="REBOUNDING_FIELD_DAMAGE" />
+        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="RemoveConditions" type="RollConditionsTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="StatusEvent" version="1" />
+        <field name="OnApplyRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, SourceSpellDC(10,context.Source,Ability.Intelligence))" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="DealDamage(Cause.LevelMapValue(PsionDie)+Cause.IntelligenceModifier,Force,Magical)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="DealDamage((Cause.LevelMapValue(PsionDie)+Cause.IntelligenceModifier)/2,Force,Magical)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f28ed9f5-49d1-493d-9703-8273b9190cfc" />
+        <field name="Name" type="NameTableFieldDefinition" value="ENHANCEDTELEKINETICCRUSH" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h90683d3eg279ega7b7g6289g351081ec2eb8" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpellVariant(TelekineticCrush(),ModifyUseCosts(Add,PsionDie,1,0));" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="Passives" type="StringTableFieldDefinition" value="EnhancedTelekineticCrush_Damage" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="435856b3-955c-4f26-822e-df354dfe732a" />
+        <field name="Name" type="NameTableFieldDefinition" value="ENHANCEDTELEKINETICCRUSH_DEBUFF" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="52deb994-ab2c-448c-b902-32882aa807c9" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h90683d3eg279ega7b7g6289g351081ec2eb8" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h93adddbcg92ddg0001g6042ga9cb8cd48785" version="1" />
+        <field name="StackId" type="StringTableFieldDefinition" value="ENHANCEDTELEKINETICCRUSH_DEBUFF" />
+        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="StatusEvent" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="TickingWithSource" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="3d60d8a5-e889-432e-a058-53236f40fe77" />
         <field name="Name" type="NameTableFieldDefinition" value="TELEPORTER_COMBAT" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3bd45195g55cag1849g5401g2025fb4d82fd" version="1" />

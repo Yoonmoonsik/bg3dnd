@@ -16288,6 +16288,27 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b8cd8144-1793-4daa-a04b-b9046edf14d7" />
+        <field name="Name" type="NameTableFieldDefinition" value="DestructiveTrance" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9d2df13c-143c-4a15-8c64-62476423723a" />
+        <field name="Level" type="IntegerTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DESTRUCTIVE_TRANCE,100,100);" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h218bcf43ge7f4g2b33gc9daga1de6a3bd974" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h49298224g969dg3949g539fgbf7a1a86b3b4" version="7" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DESTRUCTIVE_TRANCE,100,100);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="PsionDie:1;" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="40886bf3-01c8-4ef6-aef0-6d225e7b4995" />
         <field name="Name" type="NameTableFieldDefinition" value="Biofeedback_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="5cd15bdd-e11c-46b6-87b9-25fe599ec6fa" />
@@ -16308,6 +16329,18 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="PsionDie:6;PsionicDisciplineTurn:1;" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
         <field name="RequirementConditions" type="StringTableFieldDefinition" value="IntelligenceGreaterThan(21,context.Source)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1e0aa40e-2759-4f2d-85e4-6867600a6e9d" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shield_ReboundingField" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="037d8467-971c-42bb-b148-d957f34363db" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0101" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0102" version="1" />
+        <field name="InterruptPrototype" type="StringTableFieldDefinition" value="Interrupt_Shield_ReboundingField" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+IntelligenceModifier,Force)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

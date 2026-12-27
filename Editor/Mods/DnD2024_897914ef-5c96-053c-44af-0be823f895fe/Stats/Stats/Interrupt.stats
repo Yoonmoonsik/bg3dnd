@@ -13,8 +13,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_AttackOfOpportunity" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="b514fde4-524c-4e2b-b3fc-f2eb504bf688" />
         <field name="Properties" type="StringTableFieldDefinition" value="IF(Player(context.Source)):UseSpell(Target_MainHandAttack_OpportunityAttack,true,true,true);IF(not Player(context.Source) and not HasPassive('Sentinel_ZeroSpeed',context.Source)):UseAttack();IF(not Player(context.Source) and HasPassive('Sentinel_ZeroSpeed',context.Source)):UseSpell(Target_Sentinel_AttackOfOpportunity,true,true,true);" />
-        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Blinded') and not HasStatus('SHOCKING_GRASP') and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP');" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="not HasStatus('SHOCKING_GRASP',context.Observer) and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP',context.Observer) and (not HasStatus('SG_Invisible',context.Target) or HasStatus('SEE_INVISIBILITY',context.Observer) or HasStatus('ALCH_ELIXIR_SEE_INVISIBILITY',context.Observer) or HasStatus('MAG_SEE_INVISIBILITY_HIDDEN_IGNORE_RESTING',context.Observer) or Tagged('BLINDSIGHT',context.Observer)) and IsAbleToReact(context.Observer) and not Self(context.Observer, context.Target) and Enemy() and not HasStatus('SANCTUARY',context.Source) and not WieldingWeapon('Ammunition', false, false, context.Source) and not (not Player(context.Source) and Tagged('AI_IGNORED_TARGET')  and not HasStatus('GNOLL_SUDDENRUSH')) and not HasStatus('SHOCKWAVE') and not (HasStatus('MOBILE_NO_AOO', context.Source) and HasStatus('MOBILE_NO_AOO_SOURCE', context.Target)) and not HasStatus('FLAMING_SPHERE_AURA') and not HasStatus('SNEAKING',context.Target) and not HasStatus('SG_Ignore_AOO',context.Target)  and not AnyEntityIsItem() and not HasSpellFlag(SpellFlags.IgnoreAoO, context.Target) and not (HasStatus('FANCYFOOTWORK', context.Source,context.Target) and HasStatus('FANCYFOOTWORK_OWNER', context.Target)) and (not HasStatus('PANACHE', context.Source) or HasStatus('PANACHE_OWNER', context.Target));" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" value="not HasStatus('SG_Blinded') and not HasStatus('SHOCKING_GRASP') and not HasStatus('TELEKINETICTECHNIQUES_DISORIENT_DEBUFF') and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP');" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not HasStatus('SHOCKING_GRASP',context.Observer) and not HasStatus('TELEKINETICTECHNIQUES_DISORIENT_DEBUFF',context.Observer) and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP',context.Observer) and (not HasStatus('SG_Invisible',context.Target) or HasStatus('SEE_INVISIBILITY',context.Observer) or HasStatus('ALCH_ELIXIR_SEE_INVISIBILITY',context.Observer) or HasStatus('MAG_SEE_INVISIBILITY_HIDDEN_IGNORE_RESTING',context.Observer) or Tagged('BLINDSIGHT',context.Observer)) and IsAbleToReact(context.Observer) and not Self(context.Observer, context.Target) and Enemy() and not HasStatus('SANCTUARY',context.Source) and not WieldingWeapon('Ammunition', false, false, context.Source) and not (not Player(context.Source) and Tagged('AI_IGNORED_TARGET')  and not HasStatus('GNOLL_SUDDENRUSH')) and not HasStatus('SHOCKWAVE') and not (HasStatus('MOBILE_NO_AOO', context.Source) and HasStatus('MOBILE_NO_AOO_SOURCE', context.Target)) and not HasStatus('FLAMING_SPHERE_AURA') and not HasStatus('SNEAKING',context.Target) and not HasStatus('SG_Ignore_AOO',context.Target)  and not AnyEntityIsItem() and not HasSpellFlag(SpellFlags.IgnoreAoO, context.Target) and not (HasStatus('FANCYFOOTWORK', context.Source,context.Target) and HasStatus('FANCYFOOTWORK_OWNER', context.Target)) and (not HasStatus('PANACHE', context.Source) or HasStatus('PANACHE_OWNER', context.Target));" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3761,7 +3761,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he593bdb3gf499g45f7g7575g4056a12e962e" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5f232606g766cg4c15ga98cg4f29d9809829" version="1" />
         <field name="Cost" type="StringTableFieldDefinition" value="SwiftRetribution:1;" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="not HasStatus('SHOCKING_GRASP',context.Observer) and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP',context.Observer) and (not HasStatus('SG_Invisible',context.Target) or HasStatus('SEE_INVISIBILITY',context.Observer) or HasStatus('ALCH_ELIXIR_SEE_INVISIBILITY',context.Observer) or HasStatus('MAG_SEE_INVISIBILITY_HIDDEN_IGNORE_RESTING',context.Observer) or Tagged('BLINDSIGHT',context.Observer)) and IsAbleToReact(context.Observer) and not Self(context.Observer, context.Target) and Enemy() and not HasStatus('SANCTUARY',context.Source) and not WieldingWeapon('Ammunition', false, false, context.Source) and not (not Player(context.Source) and Tagged('AI_IGNORED_TARGET')  and not HasStatus('GNOLL_SUDDENRUSH')) and not HasStatus('SHOCKWAVE') and not (HasStatus('MOBILE_NO_AOO', context.Source) and HasStatus('MOBILE_NO_AOO_SOURCE', context.Target)) and not HasStatus('FLAMING_SPHERE_AURA') and not HasStatus('SNEAKING',context.Target) and not HasStatus('SG_Ignore_AOO',context.Target)  and not AnyEntityIsItem() and not HasSpellFlag(SpellFlags.IgnoreAoO, context.Target) and not (HasStatus('FANCYFOOTWORK', context.Source,context.Target) and HasStatus('FANCYFOOTWORK_OWNER', context.Target)) and ((not HasStatus('PANACHE', context.Source)) or (HasStatus('PANACHE', context.Source) and HasStatus('PANACHE_OWNER', context.Target))) and HasStatus('INTERDICTED',context.Target);" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not HasStatus('SHOCKING_GRASP',context.Observer) and not HasStatus('TELEKINETICTECHNIQUES_DISORIENT_DEBUFF',context.Observer) and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP',context.Observer) and (not HasStatus('SG_Invisible',context.Target) or HasStatus('SEE_INVISIBILITY',context.Observer) or HasStatus('ALCH_ELIXIR_SEE_INVISIBILITY',context.Observer) or HasStatus('MAG_SEE_INVISIBILITY_HIDDEN_IGNORE_RESTING',context.Observer) or Tagged('BLINDSIGHT',context.Observer)) and IsAbleToReact(context.Observer) and not Self(context.Observer, context.Target) and Enemy() and not HasStatus('SANCTUARY',context.Source) and not WieldingWeapon('Ammunition', false, false, context.Source) and not (not Player(context.Source) and Tagged('AI_IGNORED_TARGET')  and not HasStatus('GNOLL_SUDDENRUSH')) and not HasStatus('SHOCKWAVE') and not (HasStatus('MOBILE_NO_AOO', context.Source) and HasStatus('MOBILE_NO_AOO_SOURCE', context.Target)) and not HasStatus('FLAMING_SPHERE_AURA') and not HasStatus('SNEAKING',context.Target) and not HasStatus('SG_Ignore_AOO',context.Target)  and not AnyEntityIsItem() and not HasSpellFlag(SpellFlags.IgnoreAoO, context.Target) and not (HasStatus('FANCYFOOTWORK', context.Source,context.Target) and HasStatus('FANCYFOOTWORK_OWNER', context.Target)) and ((not HasStatus('PANACHE', context.Source)) or (HasStatus('PANACHE', context.Source) and HasStatus('PANACHE_OWNER', context.Target))) and HasStatus('INTERDICTED',context.Target);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -4213,7 +4213,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="ac04cc01-f5e9-4ca9-b7cf-0fbec5660dee" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h67a39d88g2da4ga80bg2675g4c2a3e61a8ce" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h58d3ea5cg20f9gc47cg638cg148f2229c69f" version="1" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="not HasStatus('SHOCKING_GRASP',context.Observer) and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP',context.Observer) and (not HasStatus('SG_Invisible',context.Target) or HasStatus('SEE_INVISIBILITY',context.Observer) or HasStatus('ALCH_ELIXIR_SEE_INVISIBILITY',context.Observer) or HasStatus('MAG_SEE_INVISIBILITY_HIDDEN_IGNORE_RESTING',context.Observer) or Tagged('BLINDSIGHT',context.Observer)) and not HasSpellCastBlocked(context.Observer) and IsAbleToReact(context.Observer) and Self(context.Observer, context.Source) and not Self(context.Observer, context.Target) and Enemy() and not WieldingWeapon('Ammunition', false, false, context.Source) and not HasStatus('SG_Incapacitated', context.Source) and not HasStatus('SG_Unconscious', context.Source) and not (not Player(context.Source) and Tagged('AI_IGNORED_TARGET')  and not HasStatus('GNOLL_SUDDENRUSH')) and not HasStatus('SHOCKWAVE') and not (HasStatus('MOBILE_NO_AOO', context.Source) and HasStatus('MOBILE_NO_AOO_SOURCE', context.Target)) and not HasStatus('FLAMING_SPHERE_AURA') and not HasStatus('SNEAKING',context.Target) and not HasStatus('SG_Ignore_AOO',context.Target) and not AnyEntityIsItem()" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="not HasStatus('SHOCKING_GRASP',context.Observer) and not HasStatus('TELEKINETICTECHNIQUES_DISORIENT_DEBUFF',context.Observer) and not HasStatus('MUSCLE_WIZARD_SHOCKING_GRASP',context.Observer) and (not HasStatus('SG_Invisible',context.Target) or HasStatus('SEE_INVISIBILITY',context.Observer) or HasStatus('ALCH_ELIXIR_SEE_INVISIBILITY',context.Observer) or HasStatus('MAG_SEE_INVISIBILITY_HIDDEN_IGNORE_RESTING',context.Observer) or Tagged('BLINDSIGHT',context.Observer)) and not HasSpellCastBlocked(context.Observer) and IsAbleToReact(context.Observer) and Self(context.Observer, context.Source) and not Self(context.Observer, context.Target) and Enemy() and not WieldingWeapon('Ammunition', false, false, context.Source) and not HasStatus('SG_Incapacitated', context.Source) and not HasStatus('SG_Unconscious', context.Source) and not (not Player(context.Source) and Tagged('AI_IGNORED_TARGET')  and not HasStatus('GNOLL_SUDDENRUSH')) and not HasStatus('SHOCKWAVE') and not (HasStatus('MOBILE_NO_AOO', context.Source) and HasStatus('MOBILE_NO_AOO_SOURCE', context.Target)) and not HasStatus('FLAMING_SPHERE_AURA') and not HasStatus('SNEAKING',context.Target) and not HasStatus('SG_Ignore_AOO',context.Target) and not AnyEntityIsItem()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5195,6 +5195,55 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="db6b2bef-d23e-4ba4-989a-3379845581ab" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TelekineticTechniques_Boost" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e577a153-b255-4c27-a435-d4f6e069a1a8" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a945ab8g1849g996ag0eeeg5eda8bd910a6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hdf9660f2g8113gca7dge00egf3e19276d95a" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Longstrider" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and (SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull') or SpellId('Target_TelekineticPropel_Push_Free') or SpellId('Target_TelekineticPropel_Pull_Free')) and not IsKillingBlow() and IsHit() and Character() and not AnyEntityIsItem() and not Enemy(context.Target,context.Observer);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(TELEKINETICTECHNIQUES_BOOST_BUFF,100,1);IF(SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull')):RestoreResource(SELF,PsionDie,1,0);" />
+        <field name="Cost" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Stack" type="StringTableFieldDefinition" value="TelekineticTechniques" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(TELEKINETICTECHNIQUES_BOOST_BUFF,100,1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="82a4bf91-e45d-4325-ae81-959e732daf74" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TelekineticTechniques_Disorient" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="db6b2bef-d23e-4ba4-989a-3379845581ab" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he775f837gebb7g3fa4geca9g7ad5c18ec4eb" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb2142410gb75eg38d4g450bg4c5313047b29" version="2" />
+        <field name="Icon" type="StringTableFieldDefinition" value="statIcons_Hindered" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and (SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull') or SpellId('Target_TelekineticPropel_Push_Free') or SpellId('Target_TelekineticPropel_Pull_Free')) and not IsKillingBlow() and IsHit() and Character() and not AnyEntityIsItem() and Enemy(context.Target,context.Observer);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="ApplyStatus(TELEKINETICTECHNIQUES_DISORIENT_DEBUFF,100,1);IF(SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull')):RestoreResource(SELF,PsionDie,1,0);" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(TELEKINETICTECHNIQUES_DISORIENT_DEBUFF,100,1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e3d20932-d607-4155-949d-c257c94afc39" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TelekineticTechniques_TelekineticBolt" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="db6b2bef-d23e-4ba4-989a-3379845581ab" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h21d02c73g5eaag4404gbc73g5e9bbe0e1d2f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc96fc1fcg71a6g44b5g8bc4g5754e342e6d1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_MagicItem_TelekineticBolt" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and (SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull') or SpellId('Target_TelekineticPropel_Push_Free') or SpellId('Target_TelekineticPropel_Pull_Free')) and not IsKillingBlow() and IsHit() and Character() and not AnyEntityIsItem() and Enemy(context.Target,context.Observer);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(1d4,Force,Magical);IF(SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull')):RestoreResource(SELF,PsionDie,1,0);" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d4,Force)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="20b26b82-6cab-486b-b687-47b6c382299e" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_EtherealShift" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5f2a7dfgf752ge21bg336fg12d24cb4629b" version="1" />
@@ -5333,6 +5382,60 @@
         <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="RemoveStatus(OBSERVER_OBSERVER,BOLSTERING_PRECOGNITION);" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0a6a785b-1f01-4af7-af83-ee4f202ef7d6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Shield_ReboundingField" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="74651f6a-0491-4326-9a37-09fe93af65f5" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0101" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7a1c0e10g5b1fg4c1aga101g0d5e5a1f0102" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="5" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(HasInterruptedAttack()):AdjustRoll(-5);IF(MagicMissileSpellCheck()):SetRoll(0);IF(MagicMissileSpellCheck()):AdjustRoll(-99,All);ApplyStatus(INTERRUPT_SHIELD_SORCERER,100,1);ApplyStatus(OBSERVER_OBSERVER,SHIELD,100,1);ApplyStatus(OBSERVER_OBSERVER,REBOUNDING_FIELD,100,-1);ApplyStatus(OBSERVER_SOURCE,REBOUNDING_FIELD_DAMAGE,100,1);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:1;PsionDie:1;" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie)+IntelligenceModifier,Force)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="79aca320-f39c-4aaf-964f-6ab37a786e83" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Shield_ReboundingField_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0a6a785b-1f01-4af7-af83-ee4f202ef7d6" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:2;PsionDie:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5df98844-7376-44d1-b037-e165840f7a58" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Shield_ReboundingField_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0a6a785b-1f01-4af7-af83-ee4f202ef7d6" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:3;PsionDie:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1570b212-70fa-48c8-8c0f-8b95da64451a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Shield_ReboundingField_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0a6a785b-1f01-4af7-af83-ee4f202ef7d6" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:4;PsionDie:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="88a27fa1-12d8-4e6a-bc1b-528f0955c617" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Shield_ReboundingField_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0a6a785b-1f01-4af7-af83-ee4f202ef7d6" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:5;PsionDie:1;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d0e05b1b-7d0d-431a-a55f-7f988de5d7da" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Shield_ReboundingField_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0a6a785b-1f01-4af7-af83-ee4f202ef7d6" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;SpellSlotsGroup:1:1:6;PsionDie:1;" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -5486,6 +5589,31 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="738254d4-c0d1-4cd6-bfaf-fc723c30ed81" />
         <field name="Conditions" type="StringTableFieldDefinition" value="HasInterruptedSavingThrow() and (HasSavingThrowWithAbility(Ability.Strength) or HasSavingThrowWithAbility(Ability.Constitution)) and not AnyEntityIsItem();" />
         <field name="Properties" type="StringTableFieldDefinition" value="RemoveStatus(OBSERVER_OBSERVER,FLESHMAUL_DEBUFF);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0857f6ee-93f7-4c94-ae37-d1fb78cc477c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TelekineticTechniques_TelekineticBolt_Die" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="db6b2bef-d23e-4ba4-989a-3379845581ab" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0983a903g91feg44c3g9139g99c95adb373f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h06b31994gd13ag4488g95ccg3ee1969f00f6" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_MagicItem_TelekineticBolt" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and (SpellId('Target_TelekineticPropel_Push') or SpellId('Target_TelekineticPropel_Pull')) and not IsKillingBlow() and IsHit() and Character() and not AnyEntityIsItem() and Enemy(context.Target,context.Observer);" />
+        <field name="Properties" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie),Force,Magical);" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(PsionDie),Force)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4d4f6fea-6cef-4813-a724-eddc00d15674" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TelekineticTechniques_TelekineticBolt_Die_Free" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0857f6ee-93f7-4c94-ae37-d1fb78cc477c" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h196a3d90g77c9g41a5gbf09g200291b2857f" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Self(context.Source,context.Observer) and (SpellId('Target_TelekineticPropel_Push_Free') or SpellId('Target_TelekineticPropel_Pull_Free')) and not IsKillingBlow() and IsHit() and Character() and not AnyEntityIsItem() and Enemy(context.Target,context.Observer);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="PsionDie:1;" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
