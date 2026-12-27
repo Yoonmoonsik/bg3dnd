@@ -20901,6 +20901,18 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d4fb67b4-4fd0-4e87-9c8c-4921484e7ed9" />
+        <field name="Name" type="NameTableFieldDefinition" value="BULWARK_MIND" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd58fe03g1d0fg9398gabf1g7ad64145c516" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf6d94610g3764ge77cg24efg6ac7a5a43093" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Defense" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(not HasStatus('SG_Incapacitated')):Resistance(Psychic, Resistant);IF(not HasStatus('SG_Incapacitated')):RollBonus(SavingThrow, LevelMapValue(PsionDie), Intelligence);IF(not HasStatus('SG_Incapacitated')):RollBonus(SavingThrow, LevelMapValue(PsionDie), Wisdom);IF(not HasStatus('SG_Incapacitated')):RollBonus(SavingThrow, LevelMapValue(PsionDie), Charisma);" />
+        <field name="StackId" type="StringTableFieldDefinition" value="BULWARK_MIND" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a8819903-0996-45eb-b2e1-4e660c854951" />
         <field name="Name" type="NameTableFieldDefinition" value="BIOFEEDBACK_TEMP_HP_5" />
         <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />

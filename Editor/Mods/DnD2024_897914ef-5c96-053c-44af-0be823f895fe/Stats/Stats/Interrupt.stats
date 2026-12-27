@@ -5264,6 +5264,38 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3622b150-25a4-4463-b857-9a05a12e848a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TelepathicDistraction" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4aee1702-142c-4967-889a-2a3eb44a0362" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h14f04b69g987ag0ba5g33f0g86ab1b7f7ded" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hda10786cg991ag967fgd2d9g7dad0d974927" version="2" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PsionicMode_Defense" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Enemy(context.Source,context.Observer) and (not DistanceToEntityGreaterThan(9, context.ObserverPosition, context.Source) or (ClassLevelHigherOrEqualThan(6,'Psion',context.Observer) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Source))) and HasInterruptedAttack() and not AnyEntityIsItem() and (IsFlatValueInterruptInteresting(6, context.Source) or (ClassLevelHigherOrEqualThan(5,'Psion',context.Observer) and IsFlatValueInterruptInteresting(8, context.Source)) or (ClassLevelHigherOrEqualThan(11,'Psion',context.Observer) and IsFlatValueInterruptInteresting(10, context.Source)));" />
+        <field name="Properties" type="StringTableFieldDefinition" value="IF(HasInterruptedAttack()):AdjustRoll(0-LevelMapValue(PsionDie));ApplyStatus(OBSERVER_TARGET,INTERRUPT_FIGHTINGSTYLE_PROTECTION,100,0)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;PsionDie:1;" />
+        <field name="EnableCondition" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="EnableContext" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="StatsFunctorContext" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cda6b795-522a-4a81-b151-da10d009a26f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_TelepathicBolstering" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dd3e3624-53da-4f5d-93ae-a0f61b704715" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he71511d3gcf74g7ddcg4883g0447f66bda2b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5eccfcd0gdbecg1f82geaf1g4511973196bc" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18)" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and (Self(context.Source,context.Observer) or Ally(context.Source,context.Observer)) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Source) and HasInterruptedAttack() and not AnyEntityIsItem() and (IsFlatValueInterruptInteresting(8, context.Source) or (ClassLevelHigherOrEqualThan(11,'Psion',context.Observer) and IsFlatValueInterruptInteresting(10, context.Source)));" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(LevelMapValue(PsionDie));ApplyStatus(OBSERVER_SOURCE,WAR_GODS_BLESSING,100,0);UseSpell(OBSERVER_SOURCE,Target_WarGodsBlessing_Interrupt,true,true,true)" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;PsionDie:1;" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="f91e6d50-4a98-4682-b6c9-2db48bc46f22" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_PsionicSurge" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7b4d2a90g5c31g4e6fga812g3f0c9d6e5a10" version="1" />

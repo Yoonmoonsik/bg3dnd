@@ -16866,6 +16866,16 @@ data "Boosts" "UnlockSpellVariant(IsCantrip() and IsPsionSpell(),ModifyUseCosts(
 data "RemoveConditions" "IsCantrip()"
 data "RemoveEvents" "OnSpellCast"
 
+new entry "BULWARK_MIND"
+type "StatusData"
+data "StatusType" "BOOST"
+data "DisplayName" "hbd58fe03g1d0fg9398gabf1g7ad64145c516;1"
+data "Description" "hf6d94610g3764ge77cg24efg6ac7a5a43093;1"
+data "Icon" "Action_PsionicMode_Defense"
+data "Boosts" "IF(not HasStatus('SG_Incapacitated')):Resistance(Psychic, Resistant);IF(not HasStatus('SG_Incapacitated')):RollBonus(SavingThrow, LevelMapValue(PsionDie), Intelligence);IF(not HasStatus('SG_Incapacitated')):RollBonus(SavingThrow, LevelMapValue(PsionDie), Wisdom);IF(not HasStatus('SG_Incapacitated')):RollBonus(SavingThrow, LevelMapValue(PsionDie), Charisma);"
+data "StackId" "BULWARK_MIND"
+data "StackType" "Overwrite"
+
 new entry "BIOFEEDBACK_TEMP_HP_5"
 type "StatusData"
 data "StatusType" "BOOST"
