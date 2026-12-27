@@ -62,7 +62,8 @@ const NAMES = {
   },
   classes: {
     Artificer: ["Artificer", "아티피서"], Bard: ["Bard", "바드"], Cleric: ["Cleric", "클레릭"],
-    Druid: ["Druid", "드루이드"], Paladin: ["Paladin", "팔라딘"], Ranger: ["Ranger", "레인저"],
+    Druid: ["Druid", "드루이드"], Paladin: ["Paladin", "팔라딘"], Psion: ["Psion", "사이온"],
+    Ranger: ["Ranger", "레인저"],
     Sorcerer: ["Sorcerer", "소서러"], Warlock: ["Warlock", "워락"], Wizard: ["Wizard", "위저드"],
   },
   damage: {
