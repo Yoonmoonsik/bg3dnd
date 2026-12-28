@@ -12008,11 +12008,11 @@
         <field name="UUID" type="IdTableFieldDefinition" value="77a6ee54-a758-4387-8fa3-1ce081b09f8a" />
         <field name="Name" type="NameTableFieldDefinition" value="Artificer_11_SpellStoringItem" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1dd30fd2g8d32g2cf1g4cbdg6df0134f3697" version="2" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h74ec9648ga223g71b5g6f79gcbbc5f6ca2bb" version="1" />
-        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Magical" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he6944042g35beg57acgb7cdgd4a596adf755" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15011" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(SpellSlot,1,3);ActionResource(SpellSlot,1,2);ActionResource(SpellSlot,1,1);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_SpellStoringItem,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2)" />
       </fields>
     </stat_object>
     <stat_object color="#FF00BFFF" is_substat="false">
@@ -12073,6 +12073,18 @@
         <field name="Name" type="NameTableFieldDefinition" value="Alchemist_9_RestorativeReagents_Resource" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(RestorativeReagents,1,0);IF(AbilityGreaterThan('Intelligence',13,context.Source)):ActionResource(RestorativeReagents,1,0);IF(AbilityGreaterThan('Intelligence',15,context.Source)):ActionResource(RestorativeReagents,1,0);IF(AbilityGreaterThan('Intelligence',17,context.Source)):ActionResource(RestorativeReagents,1,0);IF(AbilityGreaterThan('Intelligence',19,context.Source)):ActionResource(RestorativeReagents,1,0);IF(AbilityGreaterThan('Intelligence',21,context.Source)):ActionResource(RestorativeReagents,1,0);IF(AbilityGreaterThan('Intelligence',23,context.Source)):ActionResource(RestorativeReagents,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3cc68593-8855-568d-b168-38dd6a8a74b7" />
+        <field name="Name" type="NameTableFieldDefinition" value="Alchemist_11_SpellStoringItem" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he8bed946g2055g50d3gaa07gb9a0d9a7b911" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h325aabc4g81f3g5117g9779g18d2e7479909" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15111" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_SpellStoringItem_Alchemist,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2)" />
       </fields>
     </stat_object>
     <stat_object color="#FF00BFFF" is_substat="false">
@@ -12136,6 +12148,18 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ArmorReplication);ActionResource(ArmorReplication,1,0)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0a4d2c1f-8340-57d6-80ec-735f7bbf3283" />
+        <field name="Name" type="NameTableFieldDefinition" value="Armorer_11_SpellStoringItem" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="haeb48690g3c95g59cdgad5bg3c2a9d2c353f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9ff510c3g910cg535aga5d5g3f1d50b59200" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15111" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_SpellStoringItem_Armorer,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF00BFFF" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="2a9cfd54-c321-4ed4-815a-e215f031505e" />
@@ -12183,6 +12207,18 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15109" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_ExplosiveCannon);UnlockSpell(Target_EC_Detonate);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="764d3736-e6c5-5c5d-b99b-dc69e8b5aec9" />
+        <field name="Name" type="NameTableFieldDefinition" value="Artillerist_11_SpellStoringItem" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h040e057eg18f3g568ega631g78d61c16a3b6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h71b2f4a5g1bb1g5eabg9063gcd6403997c1d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15111" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_SpellStoringItem_Artillerist,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2)" />
       </fields>
     </stat_object>
     <stat_object color="#FF00BFFF" is_substat="false">
@@ -12286,6 +12322,18 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15109" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_ArcaneJolt);UnlockInterrupt(Interrupt_ArcaneJolt_SteelDefender);ActionResource(ArcaneJolt,1,0);ActionResource(ArcaneJoltTurn,1,0);IF(AbilityGreaterThan('Intelligence',13,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',15,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',17,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',19,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',21,context.Source)):ActionResource(ArcaneJolt,1,0);IF(AbilityGreaterThan('Intelligence',23,context.Source)):ActionResource(ArcaneJolt,1,0);UnlockSpell(Target_ArcaneJolt);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d48be5c0-330c-55c3-a761-3d431baae1e6" />
+        <field name="Name" type="NameTableFieldDefinition" value="BattleSmith_11_SpellStoringItem" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4ff0276cg73ecg5610g8110gc6aa8c8171b6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3a2412b0g9488g5fbcg8a87g2d91f9c190d1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15111" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_SpellStoringItem_BattleSmith,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2)" />
       </fields>
     </stat_object>
     <stat_object color="#FFCD5C5C" is_substat="false">

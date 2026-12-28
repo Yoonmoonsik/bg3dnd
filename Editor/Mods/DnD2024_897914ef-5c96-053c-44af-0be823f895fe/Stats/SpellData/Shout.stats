@@ -13152,6 +13152,987 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_SSI_Artificer_CureWounds;Shout_SSI_Artificer_DisguiseSelf;Shout_SSI_Artificer_ExpeditiousRetreat;Shout_SSI_Artificer_FaerieFire;Shout_SSI_Artificer_FalseLife;Shout_SSI_Artificer_FeatherFall;Shout_SSI_Artificer_Grease;Shout_SSI_Artificer_Jump;Shout_SSI_Artificer_Longstrider;Shout_SSI_Artificer_Sanctuary;Shout_SSI_Artificer_Catapult;Shout_SSI_Artificer_TashasCausticBrew;Shout_SSI_Artificer_BallisticSmite;Shout_SSI_Artificer_Aid;Shout_SSI_Artificer_AlterSelf;Shout_SSI_Artificer_ArcaneLock;Shout_SSI_Artificer_Blur;Shout_SSI_Artificer_Darkvision;Shout_SSI_Artificer_DragonsBreath;Shout_SSI_Artificer_EnhanceAbility;Shout_SSI_Artificer_EnlargeReduce;Shout_SSI_Artificer_HeatMetal;Shout_SSI_Artificer_Invisibility;Shout_SSI_Artificer_LesserRestoration;Shout_SSI_Artificer_MagicWeapon;Shout_SSI_Artificer_ProtectionFromPoison;Shout_SSI_Artificer_SeeInvisibility;Shout_SSI_Artificer_Web;Shout_SSI_Artificer_Blink;Shout_SSI_Artificer_DispelMagic;Shout_SSI_Artificer_ElementalWeapon;Shout_SSI_Artificer_Fly;Shout_SSI_Artificer_GlyphOfWarding;Shout_SSI_Artificer_Haste;Shout_SSI_Artificer_ProtectionFromEnergy;Shout_SSI_Artificer_Revivify;Shout_SSI_Artificer_Catnap;Shout_SSI_Artificer_FlameArrows;Shout_SSI_Artificer_AshardalonsStride" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd2c49c7dg1e21g5147ga94dg5ba34b9f6cc6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbd878503g5700g5680gb8b1gd7108a63d4a9" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Buff_BendLuck_L6to8" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Buff_BendLuck_L6to8" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="03114753-8d91-4c52-8207-728a67cdd59b,,;,,;51c06d74-c048-452a-a248-41a751728e3e,,;e9731a5c-e4ba-4872-8950-36d625061ec3,,;8fcb1f19-a84b-486d-81fa-098aaf7cc9be,,;,,;c5bd6ce6-281c-4314-9f74-9f7bb2f4cf03,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellStyleGroup" type="EnumerationTableFieldDefinition" value="Class" enumeration_type_name="SpellStyleGroup" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="47e2876e-9c73-4083-b44b-72340db1b3a7" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="e1fcf982-434a-40b9-9bb7-e00695208cb3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5dd8db7a-fbeb-561b-aa64-76b6dbd8aabb" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_CureWounds" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(88e07440-5485-5b40-b47a-eb5a5f613de1,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_CureWounds" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9ba64edbge50ag4346gaf0egae2bfd63c7ac" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h513f3527g78d5g5c9ag99dcg0fef9fefbf31" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8c98be5c-576a-5346-bd0b-851711fc5462" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_DisguiseSelf" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(7abafe81-fdf7-5762-baac-b8b787cabd6d,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_DisguiseSelf" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd55daa90gcf0eg4587g95a7g23066280b458" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcda56989gb425g5209g93d0g6d575f3399cd" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="448fa35b-c527-516e-934d-9476a09dc08e" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_ExpeditiousRetreat" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(b253e684-8ce1-5f45-98ef-ca7f71a2e45a,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_ExpeditiousRetreat" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb7f46a14g8e35g40ebgb747g327c9f926e14" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6740b479g49e1g5f16gbb4eg4e25310da9f0" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="307e04ab-1720-5282-87a7-c4419a103b5f" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_FaerieFire" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(4595bd9c-d3bb-506e-bb3e-cd6f19a9ac16,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_FaerieFire" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hef55384egdbdeg4ebdg9f40gd1fbc89dc3c3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h17b9854cgba8dg56b4g9825g758f9521423a" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="108b67be-8078-5a4e-8727-e875294b79df" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_FalseLife" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(67b22fe7-c156-5e2d-b327-31528e1c9d4b,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_FalseLife" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h41067cc2g069fg4399g9eabg237a7799da34" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9f0156afgb42fg512egb61dgc648193984f5" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4d55cbe9-2f03-5482-87e2-6a3b0791b22e" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_FeatherFall" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(4f37bc31-1f2e-5f3a-8436-59ad3b24609c,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_FeatherFall" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha954c1d2g1153g4859g8aa5gfaa6970764a6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbacb6a95g349bg5346g8a72gaf3861238124" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5bebfa61-e1c7-5561-afb0-e543ca1b15c5" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Grease" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(133d3226-6029-52ab-8d7a-3b2a73fbb509,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_Grease" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h242fcc04gb150g4189g8536g39b58871b18a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf70ad08eg86f9g57eegadbdgcaed211edf79" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e328fb9b-0883-5711-bf88-8eeb33326e92" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Jump" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(f9d6f8ed-893b-5cf2-96f3-518bb725a656,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_LongJump" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hef0dde1egb9ffg4096ga58fgad0ab016b756" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h47b52a19ga7f7g5eecg9ad9gb4747b601eb5" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="923150bc-5816-58d1-92fc-6d284ecee557" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Longstrider" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(f6558489-2255-5d76-a310-aba8ed7c1485,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Longstrider" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he462a36agb78fg41bfgad51g80a8fd1a6067" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hebf0df91gdd4eg55e7g87efgcc9d0993b8c5" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0b2bc287-5073-59b1-be74-5109f8bb825a" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Sanctuary" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(3319a722-88c0-515c-aa6c-030df9a4ef9e,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_Sanctuary" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h95f5d6a3ga4a7g4dadg9a30gdbdb21961493" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h148c99ccge8b2g5b48g85aag6c82fd094727" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="01ae73ac-5585-59ee-8b2d-ccc2f5df4385" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Catapult" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(420ee828-3af5-5c25-b786-13aeeed41fea,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Catapult" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hff8c3953ga42fgb3bfgdad0g52582466fdd5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5788d2aagf814g5922g806ag391b4d8fd859" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6adce7a1-02ad-529b-9ca4-44ecf5825811" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_TashasCausticBrew" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(6bc6d5b2-fe72-5868-ae8a-94439c4116b6,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_TashasCausticBrew" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcaaa7345gda2eg432dgb83cg1ce405fead69" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcd967e09g0cd4g5572g9058g1b8a873369e8" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="db8a61ce-9778-52ca-8a18-b4b7320086c2" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_BallisticSmite" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(28ae9010-3ba9-5033-9a94-6c1b3c7ca0a3,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BallisticSmite" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7282e855ge2c0g4f40gc42bgdec458d13ad3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2a5fdc81g4c9dg522cg9fc6g20033f5673ba" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8d220532-f4ff-5158-b273-adc549afdeeb" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Aid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(12926585-e45a-5eb0-80df-a8e611bb8178,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_Aid" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7004f952g06a0g4400g855eg74f3029baed1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbf6a2e9ag7905g5243g9101g149985f97892" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3dd1e313-aa1e-560a-b496-a1deb141eea1" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_AlterSelf" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(78861155-ddff-5516-9f58-3530026af2f8,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AlterSelf" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hce73f32eg58dbg4cc2g8e03g8b4c4726a73b" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc6b19314geefdg5261ga9b4g99a96e762832" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9c87afa5-1552-5fc2-9b36-2c1254c22675" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_ArcaneLock" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(e62fdfde-65a1-59ff-aa9d-5b796c755006,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ArcaneLock" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h654d7371g82e4g4eb3g8860gcd4bfc2063ce" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h01ceb018gebbeg5f12g904bg0335708df6b9" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="615710a1-e35f-5361-9fd0-b07ddde8a048" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Blur" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(fec18c72-450c-5149-8359-45369224e96c,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_Blur" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf5a7c326gf49dg419eg8859g9895d2c94935" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1b79f33dge0a5g57a1ga259g052126874f6a" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5861460e-2a82-5936-8c71-b9864f87d7c0" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Darkvision" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(b96ffc37-8818-58c9-950e-7955d7ec82a9,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Darkvision" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8a17a227g1bd9g4124g9a99ga991d59cbb3e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h65a149dcg5574g5a2bgaf14g88f3cf17a0fe" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1f22cd13-2331-5fb6-a2e5-81ba6f461fbc" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_DragonsBreath" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(e5087d6b-ec3e-55eb-b48a-f42508ea92b4,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DragonsBreath" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he19de47agde53g5b49gd45ag019467942cb7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h14275b88gf9cfg5308g8cafg274262bf707b" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c95ad4f0-c7f3-5ae7-a758-52faa4ab7042" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_EnhanceAbility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(4844b2ab-4f8e-53d5-a2e3-0358ca7c65b6,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_EnhanceAbility" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb96346d0gcce3g4e34gb211geae8f98a3de0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf50aabd5g0336g5b51gbcd5gb5a30691c5d8" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a5ab6146-c47a-536d-86b5-a44eeaa51889" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_EnlargeReduce" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(595a707c-1480-5697-8786-ea97f75b2546,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_EnlargeReduce" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h654c75bagd3a5g4f56g96b1g5b0fcd961705" version="3" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3c52ae8cg1c2eg5b91g9328ge060704f190b" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ceb285b4-ad82-58ad-97eb-0d73bd34a4e7" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_HeatMetal" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(2bacc216-3a92-527d-b64d-aaf637312747,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_HeatMetal" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc6ad1333gd336g49f9g8f20g328ff5aff5ce" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h179f9277g2c86g56cbga6fega7cb2dc8475b" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d627a085-6e6a-585c-b537-e10554289da5" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Invisibility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(8ca05b90-a6d0-52c9-bcfc-5333e686dc9e,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_Invisibility" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcf22dcf2g26c6g4dffg98f8gc7c84f36124c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hdb1c0f4ag233eg5eccg930cg2dbac311205f" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="43cc170f-7fbd-57ab-9305-f11f3ca42c42" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_LesserRestoration" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(58c34c0c-2af0-581b-b405-6c5459706bad,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_LesserRestoration" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22bac5c4gd2a7g4e3bgb852gd61759c426c1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="haa78df72g5a20g5331g9557geae25e3a5cea" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b61d456c-1f99-58f9-8e14-73aff73f275e" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_MagicWeapon" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(5acffd07-f167-5ad6-9121-d971f44153eb,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_MagicWeapon" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3f33823dg982ag489egac0fg9db694225a1a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h328ce397g7fcfg51c9g92a4ge6cb95b82211" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2f065e53-4b3e-54e6-8955-49a7de1708a4" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_ProtectionFromPoison" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(f63d84f6-840b-5549-ae80-bde1a78ef986,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromPoison" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9482b366g585bg4c78gac1egabb4edd8a68c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9b43916bg40c7g5fc5gb310g8e3c5d1eaf55" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="25a04a45-b5e2-5638-bfad-1c6780a7cd0b" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_SeeInvisibility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(7f2f69c7-b82c-5395-ad2b-41132e1f3908,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_SeeInvisibility" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd2d06133g5277g44f8ga6dbg82bef1117d44" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb158d8c4gc9c8g53a7g85b3gf0eea96e403b" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="48ecf9d6-3357-5b78-adb8-9635e808542f" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Web" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(685d9d7e-fce0-5240-83bd-a95d6fc9145a,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_Web" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7302adc0g3508g4e39gb1fcg8486e3427ddf" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h745efe34g8341g52d3gb75egb82697bf99f1" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="056a8b92-1bbe-58bf-8aa0-fa64e67c0fc3" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Blink" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(61c412ee-77b2-5720-965d-9c2fcf536446,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Blink" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3276524cg7ae3g4308g891bg69565b718ae0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1046cd16g491eg5f27g8bafg9282be48679e" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5d057ef6-d7b8-5fa0-9b5d-3bb8e807aab8" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_DispelMagic" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(bb1b3c71-507a-52f6-96a9-7678e1036387,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_DispelMagic" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcd35169ege560g4f7bg89afg3cf63e6dcd40" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hda6037cbg5a3bg55a3g92fbgf792773eca66" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2008b1ab-9c81-541e-a737-b6bf6d1e8679" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_ElementalWeapon" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(bd64fcd1-a039-5a13-ba14-b8953d428469,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_ElementalWeapon" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h95929c99gb99fg4ff5gaaaeg260853603047" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb9de464ag2eaeg5ac5g981bgcb8a42eac82b" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f10a6e0e-d5d6-5cb8-8837-ac20b2ba6d67" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Fly" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(8473b6fd-5a98-513a-9054-6eca47fb1193,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Fly" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h125be5ecg5c57g4001gadfagcb1c5ca5ee06" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha5c0999dga889g52bfga01bg5d000179cf43" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="622da5e5-6b7b-52f3-8a21-dce46c141344" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_GlyphOfWarding" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(340b04c8-c4be-5fa6-811b-c2f68ae0be91,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_GlyphOfWarding_ExplosiveRunes" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9a8d4bfcg859fg49c2g94c9ged72f4d1bfc5" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd2012f08g7e6cg51a3g8cfbg6fb3f7af9cff" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0137321e-25c2-5b25-95f9-9df04998e073" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Haste" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(d05dc51c-70a5-54e1-a554-bb74a46b94d3,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Haste" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8e53406dg221dg4fc3g8306g42ea9ecfdc69" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he6a52dbfg8502g53d6gb42dg9c50fd9454f0" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="84314488-fd5b-55a6-a85c-669a74ec0f0e" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_ProtectionFromEnergy" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(7ee84405-d078-58c6-b4cb-86864e24353f,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromEnergy" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3fc19655g97b4g496fgb23fg608be11eebc0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h71ca53eeg2c3fg5cf9ga0b6g53420d014568" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="825c430b-b751-5d54-b267-7928bbb8b70d" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Revivify" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(f3496465-f49c-5c9a-a83a-787afa8843eb,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Revivify" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8bfdbd8ag235cg4183g8f39g21f193b18ece" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3a72b43cg11ceg5154g8f92gc9451af79c05" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f2b85148-19cf-55b9-91bd-a91fb01831a0" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_Catnap" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(3eb2cb52-b7ad-558d-b34f-6ace2a759c3b,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Catnap" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0d9f45c2gecd2g4068gb2b3g45d6e5ff7274" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h11ecca6agc8e2g5034gb9c8g7e7e9a01ecd9" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="730ec010-a666-5271-a455-e3df19863e32" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_FlameArrows" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(8dcd3325-2b48-5d0c-ba7d-2c5c2c3f5a5a,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_FlameArrows" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h35572ee5g5282g4419gbc3dg93bb05571839" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd757c48dg5468g5723g8c63g4a6197835ed0" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9046416c-564b-5f85-95bf-77056660610b" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artificer_AshardalonsStride" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(83e37a54-f7aa-58cc-84b7-500d2811c5ee,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AshardalonsStride" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hefff3653g8439g5d57g7610g02ccec1105b6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h43ee0a94ga39ag50f1g90dagf0664f9c8b81" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2b1f9360-58c9-5a31-97c3-cf8265515132" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpellStoringItem_Alchemist" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_SSI_Alchemist_HealingWord;Shout_SSI_Alchemist_RayOfSickness;Shout_SSI_Alchemist_AcidArrow;Shout_SSI_Alchemist_FlamingSphere;Shout_SSI_Alchemist_GaseousForm;Shout_SSI_Alchemist_HealingWord_Mass" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hde95497bg62a1g5808g995bg0b989c213755" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h92eef1a2gfd89g5ecdg930bg8dbb404e2e48" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f17dae4e-3f4a-5f9d-b46f-1d7059b3800c" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Alchemist_HealingWord" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2b1f9360-58c9-5a31-97c3-cf8265515132" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Alchemist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(0df2a611-71cd-5664-8df6-ffc58b3a00b3,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_HealingWord" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb049d4afgac1cg4172gab68g5266b799b6f6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h59250746g25a4g5ddbg88d8gb633d15ea516" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="75af99ce-5095-5e64-9e98-aa9745e0526b" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Alchemist_RayOfSickness" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2b1f9360-58c9-5a31-97c3-cf8265515132" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Alchemist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(5e1fa15a-80e5-56af-8c68-6273acea2045,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_RayOfSickness" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h79f35606g9058g40c3g9b28g5d6ba194f584" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcf8b6049g829cg52f2ga059g5a1adac5701a" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="113e23ad-aec0-5fa7-b802-eadb7212c1c6" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Alchemist_AcidArrow" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2b1f9360-58c9-5a31-97c3-cf8265515132" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Alchemist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(18459850-7fca-558c-aa64-8a185f2267e6,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_MelfsAcidArrow" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfecec3aeg47d3g44a1gad74g11ec758f2313" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heeb98c32g8cabg51beg80c8ge6c2b661d1eb" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8bfeff7d-64f5-5e33-8daf-5305d9812067" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Alchemist_FlamingSphere" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2b1f9360-58c9-5a31-97c3-cf8265515132" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Alchemist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(739387d0-e801-59d8-8905-a3c620a01239,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_FlamingSphere" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd4ec2718gb407g4201g840ag47ab5fb0d4e6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h70135bc5g3c91g5240g9c44gf2dd9b6f1ae4" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4fba5af7-d56b-54d3-99f0-568bc542c0cb" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Alchemist_GaseousForm" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2b1f9360-58c9-5a31-97c3-cf8265515132" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Alchemist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(ffc0c434-0240-5bd2-b445-80fb5468592d,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_GaseousForm" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h44585d58gfba7g4acfgb5ffg76b55f7f155e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h554a41a4gac7eg53b0ga558g986e9d9f84c9" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c0555956-8f42-5a86-a3ea-172395e88227" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Alchemist_HealingWord_Mass" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="2b1f9360-58c9-5a31-97c3-cf8265515132" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Alchemist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(8eaa54ea-a827-51e4-9f54-857b111fa3dd,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_MassHealingWord" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd9ac7d48g618fg4f1fgb558g291b65671ea1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3a0bf54fgdbe8g5923g8d12ga670ad218d4a" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3c1a015b-5d58-59f6-b7c5-de681b0d4986" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpellStoringItem_Armorer" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_SSI_Armorer_MagicMissile;Shout_SSI_Armorer_Thunderwave;Shout_SSI_Armorer_MirrorImage;Shout_SSI_Armorer_Shatter;Shout_SSI_Armorer_HypnoticPattern;Shout_SSI_Armorer_LightningBolt" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6ad7706dg4480g522bg8d34gcfdab922140e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h25975cc3g13dfg5337g99dcg250f2d0e98c2" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ecc4dc6c-adbc-5f07-ab8a-7eba3d0bed44" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Armorer_MagicMissile" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3c1a015b-5d58-59f6-b7c5-de681b0d4986" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Armorer" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(32a09b52-47d0-5814-9c69-e0b2ba123a83,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_MagicMissile" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6d2c0287g9bf5g447dgace4g112975feaa66" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h55cd0019g9dc6g5347g9318gc6d28a06ff69" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8f1ebde2-f2b7-5c34-a299-2869c996d284" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Armorer_Thunderwave" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3c1a015b-5d58-59f6-b7c5-de681b0d4986" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Armorer" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(7411f004-6f4c-5307-91cc-7d3f1bf3ed7c,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Thunderwave" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h40c21f52g0271g4082g8742gba105f44c91d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4996925eg2271g55dcga90bg161c40c3da28" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3efe4388-26fc-54d7-a608-219fbcc592e2" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Armorer_MirrorImage" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3c1a015b-5d58-59f6-b7c5-de681b0d4986" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Armorer" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(4df9df22-3358-5200-ad5c-17fba289583a,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_MirrorImage" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h72b46baeg6aebg441dg8353g88a660c5321c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6ebb0564gdf5bg5c26ga79cg1a550b0f2eab" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6df29861-f878-57fa-9eb9-51444d7c14fe" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Armorer_Shatter" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3c1a015b-5d58-59f6-b7c5-de681b0d4986" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Armorer" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(a3da9c95-e79c-5930-be95-46b5dcee728b,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Shatter" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb26926acgf931g4400g9ccdgccde00ee2d5a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h416351bcg4dd4g51e8ga0f5g1755562495aa" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="16207c47-7a06-5bfc-93e8-f4ca60c38928" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Armorer_HypnoticPattern" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3c1a015b-5d58-59f6-b7c5-de681b0d4986" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Armorer" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(e1bee185-59fc-5d7b-bca3-2f30e63f0c19,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_HypnoticPattern" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="had1ccd22g91e2g4935g9bedg54c2336f9d5d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3795eb25g183bg525ag9d45g8243be8d6492" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="606972dd-1f19-5340-883e-5c62c9fc393f" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Armorer_LightningBolt" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3c1a015b-5d58-59f6-b7c5-de681b0d4986" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Armorer" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(d46babb3-0355-5375-8c40-c3cbe6f9225e,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_LightningBolt" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h985cfc9agdbb4g4280ga70aga2996b468165" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4647c975gfe95g5b3eg95e4gbbbb4753c57a" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ba6a782f-ce53-5c48-9e80-9ddf297a2fc3" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpellStoringItem_Artillerist" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_SSI_Artillerist_Thunderwave;Shout_SSI_Artillerist_ScorchingRay;Shout_SSI_Artillerist_Shatter;Shout_SSI_Artillerist_Fireball;Shout_SSI_Artillerist_LightningArrow" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7bd598c6g7dceg598bga08fgfee6ba32c99e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb7fcfbdfg18e3g5dc4ga630gf6f552e2b11d" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8224c77c-3563-5a9a-bc33-b33cccdac9fb" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artillerist_Thunderwave" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ba6a782f-ce53-5c48-9e80-9ddf297a2fc3" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Artillerist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(7411f004-6f4c-5307-91cc-7d3f1bf3ed7c,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Thunderwave" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h40c21f52g0271g4082g8742gba105f44c91d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4996925eg2271g55dcga90bg161c40c3da28" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="56d6c424-ba4d-5e51-adb7-6b072fceb3a7" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artillerist_ScorchingRay" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ba6a782f-ce53-5c48-9e80-9ddf297a2fc3" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Artillerist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(e8033fcf-c793-5358-884c-ca7bb8b6f31f,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_ScorchingRay" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0b8ccf68g4ea7g4d92g9c77g6ab716600ab0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h84007e8dg3975g55e6gb23fgee805e6d044e" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6174eaa2-1bd1-5098-9903-1f6844424e11" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artillerist_Shatter" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ba6a782f-ce53-5c48-9e80-9ddf297a2fc3" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Artillerist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(a3da9c95-e79c-5930-be95-46b5dcee728b,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Shatter" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb26926acgf931g4400g9ccdgccde00ee2d5a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h416351bcg4dd4g51e8ga0f5g1755562495aa" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1b8ef111-74f2-50f4-84e3-601905d7fb4b" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artillerist_Fireball" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ba6a782f-ce53-5c48-9e80-9ddf297a2fc3" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Artillerist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(456a0459-7623-583c-802a-b38a4dddec22,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Fireball" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h297f1716g8822g481fgb2bcg6c7a0f6f757c" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha46065a5g2debg592bgb5efg756ed71b8658" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="502c8664-d387-5a8e-91e9-b333f914e676" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_Artillerist_LightningArrow" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ba6a782f-ce53-5c48-9e80-9ddf297a2fc3" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_Artillerist" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(cd4cbe76-c5ba-5ac7-b06b-37293d3b8724,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_LightningArrow" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h22af3a9agc8cfg4ae1g8f12ge2b26d88837d" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hed14e98cg475eg5999gad39g69e5000aba73" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fab00248-ce65-54c5-9b4f-8ba28865378e" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpellStoringItem_BattleSmith" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="482f2791-12c9-5b6d-b143-2bdee77e5b50" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_SSI_BattleSmith_Heroism;Shout_SSI_BattleSmith_BrandingSmite;Shout_SSI_BattleSmith_WardingBond;Shout_SSI_BattleSmith_AuraOfVitality;Shout_SSI_BattleSmith_ConjureBarrage" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1a4a5752g57d3g5e7cg9c59g47374a2dc1ab" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1eb4d0d6gf39ag59a5g84ffg06bb7b24e192" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="44901567-e1cd-5013-b32e-e6c1de4c3730" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_BattleSmith_Heroism" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fab00248-ce65-54c5-9b4f-8ba28865378e" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_BattleSmith" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(de807d34-3a7a-527c-ab44-a4251d863947,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_Heroism" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd7d3711fgd2f1g43fdg9f53g3da8a8b31067" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h74989e4dgd12fg5b1cga187g767b0f057ab4" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ee02abd0-d37b-53d4-a85d-dfda0df9c79f" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_BattleSmith_BrandingSmite" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fab00248-ce65-54c5-9b4f-8ba28865378e" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_BattleSmith" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(a1eda528-b78d-5871-a5d6-fa0487551829,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_BrandingSmite_Melee" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9928540dg7b35g4f3dg8189g91458895cd9d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcf60732eg825dg5453g94f2g5183766b3894" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dbdafe90-618a-5c24-acaa-eb652b77e58f" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_BattleSmith_WardingBond" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fab00248-ce65-54c5-9b4f-8ba28865378e" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_BattleSmith" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(ca7a4e8b-8adf-51b9-950c-1dda7aba5e43,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_WardingBond" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e5919fbg8bf8g48c7gb3ffga94e80161fc4" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h15f1e063g0e2bg581fg8dafge25f89a3ffa4" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d1dd9614-678a-575d-a93f-330e3eee9a84" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_BattleSmith_AuraOfVitality" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fab00248-ce65-54c5-9b4f-8ba28865378e" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_BattleSmith" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(097e6bb2-8e4e-5a83-80df-94b860e1c616,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_AuraOfVitality" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h06e857edg3356g18f5gad4dge59b7d353e05" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h359761dbg44ebg5429g9a22g2305aa385b8b" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2ecd2f3b-efdb-50a6-9671-7541d2af01d0" />
+        <field name="Name" type="NameTableFieldDefinition" value="SSI_BattleSmith_ConjureBarrage" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="fab00248-ce65-54c5-9b4f-8ba28865378e" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_SpellStoringItem_BattleSmith" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="SummonInInventory(72834609-097d-59dd-b4a1-e2866b08587a,-1,1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureBarrage" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1e9dfee2g8d4ag4406g874cg45c261a11d46" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he5cd4658g0d5ag5abbga644g5b2da2a9cb4c" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="7bd21b1b-a6e3-4276-94c3-7d2abe7f0ea7" />
         <field name="Name" type="NameTableFieldDefinition" value="ArmorModel" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_ArmorModel_1;Shout_ArmorModel_2;Shout_ArmorModel_3;" />
@@ -14945,6 +15926,14 @@
         <field name="Name" type="NameTableFieldDefinition" value="FalseLife_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d3ec8aa5-162d-44d3-adc9-febc0f2b5d4a" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5812605a-6a53-5825-9061-2bd61643dec4" />
+        <field name="Name" type="NameTableFieldDefinition" value="HealingWord_Mass_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="37d5a08c-319f-460b-bfb4-626680ddc849" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
