@@ -22099,5 +22099,15 @@
         <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d6923bb9-f08c-4326-85bc-17dec970fdcf" />
+        <field name="Name" type="NameTableFieldDefinition" value="STEEL_DEFENDER_INT" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc3c4873cg8a6ega479gb1f6g3037781e3e20" version="3" />
+        <field name="StackId" type="StringTableFieldDefinition" value="STEEL_DEFENDER_INT" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(AbilityGreaterThan('Intelligence',11,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',13,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',15,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',17,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',19,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',21,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',23,GetSummoner(context.Source))):AC(1);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>
