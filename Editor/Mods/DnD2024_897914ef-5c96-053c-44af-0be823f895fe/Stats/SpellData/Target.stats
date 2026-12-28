@@ -28958,5 +28958,43 @@
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5b1eddb9-ea39-4159-9061-fe5aa6874cb4" />
+        <field name="Name" type="NameTableFieldDefinition" value="ArmorReplication" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="58814b30-375d-4d30-a888-881cd5890de3" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb7c2d4f1g3a8eg4b62g9d15g6f0e2a9c4b01" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb7c2d4f1g3a8eg4b62g9d15g6f0e2a9c4b02" version="1" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_AR_MagicShield;Target_AR_MagicArmor;Target_AR_ArmorOfResistance;" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;ArmorReplication:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e3e1cd01-3216-416f-a148-96062ce193d5" />
+        <field name="Name" type="NameTableFieldDefinition" value="AR_MagicShield" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a6981790-f5b5-4e88-b243-8023adb0bd83" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ArmorReplication" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;ArmorReplication:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6cc2e9ad-245b-4842-8312-e87cbd59996e" />
+        <field name="Name" type="NameTableFieldDefinition" value="AR_MagicArmor" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="048053cd-e159-45cf-85ad-7e6612906361" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ArmorReplication" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;ArmorReplication:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="44091941-c7be-4d15-a343-505a27238fc7" />
+        <field name="Name" type="NameTableFieldDefinition" value="AR_ArmorOfResistance" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3b33f365-af02-48c4-911c-f617158f4626" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ArmorReplication" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;ArmorReplication:1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>
