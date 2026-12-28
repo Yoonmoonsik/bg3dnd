@@ -28996,5 +28996,26 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;ArmorReplication:1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="884c26c0-c631-4423-9964-84e1afa359d9" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mending" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d15b99c1-cacf-4c58-b6ad-bddc437a40d0" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc4a9e2b7g5d13g4f86g8a2cg3b7e1f0d9a01" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc4a9e2b7g5d13g4f86g8a2cg3b7e1f0d9a02" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(2d6)" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Transmutation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Mending" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="1.5" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and Tagged('CONSTRUCT')" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d6,Construct)" />
+        <field name="Requirements" type="StringTableFieldDefinition" value="!Combat" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="RegainHitPoints(2d6)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;IsSpell;IsMelee" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>
