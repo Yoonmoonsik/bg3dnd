@@ -22086,5 +22086,18 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="GameplayLight(9,false,0.1);StatusImmunity(SG_Invisible);Advantage(AttackTarget)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="de71d4b6-cca9-41d1-aa78-11af1a308885" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLASH_OF_GENIUS" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h80f08a5dg837cg81beg15d7g69a6566d7630" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfa5b1c3ega7d2g4e91g8b0cg1d9a7f3e6c02" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Artificer_7_FlashOfGenius" />
+        <field name="StackId" type="StringTableFieldDefinition" value="FLASH_OF_GENIUS" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(SkillCheck,max(1,Cause.IntelligenceModifier));RollBonus(RawAbility,max(1,Cause.IntelligenceModifier))" />
+        <field name="Passives" type="StringTableFieldDefinition" value="FlashOfGenius_Used" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>

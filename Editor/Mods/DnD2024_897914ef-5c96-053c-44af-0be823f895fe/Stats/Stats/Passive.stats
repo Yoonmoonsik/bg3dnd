@@ -11985,12 +11985,12 @@
         <field name="UUID" type="IdTableFieldDefinition" value="c07c901d-792e-463f-8c7d-9bf2d81aa261" />
         <field name="Name" type="NameTableFieldDefinition" value="Artificer_7_FlashOfGenius" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h80f08a5dg837cg81beg15d7g69a6566d7630" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h470004cfg4199g24dfg3a04ge1085900eaf7" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h470004cfg4199g24dfg3a04ge1085900eaf7" version="3" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Artificer_7_FlashOfGenius" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15007" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_FlashOfGenius);ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',13,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',15,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',17,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',19,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',21,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',23,context.Source)):ActionResource(FlashOfGenius,1,0);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_FlashOfGenius);UnlockSpell(Target_FlashOfGenius);ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',13,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',15,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',17,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',19,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',21,context.Source)):ActionResource(FlashOfGenius,1,0);IF(AbilityGreaterThan('Intelligence',23,context.Source)):ActionResource(FlashOfGenius,1,0);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -18091,6 +18091,15 @@
         <field name="Name" type="NameTableFieldDefinition" value="Entangle_Dryad" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9fb5192e-bfe2-4495-bbed-d2f8e7c55c98" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not SavingThrow(Ability.Dexterity, 10)):ApplyStatus(ENSNARING_STRIKE,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a2239eaa-44a2-4e35-9653-0a748ea09e74" />
+        <field name="Name" type="NameTableFieldDefinition" value="FlashOfGenius_Used" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnAbilityCheck" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,FLASH_OF_GENIUS)" />
       </fields>
     </stat_object>
   </stat_objects>
