@@ -95,6 +95,20 @@ body:
     validations:
       required: false
 
+  - type: textarea
+    id: crash-files
+    attributes:
+      label: Crash dump and log (required for crashes)
+      description: |
+        If the game crashed, zip these files and drag the zip into this box:
+        * **Crash dump files** (`.dmp`) from `Baldurs Gate 3\bin`, `Baldurs Gate 3\bin\db\attachments`, or `Baldurs Gate 3\bin\db\reports`. On Steam, right-click the game → Manage → Browse local files to open the `Baldurs Gate 3` folder.
+        * **The newest `gold.*.log`** from `Baldurs Gate 3\bin`. Its name carries the date and time the game was started.
+        * **On Mac**, the crash report: Console app → User Reports, or `~/Library/Logs/DiagnosticReports`.
+
+        Note that posts here are public and a crash dump contains data from the game's memory. If there is no dump file, say so.
+    validations:
+      required: false
+
   - type: checkboxes
     id: checklist
     attributes:
