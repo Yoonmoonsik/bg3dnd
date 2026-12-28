@@ -12105,7 +12105,7 @@
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_HeavyArmorMaster" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15103" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArmorModel);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArmorModel);ActionResource(GiantStature,1,0);IF(AbilityGreaterThan('Intelligence',13,context.Source)):ActionResource(GiantStature,1,0);IF(AbilityGreaterThan('Intelligence',15,context.Source)):ActionResource(GiantStature,1,0);IF(AbilityGreaterThan('Intelligence',17,context.Source)):ActionResource(GiantStature,1,0);IF(AbilityGreaterThan('Intelligence',19,context.Source)):ActionResource(GiantStature,1,0);IF(AbilityGreaterThan('Intelligence',21,context.Source)):ActionResource(GiantStature,1,0);IF(AbilityGreaterThan('Intelligence',23,context.Source)):ActionResource(GiantStature,1,0);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
