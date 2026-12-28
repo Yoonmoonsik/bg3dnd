@@ -12168,7 +12168,7 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_GortashMachine_GrenadeLauncher" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15105" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsSpell()):DamageBonus(1d8);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsSpell() and not MagicMissileSpellCheck()):DamageBonus(1d8);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

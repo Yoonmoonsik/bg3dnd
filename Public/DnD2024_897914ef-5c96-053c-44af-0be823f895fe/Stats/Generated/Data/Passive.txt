@@ -8889,7 +8889,7 @@ data "Description" "hd05b9c65g79acgf13egbf4ag94ac102d1cb3;1"
 data "Icon" "Action_Monster_GortashMachine_GrenadeLauncher"
 data "PriorityOrder" "15105"
 data "Properties" "Highlighted;ForceShowInCC"
-data "Boosts" "IF(IsSpell()):DamageBonus(1d8);"
+data "Boosts" "IF(IsSpell() and not MagicMissileSpellCheck()):DamageBonus(1d8);"
 
 new entry "Artillerist_9_ExplosiveCannon"
 type "PassiveData"
