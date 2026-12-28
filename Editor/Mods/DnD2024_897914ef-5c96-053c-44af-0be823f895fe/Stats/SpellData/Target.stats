@@ -24325,9 +24325,9 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b6f7d022-6fe8-415d-b87e-75b30f2820c6" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneJolt" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RegainHitPoints(2d6);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(Tagged('CONSTRUCT')):RegainHitPoints(2d6,Construct);IF(not Tagged('CONSTRUCT')):RegainHitPoints(2d6);" />
         <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT')" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Tagged('UNDEAD')" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Healing" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h214b31e4g1222g89d1g1c98g859dc68c80f1" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hde43de07gcaa5gae30g5a72gf42e5fc93579" version="1" />
