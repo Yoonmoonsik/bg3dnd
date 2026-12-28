@@ -16784,6 +16784,80 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="64dff526-5deb-4d9e-97ec-d00f9869cafb" />
+        <field name="Name" type="NameTableFieldDefinition" value="ELDRITCH_CANNON_LEVEL_BOOST" />
+        <field name="StackId" type="StringTableFieldDefinition" value="ELDRITCH_CANNON_LEVEL_BOOST" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ProficiencyBonusOverride(Owner.LevelMapValue(StandardProficiencyBonusScale));IncreaseMaxHP(Owner.ClassLevel(Artificer)*5-15);IF(AbilityGreaterThan('Intelligence',11,GetSummoner(context.Source))):Ability(Intelligence,2);IF(AbilityGreaterThan('Intelligence',13,GetSummoner(context.Source))):Ability(Intelligence,2);IF(AbilityGreaterThan('Intelligence',15,GetSummoner(context.Source))):Ability(Intelligence,2);IF(AbilityGreaterThan('Intelligence',17,GetSummoner(context.Source))):Ability(Intelligence,2);IF(AbilityGreaterThan('Intelligence',19,GetSummoner(context.Source))):Ability(Intelligence,2);IF(AbilityGreaterThan('Intelligence',21,GetSummoner(context.Source))):Ability(Intelligence,2,24);IF(AbilityGreaterThan('Intelligence',23,GetSummoner(context.Source))):Ability(Intelligence,2,24);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7d16730d-f175-44e4-8a44-1bb1936cb740" />
+        <field name="Name" type="NameTableFieldDefinition" value="ELDRITCH_CANNON_COMMAND" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h19d3f5ecg6b16g4103ga16cg4a7604268ff2" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc9e60cc5g7b2cg471bg8559ga6341cdff8a5" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Item_BLD_GEN_Arcane_Turret_A" />
+        <field name="StackId" type="StringTableFieldDefinition" value="ELDRITCH_CANNON_COMMAND" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResourceBlock(BonusActionPoint)" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0cddf30a-4a6e-4946-a597-e580b2e730af" />
+        <field name="Name" type="NameTableFieldDefinition" value="ELDRITCH_CANNON_LINK" />
+        <field name="StackId" type="StringTableFieldDefinition" value="ELDRITCH_CANNON_LINK" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="18" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="IF(Tagged('ELDRITCH_CANNON') and Self(context.Source,GetSummoner(context.Target)) and HasActionResource('BonusActionPoint',1,0,false,false,context.Source) and not HasStatus('ELDRITCH_CANNON_COMMAND',context.Source)):ApplyStatus(ELDRITCH_CANNON_LINKED)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c9f7bed5-64a0-40a2-838b-b508d0a69a24" />
+        <field name="Name" type="NameTableFieldDefinition" value="ELDRITCH_CANNON_LINKED" />
+        <field name="StackId" type="StringTableFieldDefinition" value="ELDRITCH_CANNON_LINKED" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(ELDRITCH_CANNON_UNAVAILABLE)" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(ELDRITCH_CANNON_UNAVAILABLE,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0de70956-2efc-469d-ae1a-035ac6296947" />
+        <field name="Name" type="NameTableFieldDefinition" value="ELDRITCH_CANNON_UNAVAILABLE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h96080455gbe64g47dcga4eeg1fe8b357c8e4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1b317abcg6838g4d06g9e2bg4251a2d6158c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Item_BLD_GEN_Arcane_Turret_A" />
+        <field name="StackId" type="StringTableFieldDefinition" value="ELDRITCH_CANNON_UNAVAILABLE" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;IgnoreResting" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResourceBlock(BonusActionPoint)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7f70e57d-a716-4cab-8b80-027fc61c99e3" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_PROTECTOR_CANNON_9" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d28b2c75-f3dc-4cf5-a703-9588809bec2f" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="GainTemporaryHitPoints(2d8)" />
+        <field name="StackId" type="StringTableFieldDefinition" value="EC_PROTECTOR" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="TemporaryHP(2d8+Cause.IntelligenceModifier);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0ff78fda-0146-44b6-9721-63c38f35a408" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_PROTECTOR_CANNON" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d28b2c75-f3dc-4cf5-a703-9588809bec2f" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="GainTemporaryHitPoints(1d8)" />
+        <field name="StackId" type="StringTableFieldDefinition" value="EC_PROTECTOR" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="TemporaryHP(1d8+Cause.IntelligenceModifier);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="90f9248e-fdf6-4264-beb3-babaf26d2898" />
         <field name="Name" type="NameTableFieldDefinition" value="BATTLE_READY" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1276ad5dgc82ag3397g6f0bgb0f6dfda70ed" version="2" />
@@ -20263,7 +20337,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="852638eb-c185-4723-84d7-81b340ad3920" />
         <field name="Name" type="NameTableFieldDefinition" value="ALCH_POTION_REST_SLEEP_GREATER_RESTORATION_2" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(ArmorReplication,100%,0);RestoreResource(FlashOfGenius,100%,0);RestoreResource(GiantStature,100%,0);RestoreResource(ExperimentalElixir,100%,0);RestoreResource(RestorativeReagents,100%,0);RestoreResource(ExplosiveCannon,100%,0);RestoreResource(ArcaneJolt,100%,0);RestoreResource(TransmutingMetabolism,100%,0);RestoreResource(Healer,100%,0);RestoreResource(Poisoner,100%,0);RestoreResource(MagicInitiateLevel1,100%,0);RestoreResource(MageSlayer,100%,0);RestoreResource(FeyTouchedLevel1,100%,0);RestoreResource(FeyTouchedLevel2,100%,0);RestoreResource(ShadowTouchedLevel1,100%,0);RestoreResource(ShadowTouchedLevel2,100%,0);RestoreResource(CharmTwisterSpell,100%,0);RestoreResource(SpellResistant,100%,0);RestoreResource(StrikeOfTheGiants,100%,0);RestoreResource(SearingIgnition,100%,0);RestoreResource(FrigidRetaliation,100%,0);RestoreResource(CloudyEscape,100%,0);RestoreResource(StoneThrow,100%,0);RestoreResource(MaelstromAura,100%,0);RestoreResource(RuneShaperSpell_CLOUD,100%,0);RestoreResource(RuneShaperSpell_DEATH,100%,0);RestoreResource(RuneShaperSpell_DRAGON,100%,0);RestoreResource(RuneShaperSpell_ENEMY,100%,0);RestoreResource(RuneShaperSpell_FIRE,100%,0);RestoreResource(RuneShaperSpell_FRIEND,100%,0);RestoreResource(RuneShaperSpell_FROST,100%,0);RestoreResource(RuneShaperSpell_HILL,100%,0);RestoreResource(RuneShaperSpell_JOURNEY,100%,0);RestoreResource(RuneShaperSpell_KING,100%,0);RestoreResource(RuneShaperSpell_MOUNTAIN,100%,0);RestoreResource(RuneShaperSpell_STONE,100%,0);RestoreResource(RuneShaperSpell_STORM,100%,0);RestoreResource(FadeAway,100%,0);RestoreResource(SacredFlame,100%,0);RestoreResource(FairyTrickster,100%,0);RestoreResource(EncourageAlly,100%,0);RestoreResource(Bloodlust,100%,0);RestoreResource(TirelessReveler,100%,0);RestoreResource(VitalityWard,100%,0);RestoreResource(TimelyRetreat,100%,0);RestoreResource(BreathWeapon,100%,0);RestoreResource(HeroicInspiration,100%,0);RestoreResource(Goliath,100%,0);RestoreResource(AdrenalineRush,100%,0);RestoreResource(Eladrin,100%,0);RestoreResource(ShadarKai,100%,0);RestoreResource(RaceSpellLevel1,100%,0);RestoreResource(RaceSpellLevel2,100%,0);RestoreResource(FoolsGallowsHumor,100%,0);RestoreResource(HelpfulPremonition,100%,0);RestoreResource(CunningDiversion,100%,0);RestoreResource(ResilientAnatomy,100%,0);RestoreResource(ArcanePowerSurge,100%,0);RestoreResource(InspiringMagic,100%,0);RestoreResource(ArcaneSafeguard,100%,0);RestoreResource(PortalStep,100%,0);RestoreResource(PsionDie,100%,0);RestoreResource(WildTalentSpell1,100%,0);RestoreResource(WildTalentSpell2,100%,0);RestoreResource(WildTalentUse,100%,0)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(ArmorReplication,100%,0);RestoreResource(EldritchCannon,100%,0);RestoreResource(FlashOfGenius,100%,0);RestoreResource(GiantStature,100%,0);RestoreResource(ExperimentalElixir,100%,0);RestoreResource(RestorativeReagents,100%,0);RestoreResource(ExplosiveCannon,100%,0);RestoreResource(ArcaneJolt,100%,0);RestoreResource(TransmutingMetabolism,100%,0);RestoreResource(Healer,100%,0);RestoreResource(Poisoner,100%,0);RestoreResource(MagicInitiateLevel1,100%,0);RestoreResource(MageSlayer,100%,0);RestoreResource(FeyTouchedLevel1,100%,0);RestoreResource(FeyTouchedLevel2,100%,0);RestoreResource(ShadowTouchedLevel1,100%,0);RestoreResource(ShadowTouchedLevel2,100%,0);RestoreResource(CharmTwisterSpell,100%,0);RestoreResource(SpellResistant,100%,0);RestoreResource(StrikeOfTheGiants,100%,0);RestoreResource(SearingIgnition,100%,0);RestoreResource(FrigidRetaliation,100%,0);RestoreResource(CloudyEscape,100%,0);RestoreResource(StoneThrow,100%,0);RestoreResource(MaelstromAura,100%,0);RestoreResource(RuneShaperSpell_CLOUD,100%,0);RestoreResource(RuneShaperSpell_DEATH,100%,0);RestoreResource(RuneShaperSpell_DRAGON,100%,0);RestoreResource(RuneShaperSpell_ENEMY,100%,0);RestoreResource(RuneShaperSpell_FIRE,100%,0);RestoreResource(RuneShaperSpell_FRIEND,100%,0);RestoreResource(RuneShaperSpell_FROST,100%,0);RestoreResource(RuneShaperSpell_HILL,100%,0);RestoreResource(RuneShaperSpell_JOURNEY,100%,0);RestoreResource(RuneShaperSpell_KING,100%,0);RestoreResource(RuneShaperSpell_MOUNTAIN,100%,0);RestoreResource(RuneShaperSpell_STONE,100%,0);RestoreResource(RuneShaperSpell_STORM,100%,0);RestoreResource(FadeAway,100%,0);RestoreResource(SacredFlame,100%,0);RestoreResource(FairyTrickster,100%,0);RestoreResource(EncourageAlly,100%,0);RestoreResource(Bloodlust,100%,0);RestoreResource(TirelessReveler,100%,0);RestoreResource(VitalityWard,100%,0);RestoreResource(TimelyRetreat,100%,0);RestoreResource(BreathWeapon,100%,0);RestoreResource(HeroicInspiration,100%,0);RestoreResource(Goliath,100%,0);RestoreResource(AdrenalineRush,100%,0);RestoreResource(Eladrin,100%,0);RestoreResource(ShadarKai,100%,0);RestoreResource(RaceSpellLevel1,100%,0);RestoreResource(RaceSpellLevel2,100%,0);RestoreResource(FoolsGallowsHumor,100%,0);RestoreResource(HelpfulPremonition,100%,0);RestoreResource(CunningDiversion,100%,0);RestoreResource(ResilientAnatomy,100%,0);RestoreResource(ArcanePowerSurge,100%,0);RestoreResource(InspiringMagic,100%,0);RestoreResource(ArcaneSafeguard,100%,0);RestoreResource(PortalStep,100%,0);RestoreResource(PsionDie,100%,0);RestoreResource(WildTalentSpell1,100%,0);RestoreResource(WildTalentSpell2,100%,0);RestoreResource(WildTalentUse,100%,0)" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">

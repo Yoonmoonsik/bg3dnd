@@ -24259,6 +24259,85 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bee52f44-0a37-4ad9-9ab1-dc479b6af9ec" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_Cannon" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dd6709e6-f223-4bc6-88ea-35430814eb35" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_EC_Cannon_Rest;Target_EC_Cannon_Slot;Target_EC_Cannon_Slot_2;Target_EC_Cannon_Slot_3;Target_EC_Cannon_Slot_4;Target_EC_Cannon_Slot_5;Target_EC_Cannon_Slot_6" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="1.5" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Item_BLD_GEN_Arcane_Turret_A" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8972d6f1gb973gb24eg4f39ga448bf22f9f4" version="2" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hee38cff0g9a4fg5a8dgfbf6g69eae04525e5" version="2" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);Distance(18)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0acf3e07-26b9-479e-9444-46fad206a827" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_Cannon_Rest" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="bee52f44-0a37-4ad9-9ab1-dc479b6af9ec" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_EC_Cannon" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,ELDRITCH_CANNON_LINK,100,-1);GROUND:IF(not HasPassive('Artillerist_9_ExplosiveCannon',context.Source)):Summon(f1c6688f-f53d-4e9d-ad96-e490638ec746,Permanent,,,'EldritchCannon',ELDRITCH_CANNON_LEVEL_BOOST,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK,ELDRITCH_CANNON_UNAVAILABLE);GROUND:IF(HasPassive('Artillerist_9_ExplosiveCannon',context.Source)):Summon(9242b190-ea33-4256-90ff-825010647e9d,Permanent,,,'EldritchCannon',ELDRITCH_CANNON_LEVEL_BOOST,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK,ELDRITCH_CANNON_UNAVAILABLE);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;EldritchCannon:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cfd3c03e-ccb6-446f-80c3-fe973af75ffa" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_Cannon_Slot" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="bee52f44-0a37-4ad9-9ab1-dc479b6af9ec" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_EC_Cannon" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,ELDRITCH_CANNON_LINK,100,-1);GROUND:IF(not HasPassive('Artillerist_9_ExplosiveCannon',context.Source)):Summon(f1c6688f-f53d-4e9d-ad96-e490638ec746,Permanent,,,'EldritchCannon',ELDRITCH_CANNON_LEVEL_BOOST,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK,ELDRITCH_CANNON_UNAVAILABLE);GROUND:IF(HasPassive('Artillerist_9_ExplosiveCannon',context.Source)):Summon(9242b190-ea33-4256-90ff-825010647e9d,Permanent,,,'EldritchCannon',ELDRITCH_CANNON_LEVEL_BOOST,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK,ELDRITCH_CANNON_UNAVAILABLE);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b0e67e86-bafc-4be1-86c7-1e404521acd6" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_Cannon_Slot_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cfd3c03e-ccb6-446f-80c3-fe973af75ffa" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a2df6414-a0ed-453c-99b2-58e0244739a8" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_Cannon_Slot_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cfd3c03e-ccb6-446f-80c3-fe973af75ffa" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1ef7d62e-af97-4c6a-b41a-a296cd4a5308" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_Cannon_Slot_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cfd3c03e-ccb6-446f-80c3-fe973af75ffa" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7184b81c-6e6e-4720-b45b-780e236520e5" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_Cannon_Slot_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cfd3c03e-ccb6-446f-80c3-fe973af75ffa" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="493a322c-8c56-4630-83f8-f7cef82f592f" />
+        <field name="Name" type="NameTableFieldDefinition" value="EC_Cannon_Slot_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="cfd3c03e-ccb6-446f-80c3-fe973af75ffa" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="4ebe91dc-7fef-427c-8d34-dbaf3cb54fe5" />
         <field name="Name" type="NameTableFieldDefinition" value="SteelDefender_1" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="dd6709e6-f223-4bc6-88ea-35430814eb35" />
