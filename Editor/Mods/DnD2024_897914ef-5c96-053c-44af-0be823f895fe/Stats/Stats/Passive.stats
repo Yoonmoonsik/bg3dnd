@@ -12178,11 +12178,11 @@
         <field name="Name" type="NameTableFieldDefinition" value="Artillerist_9_ExplosiveCannon" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3b11a6dfg7408ga680gbdf9g27b20bb02003" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb63bc4e3g2375g28c1gc6f9g87176ffa864b" version="2" />
-        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Force);Distance(6)" />
-        <field name="Icon" type="StringTableFieldDefinition" value="Action_Monster_GortashMachine_GrenadeLauncher" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Force);Distance(6);Distance(18)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Explosion" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15109" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_ExplosiveCannon);ActionResource(ExplosiveCannon,1,0);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_ExplosiveCannon);UnlockSpell(Target_EC_Detonate);" />
       </fields>
     </stat_object>
     <stat_object color="#FF00BFFF" is_substat="false">

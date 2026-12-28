@@ -3925,14 +3925,16 @@
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="4da39acf-c332-4a93-a57b-630bbf625b82" />
         <field name="Name" type="NameTableFieldDefinition" value="Interrupt_ExplosiveCannon" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="c7444d60-f45a-4dbf-8bf6-203acf40af5b" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h95ec602eg6ae5g48ebg9fefge3d164860911" version="2" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hab1f563cgd118gb03bg41b5g1316f04ab315" version="1" />
-        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Force);Distance(6)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Force);Distance(6);Distance(18)" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Explosion" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Enemy(context.Source,context.Observer) and not HasStatus('INVISIBILITY') and not AnyEntityIsItem() and not DistanceToEntityGreaterThan(6, context.ObserverPosition, context.Source) and HasLastAttackTriggered();" />
-        <field name="Properties" type="StringTableFieldDefinition" value="CreateExplosion(SWAP,Projectile_EC_Detonate);" />
-        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;ExplosiveCannon:1;" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnDeath" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Far" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and Tagged('ELDRITCH_CANNON',context.Target) and Self(context.Observer,GetSummoner(context.Target)) and not HasStatus('ELDRITCH_CANNON_DETONATING',context.Target) and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="CreateExplosion(Projectile_EC_Detonate);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
       </fields>
     </stat_object>
