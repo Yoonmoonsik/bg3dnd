@@ -16732,17 +16732,6 @@ data "Boosts" "IgnoreResistance(Psychic,Resistant);ActionResource(SharpenedMindT
 data "RemoveConditions" "HasStatus('SG_Incapacitated')"
 data "RemoveEvents" "OnStatusApplied"
 
-new entry "PSYCHIC_LANCE"
-type "StatusData"
-data "StatusType" "INCAPACITATED"
-using "COMMAND_HALT"
-data "DisplayName" "h1d367d0dg7c50g37d9gc87egf718cd114f2c;1"
-data "Description" "h21ba82c9g678fg73c0gcf58g5092449a17ee;2"
-data "Icon" "Spell_Enchantment_PsychicLance"
-data "StackId" "PSYCHIC_LANCE"
-data "TickType" "StartTurn"
-data "StatusPropertyFlags" "OverheadOnTurn;TickingWithSource"
-
 new entry "FLESHMAUL_DEBUFF"
 type "StatusData"
 data "StatusType" "BOOST"
