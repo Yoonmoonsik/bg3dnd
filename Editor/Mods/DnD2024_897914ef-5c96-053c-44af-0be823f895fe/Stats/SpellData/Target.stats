@@ -1618,7 +1618,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="ef279ab3-1c9f-4a5b-9302-de4c8ac43c5f" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Vines,true);" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="6" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self()" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="TargetRadius" type="StringTableFieldDefinition" value="27" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Strength, SourceSpellDC())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
@@ -1641,6 +1641,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6a01d569g16d9g4646gb6bdg26cedca429d0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1656,6 +1657,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6a01d569g16d9g4646gb6bdg26cedca429d0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1671,6 +1673,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6a01d569g16d9g4646gb6bdg26cedca429d0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1686,6 +1689,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6a01d569g16d9g4646gb6bdg26cedca429d0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1701,6 +1705,7 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6a01d569g16d9g4646gb6bdg26cedca429d0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1710,7 +1715,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="237b540c-6f2c-459e-bf51-fbb2f0bcbcc5" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Vines,true);" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="6" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Self()" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Strength, SourceSpellDC())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
       </fields>
@@ -1720,9 +1725,8 @@
         <field name="UUID" type="IdTableFieldDefinition" value="d27b86d9-1195-4b70-9826-256baa2b158a" />
         <field name="Name" type="NameTableFieldDefinition" value="Entangle_WoodWoad" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d8221d87-b5c8-4eca-ba79-99a47213f167" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(3,10,Vines,true);AI_ONLY:ApplyStatus(SELF,AI_HELPER_BUFF_LARGE,100,1)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(3,10,Vines,true);AI_ONLY:ApplyStatus(SELF,AI_HELPER_BUFF_LARGE,100,1);" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Enemy() and not IsDowned() and not Dead()" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Strength, SourceSpellDC())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
       </fields>
@@ -1732,9 +1736,8 @@
         <field name="UUID" type="IdTableFieldDefinition" value="628c5eae-bad2-4948-8ab5-e951ed2d23cd" />
         <field name="Name" type="NameTableFieldDefinition" value="Entangle_WoodWoad_Hardcore" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="80c60b2c-03ea-41cc-bd03-e7b719e07343" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Vines,true);AI_ONLY:ApplyStatus(SELF,AI_HELPER_BUFF_LARGE,100,1)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Vines,true);AI_ONLY:ApplyStatus(SELF,AI_HELPER_BUFF_LARGE,100,1);" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="6" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Enemy() and not IsDowned() and not Dead()" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Strength, SourceSpellDC())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(ENSNARED_VINES,100,10);" />
       </fields>
@@ -1766,6 +1769,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6a01d569g16d9g4646gb6bdg26cedca429d0" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1836,8 +1840,9 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="54ad03cd-561c-4a54-917f-d5293a5d63d9" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf00f4641g7feeg4a98g9ae9g35d4ec26620d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4);Distance(18)" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(4,10,Grease);" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1848,6 +1853,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf00f4641g7feeg4a98g9ae9g35d4ec26620d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4);Distance(18)" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(4,10,Grease);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1858,6 +1864,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf00f4641g7feeg4a98g9ae9g35d4ec26620d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4);Distance(18)" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(4,10,Grease);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1868,6 +1875,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf00f4641g7feeg4a98g9ae9g35d4ec26620d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4);Distance(18)" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(4,10,Grease);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1878,6 +1886,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf00f4641g7feeg4a98g9ae9g35d4ec26620d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4);Distance(18)" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(4,10,Grease);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1888,6 +1897,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf00f4641g7feeg4a98g9ae9g35d4ec26620d" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4);Distance(18)" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(4,10,Grease);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
