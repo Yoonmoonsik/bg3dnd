@@ -1277,9 +1277,8 @@
         <field name="Name" type="NameTableFieldDefinition" value="RESISTANCE" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="f18e6727-dbfe-4d98-b3fd-33629aecb330" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9d6a4e32g87edg4607g6cd5g19197e4e0034" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(RESISTANCE_OSIRIS,100,1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(RESISTANCE_OSIRIS,100,1)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(not HasStatus('RESISTANCE_USED',context.Source)):DamageReduction(All,Flat,1d4)" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Resistance_Technical_Passive" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1288,55 +1287,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="MAG_END_GAME_RESISTANCE" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="94bee139-473a-4069-a09c-bbb40d0d7878" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9d6a4e32g87edg4607g6cd5g19197e4e0034" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(RESISTANCE_OSIRIS,100,1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(RESISTANCE_OSIRIS,100,1)" />
-        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(RESISTANCE_OSIRIS);RemoveStatus(RESISTANCE_0);RemoveStatus(RESISTANCE_1);RemoveStatus(RESISTANCE_2);RemoveStatus(RESISTANCE_3);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(not HasStatus('RESISTANCE_USED',context.Source)):DamageReduction(All,Flat,1d4)" />
+        <field name="Passives" type="StringTableFieldDefinition" value="Resistance_Technical_Passive" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="6d0d70ea-438c-4947-915c-bf42c777e1b4" />
-        <field name="Name" type="NameTableFieldDefinition" value="RESISTANCE_OSIRIS" />
+        <field name="Name" type="NameTableFieldDefinition" value="RESISTANCE_USED" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RESISTANCE_USED" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="71c82643-195f-4a8c-bfea-b00ab15ad323" />
-        <field name="Name" type="NameTableFieldDefinition" value="RESISTANCE_0" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="DamageReduction(All,Flat,1);" />
-        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatusEvent" version="1" />
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="StackId" type="StringTableFieldDefinition" value="RESISTANCE_0" />
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1afac00ag5f88g47d9gb095g54fd18427730" version="1" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="485b723b-353b-42ec-8e61-b33f3c76cf51" />
-        <field name="Name" type="NameTableFieldDefinition" value="RESISTANCE_1" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="71c82643-195f-4a8c-bfea-b00ab15ad323" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="DamageReduction(All,Flat,2);" />
-        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatusEvent" version="1" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="a4d23067-d815-4b25-b830-e83d6b1f2ea5" />
-        <field name="Name" type="NameTableFieldDefinition" value="RESISTANCE_2" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="71c82643-195f-4a8c-bfea-b00ab15ad323" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="DamageReduction(All,Flat,3);" />
-        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatusEvent" version="1" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="6240ae58-7baa-42cb-b3ac-a15173b63fae" />
-        <field name="Name" type="NameTableFieldDefinition" value="RESISTANCE_3" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="71c82643-195f-4a8c-bfea-b00ab15ad323" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="DamageReduction(All,Flat,4);" />
-        <field name="RemoveEvents" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatusEvent" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

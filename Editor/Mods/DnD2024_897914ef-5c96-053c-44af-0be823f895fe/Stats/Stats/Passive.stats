@@ -1483,6 +1483,17 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b893c9a2-cb3e-4d5c-9455-763e03083846" />
+        <field name="Name" type="NameTableFieldDefinition" value="Resistance_Technical_Passive" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1afac00ag5f88g47d9gb095g54fd18427730" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9d6a4e32g87edg4607g6cd5g19197e4e0034" version="1" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamaged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SWAP,RESISTANCE_USED,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="735b257d-3cdd-473b-b80f-0e3cf8721e1b" />
         <field name="Name" type="NameTableFieldDefinition" value="FlameArrows_Ammunition" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
