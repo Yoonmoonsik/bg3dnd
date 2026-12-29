@@ -1462,7 +1462,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="EnsnaringStrike_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="22bb41c2-80fc-45c7-9e3d-73578ef4c5bd" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not SavingThrow(Ability.Strength, SourceSpellDC(),AdvantageOnRestrained(),DisadvantageOnRestrained())):ApplyStatus(ENSNARING_STRIKE_4,100,10);DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2746,7 +2746,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfc5d9d4eg1baag4c80g8b23g1e324bca4921" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6,Cold);DealDamage(2d6,Acid)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8313,7 +8313,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h81ffe2a7g9946g4413gb45dg1a7ad136815e" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(25)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -11935,7 +11935,7 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Contagion_FilthFever" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell;IsHarmful;IsMelee" enumeration_type_name="SpellFlagList" version="1" />
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -13886,7 +13886,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="4f8be5b6-a62e-4994-9839-13a9ff96d266" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth_MoonDruid" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="cd07e548-ad04-40fe-8db3-fb125f469a8d" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
         <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
       </fields>
     </stat_object>
@@ -13895,7 +13895,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="35bb0150-88dc-4ec9-a3ac-a408eb312d60" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth_4_MoonDruid" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ce99555c-d703-43cd-8937-1df4121dc221" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_PlantGrowth_MoonDruid" />
         <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
       </fields>
@@ -13905,7 +13905,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="1a02cd93-98fe-4737-b8a0-aa0d5a9cc7c2" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth_5_MoonDruid" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="063daaec-8b6d-45d6-866b-af71fe906ab3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_PlantGrowth_MoonDruid" />
         <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
       </fields>
@@ -13915,7 +13915,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="fccf25d5-da43-44d7-9b43-4e2e9a696ae7" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth_6_MoonDruid" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7d109130-a221-4b40-8862-66e4b4ba3c45" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_PlantGrowth_MoonDruid" />
         <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
       </fields>
@@ -14103,7 +14103,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hdcdae61bgc9dcg4f55g8104gccd31cadf496" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -19295,7 +19295,7 @@
         <field name="AoEConditions" type="StringTableFieldDefinition" value="Character();" />
         <field name="TargetConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8774fb9bg4691ge891gcd62g04a6e30adc85" version="1" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
@@ -19923,7 +19923,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h47f79367g69ceg4c31ga71fgbe476016022c" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(11,Force)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -22294,7 +22294,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd29ecfd2gf96bg41faga699g90cfbde5072f" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -24958,7 +24958,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hdafd03abg66feg4561gb972g23f2d261e05f" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="RegainHitPoints(1d6)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -25077,7 +25077,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h97c9aaa3gae7fg47f0g818dg58ce31dbcb94" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6, Psychic);DealDamage(1d6, Psychic)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -25576,13 +25576,13 @@
         <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasHighGroundRangeExtension;IsHarmful;HasVerbalComponent" enumeration_type_name="SpellFlagList" version="1" />
         <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalDamage_Psychic" enumeration_type_name="HitAnimationType" version="1" />
-        <field name="MemoryCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="386e56f8-ba12-488c-af88-9f94bdac8d5a" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="dcf06db0-84c5-436c-965f-1c6c559cdc65" />
         <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="50bedaff-dd03-43bf-a7aa-4b9bef9eeb4e" />
         <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="326e77b8-3951-4507-b42a-838533b274e2" />
         <field name="BeamEffect" type="GuidObjectTableFieldDefinition" value="c6ab2aef-9a58-4196-afc0-5c7fa58b0173" />
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Force" enumeration_type_name="Damage Type" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -25653,12 +25653,12 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasHighGroundRangeExtension;IsHarmful;DisableBlood" enumeration_type_name="SpellFlagList" version="1" />
         <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalDamage_Psychic" enumeration_type_name="HitAnimationType" version="1" />
         <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Aggressive" enumeration_type_name="SpellAnimationIntentType" version="1" />
-        <field name="MemoryCost" type="IntegerTableFieldDefinition" value="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="4d8b4ab5-04d2-47ee-bcd8-bb3e2c4c8847" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="b4dcc63a-058d-4a1c-9720-2d18512c0ed2" />
         <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="ac0b2094-a6e5-4a39-8c17-157278fec6ce" />
         <field name="TargetHitEffect" type="GuidObjectTableFieldDefinition" value="9ef115db-4a1d-4846-b286-3364cd5fdc28" />
         <field name="DamageType" type="EnumerationTableFieldDefinition" value="Psychic" enumeration_type_name="Damage Type" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -25698,7 +25698,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;PsionDie:1" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_MistyStep_Psion" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
-        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
         <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
@@ -27060,7 +27060,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h81de9d72gae8bg45f9g891fg40660d793322" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d8,Fire)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -27122,7 +27122,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd5db1f9bgd51bg4dc6ga630g814e87e2663c" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
-        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -27324,7 +27324,6 @@
         <field name="UUID" type="IdTableFieldDefinition" value="845f2637-56eb-4348-8885-9b4516de6455" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="667c7787-77a8-4234-87b6-449ca6b29777" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
       </fields>
     </stat_object>
@@ -28094,7 +28093,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="667c7787-77a8-4234-87b6-449ca6b29777" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="cd07e548-ad04-40fe-8db3-fb125f469a8d" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
@@ -28103,7 +28102,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="8b6d9e94-0475-4626-942c-66cdb22baaf2" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ce99555c-d703-43cd-8937-1df4121dc221" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -28111,7 +28110,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="449467a3-54be-4314-97bd-737cd1ee2eba" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="063daaec-8b6d-45d6-866b-af71fe906ab3" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -28119,7 +28118,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="8848f7a6-5c3d-4813-8256-4ff57557234a" />
         <field name="Name" type="NameTableFieldDefinition" value="PlantGrowth_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="7d109130-a221-4b40-8862-66e4b4ba3c45" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -28127,7 +28126,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="a5c38718-a9a4-46e6-bfcc-76efe08341c2" />
         <field name="Name" type="NameTableFieldDefinition" value="MAG_Druid_Armor_PlantGrowth" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="52220703-bd07-42f4-8442-e1d0c6416a81" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth)" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(BURNING);GROUND:CreateSurface(6,10,Overgrowth);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -28467,7 +28466,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="f340e644-8809-48e2-8254-6967b0abbecf" />
         <field name="Name" type="NameTableFieldDefinition" value="HeatMetal_Reapply" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="debb1175-bcb8-44f2-b7bd-d4dfcc5c9ace" />
-        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
       </fields>
     </stat_object>
