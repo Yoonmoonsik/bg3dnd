@@ -38,7 +38,7 @@ See [url=https://yoonmoonsik.github.io/bg3dnd/backgrounds.html]Backgrounds[/url]
 See the [url=https://yoonmoonsik.github.io/bg3dnd/classes.html]Classes[/url] page for detailed level progression and subclass features.
 
 [list]
-[*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Artificer]Artificer[/url][/b] — Alchemist, Armorer, Artillerist, Battle Smith
+[*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Artificer]Artificer[/url][/b] — Alchemist, Armorer, Artillerist, Battle Smith, Cartographer
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Barbarian]Barbarian[/url][/b] — Berserker, Fractured, Giant, Muscle Wizard, Shadow Gnawer, Wild Magic, Wildheart, World Tree, Zealot
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Bard]Bard[/url][/b] — Choreography, Dance, Fools, Glamour, Lore, Moon, Spirits, Swords, Valor
 [*][b][url=https://yoonmoonsik.github.io/bg3dnd/classes.html#q=Cleric]Cleric[/url][/b] — Apocalypse, Arcana, Astral, Death, Discipline, Dragon, Forge, Grave, Nature, Shadow, Tempest, Knowledge, Life, Light, Mind, Trickery, Twilight, War
