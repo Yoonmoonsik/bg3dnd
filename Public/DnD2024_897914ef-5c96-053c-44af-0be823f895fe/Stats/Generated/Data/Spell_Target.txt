@@ -18499,6 +18499,7 @@ data "SpellSuccess" "ApplyStatus(RUNIC_POWER_TARGET,100,1);DealDamage(MainMeleeW
 data "HitCosts" "BonusActionPoint:1;SpellSlotsGroup:1:1:2"
 data "RootSpellID" "Target_RuneStrike"
 data "PowerLevel" "2"
+data "TooltipDamageList" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(3d8,Necrotic)"
 
 new entry "Target_RuneStrike_3"
 type "SpellData"
@@ -18509,6 +18510,7 @@ data "SpellSuccess" "ApplyStatus(RUNIC_POWER_TARGET,100,1);DealDamage(MainMeleeW
 data "HitCosts" "BonusActionPoint:1;SpellSlotsGroup:1:1:3"
 data "RootSpellID" "Target_RuneStrike"
 data "PowerLevel" "3"
+data "TooltipDamageList" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(4d8,Necrotic)"
 
 new entry "Target_RuneStrike_4"
 type "SpellData"
@@ -18519,6 +18521,7 @@ data "SpellSuccess" "ApplyStatus(RUNIC_POWER_TARGET,100,1);DealDamage(MainMeleeW
 data "HitCosts" "BonusActionPoint:1;SpellSlotsGroup:1:1:4"
 data "RootSpellID" "Target_RuneStrike"
 data "PowerLevel" "4"
+data "TooltipDamageList" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(5d8,Necrotic)"
 
 new entry "Target_RuneStrike_5"
 type "SpellData"
@@ -18529,6 +18532,7 @@ data "SpellSuccess" "ApplyStatus(RUNIC_POWER_TARGET,100,1);DealDamage(MainMeleeW
 data "HitCosts" "BonusActionPoint:1;SpellSlotsGroup:1:1:5"
 data "RootSpellID" "Target_RuneStrike"
 data "PowerLevel" "5"
+data "TooltipDamageList" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(6d8,Necrotic)"
 
 new entry "Target_RuneStrike_6"
 type "SpellData"
@@ -18539,6 +18543,7 @@ data "SpellSuccess" "ApplyStatus(RUNIC_POWER_TARGET,100,1);DealDamage(MainMeleeW
 data "HitCosts" "BonusActionPoint:1;SpellSlotsGroup:1:1:6"
 data "RootSpellID" "Target_RuneStrike"
 data "PowerLevel" "6"
+data "TooltipDamageList" "DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(7d8,Necrotic)"
 
 new entry "Target_RuneStrike_Paladin"
 type "SpellData"
@@ -23949,6 +23954,7 @@ data "SpellType" "Target"
 using "Target_HeatMetal_4"
 data "Description" "h67a44715g3aa2g4f4cga7f9g5acae5e06eff;1"
 data "ExtraDescription" "ha61b2c1eg5ce6g4552gafebg38647b6552cb;1"
+data "SpellProperties" "IF(IsMetalItem()):ApplyStatus(HEAT_METAL_4,100,10);IF(not IsMetalItem() and HasMetalWeapon(context.Target, true)):ApplyEquipmentStatus(MainHand,HEAT_METAL_4,100,10);IF(not IsMetalItem() and not HasMetalWeapon(context.Target, true) and HasMetalWeapon(context.Target, false)):ApplyEquipmentStatus(OffHand,HEAT_METAL_4,100,10);IF(not IsMetalItem() and not HasMetalWeapon(context.Target, true) and not HasMetalWeapon(context.Target, false) and HasMetalArmor()):ApplyEquipmentStatus(Breast,HEAT_METAL_4,100,10);IF(IsMetalCharacter()):ApplyStatus(HEAT_METAL_4,100,10);IF(Character()):DealDamage(4d8,Fire);ApplyStatus(SELF,HEAT_METAL_TECHNICAL_4,100,10)"
 
 new entry "Target_HeatMetal_5"
 type "SpellData"

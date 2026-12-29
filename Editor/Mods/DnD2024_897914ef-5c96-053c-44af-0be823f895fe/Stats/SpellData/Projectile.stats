@@ -444,6 +444,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf073e4a5gc4bcg1e42gd465gf4515840a424" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6+LevelMapValue(Risk),Force)" />
         <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;Risk:1;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6+LevelMapValue(Risk),Force)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -456,6 +457,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf073e4a5gc4bcg1e42gd465gf4515840a424" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6+LevelMapValue(Risk),Force)" />
         <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;Risk:1;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6+LevelMapValue(Risk),Force)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -468,6 +470,7 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf073e4a5gc4bcg1e42gd465gf4515840a424" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6+LevelMapValue(Risk),Force)" />
         <field name="HitCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;Risk:1;" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6+LevelMapValue(Risk),Force)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3293,6 +3296,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="HailOfThorns_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="3ede7cc8-fae9-48d6-9e30-13892f516874" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="TARGET:IF(Attack(AttackType.RangedWeaponAttack)):DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);TARGET:AOE:IF(not HasStatus('SHIELD_MASTER') or not HasActionResource('ReactionActionPoint', 1, 0, false)):DealDamage(3d10,Piercing,Magical,,0,,true,true);TARGET:AOE:IF(HasStatus('SHIELD_MASTER') and HasActionResource('ReactionActionPoint', 1, 0, false)):DealDamage(3d10/2,Piercing,Magical,,0,,true,true);TARGET:AOE:IF(HasStatus('SHIELD_MASTER') and HasActionResource('ReactionActionPoint', 1, 0, false)):RemoveStatus(SHIELD_MASTER)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);DealDamage(3d10,Piercing)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3301,6 +3305,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="HailOfThorns_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="8e07599f-b40e-4d88-aa96-7963ab4e9048" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="TARGET:IF(Attack(AttackType.RangedWeaponAttack)):DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);TARGET:AOE:IF(not HasStatus('SHIELD_MASTER') or not HasActionResource('ReactionActionPoint', 1, 0, false)):DealDamage(4d10,Piercing,Magical,,0,,true,true);TARGET:AOE:IF(HasStatus('SHIELD_MASTER') and HasActionResource('ReactionActionPoint', 1, 0, false)):DealDamage(4d10/2,Piercing,Magical,,0,,true,true);TARGET:AOE:IF(HasStatus('SHIELD_MASTER') and HasActionResource('ReactionActionPoint', 1, 0, false)):RemoveStatus(SHIELD_MASTER)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);DealDamage(4d10,Piercing)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3317,6 +3322,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="HailOfThorns_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="064e5ba3-aaeb-4132-84b4-42643272b75e" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="TARGET:IF(Attack(AttackType.RangedWeaponAttack)):DealDamage(MainRangedWeapon,MainRangedWeaponDamageType);TARGET:AOE:IF(not HasStatus('SHIELD_MASTER') or not HasActionResource('ReactionActionPoint',1,0,false)):DealDamage(6d10,Piercing,Magical,,0,,true,true);TARGET:AOE:IF(HasStatus('SHIELD_MASTER') and HasActionResource('ReactionActionPoint',1,0,false)):DealDamage(6d10/2,Piercing,Magical,,0,,true,true);TARGET:AOE:IF(HasStatus('SHIELD_MASTER') and HasActionResource('ReactionActionPoint',1,0,false)):RemoveStatus(SHIELD_MASTER)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(MainRangedWeapon, MainRangedWeaponDamageType);DealDamage(6d10,Piercing)" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -5320,6 +5326,8 @@
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="69aaec35-fb5f-489e-a4cc-47310f4377e9" />
         <field name="HitEffect" type="GuidObjectTableFieldDefinition" value="41de42e1-56d0-4336-8b44-99fc38281525" />
         <field name="ProjectileCount" type="StringTableFieldDefinition" value="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hab1f563cgd118gb03bg41b5g1316f04ab315" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Force);Distance(6);Distance(18)" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -6766,6 +6774,48 @@
         <field name="Name" type="NameTableFieldDefinition" value="LOW_Hag_RayOfSickness" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="3066e7e6-5b5f-4e5b-aec3-b58f8de8d8bd" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8403eb92-44f9-4354-8d3a-72d0cb2eb5bd" />
+        <field name="Name" type="NameTableFieldDefinition" value="LightningArrow_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0a0af7b2-56fe-471c-91c6-129532e23d2c" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="DealDamage(3d8,Lightning,Magical);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d8,Lightning,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(5d8/2,Lightning,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Lightning);DealDamage(3d8,Lightning);Distance(3)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bc310ea0-6a9f-48be-af69-1945107978be" />
+        <field name="Name" type="NameTableFieldDefinition" value="LightningArrow_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="520a241e-6d84-4b7c-861c-3bd3928f6773" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="DealDamage(4d8,Lightning,Magical);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d8,Lightning,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(6d8/2,Lightning,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d8,Lightning);DealDamage(4d8,Lightning);Distance(3)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d2332a32-37d6-4ca8-978e-26fb28749cbe" />
+        <field name="Name" type="NameTableFieldDefinition" value="LightningArrow_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a8c80e72-e14b-4653-bc4d-66ff4587c925" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="DealDamage(5d8,Lightning,Magical);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(7d8,Lightning,Magical);" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(7d8/2,Lightning,Magical);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(7d8,Lightning);DealDamage(5d8,Lightning);Distance(3)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="158d80f0-ab1c-4b6f-bd02-71c9ef8df624" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Infernal_MistyStep_Fireball" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f8ed8659-a039-4793-bb60-3cd23a319f20" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d8,Fire)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d8,Fire)" />
       </fields>
     </stat_object>
   </stat_objects>
