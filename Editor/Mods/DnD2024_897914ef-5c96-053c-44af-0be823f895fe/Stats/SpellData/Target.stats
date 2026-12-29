@@ -27923,6 +27923,47 @@
         <field name="Name" type="NameTableFieldDefinition" value="FaerieFire" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="acc6ef54-f080-41d7-a12d-ccb820856e75" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(HasPassive('Cartographer_5_GuidedPrecision',context.Source)):ApplyStatus(SELF,GUIDED_PRECISION,100,10);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="155349f6-ad86-53f7-81cd-f8777e65bd99" />
+        <field name="Name" type="NameTableFieldDefinition" value="FaerieFire_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0639a2e3-b8b6-441d-a35b-796a66d7e998" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(HasPassive('Cartographer_5_GuidedPrecision',context.Source)):ApplyStatus(SELF,GUIDED_PRECISION,100,10);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e57a9ab0-c423-588d-9a4c-fdf33562082d" />
+        <field name="Name" type="NameTableFieldDefinition" value="FaerieFire_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="27284b6e-f5f5-4d3d-bc03-7389bfd652e4" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(HasPassive('Cartographer_5_GuidedPrecision',context.Source)):ApplyStatus(SELF,GUIDED_PRECISION,100,10);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cdaaff5f-bd62-5788-8c21-deebb249cf9e" />
+        <field name="Name" type="NameTableFieldDefinition" value="FaerieFire_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="77fbb521-20dc-4d9e-986c-6967cce5c30f" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(HasPassive('Cartographer_5_GuidedPrecision',context.Source)):ApplyStatus(SELF,GUIDED_PRECISION,100,10);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d54c6a55-9cd1-526e-ad24-458baead724a" />
+        <field name="Name" type="NameTableFieldDefinition" value="FaerieFire_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a4f74b45-aaa9-4ed2-bc68-bbf24788df6f" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(HasPassive('Cartographer_5_GuidedPrecision',context.Source)):ApplyStatus(SELF,GUIDED_PRECISION,100,10);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="132dd308-1046-5589-a2d6-06a337d5bf46" />
+        <field name="Name" type="NameTableFieldDefinition" value="FaerieFire_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d4945fbf-f0f0-4524-b1a0-822427d44bdc" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(HasPassive('Cartographer_5_GuidedPrecision',context.Source)):ApplyStatus(SELF,GUIDED_PRECISION,100,10);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -28353,6 +28394,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="258001e2-ef40-439b-95eb-485a5109b8fc" />
         <field name="Name" type="NameTableFieldDefinition" value="FaerieFire_DrowMagic" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="bfd9c233-2e0e-4595-bc86-4b802bbbcb58" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(HasPassive('Cartographer_5_GuidedPrecision',context.Source)):ApplyStatus(SELF,GUIDED_PRECISION,100,10);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
@@ -29108,11 +29150,137 @@
         <field name="SpellSchool" type="EnumerationTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellSchool" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="Artificer_7_FlashOfGenius" />
         <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(FLASH_OF_GENIUS,100,10);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(FLASH_OF_GENIUS,100,10);IF(HasPassive('Cartographer_9_IngeniousMovement',context.Source)):ApplyStatus(SELF,INGENIOUS_MOVEMENT,100,1);" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;FlashOfGenius:1" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(FLASH_OF_GENIUS,100,10);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b0afe58e-0087-55c2-89a5-c880bb18884d" />
+        <field name="Name" type="NameTableFieldDefinition" value="AdventurersAtlas" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c61aee11-63f4-4146-a805-c2e7e64f1ad7" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_AdventurersAtlas_1;Target_AdventurersAtlas_2;Target_AdventurersAtlas_3;Target_AdventurersAtlas_4;Target_AdventurersAtlas_5;Target_AdventurersAtlas_6" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ADVENTURERS_ATLAS,100,-1);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="2" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and Ally() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_StarMap" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8e7b7654gcf56g595aga606gfcf9ca309c3b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfeecea5ag087cg5808gb5ddg42f30bfb4bed" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ADVENTURERS_ATLAS,100,-1);" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IgnorePreviouslyPickedEntities;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a565d5b5-d2bd-52bd-b352-21eabf345a6f" />
+        <field name="Name" type="NameTableFieldDefinition" value="AdventurersAtlas_1" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b0afe58e-0087-55c2-89a5-c880bb18884d" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_AdventurersAtlas" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IgnorePreviouslyPickedEntities" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Intelligence',99,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="1" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8b760258-c49d-5697-918f-eb8ea579042b" />
+        <field name="Name" type="NameTableFieldDefinition" value="AdventurersAtlas_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a565d5b5-d2bd-52bd-b352-21eabf345a6f" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="2" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0c75e3e5-7ef5-515d-90db-0cc1d8aa3ae0" />
+        <field name="Name" type="NameTableFieldDefinition" value="AdventurersAtlas_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a565d5b5-d2bd-52bd-b352-21eabf345a6f" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Intelligence',13,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="3" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6c8d6af9-4bde-5ed3-accc-1277932c2794" />
+        <field name="Name" type="NameTableFieldDefinition" value="AdventurersAtlas_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a565d5b5-d2bd-52bd-b352-21eabf345a6f" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Intelligence',15,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="4" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="69578b5b-d36e-5dde-b99f-19ce31539312" />
+        <field name="Name" type="NameTableFieldDefinition" value="AdventurersAtlas_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a565d5b5-d2bd-52bd-b352-21eabf345a6f" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Intelligence',17,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="5" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a462be89-b65c-5ee1-af57-aa1a37aca715" />
+        <field name="Name" type="NameTableFieldDefinition" value="AdventurersAtlas_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a565d5b5-d2bd-52bd-b352-21eabf345a6f" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Intelligence',19,context.Source);" />
+        <field name="AmountOfTargets" type="StringTableFieldDefinition" value="6" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a3538576-df76-56bc-85d3-94dc1ad54480" />
+        <field name="Name" type="NameTableFieldDefinition" value="PortalJump" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="74a10705-d280-4de9-b20e-bed7439e73f4" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="3" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not Immobilized()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PortalJump" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h55324a97ge652g5164g8657gfcac4ae7df29" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hadca00f9g5c62g5b6dgafb0g853df6a90c00" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="PortalJump:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2a85e90d-52d3-53b7-a16b-02d61ac4b1b1" />
+        <field name="Name" type="NameTableFieldDefinition" value="PortalJump_MapHolder" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a3538576-df76-56bc-85d3-94dc1ad54480" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:TeleportSource(true,true);GROUND:RemoveStatus(SELF,SHADOW_CURSED_VINES);" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Self() and not Dead() and HasStatus('ADVENTURERS_ATLAS',context.Target,context.Source)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PortalJump_MapHolder" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h37c7a0d8gf4d3g56bega5c7gb9b5719aff03" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4e4ca4b1g9021g5ab1g9642g3ea88cb460bb" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;CannotTargetTerrain" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d58e8ce3-d5ae-5987-ac3c-6aea299fc707" />
+        <field name="Name" type="NameTableFieldDefinition" value="IngeniousMovement" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a3538576-df76-56bc-85d3-94dc1ad54480" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PortalJump" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbe60e6f3gdcfag5effg93cagb48c0806bc76" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h938332a5gd63fg5488gbb81gefab769d15ac" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;RangeIgnoreVerticalThreshold;Temporary" enumeration_type_name="SpellFlagList" version="1" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

@@ -12347,6 +12347,114 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_SpellStoringItem_BattleSmith,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="765f61cb-ac7d-5003-be90-83685fc1a615" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_3_ToolsOfTheTrade" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h06acffd0g1dd2g58b9g860bgcfad8b408ce5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9b2751c1gf773g58b5ga896g1746c5d338ed" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Info" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15103" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="899b415f-83ec-5124-8337-9677a6bf6c00" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_3_Spells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hafe3b67fg571ag5673g8815g6f14ac4829ef" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3692c653g38fag5d56gbca1g2317126f780f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_FaerieFire" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15103" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1bc718f5-4f30-5f89-b8b3-8b404d9e373d" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_3_AdventurersAtlas" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8e7b7654gcf56g595aga606gfcf9ca309c3b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h23b109f1gbe60g5723gbb5dg09b718faadb2" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_StarMap" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15103" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_AdventurersAtlas);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c6cfa727-61c3-5d88-a4a4-579a623c1ec7" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_3_IlluminatedCartography" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1ea628e8g4321g594aga2f9g3f36126a05cb" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7be31dc7g3060g5c90g83f3gbf99fc3f795c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_FaerieFire" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15103" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC;IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCast;OnCombatStarted;OnCreate;OnTurn;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="BoostConditions" type="StringTableFieldDefinition" value="HasActionResource('IlluminatedCartography',1,0,false,false,context.Source);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpellVariant(SpellId('Target_FaerieFire'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,IlluminatedCartography,1,0));" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="079fe264-3a46-5acd-b3de-0c7b9980f81a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_3_IlluminatedCartography_Resource" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(IlluminatedCartography,1,0);IF(AbilityGreaterThan('Intelligence',13,context.Source)):ActionResource(IlluminatedCartography,1,0);IF(AbilityGreaterThan('Intelligence',15,context.Source)):ActionResource(IlluminatedCartography,1,0);IF(AbilityGreaterThan('Intelligence',17,context.Source)):ActionResource(IlluminatedCartography,1,0);IF(AbilityGreaterThan('Intelligence',19,context.Source)):ActionResource(IlluminatedCartography,1,0);IF(AbilityGreaterThan('Intelligence',21,context.Source)):ActionResource(IlluminatedCartography,1,0);IF(AbilityGreaterThan('Intelligence',23,context.Source)):ActionResource(IlluminatedCartography,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="59ef5000-548e-5b9b-b5b3-a232c893b588" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_3_PortalJump" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h55324a97ge652g5164g8657gfcac4ae7df29" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7fca844ag4a42g51fdgaf30g7133b449f0ca" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);Distance(9);Distance(1.5)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_DimensionDoor" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15103" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(PortalJump,1,0);UnlockSpell(Target_PortalJump);UnlockSpell(Target_PortalJump_MapHolder);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1ea14c29-ccd5-5f47-ae10-c99c04add3ec" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_5_GuidedPrecision" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7cd5cbd2g681dg57ccg9651gc58fdfd02209" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1e1a2a8bg04a7g50c6gb248g269ca5ebbed8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_GuidingBolt" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15105" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnDamage" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="AbilityGreaterThan('Intelligence',11,context.Source) and (IsCartographerSpell() or (IsAttack() and HasDamageEffectFlag(DamageFlags.Hit) and not IsMiss() and HasStatus('FAERIE_FIRE',context.Target,context.Source)));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(IsMeleeWeaponAttack()):DealDamage(IntelligenceModifier,MainMeleeWeaponDamageType,,,0,,true,true);IF(IsRangedWeaponAttack()):DealDamage(IntelligenceModifier,MainRangedWeaponDamageType,,,0,,true,true);IF(IsThrowAttackRoll()):DealDamage(IntelligenceModifier,ThrownWeaponDamageType,,,0,,true,true);IF(IsMeleeUnarmedAttack() and not HasPassive('ElementalAttunement_Acid',context.Source) and not HasPassive('ElementalAttunement_Cold',context.Source) and not HasPassive('ElementalAttunement_Fire',context.Source) and not HasPassive('ElementalAttunement_Lightning',context.Source) and not HasPassive('ElementalAttunement_Thunder',context.Source) and not HasPassive('KiEmpoweredStrikes',context.Source) and not HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source)):DealDamage(IntelligenceModifier,Bludgeoning,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Acid',context.Source)):DealDamage(IntelligenceModifier,Acid,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Cold',context.Source)):DealDamage(IntelligenceModifier,Cold,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Fire',context.Source)):DealDamage(IntelligenceModifier,Fire,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Lightning',context.Source)):DealDamage(IntelligenceModifier,Lightning,,,0,,true,true);IF(IsMeleeUnarmedAttack() and HasPassive('ElementalAttunement_Thunder',context.Source)):DealDamage(IntelligenceModifier,Thunder,,,0,,true,true);IF(IsMeleeUnarmedAttack() and (HasPassive('KiEmpoweredStrikes',context.Source) or HasPassive('Fractured_3_FaceOfRage_Toggle_Force',context.Source))):DealDamage(IntelligenceModifier,Force,,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeAcid()):DealDamage(IntelligenceModifier,Acid,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeBludgeoning()):DealDamage(IntelligenceModifier,Bludgeoning,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeCold()):DealDamage(IntelligenceModifier,Cold,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeFire()):DealDamage(IntelligenceModifier,Fire,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeForce()):DealDamage(IntelligenceModifier,Force,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeLightning()):DealDamage(IntelligenceModifier,Lightning,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeNecrotic()):DealDamage(IntelligenceModifier,Necrotic,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypePiercing()):DealDamage(IntelligenceModifier,Piercing,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypePoison()):DealDamage(IntelligenceModifier,Poison,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypePsychic()):DealDamage(IntelligenceModifier,Psychic,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeRadiant()):DealDamage(IntelligenceModifier,Radiant,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeSlashing()):DealDamage(IntelligenceModifier,Slashing,Magical,,0,,true,true);IF(IsSpell() and not IsWeaponAttack() and not IsUnarmedAttack() and IsDamageTypeThunder()):DealDamage(IntelligenceModifier,Thunder,Magical,,0,,true,true);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="30adc93e-20a5-5e43-9f50-8bfa59bd9c38" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_9_IngeniousMovement" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbe60e6f3gdcfag5effg93cagb48c0806bc76" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc567e753g6b52g5ecagb457g53e7bf22671f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_MistyStep" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15109" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_FlashOfGenius_IngeniousMovement);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a45e48e9-9816-52c5-9b45-cf499b98d3ae" />
+        <field name="Name" type="NameTableFieldDefinition" value="Cartographer_11_SpellStoringItem" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h83b6f9dag3bffg56cdg9b9bg4d569bddc3fd" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfdc3a68bge9c5g5d14gba68g407b509ed961" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_TransmutationStone" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="15111" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_SpellStoringItem_Cartographer,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFCD5C5C" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="2eef623b-33cf-4634-989a-7208bc08c41b" />

@@ -3902,11 +3902,20 @@
         <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnPostRoll" enumeration_type_name="InterruptContext" version="1" />
         <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
         <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Dead(context.Observer) and HasInterruptedSavingThrow() and Ally(context.Observer,context.Target) and not AnyEntityIsItem() and ((IsFlatValueInterruptInteresting(1)) or (AbilityGreaterThan('Intelligence',13,context.Observer) and IsFlatValueInterruptInteresting(2)) or (AbilityGreaterThan('Intelligence',15,context.Observer) and IsFlatValueInterruptInteresting(3)) or (AbilityGreaterThan('Intelligence',17,context.Observer) and IsFlatValueInterruptInteresting(4)) or (AbilityGreaterThan('Intelligence',19,context.Observer) and IsFlatValueInterruptInteresting(5)) or (AbilityGreaterThan('Intelligence',21,context.Observer) and IsFlatValueInterruptInteresting(6)));" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Dead(context.Observer) and HasInterruptedSavingThrow() and Ally(context.Observer,context.Target) and not AnyEntityIsItem() and not HasPassive('Cartographer_9_IngeniousMovement',context.Observer) and ((IsFlatValueInterruptInteresting(1)) or (AbilityGreaterThan('Intelligence',13,context.Observer) and IsFlatValueInterruptInteresting(2)) or (AbilityGreaterThan('Intelligence',15,context.Observer) and IsFlatValueInterruptInteresting(3)) or (AbilityGreaterThan('Intelligence',17,context.Observer) and IsFlatValueInterruptInteresting(4)) or (AbilityGreaterThan('Intelligence',19,context.Observer) and IsFlatValueInterruptInteresting(5)) or (AbilityGreaterThan('Intelligence',21,context.Observer) and IsFlatValueInterruptInteresting(6)));" />
         <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,IntelligenceModifier);" />
         <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;FlashOfGenius:1;" />
         <field name="Stack" type="StringTableFieldDefinition" value="FlashOfGenius" />
         <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c4b4b218-9644-56c2-bf8b-369769a5a836" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_FlashOfGenius_IngeniousMovement" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ac30eb73-897b-4474-bd24-86ee0c5656c7" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Dead(context.Observer) and HasInterruptedSavingThrow() and Ally(context.Observer,context.Target) and not AnyEntityIsItem() and HasPassive('Cartographer_9_IngeniousMovement',context.Observer) and ((IsFlatValueInterruptInteresting(1)) or (AbilityGreaterThan('Intelligence',13,context.Observer) and IsFlatValueInterruptInteresting(2)) or (AbilityGreaterThan('Intelligence',15,context.Observer) and IsFlatValueInterruptInteresting(3)) or (AbilityGreaterThan('Intelligence',17,context.Observer) and IsFlatValueInterruptInteresting(4)) or (AbilityGreaterThan('Intelligence',19,context.Observer) and IsFlatValueInterruptInteresting(5)) or (AbilityGreaterThan('Intelligence',21,context.Observer) and IsFlatValueInterruptInteresting(6)));" />
+        <field name="Properties" type="StringTableFieldDefinition" value="AdjustRoll(OBSERVER_TARGET,IntelligenceModifier);ApplyStatus(OBSERVER_OBSERVER,INGENIOUS_MOVEMENT,100,1);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
