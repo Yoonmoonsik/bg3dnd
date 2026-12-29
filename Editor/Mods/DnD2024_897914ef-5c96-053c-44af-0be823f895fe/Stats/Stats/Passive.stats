@@ -13190,6 +13190,871 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cfeec831-9cca-4a2d-b119-430397d67f79" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h067bfd29geec9g4294g8c26geb8053040525" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4bd18965gad03g40degbe23ge75b029a541b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_MagicInitiateCleric" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(MagicInitiateLevel1,1,0);ActionResource(MagicConnoisseurLevel2,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ac739662-9f9a-4ecf-b9e2-437cb37a79e8" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2a84f30bg77b4g4595gb3e1g3291f359b401" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h01f47083g8e27g4a4ag834ag80237efe65a1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_MagicInitiateDruid" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(MagicInitiateLevel1,1,0);ActionResource(MagicConnoisseurLevel2,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9ddca6a8-3c56-4a4f-b41c-7f2217c08476" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he636a4e8gac70g48a2g9046ga89276467580" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hdfcc2760g9e79g4f6dg84d6g87b56afbde30" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_MagicInitiateWizard" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="600" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(MagicInitiateLevel1,1,0);ActionResource(MagicConnoisseurLevel2,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_Aid" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h538e0865g11c1g4baag9e41geed79da5bb75" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h59d7804dgdffag488eg94f9g9423cddba736" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_Aid" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest;OnCast;OnCastResolved;OnActionResourcesChanged" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Aid'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_AID_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="af55f8a5-c038-4f04-a245-5fc78d405a92" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_Blindness" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h720aebfdge81fg4608g88ecgd8859c0c76cb" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Blindness" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Blindness'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_BLINDNESS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0306a7eb-0a42-4212-9b5e-7010d0a02425" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_CalmEmotions" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2a6eea01g5845g44e7g9373g1344733ec2c1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_CalmEmotions" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('Knowledge_3_MindMagic',context.Source) and HasActionResource('ChannelDivinity',1,0,false,false,context.Source)) and not (HasPassive('WildTalent_Empath',context.Source) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_CalmEmotions'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_CALMEMOTIONS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="16e9b07e-2331-4e08-9639-81b2b28fab2f" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_EnhanceAbility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h60d22afeg3a98g4d6ega4c2g1efcffb8b657" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_EnhanceAbility" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastEnhanceAbility(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ENHANCEABILITY_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="df5cea09-071b-4d53-85b9-f1a8ff1834d1" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_FiendFlesh" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf2d3c6cbg676cg4aa1gb5a5g0d30ea93659e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_FiendFlesh" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_FiendFlesh'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_FIENDFLESH_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6900dbd0-aae9-49f5-b91e-419af9069042" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_HoldPerson" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5fafdb1g55d6g4cb7g9e99g641a9f46a8a8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_HoldPerson" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('RaceSpell_HoldPerson',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_HoldPerson'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_HOLDPERSON_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="846c2584-baec-4cd4-9433-dfebe0e696b0" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_LesserRestoration" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h78ca28cdg4063g4042gb957g9b7b775abdc7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_LesserRestoration" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('Alchemist_9_RestorativeReagents',context.Source) and HasActionResource('RestorativeReagents',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_LesserRestoration'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_LESSERRESTORATION_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="87adf93d-8c32-4c42-b174-e8f0d5769e00" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_PrayerOfHealing" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5c6d7a63g50a9g4cdcgbb3dgefd435771f8b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_PrayerOfHealing" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_PrayerOfHealing'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_PRAYEROFHEALING_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="119415a1-4917-4f1c-b5f3-8de123bddfa6" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_ProtectionFromPoison" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h42cbebe4g8917g4645g8875g73ed1e301ca6" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromPoison" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_ProtectionFromPoison'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_PROTECTIONFROMPOISON_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="50bc38c5-cd60-485f-8a7c-95a274175ac8" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_SearingOrb" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h87563fb8gc8f2g4eccg8197gb5fbbf633e9d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_SearingOrb" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_SearingOrb'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SEARINGORB_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1f7572c3-0d1c-4bea-bcef-a6fa641a12ee" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_Silence" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3608c984g05cbg4705g87d4g00caf2807d7e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_Silence" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Silence'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SILENCE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="289770b5-b3c2-42de-a336-a9a2227fef45" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_SpiritualWeapon" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc7c34056g4a1eg458ega549g4498303f586a" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_SpiritualWeapon" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastSpiritualWeapon(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SPIRITUALWEAPON_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="160d4acd-9838-49b8-bb7b-4c0a4235db0d" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_WardingBond" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h96b34fe4g7b51g4ceag8863g5c86ad78cf7a" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_WardingBond" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_WardingBond'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_WARDINGBOND_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7259c8f0-da96-4f39-8419-834d7590306a" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Cleric_Wrack" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha498ea29gac6bg4938gb0a6g4acc7f4568be" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Wrack" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Wrack'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_WRACK_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9ff1014a-0975-48a9-b0f1-ecf74355ab82" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_Aid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h538e0865g11c1g4baag9e41geed79da5bb75" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_Aid" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Cleric_Aid',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_Aid'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_AID_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7d0ab4ce-8230-458e-8494-dcf9faf3f246" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_Barkskin" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcfbdeb62g925cg4ec1g986eg086eaa09e1fd" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Barkskin" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Barkskin'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_BARKSKIN_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b79e4a01-55e7-4973-aa4f-f6f62769acca" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_Darkvision" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9b787df6gc6bbg45f0ga5fdgdea165e67fe7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Darkvision" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Darkvision'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DARKVISION_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d2a25590-9763-450e-bcf5-044461f22ae3" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_EnhanceAbility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h60d22afeg3a98g4d6ega4c2g1efcffb8b657" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_EnhanceAbility" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Cleric_EnhanceAbility',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(FreeCastEnhanceAbility(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ENHANCEABILITY_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bc36f09e-ac47-4ac8-be35-d155e95e9737" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_EnlargeReduce" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h513e947ag8b0ag49eag8b18g56c2a6d49889" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_EnlargeReduce" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastEnlargeReduce(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ENLARGEREDUCE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d9eac7be-7e57-4260-92b4-87ebc77b1c91" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_FlameBlade" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd56685e9g24a6g422ega29bg408c53d7d506" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_FlameBlade" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_FlameBlade'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_FLAMEBLADE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2da37e74-7b88-48d2-b650-dcb78462355b" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_FlamingSphere" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h55f4e279gb1a1g4abagbef5gbcaf43b8c995" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_FlamingSphere" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_FlamingSphere'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_FLAMINGSPHERE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="99cb7da0-de49-491f-ad7c-364426c76613" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_GustOfWind" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5bfe8eeeg3397g48a2gaa29gd33ce154596f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_GustOfWind" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('RaceSpell_GustOfWind',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source)) and not (HasPassive('WildTalent_Atmokinesis',context.Source) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Zone_GustOfWind'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_GUSTOFWIND_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e5c130cd-89cd-48c4-a796-73bf7006edea" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_HeatMetal" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9e9f544aga8efg4fd1g8199g1e41a08d8ef1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_HeatMetal" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_HeatMetal'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_HEATMETAL_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c58e1ff3-7987-46ee-a1df-aa497f4e7405" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_HoldPerson" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5fafdb1g55d6g4cb7g9e99g641a9f46a8a8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_HoldPerson" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('RaceSpell_HoldPerson',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source)) and not (HasPassive('MagicConnoisseur_Cleric_HoldPerson',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_HoldPerson'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_HOLDPERSON_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="344cc200-9f5f-4074-8d2a-3546b063f65e" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_LesserRestoration" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h78ca28cdg4063g4042gb957g9b7b775abdc7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_LesserRestoration" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('Alchemist_9_RestorativeReagents',context.Source) and HasActionResource('RestorativeReagents',1,0,false,false,context.Source)) and not (HasPassive('MagicConnoisseur_Cleric_LesserRestoration',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_LesserRestoration'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_LESSERRESTORATION_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="da3570a5-8f7a-419e-93ba-85711ccc2b24" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_Moonbeam" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcd716fceg97e3g4865g9c30g52a74f0260e9" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Moonbeam" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Moonbeam'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_MOONBEAM_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ffdb715f-739f-4ced-8476-18e3575461fe" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_PassWithoutTrace" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h33d9da4cg0c72g4104g8e86g06cc6764cb9f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_PassWithoutTrace" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('RaceSpell_PassWithoutTrace',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Shout_PassWithoutTrace'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_PASSWITHOUTTRACE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3005aba0-1e88-43b4-9a1c-521302003a5e" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_ProtectionFromPoison" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h42cbebe4g8917g4645g8875g73ed1e301ca6" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ProtectionFromPoison" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Cleric_ProtectionFromPoison',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_ProtectionFromPoison'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_PROTECTIONFROMPOISON_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="604b0fcc-22dc-4db8-8cb4-85eea2dd72b0" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_SenseLifeblood" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5bae7f42gd981g4fdfg95d0g0264a766ea83" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_SenseLifeblood" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastSenseLifeblood(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SENSELIFEBLOOD_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3f0a1040-cbe2-4097-a337-d5251807865a" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_SpikeGrowth" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3cea617bg94afg482eg8538g30d12c3bfd73" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_SpikeGrowth" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_SpikeGrowth'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SPIKEGROWTH_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="86034bc5-99fe-4b41-a9e8-581efe491567" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_SummonBeast" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4d289452g4d25g4c77g8ebdg23d1f33a9933" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_SummonBeast" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastSummonBeast(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SUMMONBEAST_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="54f3004e-8846-4b5f-968c-bfb7691c4ced" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Druid_TheftOfVitae" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1212f483g1c0dg4cbfg8981g50fea052d35e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_TheftOfVitae" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_TheftOfVitae'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_THEFTOFVITAE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bb3c8327-6bba-4867-841f-3bc79761575a" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_AcidArrow" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8a88d96dg221bg4f29ga5a9gb6049d5244ef" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_MelfsAcidArrow" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_AcidArrow'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ACIDARROW_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="01a81055-4fcd-4fe4-b562-5e34b4fbc60e" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_AganazzarsScorcher" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7710f263gb797g418fgbccbg99182b552fc7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AganazzarsScorcher" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Zone_AganazzarsScorcher'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_AGANAZZARSSCORCHER_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="953252a1-4a0c-4406-b312-b2455128b6b1" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_AlterSelf" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hace3d9d2g25f6g4482g8452g541752b106db" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_AlterSelf" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('Transmuter_3_WondrousAlteration',context.Source) and HasActionResource('WondrousAlteration',1,0,false,false,context.Source)) and not (HasPassive('WildTalent_FleshMorpher',context.Source) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Shout_AlterSelf'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ALTERSELF_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5d03f633-c4f6-4e8c-9cdc-890b0602441a" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_ArcaneLock" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hce0664e4g5e83g4477ga050g34d0b48a50ac" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ArcaneLock" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_ArcaneLock'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ARCANELOCK_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9e2dfda4-682b-423c-8d68-893550d7af8c" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_ArcaneVigor" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3309c17bg8c0fg4b9agb05cgb67f64cb3163" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Abjuration_ArcaneVigor" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('WildTalent_Biokinesis',context.Source) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source))):UnlockSpellVariant(FreeCastArcaneVigor(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ARCANEVIGOR_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bbd93c46-09c9-496e-8b3c-b0e3c0fee467" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Blindness" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h720aebfdge81fg4608g88ecgd8859c0c76cb" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Blindness" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Cleric_Blindness',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_Blindness'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_BLINDNESS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="07732e9e-1954-489d-8345-18fc83c7a2ec" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_BloodWisp" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7ee20b1fg3d2cg4159g8f67gc5da2dc294c3" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BloodWisp" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastBloodWisp(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_BLOODWISP_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f73ccbfb-8c0b-44ee-a0f5-9d8915e0d8b6" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Blur" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1f20ce70g2d58g461ag9ecag17467eecd42c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_Blur" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_Blur'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_BLUR_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="596e40b2-fae7-4872-9c42-6be144d90d12" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_CloudOfDaggers" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he73ce2e4gf00cg46b3gba14ga1f4fb482ec6" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_CloudOfDaggers" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_CloudOfDaggers'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_CLOUDOFDAGGERS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="00694b5f-b61b-4502-8f88-35a5e25145ad" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_CrownOfMadness" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h79abf7e6g4fcbg4d3ag80b5ge68a1b92a09a" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_CrownOfMadness" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_CrownOfMadness'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_CROWNOFMADNESS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d2b25920-c22d-4483-8cb3-4d41439397bb" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Darkbolt" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdec1d469gc004g47c8gb0f0gb942f3fb9c62" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Darkbolt" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_Darkbolt'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DARKBOLT_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5d6cdba8-8eba-4ee3-8686-0ef523c54df6" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Darkness" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha6899dabg8ab4g401fgb3a9g0b9099d20490" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Darkness" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('RaceSpell_Darkness',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source)) and not (HasPassive('RaceSpell_Darkness_FiendishLegacy',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_Darkness'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DARKNESS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="747b3544-3a7e-47f3-a552-22d76aa7670a" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Darkvision" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9b787df6gc6bbg45f0ga5fdgdea165e67fe7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Darkvision" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Druid_Darkvision',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_Darkvision'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DARKVISION_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6d982e2c-d09e-4760-a662-36effb06e9dd" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_DazingBlast" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc295040ag581fg4ca8g8371gb76cae647571" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DazingBlast" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_DazingBlast'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DAZINGBLAST_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="44b52823-1a35-4563-8095-81c85ff7d8bb" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_DeathArmor" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h207f746dg35efg4e4eg847cg72659667d8ad" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DeathArmor" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_DeathArmor'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DEATHARMOR_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="42a6f20e-9734-4749-9d85-3952d4f17ef5" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_DetectThoughts" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf3ac6006g8683g42b3ga374gf0133d65dcac" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_DetectThoughts" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('Knowledge_3_MindMagic',context.Source) and HasActionResource('ChannelDivinity',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Shout_DetectThoughts'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DETECTTHOUGHTS_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e3a0f4d8-66c9-4266-8e56-1e92a4b2d138" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_DragonsBreath" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3480e73dg76afg46b2gb8d1gc727be6a09d8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_DragonsBreath" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastDragonsBreath(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_DRAGONSBREATH_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="252925a5-9ba0-4980-a0a5-c18f6cebce27" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_ElminstersElusion" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcbd51f1eg1ae2g44d7gae52ga3e3b2033b4e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="ElminstersElusion" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_ElminstersElusion'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ELMINSTERSELUSION_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="707df2ea-e5bf-4677-b92f-35b1ca5583a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_EnhanceAbility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h60d22afeg3a98g4d6ega4c2g1efcffb8b657" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_EnhanceAbility" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Cleric_EnhanceAbility',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)) and not (HasPassive('MagicConnoisseur_Druid_EnhanceAbility',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(FreeCastEnhanceAbility(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ENHANCEABILITY_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c4167827-08dd-40a1-87cf-f016b598ca00" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_EnlargeReduce" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h513e947ag8b0ag49eag8b18g56c2a6d49889" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_EnlargeReduce" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Druid_EnlargeReduce',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(FreeCastEnlargeReduce(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_ENLARGEREDUCE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9de96323-5150-494f-8cf3-31a90c6849ef" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_FiendFlesh" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf2d3c6cbg676cg4aa1gb5a5g0d30ea93659e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_FiendFlesh" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Cleric_FiendFlesh',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_FiendFlesh'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_FIENDFLESH_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4527f59a-ad29-4727-903a-81a78f369fbf" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_FireRune" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf7bb93e6gff21g4e80g859ag00f9062c43ad" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_FireRune" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_FireRune'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_FIRERUNE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3c1861e1-ee36-4125-a297-9133b9f4727a" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_FlamingSphere" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h55f4e279gb1a1g4abagbef5gbcaf43b8c995" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_FlamingSphere" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Druid_FlamingSphere',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_FlamingSphere'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_FLAMINGSPHERE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="730e4ad7-d5a5-484a-b299-d4962287a595" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_GustOfWind" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5bfe8eeeg3397g48a2gaa29gd33ce154596f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_GustOfWind" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('RaceSpell_GustOfWind',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source)) and not (HasPassive('WildTalent_Atmokinesis',context.Source) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source)) and not (HasPassive('MagicConnoisseur_Druid_GustOfWind',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Zone_GustOfWind'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_GUSTOFWIND_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3be76db4-d33e-437c-bf29-9bc979c4d52c" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_HoldPerson" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb5fafdb1g55d6g4cb7g9e99g641a9f46a8a8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_HoldPerson" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('RaceSpell_HoldPerson',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source)) and not (HasPassive('MagicConnoisseur_Cleric_HoldPerson',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)) and not (HasPassive('MagicConnoisseur_Druid_HoldPerson',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_HoldPerson'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_HOLDPERSON_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6eccee5d-ec27-41d6-b797-6f67e40ad8f6" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Invisibility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0fc57bf9gde09g4ef6g83f1gba62cef5cfd6" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_Invisibility" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('ShadowTouched',context.Source) and HasActionResource('ShadowTouchedLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_Invisibility'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_INVISIBILITY_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b7606edb-b012-4fd2-a517-19596c48a092" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Knock" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="heff8aa4fg964bg41c2gb66bg3d327c7040f2" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Knock" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Knock'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_KNOCK_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0c002a47-5f98-45fe-a5bd-962b050de9fc" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_MagicWeapon" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="had17429fgaf96g46dfgb336gc727afd25ab5" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_MagicWeapon" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_MagicWeapon'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_MAGICWEAPON_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9b411fbb-d4cd-4f86-a316-3ae699442d2b" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_MindSpike" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb3ffaef4g8db4g42e4g97a6g1a89e64e1415" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_MindSpike" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('Knowledge_3_MindMagic',context.Source) and HasActionResource('ChannelDivinity',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_MindSpike'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_MINDSPIKE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="871af42f-1e31-43df-abab-c931f43b3adb" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_MindWhip" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4f659feeg4468g47ddgae80ga39569640a7f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_MindWhip" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_MindWhip'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_MINDWHIP_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2ff05afa-af05-4a2b-9ee0-3cb59741ae00" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_MirrorImage" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02214696gb488g40e8ga275g9c38243d5279" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_MirrorImage" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_MirrorImage'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_MIRRORIMAGE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="daef14d8-fdee-4a70-bcea-ab8534d8441a" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_MistyStep" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h11b82ee9g8dd8g4778g852aga668861b1ac7" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_MistyStep" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('FeyWanderer_11_MistyWanderer',context.Source) and HasActionResource('MistyStep',1,0,false,false,context.Source)) and not (HasPassive('FeyTouched',context.Source) and HasActionResource('FeyTouchedLevel2',1,0,false,false,context.Source)) and not (HasPassive('RaceSpell_MistyStep',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source)) and not (HasPassive('RaceSpell_MistyStep_GithyankiPsionics',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Target_MistyStep'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_MISTYSTEP_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0730bc03-86fb-42f5-81c3-b38ce75ad7cd" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_PhantasmalForce" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2e44c111gb28fg475eg892cg32b6886d97d4" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_PhantasmalForce" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_PhantasmalForce'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_PHANTASMALFORCE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="85aea8f7-774e-43f6-8d1b-9c8d84067c82" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_RayOfEnfeeblement" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hee28732fg8529g4aa9gae73gc6c18fc2be34" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_RayOfInfeeblement" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('RaceSpell_RayOfEnfeeblement',context.Source) and HasActionResource('RaceSpellLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Projectile_RayOfEnfeeblement'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_RAYOFENFEEBLEMENT_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="81365d03-981c-4d5b-bbca-9e8f5a99dfdf" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_RimesBindingIce" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha731d9edg89f4g44b9ga92egcedce6fe8deb" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RimesBindingIce" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Zone_RimesBindingIce'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_RIMESBINDINGICE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="214df3ae-8ea9-47e7-9be3-32a4e8b2f932" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_SanguineShield" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf5bc51abgf1b5g4088g9d51gd28fabb5a8e4" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_SanguineShield" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(FreeCastSanguineShield(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SANGUINESHIELD_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c15622ac-636f-437d-8c31-00a42f033da7" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_ScorchingRay" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hcddf1b48g5306g4f93ga33ag134f89de670b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_ScorchingRay" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('WildTalent_Pyrokinesis',context.Source) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Projectile_ScorchingRay'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SCORCHINGRAY_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="03f7df57-3532-43d5-ba2a-41475246c996" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_SeeInvisibility" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h121ffe6fgf8bag4a03g98b5gb846cd30b84c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_SeeInvisibility" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('WildTalent_Clairsentience',context.Source) and HasActionResource('WildTalentSpell2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Shout_SeeInvisibility'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SEEINVISIBILITY_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6c8ddd5d-8f3a-4376-9f4a-8bd20f07a392" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_ShadowBlade" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h599042cegc5b5g41d2g8567g7fde0c8bf026" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Illusion_ShadowBlade" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Shout_ShadowBlade_Class'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SHADOWBLADE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2b03a2f6-1584-4498-8425-47ed0d973fe9" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Shatter" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8e177a13g23bbg49ffgbc2cgfb114b597f4f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_Shatter" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Shatter'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SHATTER_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8ae0b9be-a945-445f-b9c4-627c0e04539a" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_SnowballSwarm" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="ha74fe534gb304g424bg97b0g1cfefff9cf9f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Evocation_SnowballSwarm" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Projectile_SnowballSwarm'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_SNOWBALLSWARM_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9aaae8f8-0d9e-4ece-aa17-3e969f0abba8" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_TheftOfVitae" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1212f483g1c0dg4cbfg8981g50fea052d35e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_TheftOfVitae" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source) and not (HasPassive('MagicConnoisseur_Druid_TheftOfVitae',context.Source) and HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source))):UnlockSpellVariant(SpellId('Shout_TheftOfVitae'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_THEFTOFVITAE_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3c1604e3-e31c-4a37-89f1-f84d1daeb2ad" />
+        <field name="Name" type="NameTableFieldDefinition" value="MagicConnoisseur_Wizard_Web" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="d8fea098-5f5a-4008-8f8b-12c375a9075d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6e62345eg6083g43c5g9d6cg791a7874db14" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_Web" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(HasActionResource('MagicConnoisseurLevel2',1,0,false,false,context.Source)):UnlockSpellVariant(SpellId('Target_Web'),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn),ModifyUseCosts(Add,MagicConnoisseurLevel2,1,0));" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(MAGICINITIATE_WEB_UNLOCK,100,-1);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="da02ad0e-5acf-46f1-93b1-a903ff29ddc4" />
         <field name="Name" type="NameTableFieldDefinition" value="MartialAdept" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="94cb5298-0905-441c-8814-cb1b5d2488d1" />

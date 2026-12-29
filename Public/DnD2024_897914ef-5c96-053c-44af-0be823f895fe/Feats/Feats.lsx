@@ -447,6 +447,27 @@
                     <attribute id="UUID" type="guid" value="a533fde7-ee0a-46ce-92e2-9763201a54d2"/>
                 </node>
                 <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="MagicConnoisseurCleric"/>
+                    <attribute id="PassivesAdded" type="LSString" value="MagicConnoisseur_Cleric"/>
+                    <attribute id="Requirements" type="LSString" value="HasPassive(&apos;MagicInitiate_Cleric&apos;,context.Source) or HasPassive(&apos;OriginFeat_MagicInitiate_Cleric&apos;,context.Source) or HasPassive(&apos;LFO_MI_Cleric&apos;,context.Source)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectPassives(af60a937-0ecf-4038-9dfa-14e08b9ea75b,1,MCSpellLevel1);SelectPassives(540e69ff-e04a-4f31-a852-8f52a52f3818,1,MCSpellLevel2);SelectAbilities(e9912c21-bfdf-4c75-ab58-0750e257e76c,1,1,INT_WIS_CHA)"/>
+                    <attribute id="UUID" type="guid" value="7a8bf77b-1233-4251-afcd-c02d5d581611"/>
+                </node>
+                <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="MagicConnoisseurDruid"/>
+                    <attribute id="PassivesAdded" type="LSString" value="MagicConnoisseur_Druid"/>
+                    <attribute id="Requirements" type="LSString" value="HasPassive(&apos;MagicInitiate_Druid&apos;,context.Source) or HasPassive(&apos;OriginFeat_MagicInitiate_Druid&apos;,context.Source) or HasPassive(&apos;LFO_MI_Druid&apos;,context.Source)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectPassives(6d10deb2-c54f-452c-aa96-4f2e2c9b3991,1,MCSpellLevel1);SelectPassives(e6843a2d-7abc-436a-8d3c-53bcc9fe2487,1,MCSpellLevel2);SelectAbilities(e9912c21-bfdf-4c75-ab58-0750e257e76c,1,1,INT_WIS_CHA)"/>
+                    <attribute id="UUID" type="guid" value="8f25c068-a903-41e7-b73e-a18f8dca41c2"/>
+                </node>
+                <node id="Feat">
+                    <attribute id="Name" type="FixedString" value="MagicConnoisseurWizard"/>
+                    <attribute id="PassivesAdded" type="LSString" value="MagicConnoisseur_Wizard"/>
+                    <attribute id="Requirements" type="LSString" value="HasPassive(&apos;MagicInitiate_Wizard&apos;,context.Source) or HasPassive(&apos;OriginFeat_MagicInitiate_Wizard&apos;,context.Source) or HasPassive(&apos;LFO_MI_Wizard&apos;,context.Source)"/>
+                    <attribute id="Selectors" type="LSString" value="SelectPassives(9d8e6ce0-f51a-47c4-abc4-af7dec3303dd,1,MCSpellLevel1);SelectPassives(9776de1c-d316-4f4b-8dfa-8ff47c0e6abc,1,MCSpellLevel2);SelectAbilities(e9912c21-bfdf-4c75-ab58-0750e257e76c,1,1,INT_WIS_CHA)"/>
+                    <attribute id="UUID" type="guid" value="9885c5d6-ccc0-4351-bff4-32a406afe036"/>
+                </node>
+                <node id="Feat">
                     <attribute id="Name" type="FixedString" value="MagicInitiateBard"/>
                     <attribute id="PassivesAdded" type="LSString" value="MagicInitiate_Bard"/>
                     <attribute id="Requirements" type="LSString" value="FeatRequirementAbilityGreaterEqual(&apos;Charisma&apos;,100)"/>
