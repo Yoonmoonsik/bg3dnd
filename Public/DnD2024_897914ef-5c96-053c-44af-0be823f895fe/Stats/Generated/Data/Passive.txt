@@ -13194,6 +13194,20 @@ data "Boosts" "ActionResource(RaceSpellLevel1,1,0);UnlockInterrupt(Interrupt_Hel
 data "StatsFunctorContext" "OnCreate"
 data "StatsFunctors" "ApplyStatus(MAGICINITIATE_HELLISHREBUKE_UNLOCK,100,-1);"
 
+new entry "__RACE_KHORAVAR__"
+type "PassiveData"
+
+new entry "LethargyResilience"
+type "PassiveData"
+data "DisplayName" "h08184e52g5348g47d6gb94cg6ae0aed33b3c;1"
+data "Description" "h1dd53937g2ea5g4d0cgb2d4g4ecffbdc0e59;1"
+data "Icon" "PassiveFeature_Generic_Magical"
+data "PriorityOrder" "500"
+data "Properties" "Highlighted;OncePerLongRest"
+data "StatsFunctorContext" "OnStatusApplied"
+data "Conditions" "StatusHasStatusGroup(context.StatusId, 'SG_Stunned') or StatusHasStatusGroup(context.StatusId, 'SG_Paralyzed')"
+data "StatsFunctors" "RemoveStatus(SELF,SG_Stunned);RemoveStatus(SELF,SG_Paralyzed)"
+
 new entry "__PSION__"
 type "PassiveData"
 
