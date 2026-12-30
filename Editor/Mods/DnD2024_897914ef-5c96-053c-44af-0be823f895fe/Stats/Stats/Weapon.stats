@@ -5060,6 +5060,21 @@
         <field name="StatusOnEquip" type="StringTableFieldDefinition" value="HOLY_AVENGER_AURA;" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2ea2d563-9bb5-424f-bbfe-edbca1b658cf" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_SwordOfZariel" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="10a873f8-9736-49d7-975f-128ad5f7b3bf" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="3a4208f0-33f1-4c66-bda4-653d33d3fa19" />
+        <field name="ValueUUID" type="GuidObjectTableFieldDefinition" value="d24c441f-7ebe-4229-8522-cf34c257ff20" />
+        <field name="Rarity" type="EnumerationTableFieldDefinition" value="Legendary" enumeration_type_name="Rarity" version="1" />
+        <field name="DefaultBoosts" type="StringTableFieldDefinition" value="WeaponEnchantment(3);WeaponProperty(Magical)" />
+        <field name="WeaponFunctors" type="StringTableFieldDefinition" value="IF(not HasVersatileTwoHanded()):DealDamage(1d8,Radiant,,,0,,true,true);IF(HasVersatileTwoHanded()):DealDamage(1d10,Radiant,,,0,,true,true);IF((Tagged('FIEND') or Tagged('UNDEAD') or Tagged('UNDEAD_BEAST'))):ApplyStatus(MAG_ZARIEL_BLINDED,100,1,,,,not SavingThrow(Ability.Constitution,17))" />
+        <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="WeaponMasterySap;MAG_SwordOfZariel_Passive;MAG_SwordOfZariel_Light_Passive;MAG_SwordOfZariel_Conscience_Passive" />
+        <field name="StatusOnEquip" type="StringTableFieldDefinition" value="TRUESIGHT_ZARIEL;MAG_ZARIEL_LIGHT_TECHNICAL" />
+        <field name="Unique" type="IntegerTableFieldDefinition" value="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="1ec881b9-9dc7-4daa-9fbe-0455ec8f19fb" />

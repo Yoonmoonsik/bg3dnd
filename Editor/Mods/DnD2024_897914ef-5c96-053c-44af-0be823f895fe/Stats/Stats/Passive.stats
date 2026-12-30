@@ -1613,6 +1613,19 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="78b0c1e8-d7c2-49f0-8adb-a89fc54f9abb" />
+        <field name="Name" type="NameTableFieldDefinition" value="Truesight" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h47736fecg4c86g4fcbga2a1g65c99d048721" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h61586fe6g05b1g4a1dg977dga8ad61568adc" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(36)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueSeeing" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCreate;OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(TRUESIGHT,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="37d7c097-2e1b-43a7-8572-eee874d87a6c" />
         <field name="Name" type="NameTableFieldDefinition" value="TrueStrikeOwner" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
@@ -2016,7 +2029,7 @@
         <field name="Icon" type="StringTableFieldDefinition" value="Action_UmbralCloak" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnObscurityChanged" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="(HasObscuredState(ObscuredState.HeavilyObscured) or HasObscuredState(ObscuredState.LightlyObscured)) and not HasStatus('SEE_INVISIBILITY_REVEAL') and not HasStatus('FAERIE_FIRE') and not HasStatus('BRANDING_SMITE') and Combat();" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="(HasObscuredState(ObscuredState.HeavilyObscured) or HasObscuredState(ObscuredState.LightlyObscured)) and not HasStatus('SEE_INVISIBILITY_REVEAL') and not HasStatus('TRUESIGHT_REVEAL') and not HasStatus('FAERIE_FIRE') and not HasStatus('BRANDING_SMITE') and Combat();" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(context.HasContextFlag(StatsFunctorContext.OnObscurityChanged)):ApplyStatus(INVISIBILITY,100,1);CreateExplosion(Projectile_Shadowblend_Effect);" />
       </fields>
     </stat_object>
@@ -7676,7 +7689,7 @@
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="8203" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;OncePerTurn" enumeration_type_name="PassiveFlags" version="1" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnObscurityChanged" enumeration_type_name="StatsFunctorContext" version="1" />
-        <field name="Conditions" type="StringTableFieldDefinition" value="(HasObscuredState(ObscuredState.HeavilyObscured) or HasObscuredState(ObscuredState.LightlyObscured)) and not HasStatus('SEE_INVISIBILITY_REVEAL') and not HasStatus('FAERIE_FIRE') and not HasStatus('BRANDING_SMITE') and Combat();" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="(HasObscuredState(ObscuredState.HeavilyObscured) or HasObscuredState(ObscuredState.LightlyObscured)) and not HasStatus('SEE_INVISIBILITY_REVEAL') and not HasStatus('TRUESIGHT_REVEAL') and not HasStatus('FAERIE_FIRE') and not HasStatus('BRANDING_SMITE') and Combat();" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(context.HasContextFlag(StatsFunctorContext.OnObscurityChanged)):ApplyStatus(INVISIBILITY,100,1);CreateExplosion(Projectile_Shadowblend_Effect);" />
       </fields>
     </stat_object>
@@ -17440,6 +17453,43 @@
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h88763505g272bg1df5g5d45gfa5ef421bfec" version="3" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha4f758dfga2beg1ec7gcda5g49ccf54aa751" version="4" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d10,Radiant);Distance(3)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ac73702b-a7e7-4e2e-9b16-bd2c2bfa358f" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_SwordOfZariel_Passive" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="haab8f00dg9018g4c6dgb21ag21b0ab63a06f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hec457edfgb0acg4c7egbde6ga994859759c2" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant);DealDamage(1d10,Radiant);Distance(36)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Fly" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Necrotic,Resistant);Resistance(Radiant,Resistant);AbilityOverrideMinimum(Charisma,20);Advantage(Skill,Insight);UnlockSpell(Projectile_Fly_Equal)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="31e70a9c-5ef6-4894-8bed-0df4be1415a2" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_SwordOfZariel_Light_Passive" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hba980b36g571eg4f76g8a3eg9140aca5e1e3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h68c5c3f9gb0c9g4576g8d7cg1fb7ab2e972c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6);Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_LathandersLight" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="ToggledDefaultOn;ToggledDefaultAddToHotbar;IsToggled" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(MAG_ZARIEL_LIGHT_DIM);ApplyStatus(MAG_ZARIEL_LIGHT_BRIGHT,100,-1)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(MAG_ZARIEL_LIGHT_BRIGHT);ApplyStatus(MAG_ZARIEL_LIGHT_DIM,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="66923959-69b6-431a-8b51-1a6d03e92c92" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_SwordOfZariel_Conscience_Passive" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h08438365g44b7g4200g9ef7ge74834673af9" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hd38654e6g22f0g4f5cgade1g7781dd95b881" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5,Radiant)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_LathandersLight" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnTurn" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="Combat()" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,MAG_ZARIEL_CONSCIENCE_CHECK,100,0)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

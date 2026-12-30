@@ -806,6 +806,13 @@ ApplyStatus(_Duplicity, "DUPLICITY_SPELL_HEROESFEAST", 6.0);
 IF
 StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
 AND
+IsSpellActive(_Cleric, "Target_TrueSeeing", 1)
+THEN
+ApplyStatus(_Duplicity, "DUPLICITY_SPELL_TRUESEEING", 6.0);
+
+IF
+StatusApplied(_Duplicity, "INVOKE_DUPLICITY_CASTING", _Cleric, _)
+AND
 IsSpellActive(_Cleric, "Target_PlanarAlly_Container", 1)
 THEN
 ApplyStatus(_Duplicity, "DUPLICITY_SPELL_PLANARALLY_CONTAINER", 6.0);

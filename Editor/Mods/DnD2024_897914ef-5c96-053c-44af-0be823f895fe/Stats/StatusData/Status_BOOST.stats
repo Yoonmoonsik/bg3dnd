@@ -1742,6 +1742,39 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e2e5e6c3-7ab1-4ecf-b743-9ce56bdd1005" />
+        <field name="Name" type="NameTableFieldDefinition" value="TRUESIGHT" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="323a3bcd-0d70-4233-97c6-13630eb448d0" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h61586fe6g05b1g4a1dg977dga8ad61568adc" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(36)" />
+        <field name="StackId" type="StringTableFieldDefinition" value="TRUESIGHT" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="36" />
+        <field name="AuraFlags" type="EnumerationListTableFieldDefinition" value="CanAffectInvisibleItems;AIIgnoreOnSelf" enumeration_type_name="AuraFlags" version="1" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="AI_ONLY:IF(not HasStatus('SEE_INVISIBILITY')):ApplyStatus(AI_HELPER_SEEINVISIBILITY,100,3)" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(not HasAnyStatus({'SG_Unconscious','SG_Incapacitated','SG_Blinded'},{},{},context.Source) and Enemy() and HasStatus('SG_Invisible')):ApplyStatus(TRUESIGHT_REVEAL)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="DarkvisionRangeMin(36);ActiveCharacterLight(c46e7ba8-e746-7020-5146-287474d7b9f7);StatusImmunity(BLINDED_DARKNESS);IgnoreSurfaceCover(SurfaceDarknessCloud)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="ApplyToDead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f9828ed8-ecbf-4125-af54-210a9b6f7ba7" />
+        <field name="Name" type="NameTableFieldDefinition" value="TRUESIGHT_ZARIEL" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e2e5e6c3-7ab1-4ecf-b743-9ce56bdd1005" />
+        <field name="StackId" type="StringTableFieldDefinition" value="TRUESIGHT_ZARIEL" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="IgnoreResting;ApplyToDead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3a96fe29-fcda-4833-ab81-90e882343aad" />
+        <field name="Name" type="NameTableFieldDefinition" value="TRUESIGHT_REVEAL" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0bb77a7f-ec61-40fe-b7af-e8a1d31ee828" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h9712ed73g53eag4f45gb212g6ed82a249f14" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b0f49778-fa25-426c-ac50-7a043f557a72" />
         <field name="Name" type="NameTableFieldDefinition" value="YMS_TRUE_STRIKE_OWNER" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7ccf8c10gf790g421aga43agdb3994f68bc3" version="1" />
@@ -10692,6 +10725,16 @@
         <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_HEROESFEAST" />
         <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_HEROESFEAST" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_HeroesFeast,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1677c136-c77a-4341-b500-9daaa838fad8" />
+        <field name="Name" type="NameTableFieldDefinition" value="DUPLICITY_SPELL_TRUESEEING" />
+        <field name="StackId" type="StringTableFieldDefinition" value="DUPLICITY_SPELL_TRUESEEING" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_TrueSeeing,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
       </fields>
@@ -20220,6 +20263,103 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7e46200f-8f60-4e2d-a034-9bb0fb9f07a5" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_LIGHT_BRIGHT" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hba980b36g571eg4f76g8a3eg9140aca5e1e3" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h68c5c3f9gb0c9g4576g8d7cg1fb7ab2e972c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(6);Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_LathandersLight" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_ZARIEL_LIGHT" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="6" />
+        <field name="AuraFlags" type="EnumerationListTableFieldDefinition" value="ShouldCheckLOS" enumeration_type_name="AuraFlags" version="1" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Character() and Tagged('FIEND')):ApplyStatus(MAG_ZARIEL_LIGHT_DAUNTED)" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="GameplayLight(6,false,0.1,true)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="IgnoreResting;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="feb8b448-c280-4e45-8349-42be75ff4a2f" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_LIGHT_DIM" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7e46200f-8f60-4e2d-a034-9bb0fb9f07a5" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="GameplayLight(3,false,0.1,true)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="587ba5e7-ffba-4ac3-ade2-ecfb288806af" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_LIGHT_DAUNTED" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hac134560g2ba7g4474gb747g169b5b32014a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha6ae9520g7873g44c4gad48gaa9a3ab27303" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_LathandersLight" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_ZARIEL_LIGHT_DAUNTED" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Disadvantage(AttackRoll)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1e780119-8aa4-411e-a995-826752387ee1" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_LIGHT_TECHNICAL" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_ZARIEL_LIGHT_TECHNICAL" />
+        <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(MAG_ZARIEL_LIGHT_BRIGHT);RemoveStatus(MAG_ZARIEL_LIGHT_DIM)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="IgnoreResting;DisableCombatlog;DisableOverhead;DisablePortraitIndicator;ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f530036f-f511-46e9-b9c3-00816d1caa3e" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_BLINDED" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8cc0e13c-ea75-4f4c-b1ba-9b245e22f2bb" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_ZARIEL_BLINDED" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1dd2be29-7c35-4dd2-bc72-e75014699307" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_CHECK" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6c7d6ffb-780f-4988-8c98-2ec0f799de81" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_GROVE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hefe763a3gc6f7g44e4g9cddg713dc7d209ac" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h7b056447g6bacg4264g89c9g09a17d862c9f" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_LathandersLight" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_GROVE" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(5,Radiant,Magical,,0,,true,true,false,true)" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ea431ac0-9cf3-46d5-a875-98b2b5774abc" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_SPY" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6c7d6ffb-780f-4988-8c98-2ec0f799de81" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_SPY" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="eb8304ca-85ce-4166-8568-417ddd3a8c50" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_BHAAL" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6c7d6ffb-780f-4988-8c98-2ec0f799de81" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_BHAAL" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="84604992-f217-4c7d-b005-3f5964b9558d" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_ASCENDED" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="6c7d6ffb-780f-4988-8c98-2ec0f799de81" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAG_ZARIEL_CONSCIENCE_ASCENDED" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="66f53542-da21-4ba5-8f74-6a14c98d51f5" />
         <field name="Name" type="NameTableFieldDefinition" value="MAG_OF_DEVOUT_AMULET_TECHNICAL" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9d53dd3f-8138-41b9-9e98-a802f07ce384" />
@@ -22604,6 +22744,14 @@
         <field name="StackId" type="StringTableFieldDefinition" value="STEEL_DEFENDER_INT" />
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(AbilityGreaterThan('Intelligence',11,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',13,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',15,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',17,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',19,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',21,GetSummoner(context.Source))):AC(1);IF(AbilityGreaterThan('Intelligence',23,GetSummoner(context.Source))):AC(1);IF(ClassLevelHigherOrEqualThan(4,'Artificer',GetSummoner(context.Source)) and not ClassLevelHigherOrEqualThan(5,'Artificer',GetSummoner(context.Source))):IncreaseMaxHP(5);IF(ClassLevelHigherOrEqualThan(6,'Artificer',GetSummoner(context.Source)) and not ClassLevelHigherOrEqualThan(7,'Artificer',GetSummoner(context.Source))):IncreaseMaxHP(5);IF(ClassLevelHigherOrEqualThan(8,'Artificer',GetSummoner(context.Source)) and not ClassLevelHigherOrEqualThan(9,'Artificer',GetSummoner(context.Source))):IncreaseMaxHP(5);IF(ClassLevelHigherOrEqualThan(10,'Artificer',GetSummoner(context.Source)) and not ClassLevelHigherOrEqualThan(11,'Artificer',GetSummoner(context.Source))):IncreaseMaxHP(5);IF(ClassLevelHigherOrEqualThan(12,'Artificer',GetSummoner(context.Source))):IncreaseMaxHP(5);" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="594688e7-a5a8-42cb-855a-82c6f445063f" />
+        <field name="Name" type="NameTableFieldDefinition" value="BLUR" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="b2e80be4-1b96-450b-962a-182b60444943" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(not Tagged('BLINDSIGHT', context.Source) and not HasStatus('TRUESIGHT', context.Source) and not HasStatus('TRUESIGHT_ZARIEL', context.Source)):Disadvantage(AttackTarget)" />
       </fields>
     </stat_object>
   </stat_objects>

@@ -1,0 +1,37 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+//Sword of Zariel: 5 unpreventable Radiant damage per evil-deed flag once per combat turn of the wielder
+IF
+StatusApplied(_Char, "MAG_ZARIEL_CONSCIENCE_CHECK", _, _)
+AND
+DB_GlobalFlag((FLAG)DEN_AttackOnDen_State_RaiderVictory_abe1bce8-c234-4afe-a490-76210d98a078)
+THEN
+ApplyStatus(_Char, "MAG_ZARIEL_CONSCIENCE_GROVE", 0.0, 1, _Char);
+
+IF
+StatusApplied(_Char, "MAG_ZARIEL_CONSCIENCE_CHECK", _, _)
+AND
+DB_GlobalFlag((FLAG)HAV_TakingIsobel_State_SidedWithSpy_5eb745b2-5043-2f36-4d3a-ee3f09ed7a82)
+THEN
+ApplyStatus(_Char, "MAG_ZARIEL_CONSCIENCE_SPY", 0.0, 1, _Char);
+
+IF
+StatusApplied(_Char, "MAG_ZARIEL_CONSCIENCE_CHECK", _, _)
+AND
+DB_GlobalFlag((FLAG)ORI_DarkUrge_State_BhaalAccepted_904c45e0-bb06-40ed-b5d7-4f1c851b9d86)
+THEN
+ApplyStatus(_Char, "MAG_ZARIEL_CONSCIENCE_BHAAL", 0.0, 1, _Char);
+
+IF
+StatusApplied(_Char, "MAG_ZARIEL_CONSCIENCE_CHECK", _, _)
+AND
+DB_GlobalFlag((FLAG)LOW_CazadorsPalace_RitualRoom_State_CazadorAscended_68cf8d54-b6f2-468b-925d-5f4610e93c04)
+THEN
+ApplyStatus(_Char, "MAG_ZARIEL_CONSCIENCE_ASCENDED", 0.0, 1, _Char);
+
+EXITSECTION
+
+ENDEXITSECTION

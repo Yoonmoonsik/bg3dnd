@@ -3788,6 +3788,18 @@ data "WeaponFunctors" "IF(Tagged('FIEND') or Tagged('UNDEAD')):DealDamage(1d10,R
 data "PassivesOnEquip" "WeaponMasterySap;MAG_HolyAvenger_Passive;"
 data "StatusOnEquip" "HOLY_AVENGER_AURA;"
 
+new entry "MAG_SwordOfZariel"
+type "Weapon"
+using "WPN_Longsword_2"
+data "RootTemplate" "3a4208f0-33f1-4c66-bda4-653d33d3fa19"
+data "ValueUUID" "d24c441f-7ebe-4229-8522-cf34c257ff20"
+data "Rarity" "Legendary"
+data "DefaultBoosts" "WeaponEnchantment(3);WeaponProperty(Magical)"
+data "WeaponFunctors" "IF(not HasVersatileTwoHanded()):DealDamage(1d8,Radiant,,,0,,true,true);IF(HasVersatileTwoHanded()):DealDamage(1d10,Radiant,,,0,,true,true);IF((Tagged('FIEND') or Tagged('UNDEAD') or Tagged('UNDEAD_BEAST'))):ApplyStatus(MAG_ZARIEL_BLINDED,100,1,,,,not SavingThrow(Ability.Constitution,17))"
+data "PassivesOnEquip" "WeaponMasterySap;MAG_SwordOfZariel_Passive;MAG_SwordOfZariel_Light_Passive;MAG_SwordOfZariel_Conscience_Passive"
+data "StatusOnEquip" "TRUESIGHT_ZARIEL;MAG_ZARIEL_LIGHT_TECHNICAL"
+data "Unique" "1"
+
 new entry "__SUMMONS__"
 type "Weapon"
 
