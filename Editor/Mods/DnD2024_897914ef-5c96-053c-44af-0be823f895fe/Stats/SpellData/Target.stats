@@ -6744,7 +6744,10 @@
         <field name="UUID" type="IdTableFieldDefinition" value="e6b31cbd-819e-4fff-96ec-32248de02a1d" />
         <field name="Name" type="NameTableFieldDefinition" value="StaggeringSmite_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9d511938-0c62-4f97-89fa-c6a372205e8b" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(4d6, Psychic,Magical,,0,,true,true); ApplyStatus(STAGGERING_SMITE,100,1, , , ,not SavingThrow(Ability.Wisdom, SourceSpellDC()));" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(5d6, Psychic,Magical,,0,,true,true); ApplyStatus(STAGGERING_SMITE,100,1, , , ,not SavingThrow(Ability.Wisdom, SourceSpellDC()));" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(5d6,Psychic)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Psychic)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -6752,7 +6755,10 @@
         <field name="UUID" type="IdTableFieldDefinition" value="b1a08bd8-baab-49ab-9b44-0280d195aead" />
         <field name="Name" type="NameTableFieldDefinition" value="StaggeringSmite_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="dba241df-1cbf-4f7d-affd-22a6e22ed331" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(4d6, Psychic,Magical,,0,,true,true); ApplyStatus(STAGGERING_SMITE,100,1, , , ,not SavingThrow(Ability.Wisdom, SourceSpellDC()));" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(max(1,MainMeleeWeapon), MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(6d6, Psychic,Magical,,0,,true,true); ApplyStatus(STAGGERING_SMITE,100,1, , , ,not SavingThrow(Ability.Wisdom, SourceSpellDC()));" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(6d6,Psychic)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d6,Psychic)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
