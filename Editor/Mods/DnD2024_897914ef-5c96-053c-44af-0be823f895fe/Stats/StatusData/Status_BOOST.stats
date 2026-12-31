@@ -4761,6 +4761,34 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="066a647e-bf3f-4990-9024-5f00bf9adb0a" />
+        <field name="Name" type="NameTableFieldDefinition" value="LOW_RAPHAEL_CASCADEOFSOULS_DAMAGE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4d37d348-4082-4ee7-8644-9a0d51ae6044" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbde428a3g526bg4ee0ga903g05dc1b39d1e8" version="3" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h45622151ge3e8g438fg9702gcec64ba15b6e" version="3" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d10,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Legendary_Utility" />
+        <field name="SoundStart" type="StringTableFieldDefinition" value="Spell_Status_LandOfTheDead_Enter_MO" />
+        <field name="SoundLoop" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SoundStop" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="StackId" type="StringTableFieldDefinition" value="LOW_RAPHAEL_CASCADEOFSOULS_DAMAGE" />
+        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="StatusPropertyFlags" version="1" />
+        <field name="OnApplyRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="DealDamage(6d10,Necrotic,Magical)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="DealDamage(6d10/2,Necrotic,Magical)" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="DealDamage(6d10,Necrotic,Magical)" />
+        <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="DealDamage(6d10/2,Necrotic,Magical)" />
+        <field name="ApplyEffect" type="GuidObjectTableFieldDefinition" value="8502b53e-d2d7-4ec5-aa3b-e85f3be86991" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="6d293bd2-1258-4c4f-a006-bfc41628d893" />
+        <field name="StatusEffectOnTurn" type="GuidObjectTableFieldDefinition" value="fa4ffb93-faa2-4524-ba01-c060d1e45667" />
+        <field name="EndEffect" type="GuidObjectTableFieldDefinition" value="ebb1a68e-f541-49b1-b7db-3d7c6c9560b9" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="57afbaa5-fdb7-46e3-8860-9e5579346a1d" />
         <field name="Name" type="NameTableFieldDefinition" value="MOONBEAM_OWNER" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="3eb5c0aa-94dc-4607-b4b0-51b715d496f8" />
