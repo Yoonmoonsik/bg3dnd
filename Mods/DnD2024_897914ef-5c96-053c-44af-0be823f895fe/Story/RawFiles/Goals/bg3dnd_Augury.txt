@@ -1,0 +1,99 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+// Augury: roll for "no answer" first, then one of the four omens, then raise the no-answer chance.
+IF
+StatusApplied(_Character, "AUGURY_CAST", _, _)
+THEN
+RemoveStatus(_Character, "AUGURY_CAST", _Character);
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character);
+
+PROC
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character)
+AND
+HasActiveStatus(_Character, "AUGURY_NOANSWER_1", 1)
+THEN
+DB_bg3dnd_Augury_Step(_Character, 1);
+
+PROC
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character)
+AND
+HasActiveStatus(_Character, "AUGURY_NOANSWER_2", 1)
+THEN
+DB_bg3dnd_Augury_Step(_Character, 2);
+
+PROC
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character)
+AND
+HasActiveStatus(_Character, "AUGURY_NOANSWER_3", 1)
+THEN
+DB_bg3dnd_Augury_Step(_Character, 3);
+
+PROC
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character)
+AND
+HasActiveStatus(_Character, "AUGURY_NOANSWER_4", 1)
+THEN
+DB_bg3dnd_Augury_Step(_Character, 4);
+
+PROC
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character)
+AND
+NOT DB_bg3dnd_Augury_Step(_Character, _)
+THEN
+DB_bg3dnd_Augury_Step(_Character, 0);
+
+PROC
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character)
+AND
+DB_bg3dnd_Augury_Step(_Character, _Step)
+AND
+Random(4, _Roll)
+AND
+_Roll >= _Step
+AND
+Random(4, _Omen)
+AND
+IntegerToString(_Omen, _Number)
+AND
+Concatenate("AUGURY_", _Number, _Status)
+THEN
+ApplyStatus(_Character, _Status, 1800.0, 1, _Character);
+
+PROC
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character)
+AND
+DB_bg3dnd_Augury_Step(_Character, _Step)
+AND
+_Step < 4
+AND
+IntegerSum(_Step, 1, _Next)
+AND
+IntegerToString(_Next, _Number)
+AND
+Concatenate("AUGURY_NOANSWER_", _Number, _Status)
+THEN
+ApplyStatus(_Character, _Status, -1.0, 1, _Character);
+
+PROC
+PROC_bg3dnd_Augury_Cast((CHARACTER)_Character)
+AND
+DB_bg3dnd_Augury_Step(_Character, _Step)
+THEN
+NOT DB_bg3dnd_Augury_Step(_Character, _Step);
+
+IF
+LongRestFinished()
+AND
+DB_Players(_Player)
+THEN
+RemoveStatus(_Player, "AUGURY_NOANSWER_1", _Player);
+RemoveStatus(_Player, "AUGURY_NOANSWER_2", _Player);
+RemoveStatus(_Player, "AUGURY_NOANSWER_3", _Player);
+RemoveStatus(_Player, "AUGURY_NOANSWER_4", _Player);
+
+EXITSECTION
+
+ENDEXITSECTION

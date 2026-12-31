@@ -5700,5 +5700,50 @@
         <field name="Properties" type="StringTableFieldDefinition" value="SetDisadvantage();RemoveStatus(OBSERVER_OBSERVER,SORROWKNIGHT_DREAD);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="26680ef1-d2b8-42b8-8873-0cb4a625a68f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Augury_Weal" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="857ba3c5-086a-4010-a5ea-3893a0d03fed" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h25a78695gf1c6g47ddg8fc2g7dfe5ef14d43" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2c6db20dg5659g4966gbd7eg6ddaafdaa049" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and ((Self(context.Source,context.Observer) and HasInterruptedAttack() and IsPortentInterruptInteresting(15, context.Source)) or (Self(context.Target,context.Observer) and HasInterruptedSavingThrow() and IsPortentInterruptInteresting(15))) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="SetRoll(15);RemoveStatus(OBSERVER_OBSERVER,AUGURY_0);RemoveStatus(OBSERVER_OBSERVER,AUGURY_1);RemoveStatus(OBSERVER_OBSERVER,AUGURY_2);RemoveStatus(OBSERVER_OBSERVER,AUGURY_3);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="Augury:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d2a5bc1a-9507-4394-b4af-88f1f5dc3dd7" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Augury_Woe" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="857ba3c5-086a-4010-a5ea-3893a0d03fed" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h9f2ec334gde7ag403fgb491g43f6c5f31c3e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h875e84eeg5ebeg4823ga029ga228b3ad1b1c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and ((Self(context.Target,context.Observer) and Enemy(context.Source,context.Observer) and HasInterruptedAttack() and IsPortentInterruptInteresting(5, context.Source)) or (Self(context.Source,context.Observer) and Enemy(context.Target,context.Observer) and HasInterruptedSavingThrow() and IsPortentInterruptInteresting(5))) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="SetRoll(5);RemoveStatus(OBSERVER_OBSERVER,AUGURY_0);RemoveStatus(OBSERVER_OBSERVER,AUGURY_1);RemoveStatus(OBSERVER_OBSERVER,AUGURY_2);RemoveStatus(OBSERVER_OBSERVER,AUGURY_3);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="Augury:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5fe58a0d-d13f-4d71-bc4f-d2bc59401014" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_Augury_Indifference" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="857ba3c5-086a-4010-a5ea-3893a0d03fed" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h583b00d9g2978g48f5g8d0fg50ce6d5284ba" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h17411cf5g4f2cg499ag8fd9ged5ddf2fedc3" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and (((Self(context.Source,context.Observer) or Self(context.Target,context.Observer)) and HasInterruptedAttack() and IsPortentInterruptInteresting(10, context.Source)) or ((Self(context.Source,context.Observer) or Self(context.Target,context.Observer)) and HasInterruptedSavingThrow() and IsPortentInterruptInteresting(10))) and not AnyEntityIsItem()" />
+        <field name="Properties" type="StringTableFieldDefinition" value="SetRoll(10);RemoveStatus(OBSERVER_OBSERVER,AUGURY_0);RemoveStatus(OBSERVER_OBSERVER,AUGURY_1);RemoveStatus(OBSERVER_OBSERVER,AUGURY_2);RemoveStatus(OBSERVER_OBSERVER,AUGURY_3);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="Augury:1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>

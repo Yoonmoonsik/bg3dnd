@@ -2050,6 +2050,81 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7e25b4e0-448f-4253-94b6-568322afdce8" />
+        <field name="Name" type="NameTableFieldDefinition" value="Augury" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="2" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(AUGURY_CAST,100,1);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Augury" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfdbd06d2g30d3g4195ga426gcfc0569b4ad2" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h19727a29gb61ag4999g8b89g60706b861f11" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="Requirements" type="StringTableFieldDefinition" value="!Combat" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="03114753-8d91-4c52-8207-728a67cdd59b,,;,,;51c06d74-c048-452a-a248-41a751728e3e,,;e9731a5c-e4ba-4872-8950-36d625061ec3,,;8fcb1f19-a84b-486d-81fa-098aaf7cc9be,,;,,;c5bd6ce6-281c-4314-9f74-9f7bb2f4cf03,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="a334f3bc-65c4-4266-8a21-e10d026958f8" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="b7978c69-a968-44d5-9482-08860fd234c2" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Utility_SeeInvisibility_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Utility_SeeInvisibility_L1to3" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="132b24f2-8c66-40c7-bf57-abed12d2fbc9" />
+        <field name="Name" type="NameTableFieldDefinition" value="Augury_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7e25b4e0-448f-4253-94b6-568322afdce8" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Augury" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a7187a89-59ca-44c9-93d8-65bbf5575c4b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Augury_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7e25b4e0-448f-4253-94b6-568322afdce8" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Augury" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="323623aa-6b90-421e-9a6b-37caf49b8e4e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Augury_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7e25b4e0-448f-4253-94b6-568322afdce8" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Augury" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="45679fec-fc27-4afd-8c47-f1fd42fdce1a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Augury_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7e25b4e0-448f-4253-94b6-568322afdce8" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Shout_Augury" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d3948f0a-9515-4638-b0dd-b5334ceeec2d" />
+        <field name="Name" type="NameTableFieldDefinition" value="Augury_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7e25b4e0-448f-4253-94b6-568322afdce8" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="a32f7b3f-cda6-4431-800e-f17c7550bf37" />
         <field name="Name" type="NameTableFieldDefinition" value="DetectEvilAndGood" />
         <field name="Level" type="IntegerTableFieldDefinition" value="1" />

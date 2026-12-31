@@ -23176,5 +23176,117 @@
         <field name="Boosts" type="StringTableFieldDefinition" value="IF(not Tagged('BLINDSIGHT', context.Source) and not HasStatus('TRUESIGHT', context.Source) and not HasStatus('TRUESIGHT_ZARIEL', context.Source)):Disadvantage(AttackTarget)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c4a0dd52-f03a-4a5c-84ac-a091d39c6013" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_CAST" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_CAST" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="332a4043-4ae6-4c46-8e40-fd8ba11e278d" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_0" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h34b08cc8g1228g4eefgbd89g35fb8048c9bc" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfb51fa6bgced0g4369g9c51gf544da9562bd" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_OMEN" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_Augury_Weal);ActionResource(Augury,1,0);" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5e3f8cbd-9020-4970-99cd-bd8a02c5d937" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h461ca31ag74beg4a91ga28bg38488676c340" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6b785001gac75g4458gb4b7g04b0bd7f98da" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_OMEN" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_Augury_Woe);ActionResource(Augury,1,0);" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="acf4e3ce-72ac-412b-ab17-47b4427216c0" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf2ad3519gd816g4901g979ag7b8eafe53c72" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="haf025f66g2152g4dd8g83f7g743ec855602c" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_OMEN" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_Augury_Weal);UnlockInterrupt(Interrupt_Augury_Woe);ActionResource(Augury,1,0);" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="40420eed-fd2a-48ad-87bf-1855aeedc35b" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_3" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfa0b2f11gbbe5g43b6gb66dgbe06c87d15ea" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6e5db19bg04c5g4fd9g8c10g3235fc5d127d" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_OMEN" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_Augury_Indifference);ActionResource(Augury,1,0);" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="93b8e82d-96e7-4c58-87d9-566cca0e0259" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_NOANSWER_1" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h78c24ebdg27d0g45e7g91e3g1494af75abb4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h56494c4fg7d5dg4e49g86dage0bc0c1cf8b1" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="25" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_NOANSWER" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="76370a66-0587-49dc-99c7-b8bd52fdff1e" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_NOANSWER_2" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h78c24ebdg27d0g45e7g91e3g1494af75abb4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h56494c4fg7d5dg4e49g86dage0bc0c1cf8b1" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="50" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_NOANSWER" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="55c5d3c0-4d1d-4310-bff3-3d2d8d2f0ac1" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_NOANSWER_3" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h78c24ebdg27d0g45e7g91e3g1494af75abb4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h56494c4fg7d5dg4e49g86dage0bc0c1cf8b1" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="75" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_NOANSWER" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="317d5305-3da8-485f-b9f6-ee6c04c2b63f" />
+        <field name="Name" type="NameTableFieldDefinition" value="AUGURY_NOANSWER_4" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h78c24ebdg27d0g45e7g91e3g1494af75abb4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h56494c4fg7d5dg4e49g86dage0bc0c1cf8b1" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="100" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Portent" />
+        <field name="StackId" type="StringTableFieldDefinition" value="AUGURY_NOANSWER" />
+        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StatusStackType" version="1" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>
