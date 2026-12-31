@@ -118,6 +118,17 @@ THEN
 AddPassive(_Player, "SpellScrollUsage");
 
 
+// RitualCasting
+IF
+DB_Players(_Player)
+AND
+DB_DND55e_Initialized(1)
+AND
+HasPassive(_Player, "RitualCasting", 0)
+THEN
+AddPassive(_Player, "RitualCasting");
+
+
 // HeavyArmor
 IF
 DB_Players(_Player)

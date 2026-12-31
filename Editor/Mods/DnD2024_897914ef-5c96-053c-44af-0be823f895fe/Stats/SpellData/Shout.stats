@@ -2058,7 +2058,7 @@
         <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Augury" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfdbd06d2g30d3g4195ga426gcfc0569b4ad2" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h19727a29gb61ag4999g8b89g60706b861f11" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h19727a29gb61ag4999g8b89g60706b861f11" version="2" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
         <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
@@ -2220,6 +2220,7 @@
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2229,6 +2230,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="acbbf63f-3e7a-4d7d-8cde-8401de233a45" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2238,6 +2240,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="a12ed990-a515-4c7e-b212-538d49f4eed0" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2247,6 +2250,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="312c1afb-0c5a-4165-ad60-4a5d8984a4dd" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2256,6 +2260,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="765aeeb7-7403-409f-b13b-553bc2010a43" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2265,6 +2270,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3f2f3585-6acd-480c-b4c9-8bab5a93a8a8" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2274,6 +2280,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="abfd0b1e-4b69-43dd-bdb5-564bd79506d2" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(DETECT_THOUGHTS,100,10);" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -12696,6 +12703,64 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="571dc5cd-a994-42f1-8dc5-0dfdfb260534" />
+        <field name="Name" type="NameTableFieldDefinition" value="RitualAdeptDummy_1" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="1" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Transmutation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RitualCaster_MemorizeSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="haacce207g58acg4088ga897g7279c4edb622" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1b54d4c4gc769g41b7gab8dg6dabf8e96d04" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1;" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="749f8777-a85d-41fb-8752-523de8887a9a" />
+        <field name="Name" type="NameTableFieldDefinition" value="RitualAdeptDummy_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="571dc5cd-a994-42f1-8dc5-0dfdfb260534" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="2" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2a99bd2c-6ff0-4e4e-af36-81185f12533e" />
+        <field name="Name" type="NameTableFieldDefinition" value="RitualAdeptDummy_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="571dc5cd-a994-42f1-8dc5-0dfdfb260534" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1a627699-0317-4a16-bb65-8034d449b28b" />
+        <field name="Name" type="NameTableFieldDefinition" value="RitualCasterDummy_1" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="1" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Transmutation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RitualCaster_MemorizeSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="haacce207g58acg4088ga897g7279c4edb622" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he0c4491ag3f7ag4b5cgbd61gda7115ea1635" version="1" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1;" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a480adb1-2db8-4a67-a301-420aa092b6ca" />
+        <field name="Name" type="NameTableFieldDefinition" value="RitualCasterDummy_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1a627699-0317-4a16-bb65-8034d449b28b" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c1bfeff6-7132-488d-be69-254349fca4d9" />
+        <field name="Name" type="NameTableFieldDefinition" value="RitualCasterDummy_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1a627699-0317-4a16-bb65-8034d449b28b" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d4b92c6b-555d-4da6-84d2-ea929bde3e00" />
         <field name="Name" type="NameTableFieldDefinition" value="ArcaneWard" />
         <field name="Level" type="IntegerTableFieldDefinition" value="1" />
@@ -15287,14 +15352,6 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="f716580a-c586-4825-9760-34a029cb8474" />
-        <field name="Name" type="NameTableFieldDefinition" value="FeatherFall_Ritual" />
-        <field name="Using" type="BaseClassTableFieldDefinition" value="6693c822-f1c9-463a-9d9a-1c4d562b1e00" />
-        <field name="RitualCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="874d9d9a-a6f5-40d8-9125-eb58d3b54c92" />
         <field name="Name" type="NameTableFieldDefinition" value="PoisonersKit_Feat" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_PoisonersKit_Poison_Feat;Shout_PoisonersKit_Toxin_Feat" />
@@ -16125,6 +16182,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="DetectThoughts_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d014801e-429e-4126-b205-9169d71bba92" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -16403,6 +16461,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="8e931e3a-4046-411a-8e9e-c96154842a10" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -16730,6 +16789,79 @@
         <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="c423ed02-0453-48cb-9871-08ec4167237b" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f89da023-2bee-44ea-a859-98a11f28ff52" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4177ac9f-cafd-4732-9e3a-755ec72b1269" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="16ad6e3f-7a58-43aa-9628-61829a764a94" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1cb4e76f-1ce3-4248-b0e3-7ebec709d927" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b5615465-7d79-4305-8eef-7e993b1d12dd" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7bb201e4-8331-42b3-bd84-0a3e2c72eac7" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d96d9039-ff9b-4c08-bcf0-71ce3583139b" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a0771eaf-9b4a-42e1-a58d-d0c7147f9c87" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="85b60c5c-529b-4bf6-819b-60d7cbfc81ec" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="96a15c3c-f12a-4ff9-81d6-594f63ef7070" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2c2c29e1-4533-4131-b7e0-d62d47dd4869" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_Barbarian" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="59d5b8d9-c257-481d-82dc-e816060085a0" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1b8952b7-fff0-473b-9575-5fae22a6f14c" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_ForestGnome" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4c0ed736-a999-4397-bdce-57cbabd79f5b" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="083294c1-395b-4aa1-b618-add9e3693417" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_Ritual" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="af618952-36ae-4295-95a6-246fb296b7e4" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="95a45ea5-3116-4fee-b9de-c8742ca9d0fd" />
+        <field name="Name" type="NameTableFieldDefinition" value="SpeakWithAnimals_SpiritSeeker" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c7e98ed8-b714-4d74-94b4-093b419586a5" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -16998,6 +17130,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WYR_PotentDrink_Mindread" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="baa05d76-7021-4e76-aff5-4917038217dc" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -17006,6 +17139,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="WYR_PotentDrink_SwA" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="49cfaccd-356a-4cc4-921c-ec06fd294a76" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="RitualCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

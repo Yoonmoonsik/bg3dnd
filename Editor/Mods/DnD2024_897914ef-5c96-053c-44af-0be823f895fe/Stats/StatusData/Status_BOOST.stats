@@ -15668,6 +15668,27 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="451cc246-94ea-47d6-adc1-ba759c08cacd" />
+        <field name="Name" type="NameTableFieldDefinition" value="RITUAL_CASTING" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RITUAL_CASTING" />
+        <field name="Passives" type="StringTableFieldDefinition" value="RitualCasting_Cast" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(not Combat(context.Source) and not HasStatus('RITUAL_CASTING_COOLDOWN',context.Source)):UnlockSpellVariant(IsRitualSpell(),ModifyIconGlow(),ModifyUseCosts(Replace,SpellSlotsGroup,0,-1,SpellSlotsGroup),ModifyUseCosts(Replace,OneSpellWithASpellSlotPerTurn,0,-1,OneSpellWithASpellSlotPerTurn));" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d3765772-afd6-4ade-a8e6-8e3300c41a33" />
+        <field name="Name" type="NameTableFieldDefinition" value="RITUAL_CASTING_COOLDOWN" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2ec081c7gaff4g4ee9g9f0fg9432d949819f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6bec70a6g2a8bg4e17g89a0g9109aa01715b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RitualCaster_FreeSpells" />
+        <field name="StackId" type="StringTableFieldDefinition" value="RITUAL_CASTING_COOLDOWN" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="ApplyToDead" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d943c274-8b65-4fb1-a316-ca05628324f8" />
         <field name="Name" type="NameTableFieldDefinition" value="SPELLFIRE_BURST" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5d10607dg8858g0d58gde8bgfe26a1630521" version="2" />

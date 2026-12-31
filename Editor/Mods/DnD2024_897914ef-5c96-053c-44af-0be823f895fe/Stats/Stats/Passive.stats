@@ -12,7 +12,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="42b03a0a-7d88-4862-9f50-c7a8c7d76031" />
         <field name="Name" type="NameTableFieldDefinition" value="Rules_All" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hefb81c0eg897cg4dfeg8a7ag94cc3ffbd24b" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h96c80190g7b6cg43a3ga1a9g6114e02a2d53" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h96c80190g7b6cg43a3ga1a9g6114e02a2d53" version="2" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_BookOfAncientSecrets" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="999999" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted" enumeration_type_name="PassiveFlags" version="1" />
@@ -157,6 +157,15 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="121c56c0-606d-4c00-abea-5dac87e8d71e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Rules_RitualCasting" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h808df16cg1b61g4b4dg91a2gc6333ef581b7" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf35d00f1g260bg40e8g85e7ga90fdcb0fbf0" version="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RitualCaster_FreeSpells" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="24aebb50-5b3d-4404-961c-fd8309ece1ea" />
         <field name="Name" type="NameTableFieldDefinition" value="Rules_SpellScroll" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h21304fecg1fdag4a29gbc25gf7aee1a73e27" version="1" />
@@ -294,6 +303,31 @@
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnStatusApply" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="StatusId('ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN');" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="SetStatusDuration(ONE_SPELL_WITH_A_SPELL_SLOT_PER_TURN, 1, ForceSet)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="82031809-62b7-40cc-831f-f36f201974e5" />
+        <field name="Name" type="NameTableFieldDefinition" value="RitualCasting" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6c90e816g6bb9g4f90ga45ag4d18b576ade8" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0b9babbcg1aa9g48f8g9e5ag6602a0c70dd1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RitualCaster_FreeSpells" />
+        <field name="EnabledConditions" type="StringTableFieldDefinition" value="not Combat(context.Source) and not HasStatus('RITUAL_CASTING_COOLDOWN',context.Source)" />
+        <field name="EnabledContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved;OnCombatStarted;OnCombatEnded" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(RITUAL_CASTING,100,-1)" />
+        <field name="ToggleOffContext" type="EnumerationListTableFieldDefinition" value="OnCastResolved" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(RITUAL_CASTING)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d5acfee0-739a-4706-b51d-884ffd0672e6" />
+        <field name="Name" type="NameTableFieldDefinition" value="RitualCasting_Cast" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsRitualSpell() and not Combat(context.Source) and not HasStatus('RITUAL_CASTING_COOLDOWN',context.Source)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(SELF,RITUAL_CASTING_COOLDOWN,100,100)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10394,7 +10428,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="7ec66370-28b3-4170-a69f-178044370abb" />
         <field name="Name" type="NameTableFieldDefinition" value="Wizard_2_RitualAdept" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h566e69efg081cg4f88g70abg51276f90b3b7" version="2" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1edea2d1ga8eeg0549g7c32g5718c99dd110" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1edea2d1ga8eeg0549g7c32g5718c99dd110" version="3" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RitualCaster_MemorizeSpells" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="12002" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
@@ -10735,11 +10769,11 @@
         <field name="UUID" type="IdTableFieldDefinition" value="868341ee-08bd-4bf6-b4ab-f9b05f2e8092" />
         <field name="Name" type="NameTableFieldDefinition" value="Necromancer_3_NecromancySpellbook" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd11bdeb3g31f0ga83cg8f57g28cfc7b854f8" version="2" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he471a363g718agdb65gfc93gfaaf98cbf3a2" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he471a363g718agdb65gfc93gfaaf98cbf3a2" version="2" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18)" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="12203" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
-        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Necrotic,Resistant);UnlockSpell(Target_UndeadFamiliar,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_UndeadVitality);" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Resistance(Necrotic,Resistant);UnlockSpell(Target_UndeadFamiliar,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_UndeadFamiliar_Free,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);UnlockSpell(Target_UndeadVitality);" />
         <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnCast" enumeration_type_name="StatsFunctorContext" version="1" />
         <field name="Conditions" type="StringTableFieldDefinition" value="IsSpellOfSchool(SpellSchool.Necromancy) and not IsCantrip() and (HasUseCosts('SpellSlot') or HasUseCosts('WarlockSpellSlot') or HasUseCosts('ShadowSpellSlot'));" />
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(SpellPowerLevelEqualTo(6)):ApplyStatus(SELF,UNDEAD_VITALITY_6,100,1);IF(SpellPowerLevelEqualTo(5)):ApplyStatus(SELF,UNDEAD_VITALITY_5,100,1);IF(SpellPowerLevelEqualTo(4)):ApplyStatus(SELF,UNDEAD_VITALITY_4,100,1);IF(SpellPowerLevelEqualTo(3)):ApplyStatus(SELF,UNDEAD_VITALITY_3,100,1);IF(SpellPowerLevelEqualTo(2)):ApplyStatus(SELF,UNDEAD_VITALITY_2,100,1);IF(SpellPowerLevelEqualTo(1)):ApplyStatus(SELF,UNDEAD_VITALITY_1,100,1);" />
@@ -14285,7 +14319,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="RitualCaster_FreeSpells" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="8a2ec75a-05b7-4da8-8e9d-6295e5371d84" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8a1fc864gd2a9g4ec9ga43ag1654973e98f6" version="1" />
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h81682b22g3da3g86c5g11f5gbebe41d25951" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h81682b22g3da3g86c5g11f5gbebe41d25951" version="2" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="700" />
       </fields>
     </stat_object>
