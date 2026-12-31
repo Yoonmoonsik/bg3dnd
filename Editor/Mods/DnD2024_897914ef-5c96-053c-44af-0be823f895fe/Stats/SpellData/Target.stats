@@ -1955,7 +1955,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="6c90dced-1a70-42e4-9b27-468961bb0da8" />
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9457d237-595c-4432-a545-9be992e36d8a" />
-        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1963,7 +1963,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="3ce83b9d-529b-42b5-a1b9-9f7541189a17" />
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="e0d264ae-d484-4496-a7a6-3cad53c3b9fc" />
-        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1971,7 +1971,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="2ff49a7c-becc-4495-8ddd-30a598652623" />
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="544000d3-22d5-4f62-a817-188e2744cb99" />
-        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1979,7 +1979,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="73df52d7-904f-427a-aaf0-0b12968f3e5a" />
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="cf39b8a5-d9f8-4453-a4a9-580bf30b4f85" />
-        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -1987,7 +1987,15 @@
         <field name="UUID" type="IdTableFieldDefinition" value="36705d7e-fd66-4997-aa04-07eb92d37cc8" />
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="48f9b470-7757-445b-aaba-9f24684a2eb3" />
-        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(Ability.Wisdom, GetSummoner(context.Source)))" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="052ae29d-b90d-4533-8ad3-52e06d7f05e4" />
+        <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_6_PC" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="36705d7e-fd66-4997-aa04-07eb92d37cc8" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2869,6 +2877,14 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="bd350a2d-27ed-448c-a18e-30948f852708" />
         <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:IF(Tagged('ALIGN_GOOD',context.Source) and HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(4c90b3c1-55dd-4b7e-b08f-8d7cc15f8d41, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK,GUARDIAN_OF_FAITH_RADIANT_SOUL);GROUND:IF(Tagged('ALIGN_GOOD',context.Source) and not HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(4c90b3c1-55dd-4b7e-b08f-8d7cc15f8d41, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(not Tagged('ALIGN_GOOD',context.Source) and not Tagged('ALIGN_EVIL',context.Source) and HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(d243badc-a763-4d9e-8037-2da9c3e39d5e, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK,GUARDIAN_OF_FAITH_RADIANT_SOUL);GROUND:IF(not Tagged('ALIGN_GOOD',context.Source) and not Tagged('ALIGN_EVIL',context.Source) and not HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(d243badc-a763-4d9e-8037-2da9c3e39d5e, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK);GROUND:IF(Tagged('ALIGN_EVIL',context.Source) and HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(fb497660-2eb3-4757-bf6d-b8815b577e7e, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK,GUARDIAN_OF_FAITH_RADIANT_SOUL);GROUND:IF(Tagged('ALIGN_EVIL',context.Source) and not HasPassive('Celestial_6_RadiantSoul',context.Source)):Summon(fb497660-2eb3-4757-bf6d-b8815b577e7e, 10,Projectile_AiHelper_Summon_Strong,,'GuardianOfFaithStack',GUARDIAN_OF_FAITH_AURA,SHADOWCURSE_SUMMON_CHECK)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c435a18f-c0cd-4019-93ae-797983c8d4fc" />
+        <field name="Name" type="NameTableFieldDefinition" value="MainHandAttack_GuardianOfFaith" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f6d4a1bc-6e8d-4f48-a132-772ed8fd3bb9" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

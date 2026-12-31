@@ -71,6 +71,14 @@ function WisChaSaveDC()
     return 8 + context.Source.ProficiencyBonus + math.max(GetModifier(context.Source.Wisdom), GetModifier(context.Source.Charisma))
 end
 
+function SummonerSpellSaveDC()
+    local summoner = GetSummoner(context.Source)
+    return math.max(
+        SourceSpellDC(10, summoner, Ability.Intelligence),
+        SourceSpellDC(10, summoner, Ability.Wisdom),
+        SourceSpellDC(10, summoner, Ability.Charisma))
+end
+
 function YDistanceToTargetSmallerOrEqual(value)
     local errorTrue = {ConditionError("YDistanceGreaterOrEqualThan_True", {ConditionErrorData.MakeFromNumber(value, EErrorDataType.Distance)})}
     local errorFalse = {ConditionError("YDistanceGreaterOrEqualThan_False", {ConditionErrorData.MakeFromNumber(value, EErrorDataType.Distance)})}

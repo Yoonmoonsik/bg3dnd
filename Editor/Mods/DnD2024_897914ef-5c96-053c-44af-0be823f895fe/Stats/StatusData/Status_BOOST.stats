@@ -2355,6 +2355,62 @@
     </stat_object>
     <stat_object is_substat="false">
       <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="968d7734-cce2-43b7-aaf2-40499b42182a" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLAMING_SPHERE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7e1912ac-edbb-4135-a88e-1ba78f267d00" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1d0d8462-d793-43e6-bf71-4b2ce169753c" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLAMING_SPHERE_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c629c89e-d64b-49f9-a689-4bdf118fca22" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="913872ae-1dd5-4ce5-8e90-daaa8d542af6" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLAMING_SPHERE_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="75df6df7-1ff7-4741-b04a-a4c175750c73" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3120cb34-e23c-4d90-8f17-d9f83a6336f8" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLAMING_SPHERE_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="814230ec-7de4-4426-99e6-4675f700cce1" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="72887d4b-b4ce-4f61-8e30-072199dd0bbf" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLAMING_SPHERE_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="808acb32-41aa-4174-bd9f-271e52bcb9ed" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a3d9a842-ec06-4a96-b45a-f2f354d3368e" />
+        <field name="Name" type="NameTableFieldDefinition" value="FLAMING_SPHERE_TECHNICAL_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dac0f3d4-1fc5-4294-b0c4-80d52374145d" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_FlamingSphere_Ram_6_PC)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cd06fa80-a0de-43ce-baaf-2da9cc426f51" />
+        <field name="Name" type="NameTableFieldDefinition" value="LOW_HOH_HELLSPHERE_DAMAGE" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="1e1fa2e8-992b-4063-98ed-41d7d77180dc" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(Ability.Wisdom, GetSummoner(context.Source)))" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="8f48a04a-55fd-464d-89c4-8123c8e18f63" />
         <field name="Name" type="NameTableFieldDefinition" value="VOID_AURA" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="37a29975-269c-4860-835f-6dc3c86b2f02" />
@@ -2913,7 +2969,7 @@
         <field name="TooltipSave" type="StringTableFieldDefinition" value="Wisdom" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(2d6,Psychic)" />
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="TickingWithSource" enumeration_type_name="StatusPropertyFlags" version="1" />
-        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Wisdom,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Wisdom,SummonerSpellSaveDC())" />
         <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('SG_Incapacitated',context.Source) and (not HasStatus('SUMMON_ABERRANT_MINDFLAYER_WHISPERING_AURA_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'SUMMON_ABERRANT_MINDFLAYER_WHISPERING_AURA_DAMAGE_RECEIVED', 0.1))):DealDamage(2d6,Psychic,Magical);ApplyStatus(SUMMON_ABERRANT_MINDFLAYER_WHISPERING_AURA_DAMAGE_RECEIVED,100,1)" />
       </fields>
     </stat_object>
@@ -3044,8 +3100,8 @@
         <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
         <field name="TooltipSave" type="StringTableFieldDefinition" value="Dexterity" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(8d8,Lightning)" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_5,100,-1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_5,100,-1)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_5,100,-1)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_5,100,-1)" />
         <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
       </fields>
     </stat_object>
@@ -3056,8 +3112,8 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="7e917ba6-8a81-4a5f-9c45-173126384b3a" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);DealDamage(9d8,Lightning)" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(9d8,Lightning)" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_6,100,-1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_6,100,-1)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_6,100,-1)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_6,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3068,8 +3124,8 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);DealDamage(8d8,Thunder)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureElemental_Earth" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(8d8,Thunder)" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_5,100,-1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_5,100,-1)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_5,100,-1)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_5,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3080,8 +3136,8 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);DealDamage(9d8,Thunder)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureElemental_Earth" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(9d8,Thunder)" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_6,100,-1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_6,100,-1)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_6,100,-1)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_6,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3092,8 +3148,8 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);DealDamage(8d8,Fire)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureElemental_Fire" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(8d8,Fire)" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_5,100,-1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_5,100,-1)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_5,100,-1)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_5,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3104,8 +3160,8 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);DealDamage(9d8,Fire)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureElemental_Fire" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(9d8,Fire)" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_6,100,-1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_6,100,-1)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_6,100,-1)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_6,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3116,8 +3172,8 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);DealDamage(8d8,Cold)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureElemental_Water" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(8d8,Cold)" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_5,100,-1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_5,100,-1)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_5,100,-1)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_5,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3128,8 +3184,8 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);DealDamage(9d8,Cold)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureElemental_Water" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(9d8,Cold)" />
-        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_6,100,-1)" />
-        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_6,100,-1)" />
+        <field name="TickFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_6,100,-1)" />
+        <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ELEMENTAL_RESTRAINING',context.Source) and not HasStatus('CONJURE_ELEMENTAL_RESTRAINED_SAVED') and not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())):ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_6,100,-1)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -3151,7 +3207,7 @@
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="InitiateCombat;BringIntoCombat" enumeration_type_name="StatusPropertyFlags" version="1" />
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(8d8,Lightning,Magical);ApplyStatus(SELF,CONJURE_ELEMENTAL_RESTRAINING,100,-1)" />
         <field name="OnRemoveFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,CONJURE_ELEMENTAL_RESTRAINING)" />
-        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,16)" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
         <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="DealDamage(4d8,Lightning,Magical)" />
         <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_SAVED,100,1);RemoveStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_5)" />
         <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_Restrained;SG_Condition" enumeration_type_name="StatusGroupFlags" version="1" />
@@ -3166,7 +3222,7 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Lightning)" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(5d8,Lightning)" />
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(9d8,Lightning,Magical);ApplyStatus(SELF,CONJURE_ELEMENTAL_RESTRAINING,100,-1)" />
-        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,17)" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
         <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="DealDamage(5d8,Lightning,Magical)" />
         <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_SAVED,100,1);RemoveStatus(CONJURE_ELEMENTAL_RESTRAINED_AIR_6)" />
       </fields>
@@ -3192,7 +3248,7 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Thunder)" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(5d8,Thunder)" />
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(9d8,Thunder,Magical);ApplyStatus(SELF,CONJURE_ELEMENTAL_RESTRAINING,100,-1)" />
-        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,17)" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
         <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="DealDamage(5d8,Thunder,Magical)" />
         <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_SAVED,100,1);RemoveStatus(CONJURE_ELEMENTAL_RESTRAINED_EARTH_6)" />
         <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="d8ad57b6-2dde-4c35-b98e-9044ca05901d" />
@@ -3219,7 +3275,7 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Fire)" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(5d8,Fire)" />
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(9d8,Fire,Magical);ApplyStatus(SELF,CONJURE_ELEMENTAL_RESTRAINING,100,-1)" />
-        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,17)" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
         <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="DealDamage(5d8,Fire,Magical)" />
         <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_SAVED,100,1);RemoveStatus(CONJURE_ELEMENTAL_RESTRAINED_FIRE_6)" />
         <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="ea0724e8-6b8c-42ba-bb8a-f2df5be1e488" />
@@ -3246,7 +3302,7 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d8,Cold)" />
         <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(5d8,Cold)" />
         <field name="OnApplyFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(9d8,Cold,Magical);ApplyStatus(SELF,CONJURE_ELEMENTAL_RESTRAINING,100,-1)" />
-        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,17)" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
         <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="DealDamage(5d8,Cold,Magical)" />
         <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="ApplyStatus(CONJURE_ELEMENTAL_RESTRAINED_SAVED,100,1);RemoveStatus(CONJURE_ELEMENTAL_RESTRAINED_WATER_6)" />
         <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="7b879b89-29cc-421b-b540-059675eb6325" />
