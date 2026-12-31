@@ -3549,6 +3549,120 @@
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BLACK_TENTACLES,100,10);" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="538113aa-aabd-4cab-b0d6-ef4445b475c5" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureVermin" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Conjuration" enumeration_type_name="SpellSchool" version="1" />
+        <field name="ConcentrationSpellID" type="StringTableFieldDefinition" value="Target_ConjureVermin_Move" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,CONJURE_VERMIN_OWNER,100,100);AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,,'ConjureVerminStack',CONJURE_VERMIN_AURA);" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ConjureVermin" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf8ef9ba1g429bg49a0g9bb5g101d12ac6c88" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h34d5376fg0aeeg41c8g8a94g04706d104882" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);Distance(4.5);DealDamage(3d10,Piercing)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h4c596710gc11bg4463g85f6gfeebd35c8580" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d10,Piercing)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_VERMIN_AURA,100,100)" />
+        <field name="TooltipOnSave" type="StringTableFieldDefinition" value="f762efbb-f8f1-493e-b248-2de1567b4bd2" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d10,Piercing)" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Summon_InsectPlague_L4to5" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Loop_Summon_InsectPlague_L4to5" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Summon_InsectPlague_L4to5" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Summon_InsectPlague_L4to5" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="6f42f5f3-7a5a-4441-a02e-71b0450ac4b7,,;,,;c0513845-6e0e-42e8-9a8c-baa5e2b6ead6,,;fbf20742-9dbf-475b-9ff5-42e4b08064ad,,;42aaefdc-cf9b-4249-b159-285041851f69,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;IsConcentration;IsHarmful;RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="239d0263-eb26-4d7e-9683-4d7be6b6a1cf" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="111a8b8c-b395-46d0-b2f0-a10ac6f9731f" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Piercing" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4a5f9ffd-2a5b-4838-adac-25370eee7341" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureVermin_Move" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,true,'ConjureVerminStack',CONJURE_VERMIN_AURA);" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="4.5" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ConjureVermin" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hdabe3592gb851g46eega220g373053e3253c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h17999bbeg298cg4e6aga721g0e0c203403be" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(4.5)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d10,Piercing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_VERMIN_AURA,100,100)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Summon_InsectPlague_L4to5" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Summon_InsectPlague_L4to5" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="6f42f5f3-7a5a-4441-a02e-71b0450ac4b7,,;,,;c0513845-6e0e-42e8-9a8c-baa5e2b6ead6,,;fbf20742-9dbf-475b-9ff5-42e4b08064ad,,;42aaefdc-cf9b-4249-b159-285041851f69,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;IsHarmful;Temporary;RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="239d0263-eb26-4d7e-9683-4d7be6b6a1cf" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="111a8b8c-b395-46d0-b2f0-a10ac6f9731f" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Piercing" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="42265f7a-3152-48b3-a813-db36e4619f35" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureVermin_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="538113aa-aabd-4cab-b0d6-ef4445b475c5" />
+        <field name="ConcentrationSpellID" type="StringTableFieldDefinition" value="Target_ConjureVermin_Move_5" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,CONJURE_VERMIN_OWNER_5,100,100);AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,,'ConjureVerminStack',CONJURE_VERMIN_AURA_5);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);Distance(4.5);DealDamage(4d10,Piercing)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d10,Piercing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_VERMIN_AURA_5,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureVermin" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ee6eff48-ce51-49dd-a352-fd5b81837820" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureVermin_Move_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4a5f9ffd-2a5b-4838-adac-25370eee7341" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,true,'ConjureVerminStack',CONJURE_VERMIN_AURA_5);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d10,Piercing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_VERMIN_AURA_5,100,100)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="42529103-31bd-4ca5-a005-ef8db603ea76" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureVermin_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="538113aa-aabd-4cab-b0d6-ef4445b475c5" />
+        <field name="ConcentrationSpellID" type="StringTableFieldDefinition" value="Target_ConjureVermin_Move_6" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,CONJURE_VERMIN_OWNER_6,100,100);AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,,'ConjureVerminStack',CONJURE_VERMIN_AURA_6);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(1.5);Distance(4.5);DealDamage(5d10,Piercing)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d10,Piercing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_VERMIN_AURA_6,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureVermin" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a1c027e9-7c8d-4fab-a4f4-a8a59754744b" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureVermin_Move_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4a5f9ffd-2a5b-4838-adac-25370eee7341" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,true,'ConjureVerminStack',CONJURE_VERMIN_AURA_6);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d10,Piercing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_VERMIN_AURA_6,100,100)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="dc50653c-5d14-45f2-983a-bd124a6cbc51" />
@@ -27414,6 +27528,13 @@
         <field name="Name" type="NameTableFieldDefinition" value="ConjureWoodlandBeings_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="e10e35c0-c24b-4386-a4fa-4ba4ce406451" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c27eea12-442c-4e6b-a242-609881cae383" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureVermin_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="538113aa-aabd-4cab-b0d6-ef4445b475c5" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

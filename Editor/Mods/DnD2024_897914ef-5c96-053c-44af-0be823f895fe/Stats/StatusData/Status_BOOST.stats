@@ -2981,6 +2981,139 @@
         <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="098d99e4-ef68-4a2c-84fa-ea27bc2eb078" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_OWNER" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3eb5c0aa-94dc-4607-b4b0-51b715d496f8" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ConjureVermin" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_VERMIN_OWNER" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureVermin_Move);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4eb495d6-f2aa-4d0c-984e-8d69c33a76d6" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_AURA" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf8ef9ba1g429bg49a0g9bb5g101d12ac6c88" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha188674fgd0fdg4f30gbf38geb8fd6ab9fc9" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Piercing)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ConjureVermin" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_VERMIN_AURA" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="AuraFlags" type="EnumerationListTableFieldDefinition" value="ShouldCheckLOS" enumeration_type_name="AuraFlags" version="1" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Enemy() and not (Dead() or HasStatus('KNOCKED_OUT')) and not Tagged('INVISIBLE_HELPER')):ApplyStatus(CONJURE_VERMIN,100,-1);TARGET:IF(Self(context.Target, GetSummoner(context.Source)) and not Dead()):ApplyStatus(CONJURE_VERMIN_COVER,100,-1)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(3d10,Piercing)" />
+        <field name="TooltipSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="151f38fe-3b9f-434c-b585-13fd1aea5720" />
+        <field name="SoundLoop" type="StringTableFieldDefinition" value="Spell_Status_InsectPlague_Start" />
+        <field name="SoundStop" type="StringTableFieldDefinition" value="Spell_Status_InsectPlague_End" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="InitiateCombat;BringIntoCombat" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9f7c4fab-d4dc-4eda-976c-f8db8ff8ab41" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf8ef9ba1g429bg49a0g9bb5g101d12ac6c88" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hc7df8e7cgb176g449aga78bgfaac423b3277" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Piercing)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ConjureVermin" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_VERMIN" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="StartTurn" enumeration_type_name="TickType" version="1" />
+        <field name="OnApplyRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):DealDamage(3d10,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(POISONED,100,1);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):DealDamage(3d10/2,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):DealDamage(3d10,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(POISONED,100,1);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):DealDamage(3d10/2,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(3d10,Piercing)" />
+        <field name="TooltipSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="51087764-a5cc-4b45-993e-abf2b3d9389a" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_DAMAGE_RECEIVED" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_VERMIN_DAMAGE_RECEIVED" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c10d4c22-78c6-4487-9606-d33296dbf11e" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_COVER" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf8ef9ba1g429bg49a0g9bb5g101d12ac6c88" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h84c6ab6cgfed7g490bg9928ge59f6c0e8f44" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_ConjureVermin" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_VERMIN_COVER" />
+        <field name="Passives" type="StringTableFieldDefinition" value="HalfCover;" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f033a414-aa5a-42aa-b733-2ad279cd1ab5" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_OWNER_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="098d99e4-ef68-4a2c-84fa-ea27bc2eb078" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureVermin_Move_5);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e8c10fed-05c8-4087-995b-55b491c55da6" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_AURA_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4eb495d6-f2aa-4d0c-984e-8d69c33a76d6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d10,Piercing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(4d10,Piercing)" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Enemy() and not (Dead() or HasStatus('KNOCKED_OUT')) and not Tagged('INVISIBLE_HELPER')):ApplyStatus(CONJURE_VERMIN_5,100,-1);TARGET:IF(Self(context.Target, GetSummoner(context.Source)) and not Dead()):ApplyStatus(CONJURE_VERMIN_COVER,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cb724fe8-7242-45d4-b2fd-e83f4c462d15" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9f7c4fab-d4dc-4eda-976c-f8db8ff8ab41" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d10,Piercing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(4d10,Piercing)" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):DealDamage(4d10,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(POISONED,100,1);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):DealDamage(4d10/2,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):DealDamage(4d10,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(POISONED,100,1);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):DealDamage(4d10/2,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7c543bc6-7376-4cb2-82c7-59c0eb5c5844" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_OWNER_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="098d99e4-ef68-4a2c-84fa-ea27bc2eb078" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureVermin_Move_6);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="db60298f-e552-4dbd-ac67-323c8f69cbfd" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_AURA_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4eb495d6-f2aa-4d0c-984e-8d69c33a76d6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d10,Piercing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(5d10,Piercing)" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Enemy() and not (Dead() or HasStatus('KNOCKED_OUT')) and not Tagged('INVISIBLE_HELPER')):ApplyStatus(CONJURE_VERMIN_6,100,-1);TARGET:IF(Self(context.Target, GetSummoner(context.Source)) and not Dead()):ApplyStatus(CONJURE_VERMIN_COVER,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ed3c9ff4-2166-4988-bcf9-98928312d5a1" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_VERMIN_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9f7c4fab-d4dc-4eda-976c-f8db8ff8ab41" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d10,Piercing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(5d10,Piercing)" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):DealDamage(5d10,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(POISONED,100,1);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):DealDamage(5d10/2,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):DealDamage(5d10,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(POISONED,100,1);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):DealDamage(5d10/2,Piercing,Magical);IF(not HasStatus('CONJURE_VERMIN_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CONJURE_VERMIN_DAMAGE_RECEIVED', 0.1)):ApplyStatus(CONJURE_VERMIN_DAMAGE_RECEIVED,100,1)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="4dfc4b29-78af-48f5-8032-d53aa3596c52" />
