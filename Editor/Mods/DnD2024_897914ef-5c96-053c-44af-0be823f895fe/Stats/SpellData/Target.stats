@@ -8888,8 +8888,10 @@
         <field name="UUID" type="IdTableFieldDefinition" value="1da00a65-182e-40e0-91a2-8f41e292156f" />
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Blinding" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="08d4ee49-da49-49d7-bf5c-74cdd0b582ab" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(3d8,Radiant,Magical,,0,,true,true);IF(not SavingThrow(Ability.Constitution, SourceSpellDC())):ApplyStatus(BLINDING_SMITE_BLINDED,100,10);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(3d8,Radiant,Magical,,0,,true,true);IF(Player(context.Source)):ApplyStatus(BLINDING_SMITE_BLINDED_PC,100,10);IF(not Player(context.Source)):ApplyStatus(BLINDING_SMITE_BLINDED,100,10,,,,not SavingThrow(Ability.Constitution, SourceSpellDC()));IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hddba0c6cg618cg46aega464g24bed1781347" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BLINDING_SMITE_BLINDED_PC,100,10)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8897,7 +8899,12 @@
         <field name="UUID" type="IdTableFieldDefinition" value="7f50c667-a7df-474e-a653-02a0ae719381" />
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Blinding_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="962b9fd6-e3e2-4fa3-8836-19717a4ff39a" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(3d8,Radiant,Magical,,0,,true,true);IF(not SavingThrow(Ability.Constitution, SourceSpellDC())):ApplyStatus(BLINDING_SMITE_BLINDED,100,10);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(4d8,Radiant,Magical,,0,,true,true);IF(Player(context.Source)):ApplyStatus(BLINDING_SMITE_BLINDED_PC,100,10);IF(not Player(context.Source)):ApplyStatus(BLINDING_SMITE_BLINDED,100,10,,,,not SavingThrow(Ability.Constitution, SourceSpellDC()));IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hddba0c6cg618cg46aega464g24bed1781347" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BLINDING_SMITE_BLINDED_PC,100,10)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(4d8,Radiant)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8905,7 +8912,12 @@
         <field name="UUID" type="IdTableFieldDefinition" value="03a61251-7a16-4a76-9082-3bb4887daefe" />
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Blinding_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="22b2f9f6-bc79-4d5b-83c6-d3364c7b175a" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(3d8,Radiant,Magical,,0,,true,true);IF(not SavingThrow(Ability.Constitution, SourceSpellDC())):ApplyStatus(BLINDING_SMITE_BLINDED,100,10);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(5d8,Radiant,Magical,,0,,true,true);IF(Player(context.Source)):ApplyStatus(BLINDING_SMITE_BLINDED_PC,100,10);IF(not Player(context.Source)):ApplyStatus(BLINDING_SMITE_BLINDED,100,10,,,,not SavingThrow(Ability.Constitution, SourceSpellDC()));IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hddba0c6cg618cg46aega464g24bed1781347" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BLINDING_SMITE_BLINDED_PC,100,10)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(5d8,Radiant)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -8913,7 +8925,12 @@
         <field name="UUID" type="IdTableFieldDefinition" value="d33f5047-9daa-4333-bf00-544df97edacb" />
         <field name="Name" type="NameTableFieldDefinition" value="Smite_Blinding_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ac7cdb35-5e53-4907-a6ba-223813d898bd" />
-        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(3d8,Radiant,Magical,,0,,true,true);IF(not SavingThrow(Ability.Constitution, SourceSpellDC())):ApplyStatus(BLINDING_SMITE_BLINDED,100,10);IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);ExecuteWeaponFunctors(MainHand);DealDamage(6d8,Radiant,Magical,,0,,true,true);IF(Player(context.Source)):ApplyStatus(BLINDING_SMITE_BLINDED_PC,100,10);IF(not Player(context.Source)):ApplyStatus(BLINDING_SMITE_BLINDED,100,10,,,,not SavingThrow(Ability.Constitution, SourceSpellDC()));IF(HasPassive('Metamagic_Heightened',context.Source)):ApplyStatus(HEIGHTENED_TARGET,100,10);" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hddba0c6cg618cg46aega464g24bed1781347" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BLINDING_SMITE_BLINDED_PC,100,10)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(MainMeleeWeapon, MainMeleeWeaponDamageType);DealDamage(6d8,Radiant)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d8,Radiant)" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
