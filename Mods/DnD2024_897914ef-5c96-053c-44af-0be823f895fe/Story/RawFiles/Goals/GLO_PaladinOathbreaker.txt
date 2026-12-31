@@ -279,6 +279,8 @@ AND
 NOT QRY_GLO_PaladinOathbreaker_IsOrWillBecomeOathbreaker(_Char)
 AND
 HasPassive(_Char, "Paladin_3_ChannelOath", 1)
+AND
+HasPassive(_Char, "OathbreakImmunity", 0)
 THEN
 ApplyStatus(_Char, "PALADIN_OATH_BROKEN", -1.0, 1);
 DB_GLO_PaladinOathbreaker_Oathbreakers(_Char);
