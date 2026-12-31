@@ -167,6 +167,7 @@ local SPELL_CLASS_MAP = {
     Target_HypnoticPattern_spellscroll = '3 Bard Psion Sorcerer Warlock Wizard',
     Zone_LightningBolt_spellscroll = '3 Sorcerer Wizard',
     Target_MurmursOfDoom_spellscroll = '3 Bard Warlock',
+    Target_Nondetection_spellscroll = '3 Bard Ranger Wizard',
     Target_ProtectionFromEnergy_spellscroll = '3 Cleric Druid Ranger Sorcerer Wizard Artificer',
     Target_RemoveCurse_spellscroll = '3 Cleric Paladin Warlock Wizard',
     Target_SleetStorm_spellscroll = '3 Druid Sorcerer Wizard',
@@ -377,15 +378,16 @@ local SUBCLASS_SCROLL_MAP = {
     Target_Clairvoyance_spellscroll = { {'GreatOldOne_3_PsychicSpells', 'Warlock', 5}, {'GreatOldOne_3_PsychicSpells_Subtle', 'Warlock', 5}, {'Cartographer_3_Spells', 'Artificer', 9} },
     Target_AnimateDead_spellscroll = { {'CircleOfTheSpores_3_CircleOfTheSporesSpells', 'Druid', 5} },
     Target_BestowCurse_spellscroll = { {'Conquest_3_OathSpells', 'Paladin', 9}, {'Hexblade_3_HexbladeSpells', 'Warlock', 5} },
-    Shout_Blink_spellscroll = { {'KnowledgeDomain_3_KnowledgeDomainSpells', 'Cleric', 5}, {'Astral_3_AstralDomainSpells', 'Cleric', 5}, {'ShadowDomain_3_ShadowDomainSpells', 'Cleric', 5}, {'Archfey_3_ArchfeySpells', 'Warlock', 5}, {'PsiWarper_3_PsiWarperSpells', 'Psion', 5} },
+    Shout_Blink_spellscroll = { {'Astral_3_AstralDomainSpells', 'Cleric', 5}, {'ShadowDomain_3_ShadowDomainSpells', 'Cleric', 5}, {'Archfey_3_ArchfeySpells', 'Warlock', 5}, {'PsiWarper_3_PsiWarperSpells', 'Psion', 5} },
     Target_Confusion_spellscroll = { {'TrickeryDomain_3_TrickeryDomainSpells', 'Cleric', 7}, {'KnowledgeDomain_3_KnowledgeDomainSpells', 'Cleric', 7}, {'MindDomain_3_MindDomainSpells', 'Cleric', 7}, {'GreatOldOne_3_PsychicSpells', 'Warlock', 7}, {'GreatOldOne_3_PsychicSpells_Subtle', 'Warlock', 7} },
-    Zone_Fear_spellscroll = { {'TrickeryDomain_3_TrickeryDomainSpells', 'Cleric', 5}, {'Apocalypse_3_ApocalypseDomainSpells', 'Cleric', 5}, {'MindDomain_3_MindDomainSpells', 'Cleric', 5}, {'ShadowDomain_3_ShadowDomainSpells', 'Cleric', 5}, {'Oathbreaker_3_OathbreakerSpells', 'Paladin', 9}, {'Conquest_3_OathSpells', 'Paladin', 9}, {'OathOfZeal_3_OathOfZealSpells', 'Paladin', 9}, {'GloomStalker_3_GloomStalkerSpells', 'Ranger', 9} },
+    Zone_Fear_spellscroll = { {'Apocalypse_3_ApocalypseDomainSpells', 'Cleric', 5}, {'MindDomain_3_MindDomainSpells', 'Cleric', 5}, {'ShadowDomain_3_ShadowDomainSpells', 'Cleric', 5}, {'Oathbreaker_3_OathbreakerSpells', 'Paladin', 9}, {'Conquest_3_OathSpells', 'Paladin', 9}, {'OathOfZeal_3_OathOfZealSpells', 'Paladin', 9}, {'GloomStalker_3_GloomStalkerSpells', 'Ranger', 9} },
     Projectile_Fireball_spellscroll = { {'LightDomain_3_LightDomainSpells', 'Cleric', 5}, {'Fiend_3_FiendSpells', 'Warlock', 5}, {'Artillerist_3_Spells', 'Artificer', 9}, {'Land_3_CircleOfTheLandSpells', 'Druid', 5} },
     Target_Fly_spellscroll = { {'DragonDomain_3_DragonDomainSpells', 'Cleric', 5}, {'NobleGenie_3_GenieSpells', 'Paladin', 9} },
     Target_GaseousForm_spellscroll = { {'CircleOfTheSpores_3_CircleOfTheSporesSpells', 'Druid', 5}, {'NobleGenie_3_GenieSpells', 'Paladin', 9}, {'Alchemist_3_Spells', 'Artificer', 9} },
     Target_Haste_spellscroll = { {'Unbroken_3_Spells', 'Druid', 5}, {'Vengeance_3_VengeanceSpells', 'Paladin', 9}, {'Glory_3_OathOfGlorySpells', 'Paladin', 9}, {'Metamorph_3_MetamorphSpells', 'Psion', 5}, {'PsiWarper_3_PsiWarperSpells', 'Psion', 5} },
     Target_HypnoticPattern_spellscroll = { {'TrickeryDomain_3_TrickeryDomainSpells', 'Cleric', 5}, {'OathOfRedemption_3_OathOfRedemptionSpells', 'Paladin', 9}, {'Armorer_3_Spells', 'Artificer', 9} },
     Zone_LightningBolt_spellscroll = { {'CircleOfTheSea_3_CircleOfTheSeaSpells', 'Druid', 5}, {'Armorer_3_Spells', 'Artificer', 9}, {'Land_3_CircleOfTheLandSpells', 'Druid', 5} },
+    Target_Nondetection_spellscroll = { {'TrickeryDomain_3_TrickeryDomainSpells', 'Cleric', 5}, {'KnowledgeDomain_3_KnowledgeDomainSpells', 'Cleric', 5}, {'Watchers_3_OathSpells', 'Paladin', 9}, {'ShadowSorcery_3_ShadowSpells', 'Sorcerer', 5} },
     Target_ProtectionFromEnergy_spellscroll = { {'Ancients_3_AncientsSpells', 'Paladin', 9}, {'Vengeance_3_VengeanceSpells', 'Paladin', 9}, {'Glory_3_OathOfGlorySpells', 'Paladin', 9} },
     Target_RemoveCurse_spellscroll = { {'WinterWalker_3_WinterWalkerSpells', 'Ranger', 9} },
     Target_SleetStorm_spellscroll = { {'NatureDomain_3_NatureDomainSpells', 'Cleric', 5}, {'TempestDomain_3_TempestDomainSpells', 'Cleric', 5} },
@@ -407,7 +409,7 @@ local SUBCLASS_SCROLL_MAP = {
     Projectile_LightningArrow_spellscroll = { {'Artillerist_3_Spells', 'Artificer', 9} },
     Shout_MassHealingWord_spellscroll = { {'OathOfTheHoly_3_OathOfTheHolySpells', 'Paladin', 9}, {'Alchemist_3_Spells', 'Artificer', 9} },
     Target_PlantGrowth_spellscroll = { {'NatureDomain_3_NatureDomainSpells', 'Cleric', 5}, {'Ancients_3_AncientsSpells', 'Paladin', 9}, {'Archfey_3_ArchfeySpells', 'Warlock', 5} },
-    Shout_SpiritGuardians_spellscroll = { {'Crown_3_CrownSpells', 'Paladin', 9}, {'Watchers_3_OathSpells', 'Paladin', 9} },
+    Shout_SpiritGuardians_spellscroll = { {'Crown_3_CrownSpells', 'Paladin', 9} },
     Target_ArcaneEye_spellscroll = { {'LightDomain_3_LightDomainSpells', 'Cleric', 7}, {'KnowledgeDomain_3_KnowledgeDomainSpells', 'Cleric', 7}, {'ArcanaDomain_3_ArcanaDomainSpells', 'Cleric', 7}, {'DraconicBloodline_3_DraconicBloodlineSpells', 'Sorcerer', 7} },
     Target_BlackTentacles_spellscroll = { {'ShadowDomain_3_ShadowDomainSpells', 'Cleric', 7}, {'Aberrant_3_PsionicSpells', 'Sorcerer', 7} },
     Target_Blight_spellscroll = { {'DeathDomain_3_DeathDomainSpells', 'Cleric', 7}, {'Apocalypse_3_ApocalypseDomainSpells', 'Cleric', 7}, {'GraveDomain_3_GraveDomainSpells', 'Cleric', 7} },
@@ -957,4 +959,5 @@ function IsScrollSpell()
     | SpellId('Zone_FesteringBlast_spellscroll')
     | SpellId('Zone_TashasCausticBrew_spellscroll')
     | SpellId('Teleportation_Revivify_Scroll')
+    | SpellId('Target_Nondetection_spellscroll')
 end
