@@ -5316,7 +5316,7 @@ type "StatusData"
 data "StatusType" "BOOST"
 using "SLOW"
 data "StackPriority" "99"
-data "Boosts" "AC(-2);RollBonus(SavingThrow,0-2,Dexterity);ActionResourceBlock(ReactionActionPoint);ActionResourceMultiplier(Movement,50,0);MovementSpeedLimit(Walk);AI_IGNORE:Tag(EXTRA_ATTACK_BLOCKED);"
+data "Boosts" "AC(-2);RollBonus(SavingThrow,0-2,Dexterity);ActionResourceBlock(ReactionActionPoint);ActionResourceMultiplier(Movement,50,0);MovementSpeedLimit(Walk);Tag(EXTRA_ATTACK_BLOCKED);"
 data "RemoveConditions" "SavingThrow(Ability.Wisdom, SourceSpellDC(),false,DisadvantageOnHeightenedSpell())"
 data "OnApplyFunctors" "RemoveStatus(EXTRA_ATTACK);RemoveStatus(EXTRA_ATTACK_2);RemoveStatus(EXTRA_ATTACK_WAR_MAGIC);RemoveStatus(EXTRA_ATTACK_WAR_PRIEST);RemoveStatus(MAG_MARTIAL_EXERTION);RemoveStatus(WILDSTRIKE_EXTRA_ATTACK);RemoveStatus(WILDSTRIKE_2_EXTRA_ATTACK);RemoveStatus(STALKERS_FLURRY);RemoveStatus(EXTRA_ATTACK_THIRSTING_BLADE);RemoveStatus(COMMANDERS_STRIKE_D8);RemoveStatus(COMMANDERS_STRIKE_D10);RemoveStatus(EXTRA_ATTACK_3);RemoveStatus(EXTRA_ATTACK_THIRSTING_BLADE_2);RemoveStatus(EXTRA_ATTACK_Q);RemoveStatus(EXTRA_ATTACK_2_Q);RemoveStatus(EXTRA_ATTACK_THIRSTING_BLADE_Q);RemoveStatus(WILDSTRIKE_EXTRA_ATTACK_Q);RemoveStatus(WILDSTRIKE_2_EXTRA_ATTACK_Q)"
 
