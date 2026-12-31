@@ -2864,6 +2864,210 @@
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="97895e33-81a3-47c3-b654-a2541979ae6d" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Conjuration" enumeration_type_name="SpellSchool" version="1" />
+        <field name="ConcentrationSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_Move" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,CONJURE_ANIMALS_OWNER,100,100);AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,,'ConjureAnimalsStack',CONJURE_ANIMALS_AURA);" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="5" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureAnimals" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h259eab60ge9f7g4f38gb59fg19dee550655b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf55cbf15g407ag4252g87eag8a6afec96440" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(5);Distance(9);DealDamage(3d10,Slashing)" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d10,Slashing)" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_ANIMALS_AURA,100,100)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="66388a6f-44dd-4c9f-a9e7-910c50e70755" />
+        <field name="TooltipUpcastDescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1d10,Slashing)" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Summon_ConjureWoodlandBeing_L4to5" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="6f42f5f3-7a5a-4441-a02e-71b0450ac4b7,,;,,;605d49b4-03b9-47f6-96e9-7f80e6be7514,,;fbf20742-9dbf-475b-9ff5-42e4b08064ad,,;42aaefdc-cf9b-4249-b159-285041851f69,,;,,;20e11c98-fff9-4417-88de-5bcc2368a1bd,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;IsConcentration;IsHarmful;RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="7bf288a2-61a1-4e9a-be06-1b31a7e5c204" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="c4a3d033-a273-4489-a00c-ba7e52b6f1d5" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Slashing" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8a724dcf-53d6-4311-9853-f7d6c3296f63" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_Move" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,true,'ConjureAnimalsStack',CONJURE_ANIMALS_AURA);" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="5" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureAnimals" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h472806e5g926fg498cgb485gb4154b6b5c4e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h890610dcgfbb5g45fcg9e17g9b6f6f937609" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d10,Slashing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_ANIMALS_AURA,100,100)" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerTurn" enumeration_type_name="CooldownType" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Summon_ConjureWoodlandBeing_L4to5" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="6f42f5f3-7a5a-4441-a02e-71b0450ac4b7,,;,,;605d49b4-03b9-47f6-96e9-7f80e6be7514,,;fbf20742-9dbf-475b-9ff5-42e4b08064ad,,;42aaefdc-cf9b-4249-b159-285041851f69,,;,,;20e11c98-fff9-4417-88de-5bcc2368a1bd,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasHighGroundRangeExtension;IsHarmful;Temporary;RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="7bf288a2-61a1-4e9a-be06-1b31a7e5c204" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="c4a3d033-a273-4489-a00c-ba7e52b6f1d5" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Slashing" enumeration_type_name="Damage Type" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0f13ab62-998f-4a9e-a9ae-ccd6e0bfe980" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97895e33-81a3-47c3-b654-a2541979ae6d" />
+        <field name="ConcentrationSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_Move_4" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,CONJURE_ANIMALS_OWNER_4,100,100);AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,,'ConjureAnimalsStack',CONJURE_ANIMALS_AURA_4);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(5);Distance(9);DealDamage(4d10,Slashing)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d10,Slashing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_ANIMALS_AURA_4,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="594301ae-3f06-44c5-88d6-3430d927753c" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_Move_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8a724dcf-53d6-4311-9853-f7d6c3296f63" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,true,'ConjureAnimalsStack',CONJURE_ANIMALS_AURA_4);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d10,Slashing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_ANIMALS_AURA_4,100,100)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5af0f257-fd2a-41c8-bfdf-ef64fe038e4b" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97895e33-81a3-47c3-b654-a2541979ae6d" />
+        <field name="ConcentrationSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_Move_5" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,CONJURE_ANIMALS_OWNER_5,100,100);AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,,'ConjureAnimalsStack',CONJURE_ANIMALS_AURA_5);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(5);Distance(9);DealDamage(5d10,Slashing)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d10,Slashing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_ANIMALS_AURA_5,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="63cb87d2-65db-43b2-8041-b1ff0a43b5ff" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_Move_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8a724dcf-53d6-4311-9853-f7d6c3296f63" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,true,'ConjureAnimalsStack',CONJURE_ANIMALS_AURA_5);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d10,Slashing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_ANIMALS_AURA_5,100,100)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="398e76d4-4a36-4760-a569-83954159aed8" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97895e33-81a3-47c3-b654-a2541979ae6d" />
+        <field name="ConcentrationSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_Move_6" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,CONJURE_ANIMALS_OWNER_6,100,100);AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,,'ConjureAnimalsStack',CONJURE_ANIMALS_AURA_6);" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(5);Distance(9);DealDamage(6d10,Slashing)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d10,Slashing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_ANIMALS_AURA_6,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a200d782-0d4f-4b20-a7ea-4387ee08f407" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_Move_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8a724dcf-53d6-4311-9853-f7d6c3296f63" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="AI_IGNORE:GROUND:Summon(2388e4a2-f3e0-4474-b18c-0d4b43af5a65, 100,,true,'ConjureAnimalsStack',CONJURE_ANIMALS_AURA_6);" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d10,Slashing)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONJURE_ANIMALS_AURA_6,100,100)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e57ff6e7-5dea-4a05-98c8-14ecfe2616b0" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_MoonDruid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97895e33-81a3-47c3-b654-a2541979ae6d" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="aa004e8f-f876-4540-8e40-d2e592cc12ac" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_Move_MoonDruid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8a724dcf-53d6-4311-9853-f7d6c3296f63" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="261d9905-3e9d-4066-81f2-5a31aceece19" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_4_MoonDruid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f13ab62-998f-4a9e-a9ae-ccd6e0bfe980" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_MoonDruid" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f0c09c4d-ad13-499a-9066-e1a42cf0a9a7" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_Move_4_MoonDruid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="594301ae-3f06-44c5-88d6-3430d927753c" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_Move_MoonDruid" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3f130022-7fca-4a54-b0fc-00eb67e60793" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_5_MoonDruid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5af0f257-fd2a-41c8-bfdf-ef64fe038e4b" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_MoonDruid" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7a7030c0-4337-46b9-b786-9e72ab8c4b1f" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_Move_5_MoonDruid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="63cb87d2-65db-43b2-8041-b1ff0a43b5ff" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_Move_MoonDruid" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e5059772-bddc-4b59-999a-415fb96ff9a6" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_6_MoonDruid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="398e76d4-4a36-4760-a569-83954159aed8" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_MoonDruid" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ff76a0c7-ff16-48a3-8de4-39e8b24e9f14" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_Move_6_MoonDruid" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a200d782-0d4f-4b20-a7ea-4387ee08f407" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="8b8bb757-21ce-4e02-a2f3-97d55cf2f90b,,;6606c30b-be1c-4f17-ae6b-1a591c80b18c,366693ee-d97f-4294-a4dd-a2145ddc4e6a,9f2d32b9-529a-4b75-b3df-6e1ae1395280;f4ac302b-1569-404f-bd52-1fe443e265df,479ee5da-2967-41e1-b7d1-a94e864a5f25,79323098-edb3-4993-ba50-9b5f705e9878;e8a5c57f-855b-4227-acaa-11e8ce8d7d64,b5cb923d-0c08-4c20-89a9-44b9bf98c6cb,6282d127-0c06-4365-9d53-6f32ef350127;7bb52cd4-0b1c-4926-9165-fa92b75876a3,,;2b81c18b-9698-4262-a623-932c2bb1296d,ecbf9949-3b33-432c-b735-e47aaed0924a,e71a7c08-fdc1-4a0b-9a90-1c793c58553c;0b07883a-08b8-43b6-ac18-84dc9e84ff50,,;,,;,," />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ConjureAnimals_Move_MoonDruid" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="b0b2519f-1352-44e2-9b6d-37edc9d6cadf" />
@@ -27535,6 +27739,13 @@
         <field name="UUID" type="IdTableFieldDefinition" value="c27eea12-442c-4e6b-a242-609881cae383" />
         <field name="Name" type="NameTableFieldDefinition" value="ConjureVermin_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="538113aa-aabd-4cab-b0d6-ef4445b475c5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9e151a6a-8f42-40d0-8ff5-9eb017f72846" />
+        <field name="Name" type="NameTableFieldDefinition" value="ConjureAnimals_spellscroll" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="97895e33-81a3-47c3-b654-a2541979ae6d" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">

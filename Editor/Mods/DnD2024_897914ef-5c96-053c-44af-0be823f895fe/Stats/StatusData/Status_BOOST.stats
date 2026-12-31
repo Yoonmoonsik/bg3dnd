@@ -2780,6 +2780,162 @@
         <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CACOPHONIC_SHIELD_DAMAGE_RECEIVED') or StatusDurationLessThan(context.Source, 'CACOPHONIC_SHIELD_DAMAGE_RECEIVED', 0.1)):DealDamage(6d6/2,Thunder,Magical);ApplyStatus(CACOPHONIC_SHIELD_DAMAGE_RECEIVED,100,1)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="73e04d93-3eaf-4c48-a433-dd35c936da2f" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_OWNER" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3eb5c0aa-94dc-4607-b4b0-51b715d496f8" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureAnimals" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_ANIMALS_OWNER" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureAnimals_Move);IF(HasStatus('SG_Polymorph_BeastShape',context.Source)):UnlockSpell(Target_ConjureAnimals_Move_MoonDruid);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e5e47d47-d707-4036-8caf-4ad8cf17a034" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_AURA" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h259eab60ge9f7g4f38gb59fg19dee550655b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h3d622c65g5533g4674g931eg4803d992437f" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Slashing)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureAnimals" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_ANIMALS_AURA" />
+        <field name="AuraRadius" type="IntegerTableFieldDefinition" value="5" />
+        <field name="AuraFlags" type="EnumerationListTableFieldDefinition" value="ShouldCheckLOS" enumeration_type_name="AuraFlags" version="1" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Enemy() and not (Dead() or HasStatus('KNOCKED_OUT')) and not Tagged('INVISIBLE_HELPER')):ApplyStatus(CONJURE_ANIMALS,100,-1);TARGET:IF(Self(context.Target, GetSummoner(context.Source)) and not Dead()):ApplyStatus(CONJURE_ANIMALS_ADVANTAGE,100,-1)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(3d10,Slashing)" />
+        <field name="TooltipSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="StatusEffect" type="GuidObjectTableFieldDefinition" value="24d38fe9-6e49-47ec-a827-1faee917b4e7" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="InitiateCombat;BringIntoCombat" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f589071f-2609-4c4e-a7db-00b54419c9cd" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h259eab60ge9f7g4f38gb59fg19dee550655b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h4add87d2gfff8g4311gbd88gd5e37f998462" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(3d10,Slashing)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureAnimals" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_ANIMALS" />
+        <field name="TickType" type="EnumerationTableFieldDefinition" value="EndTurn" enumeration_type_name="TickType" version="1" />
+        <field name="OnApplyRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):DealDamage(3d10,Slashing,Magical);IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnApplyFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickRoll" type="RollConditionsTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(context.PreferredCastingAbility, GetSummoner(context.Source)))" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):DealDamage(3d10,Slashing,Magical);IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickFail" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(3d10,Slashing)" />
+        <field name="TooltipSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="StatusGroups" type="EnumerationListTableFieldDefinition" value="SG_RemoveOnRespec" enumeration_type_name="StatusGroupFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0ab0cce2-aeb4-4bdd-96c5-956c2359c9c9" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_DAMAGE_RECEIVED" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_ANIMALS_DAMAGE_RECEIVED" />
+        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0d3d9a4d-7985-49eb-8f20-f30e9d8cbe12" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_ADVANTAGE" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h259eab60ge9f7g4f38gb59fg19dee550655b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hcc1376dag7abeg4a17ga6eage5ff15e6e9c9" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Conjuration_ConjureAnimals" />
+        <field name="StackId" type="StringTableFieldDefinition" value="CONJURE_ANIMALS_ADVANTAGE" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="Advantage(SavingThrow,Strength);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="c527ab03-049c-4097-b501-138cadfda49d" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_OWNER_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="73e04d93-3eaf-4c48-a433-dd35c936da2f" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureAnimals_Move_4);IF(HasStatus('SG_Polymorph_BeastShape',context.Source)):UnlockSpell(Target_ConjureAnimals_Move_4_MoonDruid);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9e98df1d-eac9-4a7d-9e14-078b9a344915" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_AURA_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e5e47d47-d707-4036-8caf-4ad8cf17a034" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d10,Slashing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(4d10,Slashing)" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Enemy() and not (Dead() or HasStatus('KNOCKED_OUT')) and not Tagged('INVISIBLE_HELPER')):ApplyStatus(CONJURE_ANIMALS_4,100,-1);TARGET:IF(Self(context.Target, GetSummoner(context.Source)) and not Dead()):ApplyStatus(CONJURE_ANIMALS_ADVANTAGE,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fa8f768c-7078-4376-a8e5-5f0cbdac6f79" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f589071f-2609-4c4e-a7db-00b54419c9cd" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(4d10,Slashing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(4d10,Slashing)" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):DealDamage(4d10,Slashing,Magical);IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):DealDamage(4d10,Slashing,Magical);IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6912ecd2-0d88-45bb-ab20-cfd6963c8257" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_OWNER_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="73e04d93-3eaf-4c48-a433-dd35c936da2f" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureAnimals_Move_5);IF(HasStatus('SG_Polymorph_BeastShape',context.Source)):UnlockSpell(Target_ConjureAnimals_Move_5_MoonDruid);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1ac6674d-b8a8-412c-a913-9ee0826c2a13" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_AURA_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e5e47d47-d707-4036-8caf-4ad8cf17a034" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d10,Slashing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(5d10,Slashing)" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Enemy() and not (Dead() or HasStatus('KNOCKED_OUT')) and not Tagged('INVISIBLE_HELPER')):ApplyStatus(CONJURE_ANIMALS_5,100,-1);TARGET:IF(Self(context.Target, GetSummoner(context.Source)) and not Dead()):ApplyStatus(CONJURE_ANIMALS_ADVANTAGE,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="647fc7a5-1be8-4ac0-afc4-5ce9f8355f94" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f589071f-2609-4c4e-a7db-00b54419c9cd" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(5d10,Slashing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(5d10,Slashing)" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):DealDamage(5d10,Slashing,Magical);IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):DealDamage(5d10,Slashing,Magical);IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8b29a46c-4735-4e58-b267-f313b4ad5c80" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_OWNER_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="73e04d93-3eaf-4c48-a433-dd35c936da2f" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureAnimals_Move_6);IF(HasStatus('SG_Polymorph_BeastShape',context.Source)):UnlockSpell(Target_ConjureAnimals_Move_6_MoonDruid);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2d85ba3d-a09e-4477-8422-6a09959eb652" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_AURA_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="e5e47d47-d707-4036-8caf-4ad8cf17a034" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d10,Slashing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(6d10,Slashing)" />
+        <field name="AuraStatuses" type="StringTableFieldDefinition" value="TARGET:IF(Enemy() and not (Dead() or HasStatus('KNOCKED_OUT')) and not Tagged('INVISIBLE_HELPER')):ApplyStatus(CONJURE_ANIMALS_6,100,-1);TARGET:IF(Self(context.Target, GetSummoner(context.Source)) and not Dead()):ApplyStatus(CONJURE_ANIMALS_ADVANTAGE,100,-1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a3fbc837-899c-4672-b2c9-f692e76a0766" />
+        <field name="Name" type="NameTableFieldDefinition" value="CONJURE_ANIMALS_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="f589071f-2609-4c4e-a7db-00b54419c9cd" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(6d10,Slashing)" />
+        <field name="TooltipDamage" type="StringTableFieldDefinition" value="DealDamage(6d10,Slashing)" />
+        <field name="OnApplySuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):DealDamage(6d10,Slashing,Magical);IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+        <field name="OnTickSuccess" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):DealDamage(6d10,Slashing,Magical);IF(not HasStatus('CONJURE_ANIMALS_DAMAGE_RECEIVED')):ApplyStatus(CONJURE_ANIMALS_DAMAGE_RECEIVED,100,1)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF000000" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="5be836ec-8182-465d-bc4f-48621768c41a" />
@@ -21994,6 +22150,15 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
         <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_SUMMONBEAST_UNLOCK" />
         <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_SummonBeast,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4e6d2ef7-e5d8-403d-b16b-c8e1cf154133" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_CONJUREANIMALS_UNLOCK" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="719ec765-2cb2-4c4c-b520-c35fa8fb5560" />
+        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_CONJUREANIMALS_UNLOCK" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_ConjureAnimals,AddChildren,03b17647-161a-42e1-9660-5ba517e80ad2);" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
