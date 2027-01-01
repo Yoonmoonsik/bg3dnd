@@ -143,7 +143,7 @@ The AI tools work on top of that foundation.
 [*][b]Italian Translation:[/b] Alessandro
 [*][b]Japanese Translation:[/b] [url=https://www.nexusmods.com/profile/Eolaloe]Eolaloe[/url]
 [*][b]Polish Translation:[/b] [url=https://discord.gg/VxSvMqQ6sS]TableTop BRAMA community[/url]
-[*][b]Russian Translation:[/b] [url=https://github.com/ANizamutdinov]ANizamutdinov[/url]
+[*][b]Russian Translation:[/b] [url=https://github.com/ANizamutdinov]ANizamutdinov[/url], [url=https://github.com/ItsmeVillanelle]ItsmeVillanelle[/url]
 [*][b]Spanish / Latin Spanish Translation:[/b] [url=https://github.com/incolhermex-droid]incolhermex-droid[/url]
 [*][b]Turkish Translation:[/b] [url=https://github.com/batuhansekban]batuhansekban[/url]
 [*][b]Ukrainian Translation:[/b] [url=https://discord.gg/VxSvMqQ6sS]TableTop BRAMA community[/url]
