@@ -21260,6 +21260,36 @@
         <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b2e4058c-6596-4edd-8a6b-c0cba606efa6" />
+        <field name="Name" type="NameTableFieldDefinition" value="StrengthDrain_Shadow_CircleOfShadowDruid_2014" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="bc0e9549-9d18-4b27-94be-1df9ac9269d5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not HasStatus('DARK_SERVANT',context.Source)):DealDamage(2d6+UnarmedMeleeAbilityModifier,Necrotic,Magical);IF(HasStatus('DARK_SERVANT',context.Source)):ApplyStatus(DARK_SERVANT_CLING,100,1);ApplyStatus(STRENGTH_DRAIN_CircleOfShadowDruid_2014_ROLL,100,1);ApplyStatus(STRENGTH_DRAIN_VFX,100,0)" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="4" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="heb5cd4e1g2b8bg4fd7ga15bgc13cbd66503f" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h62abc8b2ga120g42d5ga75fg86b75637ffc1" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6+UnarmedMeleeAbilityModifier,Necrotic)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6+UnarmedMeleeAbilityModifier,Necrotic)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(STRENGTH_DRAIN_CircleOfShadowDruid_2014,100,-1)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_Intent_Debuff" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="18fefbef-446c-4bba-9212-4694caf04da5,,;c579c259-f5ee-44ea-b42a-1c723af4d7bd,,;52f39423-c280-4521-9a0a-94d7b722306e,,;52c77f47-9634-4451-aef2-1cf06e4dba16,,;7be9dbf9-a748-4720-9923-79ab79d02671,,;,,;,,;,,;,," />
+        <field name="CastSound" type="StringTableFieldDefinition" value="CrSpell_Cast_Shadow_StrengthDrain" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="CrSpell_Impact_Shadow_StrengthDrain" />
+        <field name="VocalComponentSound" type="StringTableFieldDefinition" value="Vocal_Component_DamageNecroticGhostly" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalDamage_Internal" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="a830ac11-7420-4451-94d9-d98a04354f9e" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="990bc41d-a32d-4a23-8f8b-eba3cd3b63e8" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="9b56a69d-e86e-4180-ac94-ec9a68926b09" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Necrotic_Gen_L1to3" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Necrotic_Gen_L1to3_Loop" />
+        <field name="AnimationIntentType" type="EnumerationTableFieldDefinition" value="Aggressive" enumeration_type_name="SpellAnimationIntentType" version="1" />
+        <field name="HitEffect" type="GuidObjectTableFieldDefinition" value="0f5650d1-e853-4e5f-8d98-31171ab38d33" />
+        <field name="BeamEffect" type="GuidObjectTableFieldDefinition" value="044ba06f-207d-4cc1-bbaa-f27acd0ae97f" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF556B2F" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="2275dec4-b8d7-4011-bae5-54a6509ba988" />
@@ -30747,6 +30777,32 @@
         <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Healing" enumeration_type_name="VerbalIntent" version="1" />
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="RangeIgnoreVerticalThreshold" enumeration_type_name="SpellFlagList" version="1" />
         <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9a4c96e9-a248-47d6-8a97-c96afe122d5a" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_SHADOWS__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6358db4d-d8dc-4a4f-85df-1c6f1eb0a2f1" />
+        <field name="Name" type="NameTableFieldDefinition" value="DarkServant" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:Summon(60b59751-cdb6-43cd-b7c6-02541cd03174,50,,,,DARK_SERVANT,UNSUMMON_ABLE,SHADOWCURSE_SUMMON_CHECK)" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Gale_ShadowSummon" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h63a92192gb113g4678gb0c4gfd62863ed91c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h38c44cfag3c7cg4d18gad05gd0e49ac8fbbe" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;DarkServant:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Enemy() and not Dead()" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Healing_PrayerOfHealing_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Healing_HealingWord_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="6f42f5f3-7a5a-4441-a02e-71b0450ac4b7,,;,,;29cc8ef2-e45e-4513-8f98-085d0dad7bc1,,;bb428832-db99-4236-8a81-a2737b81d0cc,,;42aaefdc-cf9b-4249-b159-285041851f69,,;,,;20e11c98-fff9-4417-88de-5bcc2368a1bd,,;8dd1cfd4-c954-46f0-bbcc-8d9431284f63,,;fcf4f367-691a-4adc-a2a8-f9ab7709c42b,," />
       </fields>
     </stat_object>
   </stat_objects>

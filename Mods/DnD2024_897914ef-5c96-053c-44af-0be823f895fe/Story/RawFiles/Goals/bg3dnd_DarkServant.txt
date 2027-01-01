@@ -1,0 +1,41 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+IF
+StatusApplied((CHARACTER)_Target,"STRENGTH_DRAIN_CircleOfShadowDruid_2014_ROLL",_,_)
+AND
+Random(4, _Roll)
+THEN
+RemoveStatus(_Target,"STRENGTH_DRAIN_CircleOfShadowDruid_2014_ROLL");
+PROC_bg3dnd_ShadowStrengthDrain(_Target,_Roll);
+
+PROC
+PROC_bg3dnd_ShadowStrengthDrain((CHARACTER)_Target,(INTEGER)_Roll)
+THEN
+ApplyStatus(_Target,"STRENGTH_DRAIN_CircleOfShadowDruid_2014",-1.0,1);
+
+PROC
+PROC_bg3dnd_ShadowStrengthDrain((CHARACTER)_Target,(INTEGER)_Roll)
+AND
+_Roll >= 1
+THEN
+ApplyStatus(_Target,"STRENGTH_DRAIN_CircleOfShadowDruid_2014",-1.0,1);
+
+PROC
+PROC_bg3dnd_ShadowStrengthDrain((CHARACTER)_Target,(INTEGER)_Roll)
+AND
+_Roll >= 2
+THEN
+ApplyStatus(_Target,"STRENGTH_DRAIN_CircleOfShadowDruid_2014",-1.0,1);
+
+PROC
+PROC_bg3dnd_ShadowStrengthDrain((CHARACTER)_Target,(INTEGER)_Roll)
+AND
+_Roll >= 3
+THEN
+ApplyStatus(_Target,"STRENGTH_DRAIN_CircleOfShadowDruid_2014",-1.0,1);
+EXITSECTION
+
+ENDEXITSECTION

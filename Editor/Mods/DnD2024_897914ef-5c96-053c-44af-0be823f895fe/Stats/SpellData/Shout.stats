@@ -10550,6 +10550,17 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f758a41f-fb7d-4c14-86ef-b4b4ad9ef42b" />
+        <field name="Name" type="NameTableFieldDefinition" value="ShadowStealth_CircleOfShadowDruid_2014" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ba7823a9-ebfa-4c14-bef4-b4d7dd310e5d" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2e0a6d7dgd7ecg4bb4g96dbg39a98cb948b5" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h62ff9bd3g8b7ag4b52gbb45gdb2850b24c1d" version="1" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasStatus('FLANKED') and not HasObscuredState(ObscuredState.Clear)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF556B2F" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="7de6dc2a-ad14-493b-b0c4-857c076ec4ee" />
@@ -17913,6 +17924,54 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;UnavailableInDialogs" enumeration_type_name="SpellFlagList" version="1" />
         <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="22330577-b4cb-49ea-ade9-7ff183aa9209" />
         <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="cc1dcf3b-9fc9-4d11-993d-296af54dc67a" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3446915d-fe6c-4c83-8daa-f507f73d29a7" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_SHADOWS__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a833cfd5-c9f9-401a-8b4e-5137a8f01b1f" />
+        <field name="Name" type="NameTableFieldDefinition" value="UmbralForm" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(UMBRAL_FORM,100,100)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Darkness" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5638e06dg4c6bg4503gbcddg83a892513a1b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf2a460d2ga31fg43b2gb48dgadf991600e0c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(ProficiencyBonus,Cold)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(UMBRAL_FORM,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;WildShape:1;" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="UnavailableInDialogs" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Buff_WildShape_L1to3" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Loop_Buff_WildShape_L1to3" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Buff_WildShapeBadger_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="22ceaac1-3968-469d-b4d5-15a0914af799,,;,,;79fd8d9f-7792-4b25-a89d-0ae60a4ce985,,;721abca5-2d52-4317-82a3-2a2e970a7a16,,;bd7e60ea-fc63-4bad-8219-760b05893bda,,;,,;fbe4f9d7-7dd5-4a76-b75d-c6da3c80c21f,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="22330577-b4cb-49ea-ade9-7ff183aa9209" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="cc1dcf3b-9fc9-4d11-993d-296af54dc67a" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0dc25dc1-a225-4f3a-9186-ee59cf596308" />
+        <field name="Name" type="NameTableFieldDefinition" value="UmbralForm_Hide" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="ba7823a9-ebfa-4c14-bef4-b4d7dd310e5d" />
+        <field name="RequirementConditions" type="StringTableFieldDefinition" value="not HasStatus('FLANKED') and not HasObscuredState(ObscuredState.Clear)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5d4341b8-8819-4368-b0f7-49e93b5b2b29" />
+        <field name="Name" type="NameTableFieldDefinition" value="UmbralForm_Dismiss" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7ac0bf18-5fc2-407e-936a-41cc54a3eced" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="RemoveStatus(UMBRAL_FORM)" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h8449650ag2cf6g4411gb21cg25fc3f4632ca" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1137ca6ag9330g40c0gbbf7g9928f7a00149" version="1" />
       </fields>
     </stat_object>
   </stat_objects>

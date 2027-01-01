@@ -4321,3 +4321,21 @@ data "Conditions" "IsAbleToReact(context.Observer) and not Self(context.Target,c
 data "Properties" "RestoreResource(SELF,HitPointDice08,1,0);ApplyStatus(OBSERVER_OBSERVER,BLOOD_BOON,100,2);"
 data "Cost" "ReactionActionPoint:1;BloodBoon:1;"
 data "InterruptDefaultValue" "Ask;Enabled"
+
+new entry "__CIRCLE_OF_SHADOWS__"
+type "InterruptData"
+
+new entry "Interrupt_UmbralForm"
+type "InterruptData"
+data "DisplayName" "hebe96771gd9b4g4c74g8d89g914469757e17;1"
+data "Description" "h310f6478g4d34g4ba4g8705g6ff7d0b35288;1"
+data "DescriptionParams" "DealDamage(ProficiencyBonus,Cold)"
+data "Icon" "GenericIcon_DamageType_Cold"
+data "InterruptContext" "OnCastHit"
+data "InterruptContextScope" "Self"
+data "Container" "YesNoDecision"
+data "Conditions" "IsAbleToReact(context.Observer) and Self(context.Target,context.Observer) and Enemy(context.Source,context.Observer) and IsMeleeAttack() and HasDamageEffectFlag(DamageFlags.Hit) and not AnyEntityIsItem()"
+data "Properties" "DealDamage(OBSERVER_SOURCE,ProficiencyBonus,Cold,Magical)"
+data "Cost" "ReactionActionPoint:1"
+data "InterruptDefaultValue" "Ask;Enabled"
+

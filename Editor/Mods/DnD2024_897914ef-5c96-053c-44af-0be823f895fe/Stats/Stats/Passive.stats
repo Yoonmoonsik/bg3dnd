@@ -4816,6 +4816,24 @@
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="DealDamage(1d8,Thunder,,,0,,true,true)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="db5d4a20-548b-47b3-9500-9d12cbae9806" />
+        <field name="Name" type="NameTableFieldDefinition" value="SunlightWeakness_CircleOfShadowDruid_2014" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="4dbc19aa-0625-4bab-8a1c-3773ac2b6d4b" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hec56ed65gc66eg4c0cg8bb8g790f0535983b" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="IF(IsInSunlight(context.Target)):Disadvantage(AttackRoll);IF(IsInSunlight(context.Target)):Disadvantage(AllSavingThrows);IF(IsInSunlight(context.Target)):Disadvantage(AllAbilities)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="25debe80-bdd2-45ff-86ca-7cc1eb1d832a" />
+        <field name="Name" type="NameTableFieldDefinition" value="StrengthDrainRest_CircleOfShadowDruid_2014" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnShortRest;OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(STRENGTH_DRAIN_CircleOfShadowDruid_2014)" />
+      </fields>
+    </stat_object>
     <stat_object color="#FF556B2F" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="767be56d-70f8-4c42-8a98-f2b7a74f4ef5" />
@@ -17263,7 +17281,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="43f02703-31aa-4337-b2c4-04a1a8aa21c9" />
         <field name="Name" type="NameTableFieldDefinition" value="MAG_Druid_Wildshape_TempHP_Passive" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="f567071d-409b-4501-bef2-37397f270369" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('MAG_DRUID_WILDSHAPE_TEMP_HP') and (StatusHasStatusGroup(context.StatusId, 'SG_Polymorph_BeastShape') or StatusId('WILDSHAPE_STARRY_ARCHER_PLAYER') or StatusId('WILDSHAPE_STARRY_CHALICE_PLAYER') or StatusId('WILDSHAPE_STARRY_DRAGON_PLAYER') or StatusId('WILDSHAPE_SEA'))):ApplyStatus(MAG_DRUID_WILDSHAPE_TEMP_HP, 100, -1)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('MAG_DRUID_WILDSHAPE_TEMP_HP') and (StatusHasStatusGroup(context.StatusId, 'SG_Polymorph_BeastShape') or StatusId('WILDSHAPE_STARRY_ARCHER_PLAYER') or StatusId('WILDSHAPE_STARRY_CHALICE_PLAYER') or StatusId('WILDSHAPE_STARRY_DRAGON_PLAYER') or StatusId('WILDSHAPE_SEA') or StatusId('UMBRAL_FORM'))):ApplyStatus(MAG_DRUID_WILDSHAPE_TEMP_HP, 100, -1)" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6b7bf055g23feg4c07g91e8g299ae0aa31c1" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2" />
       </fields>
@@ -19308,6 +19326,70 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6,Necrotic)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_Mag_Bloodfeeding" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4610" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6f3918ac-c7f8-404a-8ebc-2db767bac73f" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_SHADOWS__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="31fce045-2a33-4315-ab29-a21a3afbd42a" />
+        <field name="Name" type="NameTableFieldDefinition" value="CircleOfShadows_3_CircleOfShadowsSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfde58792g24e5g46fdgbcb9g65cbfdfc81b6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h55a2bc37gc1fcg48a5g8e23g542741da68cb" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_Bane" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4703" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6a2d17a3-c2c0-4bf8-bff7-424ac0e98394" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shadows_3_UmbralForm" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5638e06dg4c6bg4503gbcddg83a892513a1b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf2a460d2ga31fg43b2gb48dgadf991600e0c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(ProficiencyBonus,Cold)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Darkness" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4703" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_UmbralForm);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="970d0201-2767-4268-9092-a9762fd156b6" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shadows_6_DarkServant" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h63a92192gb113g4678gb0c4gfd62863ed91c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h38c44cfag3c7cg4d18gad05gd0e49ac8fbbe" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Gale_ShadowSummon" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4706" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Target_DarkServant);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="4d7c5dd8-b905-4a4e-a44c-3643314d5c11" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shadows_6_DarkServant_Resource" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4706" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnEquip;OnProficiencyChange;OnCreate;OnLongRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(DarkServant,1,0);IF(AbilityGreaterThan('Wisdom',13,context.Source)):ActionResource(DarkServant,1,0);IF(AbilityGreaterThan('Wisdom',15,context.Source)):ActionResource(DarkServant,1,0);IF(AbilityGreaterThan('Wisdom',17,context.Source)):ActionResource(DarkServant,1,0);IF(AbilityGreaterThan('Wisdom',19,context.Source)):ActionResource(DarkServant,1,0);IF(AbilityGreaterThan('Wisdom',21,context.Source)):ActionResource(DarkServant,1,0);IF(AbilityGreaterThan('Wisdom',23,context.Source)):ActionResource(DarkServant,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="93b1c48d-5146-4f4d-be6a-ea0d2950fce3" />
+        <field name="Name" type="NameTableFieldDefinition" value="Shadows_10_ShadowMass" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6211060aga28ag4964ga898g053afbbf31da" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha2812f9cg95d6g464bg92c8ge89f90b257d6" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Darkness" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4710" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
       </fields>
     </stat_object>
