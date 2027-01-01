@@ -1,0 +1,90 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+DB_bg3dnd_EntropySlot("Melee Main Weapon");
+DB_bg3dnd_EntropySlot("Melee Offhand Weapon");
+DB_bg3dnd_EntropySlot("Ranged Main Weapon");
+DB_bg3dnd_EntropySlot("Ranged Offhand Weapon");
+
+KBSECTION
+IF
+Unequipped(_MagicItem, _Char)
+AND
+HasActiveStatus(_MagicItem, "ENTROPY_WEAPON_ACID", 1)
+THEN
+RemoveStatus(_MagicItem, "ENTROPY_WEAPON_ACID", NULL_00000000-0000-0000-0000-000000000000);
+
+IF
+Unequipped(_MagicItem, _Char)
+AND
+HasActiveStatus(_MagicItem, "ENTROPY_WEAPON_COLD", 1)
+THEN
+RemoveStatus(_MagicItem, "ENTROPY_WEAPON_COLD", NULL_00000000-0000-0000-0000-000000000000);
+
+IF
+Unequipped(_MagicItem, _Char)
+AND
+HasActiveStatus(_MagicItem, "ENTROPY_WEAPON_FIRE", 1)
+THEN
+RemoveStatus(_MagicItem, "ENTROPY_WEAPON_FIRE", NULL_00000000-0000-0000-0000-000000000000);
+
+IF
+Unequipped(_MagicItem, _Char)
+AND
+HasActiveStatus(_MagicItem, "ENTROPY_WEAPON_LIGHTNING", 1)
+THEN
+RemoveStatus(_MagicItem, "ENTROPY_WEAPON_LIGHTNING", NULL_00000000-0000-0000-0000-000000000000);
+
+IF
+Unequipped(_MagicItem, _Char)
+AND
+HasActiveStatus(_MagicItem, "ENTROPY_WEAPON_NECROTIC", 1)
+THEN
+RemoveStatus(_MagicItem, "ENTROPY_WEAPON_NECROTIC", NULL_00000000-0000-0000-0000-000000000000);
+PROC
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, (STRING)_Status)
+AND
+DB_bg3dnd_EntropySlot(_Slot)
+AND
+GetEquippedItem(_Char, _Slot, _Item)
+AND
+HasActiveStatus(_Item, _Status, 1)
+THEN
+RemoveStatus(_Item, _Status, NULL_00000000-0000-0000-0000-000000000000);
+
+IF
+StatusApplied(_Char, "ENTROPY_WEAPON_CLEAR_ACID", _, _)
+THEN
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_ACID");
+
+IF
+StatusApplied(_Char, "ENTROPY_WEAPON_CLEAR_COLD", _, _)
+THEN
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_COLD");
+
+IF
+StatusApplied(_Char, "ENTROPY_WEAPON_CLEAR_FIRE", _, _)
+THEN
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_FIRE");
+
+IF
+StatusApplied(_Char, "ENTROPY_WEAPON_CLEAR_LIGHTNING", _, _)
+THEN
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_LIGHTNING");
+
+IF
+StatusApplied(_Char, "ENTROPY_WEAPON_CLEAR_NECROTIC", _, _)
+THEN
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_NECROTIC");
+
+IF
+StatusRemoved(_Char, "RUIN_INCARNATE_6", _, _)
+THEN
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_ACID");
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_COLD");
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_FIRE");
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_LIGHTNING");
+PROC_bg3dnd_EntropyClear((CHARACTER)_Char, "ENTROPY_WEAPON_NECROTIC");
+EXITSECTION
+
+ENDEXITSECTION

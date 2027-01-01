@@ -17974,5 +17974,354 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1137ca6ag9330g40c0gbbf7g9928f7a00149" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="96705aea-6863-4419-ae2c-a47b43724528" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_ENTROPY__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e99d4191-8f59-418d-93db-72ff31df7bca" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicPower" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_CatastrophicPower_Cataclysm;Shout_CatastrophicPower_Smite;Shout_CatastrophicPower_Mastery" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Explosion" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h44cbc5edg0f1eg4dd2g9ee0g1954ff5999e4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h421cd95ag42e3g4e4dg8c8dga0297848b1e0" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Requirements" type="StringTableFieldDefinition" value="!Combat" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;ec05d085-8b95-4c3a-9b7b-f2a562cdf41c,,;366a6dc9-0ed6-4590-adbc-d4909de5c341,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="fc590267-a036-4cdc-8675-91ca8dcd70c5" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="50b8ad8a-1cb5-45d6-82ef-73bca4c5ce27" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_HaloOfSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_HaloOfSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="730b250f-8cbc-41b1-9021-04d6f86943d6" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicPower_Cataclysm" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicPower" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_CATACLYSM,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self() and not HasStatus('CATASTROPHIC_CATACLYSM')" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ElementalAffinity_ExtraDamage" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1ab6b51bg6a33g42d4gb094g93585fe0c11d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h941253ddg5335g4745g9a69ga9bd90ffca7c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(1d6,Fire)" />
+        <field name="Requirements" type="StringTableFieldDefinition" value="!Combat" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;ec05d085-8b95-4c3a-9b7b-f2a562cdf41c,,;366a6dc9-0ed6-4590-adbc-d4909de5c341,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="fc590267-a036-4cdc-8675-91ca8dcd70c5" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="50b8ad8a-1cb5-45d6-82ef-73bca4c5ce27" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_HaloOfSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_HaloOfSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1e6604ec-d113-4f65-a251-320450854b38" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicPower_Smite" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicPower" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_SMITE,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self() and not HasStatus('CATASTROPHIC_SMITE')" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_RuneStrike" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hf0f6ab27g8f10g4789g86f8g3a4931f1408a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he4366551gf43bg4795gb4c7g3c6c2b286e08" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d8,Necrotic);DealDamage(1d8,Necrotic)" />
+        <field name="Requirements" type="StringTableFieldDefinition" value="!Combat" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;ec05d085-8b95-4c3a-9b7b-f2a562cdf41c,,;366a6dc9-0ed6-4590-adbc-d4909de5c341,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="fc590267-a036-4cdc-8675-91ca8dcd70c5" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="50b8ad8a-1cb5-45d6-82ef-73bca4c5ce27" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_HaloOfSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_HaloOfSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ec3cd267-4dd0-43d0-b719-ec4c0f7fd94c" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicPower_Mastery" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicPower" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self() and not HasStatus('CATASTROPHIC_MASTERY')" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_WeaponMaster" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hef51ff7dgf1d7g4cf1g860ag76d3b88d4090" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Requirements" type="StringTableFieldDefinition" value="!Combat" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerShortRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;ec05d085-8b95-4c3a-9b7b-f2a562cdf41c,,;366a6dc9-0ed6-4590-adbc-d4909de5c341,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="fc590267-a036-4cdc-8675-91ca8dcd70c5" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="50b8ad8a-1cb5-45d6-82ef-73bca4c5ce27" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_HaloOfSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_HaloOfSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="542d0f08-c0c2-4732-a725-b9667c8551c3" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery_Cleave;Shout_CatastrophicMastery_Graze;Shout_CatastrophicMastery_Nick;Shout_CatastrophicMastery_Push;Shout_CatastrophicMastery_Sap;Shout_CatastrophicMastery_Slow;Shout_CatastrophicMastery_Topple;Shout_CatastrophicMastery_Vex" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_WeaponMaster" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hef51ff7dgf1d7g4cf1g860ag76d3b88d4090" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1b5b4e12-700b-4154-a100-a73cf76b8564" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery_Cleave" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_CLEAVE,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Cleave_New" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbefb6991ga3f2g4e18g8067gf586c95f51e6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_CLEAVE,100,-1)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1af93ba5-347e-490c-bcde-6696f42196bb" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery_Graze" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_GRAZE,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Slash" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7d5c53e0g9ec3g48b3gba6fg85f6a9e5ee2d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_GRAZE,100,-1)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3cafba6b-547b-42b5-bbbf-ec552ce7054d" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery_Nick" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_NICK,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Multiattack_WhirlwindAttack" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h4f7eaf24g9f95g49afg9263ga728a4ab3d20" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_NICK,100,-1)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="25281ef7-8e68-49c7-8623-65e9f6fd9686" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery_Push" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_PUSH,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_PushingAttack_Ranged" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h7dbdbbadg535eg4119g9334gc47ad5648b42" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_PUSH,100,-1)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bc790d26-6920-4ad5-b50d-947bc9436965" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery_Sap" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_SAP,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_ConcussiveSmash" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb44f559eg4956g4dadga818g5bbdcb08c770" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_SAP,100,-1)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="67d80325-8b1b-40ac-82f4-7d6f28578d8e" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery_Slow" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_SLOW,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_HamstringShot" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5377feebg107bg4506g82f7g8609cc9e489e" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_SLOW,100,-1)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6153a31b-df96-46ef-b149-98c439536204" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery_Topple" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_TOPPLE,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Topple" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3900ed00g9799g4d99gaf45g245868422f27" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_TOPPLE,100,-1)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="64c3d3a5-0a66-43c6-bda3-0868f86e9388" />
+        <field name="Name" type="NameTableFieldDefinition" value="CatastrophicMastery_Vex" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_CatastrophicMastery" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_VEX,100,-1)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_OpeningAttack" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h45a1adfagf517g465dg868fgd9150780016b" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h44289e51g1539g48a8gae64g4dc5094e7209" version="1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CATASTROPHIC_MASTERY_VEX,100,-1)" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="f1b3ab14-6a77-4a77-a3af-f1f3805a24c2" />
+        <field name="Name" type="NameTableFieldDefinition" value="RuinIncarnate" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;WildShape:1;" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;UnavailableInDialogs" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not ClassLevelHigherOrEqualThan(6,'Druid')):ApplyStatus(RUIN_INCARNATE,100,100);IF(ClassLevelHigherOrEqualThan(6,'Druid')):ApplyStatus(RUIN_INCARNATE_6,100,100)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_RuinIncarnate" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1c452e10gfd1ag461dgb1cfgb47e69302b33" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hadb1f741g9b3eg444dgb733g03076ea12f9b" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(RUIN_INCARNATE,100,100)" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;fb6ce5ad-6b56-4695-89c3-9133a44a763d,,;0cdd6ae5-cf8a-4fc6-8ff5-2cdbd5176046,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="6381a064-4df7-4818-b111-042e4d4a8408" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="66587e5c-9ef5-4545-a76a-2a1353bdf2cc" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SymbioticEntity" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SymbioticEntity" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Action_Cast_Druid_SymbioticEntity" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="51be03fa-6b9e-4580-899f-21d43b39fa1e" />
+        <field name="Name" type="NameTableFieldDefinition" value="ShakeTheEarth" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,SHAKE_THE_EARTH,100,100);ApplyStatus(PRONE,100,2,,,,not SavingThrow(Ability.Dexterity,SourceSpellDC(10,context.Source,Ability.Wisdom)))" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="9" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Self() and not Dead()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Enlarge" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1d3f3631gb888g4f10g8503gc5d44463b8e0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfa094fe3g9a30g4d11gba88gcec698e0621e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(1d4,Bludgeoning)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(SHAKE_THE_EARTH,100,100)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="Cooldown" type="EnumerationTableFieldDefinition" value="OncePerRest" enumeration_type_name="CooldownType" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Thunder_Thunderwave_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Control" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;UnavailableInDialogs" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="cc6063ad-e800-4e2d-baee-6620dae744ca,,;,,;59a9ac6e-ece1-4ab7-8c2a-3fbf8961e554,,;446677f9-b1f1-4cad-9f25-e1779bb9be39,,;a0a15c9e-0cbc-4086-90ff-a932c3027a98,,;,,;c7afcdc2-f42d-4aa7-b400-9794ba1ec84b,,;,,;,," />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="2ca9a5c6-004a-4e4e-8783-7f0e540e8735" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="d334dd3a-7358-47e1-8e08-c1895a1c936d" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="2a9586ab-5569-49cb-a182-d08d4eddb491" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Action_Prepare_Druid_SpreadingSpores" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Action_Loop_Druid_SpreadingSpores" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>

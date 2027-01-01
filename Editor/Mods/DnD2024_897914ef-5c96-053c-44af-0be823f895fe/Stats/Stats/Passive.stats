@@ -17281,7 +17281,7 @@
         <field name="UUID" type="IdTableFieldDefinition" value="43f02703-31aa-4337-b2c4-04a1a8aa21c9" />
         <field name="Name" type="NameTableFieldDefinition" value="MAG_Druid_Wildshape_TempHP_Passive" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="f567071d-409b-4501-bef2-37397f270369" />
-        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('MAG_DRUID_WILDSHAPE_TEMP_HP') and (StatusHasStatusGroup(context.StatusId, 'SG_Polymorph_BeastShape') or StatusId('WILDSHAPE_STARRY_ARCHER_PLAYER') or StatusId('WILDSHAPE_STARRY_CHALICE_PLAYER') or StatusId('WILDSHAPE_STARRY_DRAGON_PLAYER') or StatusId('WILDSHAPE_SEA') or StatusId('UMBRAL_FORM'))):ApplyStatus(MAG_DRUID_WILDSHAPE_TEMP_HP, 100, -1)" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="IF(not HasStatus('MAG_DRUID_WILDSHAPE_TEMP_HP') and (StatusHasStatusGroup(context.StatusId, 'SG_Polymorph_BeastShape') or StatusId('WILDSHAPE_STARRY_ARCHER_PLAYER') or StatusId('WILDSHAPE_STARRY_CHALICE_PLAYER') or StatusId('WILDSHAPE_STARRY_DRAGON_PLAYER') or StatusId('WILDSHAPE_SEA') or StatusId('UMBRAL_FORM') or StatusId('RUIN_INCARNATE') or StatusId('RUIN_INCARNATE_6'))):ApplyStatus(MAG_DRUID_WILDSHAPE_TEMP_HP, 100, -1)" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h6b7bf055g23feg4c07g91e8g299ae0aa31c1" version="1" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="2" />
       </fields>
@@ -19390,6 +19390,128 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha2812f9cg95d6g464bg92c8ge89f90b257d6" version="1" />
         <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Darkness" />
         <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4710" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0f13ad8e-55c3-40d6-8b8e-57a6dc0d350f" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_ENTROPY__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e801ac6a-8fae-4a68-8174-c71e710411aa" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_3_CatastrophicPower" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h44cbc5edg0f1eg4dd2g9ee0g1954ff5999e4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h421cd95ag42e3g4e4dg8c8dga0297848b1e0" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Explosion" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4603" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_CatastrophicPower);" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7a1a5e5a-8955-4d2d-b9d3-495ec56aee62" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_3_RuinIncarnate" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1c452e10gfd1ag461dgb1cfgb47e69302b33" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hadb1f741g9b3eg444dgb733g03076ea12f9b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_RuinIncarnate" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4603" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_RuinIncarnate);" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="79ff594b-2662-4fe6-b186-300462b4487c" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_6_ManyRoadsToRuin" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfad37991gbe9ag4d35g8390ge55b4017044a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hf1a70d4bg971dg4d36g9d19g13ff9ac7323b" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Necrotic" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4606" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a4a0c779-8d6e-4dd0-82f5-f9f9d0453b08" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_6_WeaponDamage_Acid" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2a10ddafg5404g4168g9ea3g5b815e74acf2" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8684949cg424cg4a94g85d6g3d04b673bfa8" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Acid" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="ToggleGroup" type="StringTableFieldDefinition" value="EntropyWeaponDamage" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnTurn" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,ENTROPY_WEAPON_ACID,100,100);ApplyEquipmentStatus(MeleeOffHand,ENTROPY_WEAPON_ACID,100,100);ApplyEquipmentStatus(RangedMainHand,ENTROPY_WEAPON_ACID,100,100);ApplyEquipmentStatus(RangedOffHand,ENTROPY_WEAPON_ACID,100,100)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(ENTROPY_WEAPON_CLEAR_ACID,100,1)" />
+        <field name="ToggleOnFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(DUMMY_STATUS,100,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="292d8ba0-d0ee-41db-bbc8-c1342484b57f" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_6_WeaponDamage_Cold" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a4a0c779-8d6e-4dd0-82f5-f9f9d0453b08" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h135a86bcg2b6dg4c7dga0f5g594baaad33f0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2e2c530ag13c4g48adg9646g7581c61a617e" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Cold" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,ENTROPY_WEAPON_COLD,100,100);ApplyEquipmentStatus(MeleeOffHand,ENTROPY_WEAPON_COLD,100,100);ApplyEquipmentStatus(RangedMainHand,ENTROPY_WEAPON_COLD,100,100);ApplyEquipmentStatus(RangedOffHand,ENTROPY_WEAPON_COLD,100,100)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(ENTROPY_WEAPON_CLEAR_COLD,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6c4bedfb-f2f9-4318-ab7c-8c37a42efcd8" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_6_WeaponDamage_Fire" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a4a0c779-8d6e-4dd0-82f5-f9f9d0453b08" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3133aa41g2d77g4c11gaba2g5ad871f163f6" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h504c0010g0099g4ad2ga463g667ca7531a21" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Fire" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,ENTROPY_WEAPON_FIRE,100,100);ApplyEquipmentStatus(MeleeOffHand,ENTROPY_WEAPON_FIRE,100,100);ApplyEquipmentStatus(RangedMainHand,ENTROPY_WEAPON_FIRE,100,100);ApplyEquipmentStatus(RangedOffHand,ENTROPY_WEAPON_FIRE,100,100)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(ENTROPY_WEAPON_CLEAR_FIRE,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3b736400-6296-4b99-afce-8501eafafd65" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_6_WeaponDamage_Lightning" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a4a0c779-8d6e-4dd0-82f5-f9f9d0453b08" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbc144922gc1d5g448dga79ag195dc2bb48ee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h486a92degfc48g457dg8697ge8a5f7734926" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Lightning" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,ENTROPY_WEAPON_LIGHTNING,100,100);ApplyEquipmentStatus(MeleeOffHand,ENTROPY_WEAPON_LIGHTNING,100,100);ApplyEquipmentStatus(RangedMainHand,ENTROPY_WEAPON_LIGHTNING,100,100);ApplyEquipmentStatus(RangedOffHand,ENTROPY_WEAPON_LIGHTNING,100,100)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(ENTROPY_WEAPON_CLEAR_LIGHTNING,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="75baa4c2-eb17-456c-b5d4-98dce588ee63" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_6_WeaponDamage_Necrotic" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a4a0c779-8d6e-4dd0-82f5-f9f9d0453b08" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h40daddcfg2816g48aeg8165g1a16ec94e9c2" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hbb120e32gfec0g4703g990bg60c48146d0ad" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Necrotic" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsToggled;ToggledDefaultAddToHotbar" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="ApplyEquipmentStatus(MeleeMainHand,ENTROPY_WEAPON_NECROTIC,100,100);ApplyEquipmentStatus(MeleeOffHand,ENTROPY_WEAPON_NECROTIC,100,100);ApplyEquipmentStatus(RangedMainHand,ENTROPY_WEAPON_NECROTIC,100,100);ApplyEquipmentStatus(RangedOffHand,ENTROPY_WEAPON_NECROTIC,100,100)" />
+        <field name="ToggleOffFunctors" type="FunctorsTableFieldDefinition" value="ApplyStatus(ENTROPY_WEAPON_CLEAR_NECROTIC,100,1)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="01ecc8e2-8bf2-4359-99cc-be9e38d53612" />
+        <field name="Name" type="NameTableFieldDefinition" value="Entropy_10_ShakeTheEarth" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1d3f3631gb888g4f10g8503gc5d44463b8e0" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfa094fe3g9a30g4d11gba88gcec698e0621e" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(9);DealDamage(1d4,Bludgeoning)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Transmutation_Enlarge" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4610" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ShakeTheEarth);" />
         <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
       </fields>
     </stat_object>

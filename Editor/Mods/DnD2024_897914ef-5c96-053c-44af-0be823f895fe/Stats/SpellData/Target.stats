@@ -30805,5 +30805,521 @@
         <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="6f42f5f3-7a5a-4441-a02e-71b0450ac4b7,,;,,;29cc8ef2-e45e-4513-8f98-085d0dad7bc1,,;bb428832-db99-4236-8a81-a2737b81d0cc,,;42aaefdc-cf9b-4249-b159-285041851f69,,;,,;20e11c98-fff9-4417-88de-5bcc2368a1bd,,;8dd1cfd4-c954-46f0-bbcc-8d9431284f63,,;fcf4f367-691a-4adc-a2a8-f9ab7709c42b,," />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0f05300c-6995-42f7-9c2f-5883f065989d" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_ENTROPY__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7719ea29-d56d-4fe2-a006-abeaedafe288" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid;Target_ElementalCataclysm_Cold;Target_ElementalCataclysm_Fire;Target_ElementalCataclysm_Lightning" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_ElementalAffinity_ExtraDamage" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h1ab6b51bg6a33g42d4gb094g93585fe0c11d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h941253ddg5335g4745g9a69ga9bd90ffca7c" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(1d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;IsLinkedSpellContainer;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Item() and not Dead()" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;38cdb41c-2eec-4e03-bb31-83cff0346c35,,;85414f5f-b448-4dda-9370-1b6c4b38b561,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0f9f4f2b-3ace-4f43-896a-30728e3cc91a" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Acid" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SourceSpellDC(10,context.Source,Ability.Wisdom))" />
+        <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="68605e87-0308-4661-94d9-6fdb939c6e65" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="41193b01-e0c2-4945-ba40-7c3464b71bc0" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="3d48b43d-1f17-4947-aa43-c142288d3f29" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Acid" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h818e000dga7e9g4653gb2f3gd323a9dfb52c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h941253ddg5335g4745g9a69ga9bd90ffca7c" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Acid" enumeration_type_name="Damage Type" version="1" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Acid_Gen_L1to3" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Acid_Gen_L1to3_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Acid_AcidSplash_L1to3" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(1d6,Acid,Magical);ApplyStatus(ENTROPY_VULNERABILITY_ACID,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(1d6/2,Acid,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(1d6,Acid)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d6,Acid)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Item() and not Dead()" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;38cdb41c-2eec-4e03-bb31-83cff0346c35,,;85414f5f-b448-4dda-9370-1b6c4b38b561,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a1111670-8240-4129-8b03-4740dbb20ebe" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Cold" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SourceSpellDC(10,context.Source,Ability.Wisdom))" />
+        <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="ca0f686d-e509-4105-9329-fcc09f238b07" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="f4aab3ad-a4ad-48e1-9052-3808e2b65981" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="5600d296-764d-43f8-b781-2bfcd6cf7312" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Cold" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he3db5941gf768g4dc3g9e1bg89554c2a0165" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h941253ddg5335g4745g9a69ga9bd90ffca7c" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Cold" enumeration_type_name="Damage Type" version="1" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Ice_ConeOfCold_L4to5" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Ice_ConeOfCold_L4to5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(1d6,Cold,Magical);ApplyStatus(ENTROPY_VULNERABILITY_COLD,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(1d6/2,Cold,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(1d6,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Item() and not Dead()" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;38cdb41c-2eec-4e03-bb31-83cff0346c35,,;85414f5f-b448-4dda-9370-1b6c4b38b561,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="62e8a2b5-7bdd-4d39-a9fa-973770f71757" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Fire" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SourceSpellDC(10,context.Source,Ability.Wisdom))" />
+        <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="e949df78-2781-4252-8397-5607a947734b" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="f2cc8572-ef49-414a-bc5d-0002e9f9fae3" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="bcdbef29-f309-4d72-b12b-aa264e676786" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Fire" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h55acf82age3c6g405cga580geec223c0f232" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h941253ddg5335g4745g9a69ga9bd90ffca7c" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Fire" enumeration_type_name="Damage Type" version="1" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_FlameStrike_L4to5" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Loop_Damage_FlameStrike_L4to5" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_FlameStrike_L4to5" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_FlameStrike_L4to5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(1d6,Fire,Magical);ApplyStatus(ENTROPY_VULNERABILITY_FIRE,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(1d6/2,Fire,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(1d6,Fire)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Item() and not Dead()" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;38cdb41c-2eec-4e03-bb31-83cff0346c35,,;85414f5f-b448-4dda-9370-1b6c4b38b561,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8dea48db-b497-48af-b116-e077d9ed4306" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Lightning" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SourceSpellDC(10,context.Source,Ability.Wisdom))" />
+        <field name="PositionEffect" type="GuidObjectTableFieldDefinition" value="c87817d5-c174-4a9a-a3af-0afd06e17c70" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="77241e8c-ae8d-4402-92d8-a871ce64d86f" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="10fc784a-4312-47a8-a6b8-6b529c646ac4" />
+        <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Lightning" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hd12cf5e8g552ag44f5g89b9g680a40781bd4" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h941253ddg5335g4745g9a69ga9bd90ffca7c" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsHarmful;Temporary" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="DamageType" type="EnumerationTableFieldDefinition" value="Lightning" enumeration_type_name="Damage Type" version="1" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Lightning_Gen_L1to3" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Prepare_Damage_Lightning_Gen_L1to3_Loop" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Damage_Lightning_CallLightning_L1to3" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Damage_Lightning_CallLightning_L1to3" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(1d6,Lightning,Magical);ApplyStatus(ENTROPY_VULNERABILITY_LIGHTNING,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(1d6/2,Lightning,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(1d6,Lightning)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(1d6,Lightning)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:1" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="18" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Item() and not Dead()" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Dexterity" />
+        <field name="PreviewCursor" type="EnumerationTableFieldDefinition" value="Cast" enumeration_type_name="CursorMode" version="1" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;38cdb41c-2eec-4e03-bb31-83cff0346c35,,;85414f5f-b448-4dda-9370-1b6c4b38b561,,;d8925ce4-d6d9-400c-92f5-ad772ef7f178,,;,,;eadedcce-d01b-4fbb-a1ae-d218f13aa5d6,,;,,;,," />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="565d9849-166d-434f-bfa7-2e6de5c97317" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7719ea29-d56d-4fe2-a006-abeaedafe288" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid_2;Target_ElementalCataclysm_Cold_2;Target_ElementalCataclysm_Fire_2;Target_ElementalCataclysm_Lightning_2" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(2d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e8f62cbc-db34-4ef6-ab18-679e0d1d64fa" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Acid_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f9f4f2b-3ace-4f43-896a-30728e3cc91a" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_2" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d6,Acid,Magical);ApplyStatus(ENTROPY_VULNERABILITY_ACID,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(2d6/2,Acid,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(2d6,Acid)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6,Acid)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2cf0cd1f-8394-4bbd-9e9d-2456765bfe9c" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Cold_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a1111670-8240-4129-8b03-4740dbb20ebe" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_2" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Cold" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d6,Cold,Magical);ApplyStatus(ENTROPY_VULNERABILITY_COLD,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(2d6/2,Cold,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(2d6,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="51d857f1-e988-47e3-b97b-8a7af11db7d3" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Fire_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="62e8a2b5-7bdd-4d39-a9fa-973770f71757" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_2" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Fire" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d6,Fire,Magical);ApplyStatus(ENTROPY_VULNERABILITY_FIRE,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(2d6/2,Fire,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(2d6,Fire)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e6849d4c-7631-431e-86d0-ec2d7d71f43c" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Lightning_2" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8dea48db-b497-48af-b116-e077d9ed4306" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_2" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Lightning" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="2" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(2d6,Lightning,Magical);ApplyStatus(ENTROPY_VULNERABILITY_LIGHTNING,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(2d6/2,Lightning,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(2d6,Lightning)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(2d6,Lightning)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="59bd521e-b639-4173-a0df-7fcb7352764e" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7719ea29-d56d-4fe2-a006-abeaedafe288" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid_3;Target_ElementalCataclysm_Cold_3;Target_ElementalCataclysm_Fire_3;Target_ElementalCataclysm_Lightning_3" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(3d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="77d6f50d-e3c1-464e-8e9b-d3266ea430e4" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Acid_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f9f4f2b-3ace-4f43-896a-30728e3cc91a" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(3d6,Acid,Magical);ApplyStatus(ENTROPY_VULNERABILITY_ACID,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(3d6/2,Acid,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(3d6,Acid)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d6,Acid)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="72889fef-f95f-4a23-956f-89ddca5e3a40" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Cold_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a1111670-8240-4129-8b03-4740dbb20ebe" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Cold" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(3d6,Cold,Magical);ApplyStatus(ENTROPY_VULNERABILITY_COLD,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(3d6/2,Cold,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(3d6,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e33b9692-f07f-43fc-ab50-68f75412747c" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Fire_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="62e8a2b5-7bdd-4d39-a9fa-973770f71757" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Fire" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(3d6,Fire,Magical);ApplyStatus(ENTROPY_VULNERABILITY_FIRE,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(3d6/2,Fire,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(3d6,Fire)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9d007697-b876-4005-b525-6466dd3bb692" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Lightning_3" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8dea48db-b497-48af-b116-e077d9ed4306" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_3" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Lightning" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="3" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(3d6,Lightning,Magical);ApplyStatus(ENTROPY_VULNERABILITY_LIGHTNING,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(3d6/2,Lightning,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(3d6,Lightning)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(3d6,Lightning)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:3" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="03a9abb3-0ff0-4470-8402-eda87fdc612f" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7719ea29-d56d-4fe2-a006-abeaedafe288" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid_4;Target_ElementalCataclysm_Cold_4;Target_ElementalCataclysm_Fire_4;Target_ElementalCataclysm_Lightning_4" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(4d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="02274b37-16ac-463b-8351-71c85565d850" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Acid_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f9f4f2b-3ace-4f43-896a-30728e3cc91a" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d6,Acid,Magical);ApplyStatus(ENTROPY_VULNERABILITY_ACID,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(4d6/2,Acid,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(4d6,Acid)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d6,Acid)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="173eebb6-4069-4b59-b89f-7e8112cec6e7" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Cold_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a1111670-8240-4129-8b03-4740dbb20ebe" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Cold" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d6,Cold,Magical);ApplyStatus(ENTROPY_VULNERABILITY_COLD,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(4d6/2,Cold,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(4d6,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="817403bf-77c4-43d5-b55e-04f5d325bf17" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Fire_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="62e8a2b5-7bdd-4d39-a9fa-973770f71757" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Fire" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d6,Fire,Magical);ApplyStatus(ENTROPY_VULNERABILITY_FIRE,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(4d6/2,Fire,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(4d6,Fire)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="21e17c75-6c9c-493a-9a20-c95d9f00bd75" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Lightning_4" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8dea48db-b497-48af-b116-e077d9ed4306" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_4" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Lightning" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="4" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(4d6,Lightning,Magical);ApplyStatus(ENTROPY_VULNERABILITY_LIGHTNING,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(4d6/2,Lightning,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(4d6,Lightning)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(4d6,Lightning)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:4" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a118998e-cfa1-4b43-ae4c-cdcde74f0e5e" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7719ea29-d56d-4fe2-a006-abeaedafe288" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid_5;Target_ElementalCataclysm_Cold_5;Target_ElementalCataclysm_Fire_5;Target_ElementalCataclysm_Lightning_5" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(5d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="70e87db5-1d54-46ee-976c-3f79c25985e8" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Acid_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f9f4f2b-3ace-4f43-896a-30728e3cc91a" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d6,Acid,Magical);ApplyStatus(ENTROPY_VULNERABILITY_ACID,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(5d6/2,Acid,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(5d6,Acid)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Acid)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8825b33b-18e7-44b6-9a3b-6501fee10d01" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Cold_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a1111670-8240-4129-8b03-4740dbb20ebe" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Cold" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d6,Cold,Magical);ApplyStatus(ENTROPY_VULNERABILITY_COLD,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(5d6/2,Cold,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(5d6,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="85737ea6-61e5-4442-9023-aeabdd105ba7" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Fire_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="62e8a2b5-7bdd-4d39-a9fa-973770f71757" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Fire" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d6,Fire,Magical);ApplyStatus(ENTROPY_VULNERABILITY_FIRE,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(5d6/2,Fire,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(5d6,Fire)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9813b835-2637-45f5-a21b-8aecfd539c9c" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Lightning_5" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8dea48db-b497-48af-b116-e077d9ed4306" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_5" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Lightning" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(5d6,Lightning,Magical);ApplyStatus(ENTROPY_VULNERABILITY_LIGHTNING,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(5d6/2,Lightning,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(5d6,Lightning)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(5d6,Lightning)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="2895a83c-45a7-48ae-aec5-a59f0a298f1d" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7719ea29-d56d-4fe2-a006-abeaedafe288" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid_6;Target_ElementalCataclysm_Cold_6;Target_ElementalCataclysm_Fire_6;Target_ElementalCataclysm_Lightning_6" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(6d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fbd3a913-fd7f-4c41-9ea8-c7ce0205167f" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Acid_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f9f4f2b-3ace-4f43-896a-30728e3cc91a" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Acid" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d6,Acid,Magical);ApplyStatus(ENTROPY_VULNERABILITY_ACID,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(6d6/2,Acid,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(6d6,Acid)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Acid)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d897fc87-166f-43b1-949a-2a37aece61c7" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Cold_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="a1111670-8240-4129-8b03-4740dbb20ebe" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Cold" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d6,Cold,Magical);ApplyStatus(ENTROPY_VULNERABILITY_COLD,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(6d6/2,Cold,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(6d6,Cold)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Cold)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fc6ec5ec-181e-4991-b8fc-39f62d16f6b7" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Fire_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="62e8a2b5-7bdd-4d39-a9fa-973770f71757" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Fire" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d6,Fire,Magical);ApplyStatus(ENTROPY_VULNERABILITY_FIRE,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(6d6/2,Fire,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(6d6,Fire)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Fire)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="eb8b610d-0079-435e-b8a3-021973a9cd13" />
+        <field name="Name" type="NameTableFieldDefinition" value="ElementalCataclysm_Lightning_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="8dea48db-b497-48af-b116-e077d9ed4306" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_6" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_ElementalCataclysm_Lightning" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(6d6,Lightning,Magical);ApplyStatus(ENTROPY_VULNERABILITY_LIGHTNING,100,10)" />
+        <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(6d6/2,Lightning,Magical)" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(6d6,Lightning)" />
+        <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Lightning)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>
