@@ -19082,6 +19082,165 @@
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="229d2f1a-d97b-4e95-9737-7b5dd456c9bc" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality" />
+        <field name="Level" type="IntegerTableFieldDefinition" value="5" />
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Transmutation" enumeration_type_name="SpellSchool" version="1" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_Mortality6;Target_Mortality8;Target_Mortality10;Target_Mortality12;Target_Mortality0" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="36" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Charisma, SourceSpellDC())" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D6,100,10)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and (Tagged('ABERRATION') or Tagged('CELESTIAL') or Tagged('ELEMENTAL') or Tagged('FEY') or Tagged('FIEND'))" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Mortality" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h578242c2g3284g468ag8856g5c7ee20ce47d" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hada776a7g17e3g4987gacbcgebd8347a16ff" version="1" />
+        <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="h33a4563bg35f4g4699ga471gaeb0ff3f3f10" version="1" />
+        <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Charisma" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D6,100,10)" />
+        <field name="TooltipUpcastDescription" type="GuidObjectTableFieldDefinition" value="6ff1780a-855a-414c-a8bf-811251537206" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Cleric_Harm_L6to8" />
+        <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Cleric_Harm_L6to8" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="CycleConditions" type="StringTableFieldDefinition" value="Enemy() and not Dead()" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="9313094a-bae2-454f-9701-f920d0e8e98d,,;,,;cd5e5d4a-38e1-4d4d-b346-3fbc1e4c3c90,,;141f48d9-9615-496a-8737-9240f0dba60d,,;808fdfab-2e6c-472e-b3c4-19ce4a719d9d,,;,,;ea745d30-eb87-447f-b190-c81298e27d9c,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Damage" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;IsHarmful;IsConcentration;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="HitAnimationType" type="EnumerationTableFieldDefinition" value="MagicalNonDamage" enumeration_type_name="HitAnimationType" version="1" />
+        <field name="SpellPrepareCost" type="IntegerTableFieldDefinition" value="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="26a08ee1-d88d-4f48-ae69-61aa8548789e" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="feeaa33e-6932-43bc-94be-75ec274fa52c" />
+        <field name="TargetEffect" type="GuidObjectTableFieldDefinition" value="40098331-35ed-4980-a87b-e40dccce80f9" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="985c3bbb-8010-418e-aa86-765c7b039edd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="229d2f1a-d97b-4e95-9737-7b5dd456c9bc" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_Mortality6_6;Target_Mortality8_6;Target_Mortality10_6;Target_Mortality12_6;Target_Mortality0" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Mortality" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="302e3f77-571a-4b93-84e7-0a12efa0d57a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="229d2f1a-d97b-4e95-9737-7b5dd456c9bc" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_Mortality" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D6,100,10)" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h21a46139g0c7ag47c5g8975gf1c2fa8a1bc8" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D6,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice06:5;" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;IsHarmful;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ece47da8-aa3c-4423-ae84-81986ca6002e" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality6_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="302e3f77-571a-4b93-84e7-0a12efa0d57a" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_Mortality_6" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice06:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Mortality6" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dffe7ca7-357e-46d7-82b2-4e1338d03ec0" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality8" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="229d2f1a-d97b-4e95-9737-7b5dd456c9bc" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_Mortality" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D8,100,10)" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h97bbaf42g7ff8g4a96g8950g6c89f8d8bd5f" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D8,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice08:5;" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;IsHarmful;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="217abf6b-64ed-4b5b-8672-d5d5bce236b1" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality8_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="dffe7ca7-357e-46d7-82b2-4e1338d03ec0" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_Mortality_6" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice08:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Mortality8" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5405234d-0346-4fd8-973c-0929af5d370b" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality10" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="229d2f1a-d97b-4e95-9737-7b5dd456c9bc" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_Mortality" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D10,100,10)" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hc23141f2g4169g4132gb4ccg0125b7117a56" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D10,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice10:5;" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;IsHarmful;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="534d03b7-7820-4814-88e4-329aa0f12130" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality10_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5405234d-0346-4fd8-973c-0929af5d370b" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_Mortality_6" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice10:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Mortality10" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="041368b6-6213-4668-b747-11f0cfc14152" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality12" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="229d2f1a-d97b-4e95-9737-7b5dd456c9bc" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_Mortality" />
+        <field name="ContainerSpells" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D12,100,10)" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0ec89e85g9923g40fegb634g6d4a7436c7f2" version="1" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(MORTALITY_D12,100,10)" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:5;HitPointDice12:5;" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IsSpell;HasVerbalComponent;HasSomaticComponent;HasHighGroundRangeExtension;IsHarmful;IsConcentration" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8b1b8dbf-662b-4dd2-a176-b52c3bb3cd20" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality12_6" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="041368b6-6213-4668-b747-11f0cfc14152" />
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Target_Mortality_6" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6;HitPointDice12:5;" />
+        <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Mortality12" />
+        <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="fd1eca44-b511-490a-862d-a580748296c1" />
+        <field name="Name" type="NameTableFieldDefinition" value="Mortality0" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="302e3f77-571a-4b93-84e7-0a12efa0d57a" />
+        <field name="SpellRoll" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellSuccess" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Dummy" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" clear_inherited_value="true" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="UseCosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" clear_inherited_value="true" value="" enumeration_type_name="SpellFlagList" version="1" />
+      </fields>
+    </stat_object>
     <stat_object color="#FFA52A2A" is_substat="false">
       <fields>
         <field name="UUID" type="IdTableFieldDefinition" value="d1095f08-ab53-4789-8336-04d066559346" />
