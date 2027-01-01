@@ -18,11 +18,26 @@ NOT DB_DND55e_Initialized(0);
 DB_DND55e_Initialized(1);
 
 
-// Display Rules
+// Rule passives: given to each player who lacks them when they join the party and every time a save is loaded, so
+// that passives added by a mod update also reach existing saves
 IF
 DB_Players(_Player)
 AND
 DB_DND55e_Initialized(1)
+THEN
+PROC_DND55e_AddRulePassives(_Player);
+
+IF
+SavegameLoaded()
+AND
+DB_Players(_Player)
+THEN
+PROC_DND55e_AddRulePassives(_Player);
+
+
+// Display Rules
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "Rules_All", 0)
 THEN
@@ -30,19 +45,15 @@ AddPassive(_Player, "Rules_All");
 
 
 // EquippingWeapons
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "EquippingWeapons", 0)
 THEN
 AddPassive(_Player, "EquippingWeapons");
 
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "EquippingWeaponsTechnical", 0)
 THEN
@@ -50,10 +61,8 @@ AddPassive(_Player, "EquippingWeaponsTechnical");
 
 
 // NoDashPreload
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "NoDashPreload", 0)
 THEN
@@ -61,10 +70,8 @@ AddPassive(_Player, "NoDashPreload");
 
 
 // OneSpellWithASpellSlotPerTurn
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "OneSpellWithASpellSlotPerTurn", 0)
 THEN
@@ -73,10 +80,8 @@ AddPassive(_Player, "OneSpellWithASpellSlotPerTurn");
 
 // MulticlassSpellSlotFix: added again at the start of a new game and after each level-up and respec so that its
 // boost conditions are checked again
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "MulticlassSpellSlotFix", 0)
 THEN
@@ -117,10 +122,8 @@ AddPassive(_Player, "MulticlassSpellSlotFix");
 
 
 // SpellScrollUsage
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "SpellScrollUsage", 0)
 THEN
@@ -128,10 +131,8 @@ AddPassive(_Player, "SpellScrollUsage");
 
 
 // RitualCasting
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "RitualCasting", 0)
 THEN
@@ -139,10 +140,8 @@ AddPassive(_Player, "RitualCasting");
 
 
 // HeavyArmor
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "HeavyArmor", 0)
 THEN
@@ -150,10 +149,8 @@ AddPassive(_Player, "HeavyArmor");
 
 
 // NoCriticalFailure
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "NoCriticalFailure", 0)
 THEN
@@ -161,10 +158,8 @@ AddPassive(_Player, "NoCriticalFailure");
 
 
 // TrackActionSpent
-IF
-DB_Players(_Player)
-AND
-DB_DND55e_Initialized(1)
+PROC
+PROC_DND55e_AddRulePassives((CHARACTER)_Player)
 AND
 HasPassive(_Player, "TrackActionSpent", 0)
 THEN
