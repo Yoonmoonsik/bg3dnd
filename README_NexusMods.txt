@@ -123,6 +123,18 @@ Contributions go toward purchasing the official D&D rulebooks that this mod is b
 
 Support is entirely voluntary and grants no special access, priority requests, or exclusive content. Sharing feedback, reporting bugs, and helping others in Discussions are just as valuable.
 
+[size=5][b]AI Usage[/b][/size]
+
+I have been developing this mod since its first upload on 3 October 2024, building the implementation patterns for spells, classes, subclasses, species, feats and stat mechanics myself, through more than 3,000 commits of my own before using Claude.
+
+[list]
+[*][b]Icons:[/b] most spell and action icon artwork is generated with Stable Diffusion.
+[*][b]Claude:[/b] repetitive work following my implementation patterns (adding spells and features, stats, in-game text, icon processing).
+[*]I direct the work and test it in the toolkit.
+[/list]
+
+The AI tools work on top of that foundation.
+
 [size=5][b]Credits[/b][/size]
 
 [list]

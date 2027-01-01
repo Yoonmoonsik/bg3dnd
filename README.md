@@ -27,6 +27,7 @@ For gameplay examples, build ideas, and practical references, check the playthro
 - [Spells](#spells)
 - [Items](#items)
 - [Support the Mod](#support-the-mod)
+- [AI Usage](#ai-usage)
 - [Credits](#credits)
 
 ## Rules and Actions
@@ -126,6 +127,16 @@ This mod is developed and maintained for free, and it always will be. If you wou
 Contributions go toward purchasing the official D&D rulebooks that this mod is based on, so that new content can be implemented accurately from the source material.
 
 Support is entirely voluntary and grants no special access, priority requests, or exclusive content. Sharing feedback, reporting bugs, and helping others in Discussions are just as valuable.
+
+## AI Usage
+
+I have been developing this mod since its first upload on 3 October 2024, building the implementation patterns for spells, classes, subclasses, species, feats and stat mechanics myself, through more than 3,000 commits of my own before using Claude.
+
+- **Icons:** most spell and action icon artwork is generated with Stable Diffusion.
+- **Claude:** repetitive work following my implementation patterns (adding spells and features, stats, in-game text, icon processing).
+- I direct the work and test it in the toolkit.
+
+The AI tools work on top of that foundation.
 
 ## Credits
 
