@@ -6332,6 +6332,9 @@
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Wisdom, SourceSpellDC(10,context.Source,Ability.Wisdom))" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(SorrowKnight),Psychic);ApplyStatus(FRIGHTENED,100,2);" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage((LevelMapValue(SorrowKnight))/2,Psychic);" />
+        <field name="AreaRadius" type="IntegerTableFieldDefinition" value="2" />
+        <field name="ExplodeRadius" type="IntegerTableFieldDefinition" value="2" />
+        <field name="TargetRadius" type="StringTableFieldDefinition" value="2" />
         <field name="Icon" type="StringTableFieldDefinition" value="SorrowKnight_7_DreadedAppearance" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hfe3879bag0399g4fc1g84eag24c272ee288e" version="1" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(LevelMapValue(SorrowKnight),Psychic)" />
