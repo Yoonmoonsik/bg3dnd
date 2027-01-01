@@ -5745,5 +5745,28 @@
         <field name="Cost" type="StringTableFieldDefinition" value="Augury:1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a0681459-59b9-42fc-8348-beaecae26474" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_BLOOD__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="5f90ac7a-6af5-43ac-ae11-0d3926206896" />
+        <field name="Name" type="NameTableFieldDefinition" value="Interrupt_BloodBoon" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6f1375f7g67e7g43e9g934cg0d11afa91b81" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he670a8cfg2472g49b3gb4afg454f80db8020" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Blood" />
+        <field name="InterruptContext" type="EnumerationListTableFieldDefinition" value="OnCastHit" enumeration_type_name="InterruptContext" version="1" />
+        <field name="InterruptContextScope" type="EnumerationListTableFieldDefinition" value="Nearby" enumeration_type_name="InterruptContextScope" version="1" />
+        <field name="Container" type="StringTableFieldDefinition" value="YesNoDecision" />
+        <field name="Conditions" type="StringTableFieldDefinition" value="IsAbleToReact(context.Observer) and not Self(context.Target,context.Observer) and not Item() and HasDamageEffectFlag(DamageFlags.Hit) and IsKillingBlow() and not DistanceToEntityGreaterThan(18, context.ObserverPosition, context.Target)" />
+        <field name="Properties" type="StringTableFieldDefinition" value="RestoreResource(SELF,HitPointDice08,1,0);ApplyStatus(OBSERVER_OBSERVER,BLOOD_BOON,100,2);" />
+        <field name="Cost" type="StringTableFieldDefinition" value="ReactionActionPoint:1;BloodBoon:1;" />
+        <field name="InterruptDefaultValue" type="EnumerationListTableFieldDefinition" value="Ask;Enabled" enumeration_type_name="InterruptDefaultValue" version="1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>

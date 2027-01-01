@@ -19244,5 +19244,72 @@
         <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RemoveStatus(SELF,FLASH_OF_GENIUS)" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1d7f4e67-f6db-4bc3-a0ad-d2cfb5ee3ac4" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_BLOOD__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3306640f-e357-4551-b0e7-7214e3d2f223" />
+        <field name="Name" type="NameTableFieldDefinition" value="CircleOfBlood_3_CircleOfBloodSpells" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h63e38ba6g6c0cg4675g89e3g01620b736b9c" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h919fa402g1777g4863g9955gf4e3fa2da2c1" version="1" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_BloodRush" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4603" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8226d669-e92c-4373-b847-5d5256b0b50a" />
+        <field name="Name" type="NameTableFieldDefinition" value="Blood_3_RiteOfTheBloodMoon" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h25e6a812g8134g4c23gbb30gb194c55d17c1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h037f6f6fgd3d9g41a7gb683gd36d43f2f936" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(1d6,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Mag_Bloodfeeding_ScarletRegeneration" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4603" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_RiteOfTheBloodMoon);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a00a9250-311f-4f31-bba0-9c7170749131" />
+        <field name="Name" type="NameTableFieldDefinition" value="Blood_6_BloodBoon" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h6f1375f7g67e7g43e9g934cg0d11afa91b81" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he670a8cfg2472g49b3gb4afg454f80db8020" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(18)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="PassiveFeature_Generic_Blood" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4606" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockInterrupt(Interrupt_BloodBoon);" />
+        <field name="StatsFunctorContext" type="EnumerationListTableFieldDefinition" value="OnShortRest" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="StatsFunctors" type="FunctorsTableFieldDefinition" value="RestoreResource(BloodBoon,1,0)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="330f8a57-d176-4c96-ad39-3fa1867c72dd" />
+        <field name="Name" type="NameTableFieldDefinition" value="Blood_6_BloodBoon_Resource" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4606" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="IsHidden" enumeration_type_name="PassiveFlags" version="1" />
+        <field name="BoostContext" type="EnumerationListTableFieldDefinition" value="OnEquip;OnProficiencyChange;OnShortRest;OnCreate" enumeration_type_name="StatsFunctorContext" version="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="ActionResource(BloodBoon,1,0);IF(AbilityGreaterThan('Wisdom',13,context.Source)):ActionResource(BloodBoon,1,0);IF(AbilityGreaterThan('Wisdom',15,context.Source)):ActionResource(BloodBoon,1,0);IF(AbilityGreaterThan('Wisdom',17,context.Source)):ActionResource(BloodBoon,1,0);IF(AbilityGreaterThan('Wisdom',19,context.Source)):ActionResource(BloodBoon,1,0);IF(AbilityGreaterThan('Wisdom',21,context.Source)):ActionResource(BloodBoon,1,0);IF(AbilityGreaterThan('Wisdom',23,context.Source)):ActionResource(BloodBoon,1,0);" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="cecc3b64-829a-4bae-a7c7-be47bae2c1a5" />
+        <field name="Name" type="NameTableFieldDefinition" value="Blood_10_BloodLust" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5ebdbbecg77ffg4b8bg8876gf50db743ef5a" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h630713efg1cafg4743ga8c8gc032a6542496" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(2d6,Necrotic)" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Mag_Bloodfeeding" />
+        <field name="PriorityOrder" type="IntegerTableFieldDefinition" value="4610" />
+        <field name="Properties" type="EnumerationListTableFieldDefinition" value="Highlighted;ForceShowInCC" enumeration_type_name="PassiveFlags" version="1" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>

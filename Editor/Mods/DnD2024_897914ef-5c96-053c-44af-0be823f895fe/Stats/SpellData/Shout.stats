@@ -17886,5 +17886,34 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="IgnoreSilence" enumeration_type_name="SpellFlagList" version="1" />
       </fields>
     </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="9726d0ff-0f48-47d6-ae0c-f5b0bb7fbd61" />
+        <field name="Name" type="NameTableFieldDefinition" value="__CIRCLE_OF_BLOOD__" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="acbece81-08ef-4b25-8d6a-76d87b58f695" />
+        <field name="Name" type="NameTableFieldDefinition" value="RiteOfTheBloodMoon" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="IF(not ClassLevelHigherOrEqualThan(10,'Druid')):ApplyStatus(BLOOD_MOON,100,100);IF(ClassLevelHigherOrEqualThan(10,'Druid')):ApplyStatus(BLOOD_MOON_10,100,100);ApplyStatus(WILDSHAPE_TEMPHP_DRUIDLEVEL_3X,100,-1);" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="Icon" type="StringTableFieldDefinition" value="Action_Mag_Bloodfeeding_ScarletRegeneration" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h25e6a812g8134g4c23gbb30gb194c55d17c1" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h037f6f6fgd3d9g41a7gb683gd36d43f2f936" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(1d6,Necrotic)" />
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(BLOOD_MOON,100,100)" />
+        <field name="PrepareSound" type="StringTableFieldDefinition" value="Spell_Prepare_Buff_WildShape_L1to3" />
+        <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Loop_Buff_WildShape_L1to3" />
+        <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Buff_WildShapeBadger_L1to3" />
+        <field name="CastTextEvent" type="StringTableFieldDefinition" value="Cast" />
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;WildShape:1;" />
+        <field name="SpellAnimation" type="CastAnimationsTableFieldDefinition" value="22ceaac1-3968-469d-b4d5-15a0914af799,,;,,;79fd8d9f-7792-4b25-a89d-0ae60a4ce985,,;721abca5-2d52-4317-82a3-2a2e970a7a16,,;bd7e60ea-fc63-4bad-8219-760b05893bda,,;,,;fbe4f9d7-7dd5-4a76-b75d-c6da3c80c21f,,;,,;,," />
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Utility" enumeration_type_name="VerbalIntent" version="1" />
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;UnavailableInDialogs" enumeration_type_name="SpellFlagList" version="1" />
+        <field name="PrepareEffect" type="GuidObjectTableFieldDefinition" value="22330577-b4cb-49ea-ade9-7ff183aa9209" />
+        <field name="CastEffect" type="GuidObjectTableFieldDefinition" value="cc1dcf3b-9fc9-4d11-993d-296af54dc67a" />
+      </fields>
+    </stat_object>
   </stat_objects>
 </stats>
