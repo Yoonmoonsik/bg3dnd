@@ -1,0 +1,40 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+// Celestial Revelation wings. DB: status -> wing type
+DB_bg3dnd_AasimarWingStatus("HEAVENLY_WINGS", "Radiant");
+DB_bg3dnd_AasimarWingStatus("INNER_RADIANCE", "Radiant");
+DB_bg3dnd_AasimarWingStatus("NECROTIC_SHROUD", "Necrotic");
+// HumanAasimar root template (M, MS, F, FS), wing type, CharacterCreationSharedVisual
+DB_bg3dnd_AasimarWings((GUIDSTRING)c4c3aef3-7de1-457a-a7e5-1b99ec669f8e, "Radiant", (GUIDSTRING)45c38479-4b71-421c-98b3-2234ce1d4542); // M
+DB_bg3dnd_AasimarWings((GUIDSTRING)c4c3aef3-7de1-457a-a7e5-1b99ec669f8e, "Necrotic", (GUIDSTRING)9322b456-692a-4b53-b93b-7094e1ac1bd7); // M
+DB_bg3dnd_AasimarWings((GUIDSTRING)e1783d69-41a1-4b68-b6e7-e6642411826e, "Radiant", (GUIDSTRING)8caba4d2-8bce-4669-aca1-416cc6569073); // MS
+DB_bg3dnd_AasimarWings((GUIDSTRING)e1783d69-41a1-4b68-b6e7-e6642411826e, "Necrotic", (GUIDSTRING)b2c4117a-540e-40b0-90ea-8bb36e2d2441); // MS
+DB_bg3dnd_AasimarWings((GUIDSTRING)c50ee170-b8d1-4d47-8d5f-49efc313bc59, "Radiant", (GUIDSTRING)bbc8b3a1-6ba0-4abd-915f-5f374c8d3b43); // F
+DB_bg3dnd_AasimarWings((GUIDSTRING)c50ee170-b8d1-4d47-8d5f-49efc313bc59, "Necrotic", (GUIDSTRING)81529bdc-6c8a-4126-8fa5-5cb2144b8624); // F
+DB_bg3dnd_AasimarWings((GUIDSTRING)0ad67b7c-8a3f-4569-9966-555d0f64fbcb, "Radiant", (GUIDSTRING)8caba4d2-8bce-4669-aca1-416cc6569073); // FS
+DB_bg3dnd_AasimarWings((GUIDSTRING)0ad67b7c-8a3f-4569-9966-555d0f64fbcb, "Necrotic", (GUIDSTRING)b2c4117a-540e-40b0-90ea-8bb36e2d2441); // FS
+
+KBSECTION
+IF
+StatusApplied((CHARACTER)_Character, _Status, _, _)
+AND
+DB_bg3dnd_AasimarWingStatus(_Status, _Type)
+AND
+GetTemplate(_Character, _Template)
+AND
+DB_bg3dnd_AasimarWings(_Template, _Type, _Visual)
+THEN
+DB_bg3dnd_AasimarWingsOn(_Character, _Status, _Visual);
+AddCustomVisualOverride(_Character, _Visual);
+
+IF
+StatusRemoved((CHARACTER)_Character, _Status, _, _)
+AND
+DB_bg3dnd_AasimarWingsOn(_Character, _Status, _Visual)
+THEN
+NOT DB_bg3dnd_AasimarWingsOn(_Character, _Status, _Visual);
+RemoveCustomVisualOvirride(_Character, _Visual);
+EXITSECTION
+
+ENDEXITSECTION
