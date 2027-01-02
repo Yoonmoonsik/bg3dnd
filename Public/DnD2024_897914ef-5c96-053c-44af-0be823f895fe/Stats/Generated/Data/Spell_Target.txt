@@ -24980,6 +24980,13 @@ using "Target_HAG_ProtectionFromEvilAndGood_Amulet"
 data "Description" "hf00380edg6b0eg4942g8319g0fbcfa824c7a;1"
 data "ExtraDescription" "ha61b2c1eg5ce6g4552gafebg38647b6552cb;1"
 
+new entry "Target_HAV_TakingIsobel_KidnapperKO"
+type "SpellData"
+data "SpellType" "Target"
+using "Target_HAV_TakingIsobel_KidnapperKO"
+data "SpellSuccess" "DealDamage(2d6+StrengthModifier, Bludgeoning, Nonmagical, Nonlethal);TARGET:IF(LethalHP() and not Player()):ApplyStatus(KNOCKED_OUT,100,-1);TARGET:IF(LethalHP() and Player()):ApplyStatus(KNOCKED_DOWN,100,3);"
+data "TooltipDamageList" "DealDamage(2d6+StrengthModifier, Bludgeoning)"
+
 new entry "Target_HAV_TakingIsobel_TakeMol"
 type "SpellData"
 data "SpellType" "Target"
