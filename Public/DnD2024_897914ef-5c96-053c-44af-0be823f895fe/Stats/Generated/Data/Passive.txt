@@ -13305,6 +13305,30 @@ data "StatsFunctorContext" "OnStatusApplied"
 data "Conditions" "StatusHasStatusGroup(context.StatusId, 'SG_Stunned') or StatusHasStatusGroup(context.StatusId, 'SG_Paralyzed')"
 data "StatsFunctors" "RemoveStatus(SELF,SG_Stunned);RemoveStatus(SELF,SG_Paralyzed)"
 
+new entry "__RACE_YUANTI__"
+type "PassiveData"
+
+new entry "YuanTi_MagicResistance"
+type "PassiveData"
+using "MagicResistance"
+data "Description" "h508425a0g46b9g48f2g984dgc33218d9aebd;1"
+data "PriorityOrder" "500"
+data "Properties" "Highlighted"
+
+new entry "YuanTi_PoisonResilience"
+type "PassiveData"
+data "DisplayName" "h7e840ca7gea1ag412ag8545g43f3b1e97d37;1"
+data "Description" "h7185228agc5aag4c3dg8f89g9c75b26ed68b;1"
+data "Icon" "PassiveFeature_Duergar_DwarvenResilience"
+data "PriorityOrder" "500"
+data "Properties" "Highlighted"
+data "Boosts" "Tag(POISONED_ADV)"
+
+new entry "YuanTi_RayOfSickness"
+type "PassiveData"
+using "RaceSpell_RayOfSickness"
+data "DisplayName" "h9047d3f5gcfe8g48c7g9b1bg8b65bbd25d79;1"
+
 new entry "__PSION__"
 type "PassiveData"
 
