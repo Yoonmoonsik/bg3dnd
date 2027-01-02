@@ -84,7 +84,7 @@ Archery, Blind Fighting, Defense, Dueling, Great Weapon Fighting, Interception, 
 
 See [Species](https://yoonmoonsik.github.io/bg3dnd/species.html).
 
-- Aasimar, Changeling, Goliath, and Kalashtar are available as Human subspecies options. Astral Elf, Eladrin, Ice Elf, and Shadar-kai are available as Elven Lineage options. Khoravar is available as a Half Elf lineage option. Jhorguntaal is available as an Orc lineage option. Dhampir can be taken as a Human, Elf, Drow, Tiefling, Dwarf, Halfling, Gnome, or Orc subspecies.
+- Aasimar, Changeling, Goliath, Kalashtar, and Yuan-ti are available as Human subspecies options. Astral Elf, Eladrin, Ice Elf, and Shadar-kai are available as Elven Lineage options. Khoravar is available as a Half Elf lineage option. Jhorguntaal is available as an Orc lineage option. Dhampir can be taken as a Human, Elf, Drow, Tiefling, Dwarf, Halfling, Gnome, or Orc subspecies.
 - Dragonborn, Dwarf, Elf, Githyanki, Gnome, Half Elf, Halfling, Human, Orc, and Tiefling are supported.
 - Several species include ancestry or lineage options, including Dragonborn Draconic Ancestry, Elf and Half Elf sub-lineages, Goliath Giant Ancestry, and Tiefling legacy options.
 
