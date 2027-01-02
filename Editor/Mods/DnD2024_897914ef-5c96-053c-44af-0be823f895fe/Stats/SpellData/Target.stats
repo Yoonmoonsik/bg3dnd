@@ -2496,6 +2496,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="9457d237-595c-4432-a545-9be992e36d8a" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Dead() and not Tagged('CANT_SHOVE_THROW') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2504,6 +2505,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_3" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="e0d264ae-d484-4496-a7a6-3cad53c3b9fc" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Dead() and not Tagged('CANT_SHOVE_THROW') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2512,6 +2514,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_4" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="544000d3-22d5-4f62-a817-188e2744cb99" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Dead() and not Tagged('CANT_SHOVE_THROW') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2520,6 +2523,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_5" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="cf39b8a5-d9f8-4453-a4a9-580bf30b4f85" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Dead() and not Tagged('CANT_SHOVE_THROW') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2528,6 +2532,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_6" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="48f9b470-7757-445b-aaba-9f24684a2eb3" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, CalculateSpellDC(Ability.Wisdom, GetSummoner(context.Source)))" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Dead() and not Tagged('CANT_SHOVE_THROW') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -2536,6 +2541,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="FlamingSphere_Ram_6_PC" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="36705d7e-fd66-4997-aa04-07eb92d37cc8" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity,SummonerSpellSaveDC())" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="not Dead() and not Tagged('CANT_SHOVE_THROW') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -10468,7 +10474,7 @@
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Intelligence, SourceSpellDC())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(5d10,Psychic,Magical);IF(HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(5d10,Necrotic,Magical);IF(not IsImmuneToStatus('SG_Charmed') and not HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):ApplyStatus(MENTAL_PRISON,100,10);IF(not IsImmuneToStatus('SG_Charmed') and HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):ApplyStatus(MENTAL_PRISON_NECROTIC,100,10);" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(5d10,Psychic,Magical);IF(HasPassive('UndeadPatron_6_ArcaneNecrosis',context.Source)):DealDamage(5d10,Necrotic,Magical);ApplyStatus(SAVED_AGAINST_HOSTILE_SPELL,100,0)" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead()" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_MentalPrison" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5112de1agc373g4d69ga568ge091ad3d1426" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8146428bg034cg4ed6gb1c9g7e11cb11bd30" version="1" />
@@ -12507,6 +12513,7 @@
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(8d8,Necrotic);IF(not Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(8d8,Psychic);IF(Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(64,Necrotic,Magical);IF(Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(64,Psychic,Magical)" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage((8d8)/2,Necrotic,Magical);IF(not Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage((8d8)/2,Psychic,Magical);IF(Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(32,Necrotic,Magical);IF(Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(32,Psychic,Magical)" />
         <field name="ExtraDescription" type="TranslatedStringTableFieldDefinition" handle="ha61b2c1eg5ce6g4552gafebg38647b6552cb" version="1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="(Character() or Tagged('FUNGUS')) and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12516,6 +12523,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="3d6c29ce-5c7e-4f95-a32d-dfdb1d0e07c8" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(9d8,Necrotic,Magical);IF(not Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(9d8,Psychic,Magical);IF(Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(72,Necrotic,Magical);IF(Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(72,Psychic,Magical)" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage((9d8)/2,Necrotic,Magical);IF(not Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage((9d8)/2,Psychic,Magical);IF(Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(36,Necrotic,Magical);IF(Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(36,Psychic,Magical)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="(Character() or Tagged('FUNGUS')) and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12525,6 +12533,7 @@
         <field name="Using" type="BaseClassTableFieldDefinition" value="f58a2710-a2a0-4472-9fe2-0cee28673a85" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(10d8,Necrotic,Magical);IF(not Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(10d8,Psychic,Magical);IF(Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(80,Necrotic,Magical);IF(Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(80,Psychic,Magical)" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage((10d8)/2,Necrotic,Magical);IF(not Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage((10d8)/2,Psychic,Magical);IF(Tagged('PLANT') and not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(40,Necrotic,Magical);IF(Tagged('PLANT') and HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(40,Psychic,Magical)" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="(Character() or Tagged('FUNGUS')) and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and not Self()" />
       </fields>
     </stat_object>
     <stat_object color="#FF000000" is_substat="false">
@@ -12544,7 +12553,7 @@
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, SourceSpellDC())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(4d8,Necrotic);IF(HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(4d8,Psychic);RegainHitPoints(SELF,(DamageDone)/2);ApplyStatus(ENERVATION,100,10);ApplyStatus(SELF,ENERVATION_RECAST,100,10);" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="IF(not HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(2d8,Necrotic);IF(HasPassive('GreatOldOne_3_PsychicSpells',context.Source)):DealDamage(2d8,Psychic);RegainHitPoints(SELF,(DamageDone)/2);" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() " />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enervation" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hb0a6474bg13f1g3902g0e55g5cd782210550" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h0680f65eg2944g3595ga9d1gc7b9d923668f" version="1" />
@@ -12588,6 +12597,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Enervation" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12798,7 +12808,7 @@
         <field name="PrepareLoopSound" type="StringTableFieldDefinition" value="Spell_Loop_Debuff_Contagion_L4to5" />
         <field name="CastSound" type="StringTableFieldDefinition" value="Spell_Cast_Debuff_Contagion_L4to5" />
         <field name="TargetSound" type="StringTableFieldDefinition" value="Spell_Impact_Debuff_Contagion_L4to5" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() " />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
         <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" value="3" />
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="3" />
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
@@ -12816,6 +12826,7 @@
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Contagion" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
         <field name="ContainerSpells" type="StringTableFieldDefinition" value="Target_Contagion_BlindingSickness_6;Target_Contagion_FilthFever_6;Target_Contagion_FleshRot_6;Target_Contagion_Mindfire_6;Target_Contagion_Seizure_6;Target_Contagion_SlimyDoom_6" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12830,6 +12841,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h040d05e8g4a4cg4376ga293g081111ca8cbc" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONTAGION_BLINDING_SICKNESS,100,-1)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Contagion_BlindingSickness" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12841,6 +12853,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Contagion_BlindingSickness" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12858,6 +12871,7 @@
         <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasVerbalComponent;HasSomaticComponent;IsSpell;IsHarmful;IsMelee" enumeration_type_name="SpellFlagList" version="1" />
         <field name="TooltipAttackSave" type="StringTableFieldDefinition" value="Constitution" />
         <field name="ExtraDescriptionParams" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12869,6 +12883,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Contagion_FilthFever" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12883,6 +12898,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hec01cec3g63d3g4df6g8912gb639cae6e912" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONTAGION_FLESH_ROT,100,-1)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Contagion_FleshRot" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12905,6 +12921,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Contagion_FleshRot" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12919,6 +12936,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha0e8a106g88bfg42f4g931dgc9ed9285bc8c" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONTAGION_MINDFIRE,100,-1)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Contagion_MindFire" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12930,6 +12948,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Contagion_Mindfire" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12944,6 +12963,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h911f56cbg6e31g481dgb80ag44fa5f3713e6" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONTAGION_SEIZURE,100,-1)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Contagion_Seizure" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12955,6 +12975,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Contagion_Seizure" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12969,6 +12990,7 @@
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h5b6b2958geb2fg42a6gbc7dgbfa7264df108" version="1" />
         <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(CONTAGION_SLIMY_DOOM,100,-1)" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Necromancy_Contagion_SlimyDoom" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -12980,6 +13002,7 @@
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
         <field name="RootSpellID" type="StringTableFieldDefinition" value="Target_Contagion_SlimyDoom" />
         <field name="PowerLevel" type="IntegerTableFieldDefinition" value="6" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -19818,7 +19841,7 @@
         <field name="TargetRadius" type="StringTableFieldDefinition" value="9" />
         <field name="RequirementConditions" type="StringTableFieldDefinition" value="HasStatus('SPIRITS_FROM_BEYOND_1')" />
         <field name="RequirementEvents" type="EnumerationListTableFieldDefinition" value="OnStatusApplied;OnStatusRemoved" enumeration_type_name="StatusEvent" version="1" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead();" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Force" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2d7ed16fgf4dag658eg9a3bg2d0403eee929" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="ha93da29dg5863g46a5gb636gdc16581b4520" version="1" />
@@ -19971,7 +19994,7 @@
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Wisdom, SourceSpellDC(),AdvantageOnCharmPerson())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(foreach(2,LevelMapValue(BardicInspiration)),Psychic);ApplyStatus(CHARMED,100,2);" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(foreach(2,LevelMapValue(BardicInspiration))/2,Psychic);" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead();" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Spell_Enchantment_CharmPerson" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hea1ddd9cg5190g336fgf671gcf66a2291763" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h8bd54844g8c51g684dg0147ga45b20304d23" version="1" />
@@ -20040,7 +20063,7 @@
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Dexterity, SourceSpellDC())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="DealDamage(foreach(4,LevelMapValue(BardicInspiration)),Fire);" />
         <field name="SpellFail" type="StringTableFieldDefinition" value="DealDamage(foreach(4,LevelMapValue(BardicInspiration))/2,Fire);" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead();" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Fire" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h61d2bdf7g6628g46ddg50d4gb76f3723bdac" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hec346c79gf7e0ga44egbc79gbe72af6c9ba3" version="1" />
@@ -21267,7 +21290,7 @@
         <field name="TargetRadius" type="StringTableFieldDefinition" value="1.5" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Constitution, SourceSpellDC())" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(not AbilityGreaterThan('Wisdom',13,context.Source)):DealDamage(1d6,Cold);IF(AbilityGreaterThan('Wisdom',13,context.Source) and not AbilityGreaterThan('Wisdom',15,context.Source)):DealDamage(2d6,Cold);IF(AbilityGreaterThan('Wisdom',15,context.Source) and not AbilityGreaterThan('Wisdom',17,context.Source)):DealDamage(3d6,Cold);IF(AbilityGreaterThan('Wisdom',17,context.Source) and not AbilityGreaterThan('Wisdom',19,context.Source)):DealDamage(4d6,Cold);IF(AbilityGreaterThan('Wisdom',19,context.Source) and not AbilityGreaterThan('Wisdom',21,context.Source)):DealDamage(5d6,Cold);IF(AbilityGreaterThan('Wisdom',21,context.Source) and not AbilityGreaterThan('Wisdom',23,context.Source)):DealDamage(6d6,Cold);IF(AbilityGreaterThan('Wisdom',23,context.Source)):DealDamage(7d6,Cold);IF(TargetSizeEqualOrSmaller(Size.Large)):Force(4.5);" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead()" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
         <field name="Icon" type="StringTableFieldDefinition" value="Action_Monk_WaterWhip" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h3c20f33cgc7dag94d0ge8cag9a5b89fd4b90" version="1" />
         <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hfce3b1a5gd494ge7ddge2b2gaa37f42771ce" version="1" />
@@ -27592,6 +27615,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Blight_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="68320e09-e17c-41d9-a15d-fdc3db107fd0" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="(Character() or Tagged('FUNGUS')) and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -27943,6 +27967,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Enervation_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="ea5d1ba3-0c89-4c81-aeb3-36a094388c30" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -28032,6 +28057,7 @@
         <field name="Name" type="NameTableFieldDefinition" value="Contagion_spellscroll" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="10a659ee-a2e0-495e-88d1-94b837a7a29b" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and not Dead() and not Self()" />
       </fields>
     </stat_object>
     <stat_object is_substat="false">
@@ -31357,6 +31383,14 @@
         <field name="DescriptionParams" type="StringTableFieldDefinition" value="Distance(3);DealDamage(6d6,Lightning)" />
         <field name="TooltipDamageList" type="StringTableFieldDefinition" value="DealDamage(6d6,Lightning)" />
         <field name="UseCosts" type="StringTableFieldDefinition" value="ActionPoint:1;SpellSlotsGroup:1:1:6" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d950c244-ea96-43b5-b18b-bbf23312dd96" />
+        <field name="Name" type="NameTableFieldDefinition" value="MAG_Blight" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="5ea8c628-361e-4a95-9439-a0c8becfabdf" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="(Character() or Tagged('FUNGUS')) and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and not Self()" />
       </fields>
     </stat_object>
   </stat_objects>
