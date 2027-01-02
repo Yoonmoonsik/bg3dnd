@@ -15852,11 +15852,11 @@
         <field name="UUID" type="IdTableFieldDefinition" value="33fa52b4-5855-49ea-92ea-b720872a3be2" />
         <field name="Name" type="NameTableFieldDefinition" value="CelestialRevelation_Necrotic" />
         <field name="Using" type="BaseClassTableFieldDefinition" value="d89af3b4-b03f-450f-8846-a8b2a5323461" />
-        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(SELF,NECROTIC_SHROUD,100,10);" />
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="GROUND:ApplyStatus(SELF,NECROTIC_SHROUD,100,10);" />
         <field name="AreaRadius" type="IntegerTableFieldDefinition" value="3" />
         <field name="SpellRoll" type="StringTableFieldDefinition" value="not SavingThrow(Ability.Charisma, SourceSpellDC(),AdvantageOnFrightened(), DisadvantageOnFrightened());" />
         <field name="SpellSuccess" type="StringTableFieldDefinition" value="IF(Enemy()):ApplyStatus(FRIGHTENED,100,10);" />
-        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()" />
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Character() and Enemy() and not Dead()" />
         <field name="AoEConditions" type="StringTableFieldDefinition" value="Character() and Enemy() and not Dead()" />
         <field name="Icon" type="StringTableFieldDefinition" value="GenericIcon_DamageType_Necrotic" />
         <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5455adb5gc4c2g9159g585eg6c24762cbd53" version="1" />
